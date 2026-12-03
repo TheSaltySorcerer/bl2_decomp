@@ -33,13 +33,31 @@ Borderlands2VR.exe
 target/
 diff/
 
-# Sovereign Private Cluster Infrastructure (Never publish proprietary tooling)
+# Sovereign Private Cluster Infrastructure (Never publish proprietary tooling or secrets)
 tools/
 build/cache/
 build/scratch/
 build/escalations.json
+build/external_keys.json
+build/external_usage.json
+build/fleet_nodes.json
+build/fleet_profiles.json
+build/logs/
+build/packs/
+build/*.db*
+build/*.flag
+build/relay_config.json
+check_task_handler.py
+check_unmatched.py
+vs2010/
+.agents/
 build/escalation_alert.flag
 *.db
 *.db-wal
 *.db-shm
 *.json.tmp
+build/*.log
+build/normalized_export/
+build/tmp_*/
+build/bl2_symbols.json
+build/function_index.json

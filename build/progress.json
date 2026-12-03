@@ -1,0 +1,9 @@
+{
+  "target": "Borderlands2.exe",
+  "total_functions": 121,
+  "matched_functions": 84,
+  "function_percentage": 69.42,
+  "total_bytes": 13643,
+  "matched_bytes": 2246,
+  "byte_percentage": 16.46
+}

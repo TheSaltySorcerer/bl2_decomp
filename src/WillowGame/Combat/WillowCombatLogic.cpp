@@ -836,3 +836,24 @@ void __cdecl WillowCombatLogic::Sub_00611F70(void* obj)
         *reinterpret_cast<DWORD*>(obj) = 0x016913c8;
     }
 }
+
+// 0x00702030 - Verified 100% Match
+void __stdcall WillowCombatLogic::Sub_00702030(void* a1, void* a2) {
+    // Load parameters into registers
+    void* param1 = a1;
+    void* param2 = a2;
+
+    // Call the sub-function at 0x6fb980
+    Sub_006fb980(param1, param2);
+
+    // Check if param1 is not null
+    if (param1 != nullptr) {
+        // Perform the OR operation on the specified offset
+        *reinterpret_cast<uint32_t*>(reinterpret_cast<uintptr_t>(param1) + 0x448) |= 0x40000;
+    }
+}
+
+// 0x00607150 - Verified 100% Match
+void __stdcall WillowCombatLogic::Sub_00607150(void* a1) {
+    (*reinterpret_cast<void(__thiscall***)(void*)>(a1))[0x118 / 4](a1);
+}
