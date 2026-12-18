@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Borderlands 2 Decompilation — Live Progress</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --green: #3fb950;
+      --purple: #bc8cff;
+      --orange: #d29922;
+      --red: #f85149;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    h1 { margin: 0; font-size: 1.5rem; }
+    .status-pill {
+      font-size: 0.85rem;
+      color: var(--green);
+      background: rgba(63, 185, 80, 0.12);
+      border: 1px solid rgba(63, 185, 80, 0.4);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 18px;
+    }
+    .metrics-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .big-pct { font-size: 2rem; font-weight: 700; color: var(--accent); }
+    .pace { font-size: 0.95rem; font-weight: 600; color: var(--green); }
+    .bar-bg {
+      width: 100%;
+      height: 16px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+    .bar-fill {
+      height: 100%;
+      background: var(--green);
+      width: 0%;
+      transition: width 0.4s ease;
+    }
+    .tier-row {
+      display: grid;
+      grid-template-columns: 140px 1fr 160px;
+      align-items: center;
+      gap: 12px;
+      margin: 8px 0;
+      font-size: 0.88rem;
+    }
+    .tier-bar-bg {
+      height: 12px;
+      background: var(--bg);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .tier-bar-fill { height: 100%; border-radius: 4px; }
+    .chart-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .toggle-btn {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    .toggle-btn.active {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { color: var(--muted); font-weight: 600; }
+    td.num, th.num { text-align: right; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .static-grid { display: grid; gap: 12px; }
+    .static-grid img { width: 100%; border-radius: 8px; border: 1px solid var(--border); }
+    .muted { color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Borderlands 2 Decompilation — Live Dashboard</h1>
+      <span class="status-pill" id="live-status">Polling every 10s...</span>
+    </header>
+
+    <div class="card">
+      <div class="metrics-row">
+        <div>
+          <span class="big-pct" id="pct-text">--%</span>
+          <span id="counts-text" class="muted" style="margin-left:10px;">Loading...</span>
+        </div>
+        <div class="pace" id="pace-text">+0.0/min (0/hr)</div>
+      </div>
+      <div class="bar-bg"><div class="bar-fill" id="main-bar"></div></div>
+      <div id="tiers-container"></div>
+    </div>
+
+    <div class="card">
+      <div class="chart-header">
+        <strong id="chart-title">Overall Project Progress (0% to 100% Scale)</strong>
+        <div>
+          <button class="toggle-btn active" id="btn-full" onclick="setScaleMode('full')">Honest 0%–100% Full Scale</button>
+          <button class="toggle-btn" id="btn-zoom" onclick="setScaleMode('zoom')">Recent Session Zoom</button>
+        </div>
+      </div>
+      <svg id="history-svg" viewBox="0 0 800 260" width="100%" style="background:#0d1117;border-radius:8px;border:1px solid #30363d;"></svg>
+    </div>
+
+    <div class="card">
+      <strong style="display:block;margin-bottom:10px;">GitHub Contributor Leaderboard</strong>
+      <table>
+        <thead>
+          <tr><th>Rank</th><th>GitHub User</th><th class="num">Verified 100% Matches</th><th class="num">Share</th></tr>
+        </thead>
+        <tbody id="leaderboard-body">
+          <tr><td colspan="4" class="muted">Loading...</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <strong style="display:block;margin-bottom:10px;">Mirrored Static SVG Snapshots</strong>
+      <div class="static-grid">
+        <img src="./stats/progress_overview.svg" alt="Progress Overview" />
+        <img src="./stats/match_history.svg" alt="Match History" />
+        <img src="./stats/leaderboard.svg" alt="Leaderboard" />
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const API_BASE = "https://bl2.cryptid.systems/api/v1";
+    let scaleMode = "full";
+    let latestStats = null;
+    let latestHistory = [];
+
+    function setScaleMode(mode) {
+      scaleMode = mode;
+      document.getElementById("btn-full").classList.toggle("active", mode === "full");
+      document.getElementById("btn-zoom").classList.toggle("active", mode === "zoom");
+      document.getElementById("chart-title").textContent =
+        mode === "full"
+          ? "Overall Project Progress (0% to 100% Scale)"
+          : "Recent Session Zoom";
+      renderChart();
+    }
+
+    function computeVelocity(points) {
+      if (!points || points.length < 2) return { perMin: 0, perHr: 0 };
+      const last = points[points.length - 1];
+      const lastTs = Date.parse(last.timestamp) / 1000;
+      const cutoff = lastTs - 3600;
+      let anchor = points[0];
+      for (const p of points) {
+        if (Date.parse(p.timestamp) / 1000 >= cutoff) { anchor = p; break; }
+      }
+      if (anchor === last && points.length >= 2) anchor = points[points.length - 2];
+      const dt = Math.max(60, lastTs - Date.parse(anchor.timestamp) / 1000);
+      const dm = Math.max(0, last.matched_functions - anchor.matched_functions);
+      return { perMin: dm / (dt / 60), perHr: dm / (dt / 3600) };
+    }
+
+    function renderStats() {
+      if (!latestStats) return;
+      const matched = latestStats.matched_functions || 0;
+      const total = Math.max(1, latestStats.total_functions || 90995);
+      const remaining = Math.max(0, total - matched);
+      const pct = (100 * matched) / total;
+      const vel = computeVelocity(latestHistory);
+
+      document.getElementById("pct-text").textContent = pct.toFixed(2) + "%";
+      document.getElementById("counts-text").textContent =
+        matched.toLocaleString() + " / " + total.toLocaleString() + " matched (" + remaining.toLocaleString() + " remaining)";
+      document.getElementById("pace-text").textContent =
+        "+" + vel.perMin.toFixed(1) + "/min (" + Math.round(vel.perHr) + "/hr)";
+      document.getElementById("main-bar").style.width = Math.min(100, pct).toFixed(2) + "%";
+
+      const tiers = latestStats.tier_counts || {};
+      const defs = [
+        ["Tier 1 (Easy)", tiers["1"] || 0, "#3fb950"],
+        ["Tier 2 (Medium)", tiers["2"] || 0, "#58a6ff"],
+        ["Tier 3 (Hard)", tiers["3"] || 0, "#d29922"],
+        ["Tier 4 (Expert)", tiers["4"] || 0, "#f85149"]
+      ];
+      document.getElementById("tiers-container").innerHTML = defs.map(([lbl, cnt, col]) => {
+        const tp = (100 * cnt) / total;
+        return `<div class="tier-row">
+          <span class="muted">${lbl}</span>
+          <div class="tier-bar-bg"><div class="tier-bar-fill" style="width:${tp.toFixed(2)}%;background:${col};"></div></div>
+          <span style="text-align:right;">${cnt.toLocaleString()} left (${tp.toFixed(1)}%)</span>
+        </div>`;
+      }).join("");
+
+      const lb = latestStats.leaderboard || {};
+      const rows = Object.entries(lb).sort((a, b) => b[1] - a[1]);
+      const sumLb = Math.max(1, rows.reduce((s, r) => s + r[1], 0));
+      document.getElementById("leaderboard-body").innerHTML = rows.map(([user, cnt], i) => {
+        const share = (100 * cnt) / sumLb;
+        return `<tr>
+          <td>${i + 1}</td>
+          <td><a href="https://github.com/${encodeURIComponent(user)}" target="_blank">@${user}</a></td>
+          <td class="num">${cnt.toLocaleString()}</td>
+          <td class="num">${share.toFixed(1)}%</td>
+        </tr>`;
+      }).join("");
+    }
+
+    function renderChart() {
+      const svg = document.getElementById("history-svg");
+      if (!latestHistory || latestHistory.length === 0) {
+        svg.innerHTML = `<text x="400" y="130" text-anchor="middle" fill="#8b949e" font-size="13">Waiting for history points...</text>`;
+        return;
+      }
+      const W = 800, H = 260, padL = 70, padR = 30, padT = 25, padB = 35;
+      const plotW = W - padL - padR, plotH = H - padT - padB;
+      const total = Math.max(1, (latestStats && latestStats.total_functions) || 90995);
+      const vals = latestHistory.map(p => p.matched_functions);
+      const minV = scaleMode === "full" ? 0 : Math.max(0, Math.min(...vals) - 20);
+      const maxV = scaleMode === "full" ? total : Math.max(...vals) + 20;
+      const spanV = Math.max(1, maxV - minV);
+
+      const ts = latestHistory.map(p => Date.parse(p.timestamp));
+      const tMin = Math.min(...ts), tMax = Math.max(...ts);
+      const tSpan = Math.max(1, tMax - tMin);
+
+      const pts = latestHistory.map((p, i) => {
+        const x = padL + plotW * ((ts[i] - tMin) / tSpan);
+        const y = padT + plotH - plotH * ((p.matched_functions - minV) / spanV);
+        return [x, y];
+      });
+      const poly = pts.map(p => p[0].toFixed(1) + "," + p[1].toFixed(1)).join(" ");
+      let grid = "";
+      for (let i = 0; i <= 4; i++) {
+        const f = i / 4;
+        const gy = padT + plotH - f * plotH;
+        const lbl = scaleMode === "full" ? (i * 25) + "%" : Math.round(minV + f * spanV).toLocaleString();
+        grid += `<line x1="${padL}" y1="${gy}" x2="${W - padR}" y2="${gy}" stroke="#30363d" stroke-dasharray="3,3"/>`;
+        grid += `<text x="${padL - 8}" y="${gy + 4}" text-anchor="end" fill="#8b949e" font-size="11">${lbl}</text>`;
+      }
+      const lastPt = pts[pts.length - 1];
+      svg.innerHTML = grid +
+        `<polyline fill="none" stroke="#58a6ff" stroke-width="2.5" points="${poly}"/>` +
+        `<circle cx="${lastPt[0].toFixed(1)}" cy="${lastPt[1].toFixed(1)}" r="4.5" fill="#3fb950"/>`;
+    }
+
+    async function poll() {
+      try {
+        const [sRes, hRes] = await Promise.all([
+          fetch(API_BASE + "/stats"),
+          fetch(API_BASE + "/history")
+        ]);
+        if (sRes.ok) latestStats = await sRes.json();
+        if (hRes.ok) {
+          const hd = await hRes.json();
+          latestHistory = hd.points || [];
+        }
+        renderStats();
+        renderChart();
+        document.getElementById("live-status").textContent = "Live • " + new Date().toLocaleTimeString();
+      } catch (e) {
+        document.getElementById("live-status").textContent = "Offline (showing static fallback)";
+      }
+    }
+
+    poll();
+    setInterval(poll, 10000);
+  </script>
+</body>
+</html>
