@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:04:52.872217+00:00",
+  "updated_at": "2026-12-18T07:05:57.039967+00:00",
   "total_functions": 90995,
-  "matched_functions": 20593,
-  "unmatched_functions": 70402,
+  "matched_functions": 20596,
+  "unmatched_functions": 70399,
   "tier_counts": {
-    "1": 20455,
+    "1": 20452,
     "2": 13488,
     "3": 11919,
     "4": 24533
