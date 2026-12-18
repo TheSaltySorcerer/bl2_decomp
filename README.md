@@ -2,6 +2,8 @@
 
 
 <!-- STATS:START -->
+**[Live Interactive Dashboard (GitHub Pages)](https://thesaltysorcerer.github.io/bl2_decomp/)**
+
 ![Progress Overview](docs/stats/progress_overview.svg)
 
 ![Match History](docs/stats/match_history.svg)
@@ -10,7 +12,7 @@
 
 | Rank | GitHub User | Verified 100% Matches | Share |
 |---:|---|---:|---:|
-| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 907 | 100.0% |
+| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 919 | 100.0% |
 
 [Full Progress Dashboard](docs/PROGRESS.md)
 
