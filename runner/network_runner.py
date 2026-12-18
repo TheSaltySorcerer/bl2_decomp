@@ -108,7 +108,7 @@ def call_llm(llm_url: str, model: str, prompt: str, temperature: float = 0.2) ->
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="BL2 Decomp Expandable Network Runner")
-    ap.add_argument("--server", default="https://bl2.kharma.space", help="Gateway/server URL")
+    ap.add_argument("--server", default="https://bl2.cryptid.systems", help="Gateway/server URL")
     ap.add_argument("--llm", required=True, help="OpenAI-compatible LLM base URL, e.g. http://127.0.0.1:8081/v1")
     ap.add_argument("--model", required=True, help="Model name")
     ap.add_argument("--worker-id", default=f"net_worker_{os.getpid()}")
@@ -120,7 +120,7 @@ def main() -> int:
     args = ap.parse_args()
 
     worker_id = args.handle or args.worker_id
-    is_public = "bl2.kharma.space" in args.server or ":8085" in args.server
+    is_public = "bl2.cryptid.systems" in args.server or ":8085" in args.server
     max_pdr = infer_max_pdr(args.model, args.max_pdr)
     server = args.server.rstrip("/")
 
