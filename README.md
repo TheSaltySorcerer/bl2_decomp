@@ -176,3 +176,18 @@ Before submitting code, please review [**`CONTRIBUTING.md`**](CONTRIBUTING.md) t
 This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)**. See [LICENSE](LICENSE) for details.
 
 *Borderlands, Borderlands 2, Gearbox Software, and 2K Games are trademarks or registered trademarks of Gearbox Software, LLC and Take-Two Interactive Software, Inc. This project is not affiliated with or endorsed by Gearbox or 2K.*
+
+---
+
+## 🤝 Contribute Compute (Local or Cloud AI)
+
+Anyone with a local LLM (Ollama, llama.cpp, LM Studio, Strata) or OpenAI-compatible API can contribute verified 1:1 function matches directly to the shared cluster — **no local `Borderlands2.exe` or MSVC 2010 install required**:
+
+```bash
+git clone https://github.com/TheSaltySorcerer/bl2_decomp.git
+cd bl2_decomp
+python runner/network_runner.py --server https://bl2.kharma.space --handle <your_handle> --llm http://127.0.0.1:8081/v1 --model qwen2.5-coder:7b
+```
+
+- **Public Gateway:** `https://bl2.kharma.space` (`/api/v1/{stats,task,hints,submit,release}`)
+- **Pre-Staged Queue:** `queue/manifest.json`, `queue/staged_tier1_easy.jsonl`, `queue/staged_tier2_medium.jsonl`, `queue/leaderboard.json`

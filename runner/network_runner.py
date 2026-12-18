@@ -108,16 +108,19 @@ def call_llm(llm_url: str, model: str, prompt: str, temperature: float = 0.2) ->
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="BL2 Decomp Expandable Network Runner")
-    ap.add_argument("--server", required=True, help="Master server URL, e.g. http://127.0.0.1:8080")
+    ap.add_argument("--server", default="https://bl2.kharma.space", help="Gateway/server URL")
     ap.add_argument("--llm", required=True, help="OpenAI-compatible LLM base URL, e.g. http://127.0.0.1:8081/v1")
     ap.add_argument("--model", required=True, help="Model name")
     ap.add_argument("--worker-id", default=f"net_worker_{os.getpid()}")
+    ap.add_argument("--handle", default=None, help="Public contributor handle (alias for --worker-id)")
     ap.add_argument("--tier", type=int, default=1)
     ap.add_argument("--max-pdr", type=float, default=None)
     ap.add_argument("--git-pull", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
+    worker_id = args.handle or args.worker_id
+    is_public = "bl2.kharma.space" in args.server or ":8085" in args.server
     max_pdr = infer_max_pdr(args.model, args.max_pdr)
     server = args.server.rstrip("/")
 
@@ -125,13 +128,14 @@ def main() -> int:
         subprocess.run(["git", "pull", "--ff-only"], check=False)
 
     if args.dry_run:
-        status = http_json(f"{server}/status", timeout=5)
+        status_ep = f"{server}/api/v1/stats" if is_public else f"{server}/status"
+        status = http_json(status_ep, timeout=5)
         print(json.dumps({
             "dry_run": True,
             "server": server,
             "llm": args.llm,
             "model": args.model,
-            "worker_id": args.worker_id,
+            "worker_id": worker_id,
             "tier": args.tier,
             "max_pdr": max_pdr,
             "server_status": status.get("whole_project", {}),
@@ -139,20 +143,25 @@ def main() -> int:
         }, indent=2))
         return 0
 
-    try:
-        http_json(f"{server}/register_worker", payload={
-            "worker_id": args.worker_id, "model": args.model, "tier": args.tier
-        }, timeout=10)
-    except Exception:
-        pass
+    if not is_public:
+        try:
+            http_json(f"{server}/register_worker", payload={
+                "worker_id": worker_id, "model": args.model, "tier": args.tier
+            }, timeout=10)
+        except Exception:
+            pass
 
     while True:
         if detect_active_game():
             time.sleep(15)
             continue
         try:
-            q = parse.urlencode({"worker_id": args.worker_id, "tier": args.tier, "max_pdr": max_pdr})
-            task = http_json(f"{server}/task?{q}", timeout=15)
+            if is_public:
+                q = parse.urlencode({"handle": worker_id, "max_pdr": max_pdr})
+                task = http_json(f"{server}/api/v1/task?{q}", timeout=15)
+            else:
+                q = parse.urlencode({"worker_id": worker_id, "tier": args.tier, "max_pdr": max_pdr})
+                task = http_json(f"{server}/task?{q}", timeout=15)
         except Exception as exc:
             print(f"[Runner] /task error: {exc}", flush=True)
             time.sleep(5)
@@ -184,7 +193,8 @@ def main() -> int:
             if attempt > 1 and (best_code or last_fb):
                 aprompt += f"\n\n[FEEDBACK ({best_pct:.1f}%)]:\n{last_fb[:600]}"
             try:
-                mv = http_json(f"{server}/mv_examples", payload={
+                hints_ep = f"{server}/api/v1/hints" if is_public else f"{server}/mv_examples"
+                mv = http_json(hints_ep, payload={
                     "address": addr,
                     "disassembly": task.get("disassembly", []),
                     "opcode_hash": op_hash,
@@ -199,10 +209,15 @@ def main() -> int:
             temp = 0.2 if stagnant == 0 else (0.55 if stagnant == 1 else 0.8)
             try:
                 code = call_llm(args.llm, args.model, aprompt, temperature=temp)
-                res = http_json(f"{server}/submit", payload={
-                    "unit": unit, "address": addr, "size": fn_size,
-                    "code": code, "worker_id": args.worker_id, "worker_tier": args.tier,
-                }, timeout=30)
+                if is_public:
+                    res = http_json(f"{server}/api/v1/submit", payload={
+                        "handle": worker_id, "unit": unit, "address": addr, "size": fn_size, "code": code,
+                    }, timeout=30)
+                else:
+                    res = http_json(f"{server}/submit", payload={
+                        "unit": unit, "address": addr, "size": fn_size,
+                        "code": code, "worker_id": worker_id, "worker_tier": args.tier,
+                    }, timeout=30)
             except Exception as exc:
                 print(f"[Runner] attempt {attempt} error: {exc}", flush=True)
                 time.sleep(5)
