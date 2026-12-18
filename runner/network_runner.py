@@ -47,9 +47,14 @@ def http_json(url: str, payload: dict | None = None, timeout: int = 30, api_key:
         with request.urlopen(req, timeout=timeout) as resp:
             return json.loads(resp.read().decode("utf-8"))
     except error.HTTPError as exc:
+        body = ""
+        try:
+            body = exc.read().decode("utf-8", "ignore")[:240]
+        except Exception:
+            pass
         if exc.code == 401:
             print("[Runner] HTTP 401 Unauthorized — run: python runner/network_runner.py --register", flush=True)
-        raise
+        raise RuntimeError(f"HTTP {exc.code} {exc.reason}: {body}") from exc
 
 
 def detect_active_game() -> str | None:
@@ -88,6 +93,25 @@ def infer_max_pdr(model_name: str, explicit_max_pdr: float | None) -> float:
     return 10.0
 
 
+def sanitize_cpp_for_gateway(code: str) -> str:
+    """Sanitize Unicode punctuation, non-ASCII, '#' comments, trigraphs, digraphs, and size."""
+    repls = {
+        "\u2014": "-", "\u2013": "-", "\u2192": "->", "\u21d2": "->",
+        "\u201c": '"', "\u201d": '"', "\u2018": "'", "\u2019": "'",
+        "\u2026": "...", "\u00a0": " ",
+    }
+    for k, v in repls.items():
+        code = code.replace(k, v)
+    code = "".join(ch for ch in code if ch in ("\t", "\r", "\n") or 32 <= ord(ch) <= 126)
+    lines = [ln for ln in code.splitlines() if not ln.lstrip().startswith("#")]
+    code = "\n".join(lines).replace("#", "num").replace("??", "? ?").replace("%:", "% :")
+    lines = code.splitlines()[:250]
+    code = "\n".join(lines)
+    if len(code) > 16000:
+        code = code[:16000]
+    return code.strip()
+
+
 def strip_thinking(text: str) -> str:
     cleaned = re.sub(r"<think>.*?</think>", "", text, flags=re.DOTALL | re.IGNORECASE)
     if "<think>" in cleaned.lower():
@@ -99,8 +123,8 @@ def strip_thinking(text: str) -> str:
     lines = [ln for ln in cleaned.strip().splitlines() if not ln.lstrip().startswith("#")]
     for i, ln in enumerate(lines):
         if ln.lstrip().startswith(CPP_STARTERS):
-            return "\n".join(lines[i:]).strip()
-    return "\n".join(lines).strip()
+            return sanitize_cpp_for_gateway("\n".join(lines[i:]).strip())
+    return sanitize_cpp_for_gateway("\n".join(lines).strip())
 
 
 def build_task_prompt(task: dict) -> str:
@@ -407,6 +431,10 @@ def main() -> int:
                         args.llm, args.model, aprompt,
                         temperature=temp, max_tokens=args.max_tokens, reasoning_effort=effort,
                     )
+                    if not code.strip():
+                        print(f"[Runner] empty code after strip_thinking (skipping submit)", flush=True)
+                        use_reasoning = False
+                        continue
                     if is_public:
                         res = http_json(f"{server}/api/v1/submit", payload={
                             "rig": rig_name, "tier": tier, "unit": unit, "address": addr, "size": fn_size, "code": code,
