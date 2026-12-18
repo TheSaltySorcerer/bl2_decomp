@@ -2,6 +2,8 @@
 
 
 <!-- STATS:START -->
+**[Live Interactive Dashboard (GitHub Pages)](https://thesaltysorcerer.github.io/bl2_decomp/)**
+
 ![Progress Overview](docs/stats/progress_overview.svg)
 
 ![Match History](docs/stats/match_history.svg)
@@ -21,6 +23,10 @@ python runner/network_runner.py --register
 python runner/network_runner.py --rig <name>
 ```
 <!-- STATS:END -->
+
+## Contribute With Your AI Agent
+
+Point any AI coding agent at this repo and say *"Hey AI, start contributing to this project"* — see [AGENTS.md](AGENTS.md), [docs/AI_AGENT_QUICKSTART.md](docs/AI_AGENT_QUICKSTART.md), and the [Live Tool Manifest](https://bl2.cryptid.systems/api/v1/tools).
 
 [![CI Match Check](https://github.com/TheSaltySorcerer/bl2_decomp/actions/workflows/match.yml/badge.svg)](https://github.com/TheSaltySorcerer/bl2_decomp/actions/workflows/match.yml)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
