@@ -1,5 +1,28 @@
 # bl2_decomp
 
+
+<!-- STATS:START -->
+![Progress Overview](docs/stats/progress_overview.svg)
+
+![Match History](docs/stats/match_history.svg)
+
+![Leaderboard](docs/stats/leaderboard.svg)
+
+| Rank | GitHub User | Verified 100% Matches | Share |
+|---:|---|---:|---:|
+| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 237 | 99.6% |
+| 2 | [@karadesk](https://github.com/karadesk) | 1 | 0.4% |
+
+[Full Progress Dashboard](docs/PROGRESS.md)
+
+### Contributor Quickstart
+
+```bash
+python runner/network_runner.py --register
+python runner/network_runner.py --rig <name>
+```
+<!-- STATS:END -->
+
 [![CI Match Check](https://github.com/TheSaltySorcerer/bl2_decomp/actions/workflows/match.yml/badge.svg)](https://github.com/TheSaltySorcerer/bl2_decomp/actions/workflows/match.yml)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x86%20%7C%20x64-green.svg)](#)

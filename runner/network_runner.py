@@ -4,10 +4,14 @@ import argparse
 import json
 import os
 import re
+import socket
 import subprocess
 import sys
 import time
-from urllib import parse, request
+from pathlib import Path
+from urllib import error, parse, request
+
+CREDS_PATH = Path.home() / ".bl2_runner_creds.json"
 
 SYSTEM_PROMPT = (
     "You are a senior C++ reverse-engineering compiler expert targeting MSVC 2010 SP1 (x86 32-bit, Borderlands 2).\n"
@@ -31,14 +35,21 @@ CPP_STARTERS = (
 REASONING_MODELS = ("qwen3.8", "gpt-oss", "glm", "deepseek-r1", "qwq", "thinking")
 
 
-def http_json(url: str, payload: dict | None = None, timeout: int = 30) -> dict:
+def http_json(url: str, payload: dict | None = None, timeout: int = 30, api_key: str | None = None) -> dict:
     data = json.dumps(payload).encode("utf-8") if payload is not None else None
     headers = {"User-Agent": "BL2-NetworkRunner/1.0"}
     if payload is not None:
         headers["Content-Type"] = "application/json"
+    if api_key:
+        headers["Authorization"] = f"Bearer {api_key}"
     req = request.Request(url, data=data, headers=headers)
-    with request.urlopen(req, timeout=timeout) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    try:
+        with request.urlopen(req, timeout=timeout) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except error.HTTPError as exc:
+        if exc.code == 401:
+            print("[Runner] HTTP 401 Unauthorized — run: python runner/network_runner.py --register", flush=True)
+        raise
 
 
 def detect_active_game() -> str | None:
@@ -164,25 +175,73 @@ def call_llm(
     return strip_thinking(content)
 
 
-def release_lease(server: str, is_public: bool, worker_id: str, addr: str) -> None:
+def release_lease(server: str, is_public: bool, worker_id: str, addr: str, api_key: str | None = None, rig: str = "default") -> None:
     if not addr:
         return
     try:
         if is_public:
-            http_json(f"{server}/api/v1/release", payload={"handle": worker_id, "address": addr}, timeout=5)
+            http_json(f"{server}/api/v1/release", payload={"rig": rig, "address": addr}, timeout=5, api_key=api_key)
         else:
             http_json(f"{server}/release?address={parse.quote(addr)}", timeout=5)
     except Exception:
         pass
 
 
+def load_api_key(explicit_key: str | None) -> str | None:
+    if explicit_key:
+        return explicit_key.strip()
+    if os.environ.get("BL2_API_KEY"):
+        return os.environ["BL2_API_KEY"].strip()
+    if CREDS_PATH.exists():
+        try:
+            return (json.loads(CREDS_PATH.read_text(encoding="utf-8")).get("api_key") or "").strip() or None
+        except Exception:
+            pass
+    return None
+
+
+def do_register(server: str) -> int:
+    gh_tok = ""
+    try:
+        gh_tok = subprocess.check_output(["gh", "auth", "token"], text=True, timeout=5, stderr=subprocess.DEVNULL).strip()
+    except Exception:
+        gh_tok = ""
+
+    res = None
+    if gh_tok:
+        print("[Register] Found gh CLI token; registering with gateway...", flush=True)
+        res = http_json(f"{server}/api/v1/register", payload={"github_token": gh_tok}, timeout=15)
+    else:
+        choice = input("Register via [1] zero-scope GitHub PAT or [2] GitHub bio/Gist challenge? (1/2): ").strip()
+        if choice == "1":
+            pat = input("Enter GitHub PAT: ").strip()
+            res = http_json(f"{server}/api/v1/register", payload={"github_token": pat}, timeout=15)
+        else:
+            uname = input("Enter GitHub username: ").strip()
+            ch = http_json(f"{server}/api/v1/register/challenge", payload={"github_username": uname}, timeout=15)
+            print(f"\nChallenge code: {ch['challenge']}\n{ch['instructions']}")
+            input("Press Enter once added to your bio or public Gist...")
+            res = http_json(f"{server}/api/v1/register/verify", payload={"github_username": uname}, timeout=15)
+
+    CREDS_PATH.write_text(json.dumps({
+        "server": server,
+        "github_login": res.get("github_login"),
+        "api_key": res.get("api_key"),
+    }, indent=2), encoding="utf-8")
+    print(f"[Register] Registered as {res.get('github_login')}! Saved credentials to {CREDS_PATH}")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="BL2 Decomp Expandable Network Runner")
     ap.add_argument("--server", default="https://bl2.cryptid.systems", help="Gateway/server URL")
-    ap.add_argument("--llm", required=True, help="OpenAI-compatible LLM base URL, e.g. http://127.0.0.1:8081/v1")
-    ap.add_argument("--model", required=True, help="Model name")
+    ap.add_argument("--llm", default="http://127.0.0.1:8081/v1", help="OpenAI-compatible LLM base URL")
+    ap.add_argument("--model", default="qwen2.5-coder:7b", help="Model name")
     ap.add_argument("--worker-id", default=f"net_worker_{os.getpid()}")
-    ap.add_argument("--handle", default=None, help="Public contributor handle (alias for --worker-id)")
+    ap.add_argument("--handle", default=None, help="Alias for --rig")
+    ap.add_argument("--rig", default=None, help="Rig label (defaults to sanitized hostname)")
+    ap.add_argument("--api-key", default=None, help="Gateway API key (or BL2_API_KEY env / ~/.bl2_runner_creds.json)")
+    ap.add_argument("--register", action="store_true", help="Register GitHub username and save ~/.bl2_runner_creds.json")
     ap.add_argument("--tier", type=int, default=1)
     ap.add_argument("--max-pdr", type=float, default=None)
     ap.add_argument("--max-tokens", type=int, default=8192)
@@ -191,7 +250,14 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
-    worker_id = args.handle or args.worker_id
+    server = args.server.rstrip("/")
+    if args.register:
+        return do_register(server)
+
+    raw_rig = args.rig or args.handle or socket.gethostname()
+    rig_name = re.sub(r"[^A-Za-z0-9_-]", "_", raw_rig)[:32] or "default"
+    worker_id = rig_name
+    api_key = load_api_key(args.api_key)
     is_public = "bl2.cryptid.systems" in args.server or ":8085" in args.server
     max_pdr = infer_max_pdr(args.model, args.max_pdr)
     server = args.server.rstrip("/")
@@ -237,8 +303,8 @@ def main() -> int:
 
         try:
             if is_public:
-                q = parse.urlencode({"handle": worker_id, "max_pdr": max_pdr})
-                task = http_json(f"{server}/api/v1/task?{q}", timeout=15)
+                q = parse.urlencode({"rig": rig_name, "max_pdr": max_pdr})
+                task = http_json(f"{server}/api/v1/task?{q}", timeout=15, api_key=api_key)
             else:
                 q = parse.urlencode({"worker_id": worker_id, "tier": args.tier, "max_pdr": max_pdr})
                 task = http_json(f"{server}/task?{q}", timeout=15)
@@ -301,13 +367,13 @@ def main() -> int:
                     try:
                         hints_ep = f"{server}/api/v1/hints" if is_public else f"{server}/mv_examples"
                         mv = http_json(hints_ep, payload={
-                            "handle": worker_id,
+                            "rig": rig_name,
                             "address": addr,
                             "disassembly": task.get("disassembly", []),
                             "opcode_hash": op_hash,
                             "error_text": last_fb,
                             "limit": 3,
-                        }, timeout=10)
+                        }, timeout=10, api_key=api_key if is_public else None)
                         cached_hints_fb = last_fb
                         if (attempt == 1 and mv.get("has_exact_twin")) or (attempt >= 2 and mv.get("formatted_context")):
                             cached_hints_ctx = str(mv.get("formatted_context") or "")
@@ -327,8 +393,8 @@ def main() -> int:
                     )
                     if is_public:
                         res = http_json(f"{server}/api/v1/submit", payload={
-                            "handle": worker_id, "unit": unit, "address": addr, "size": fn_size, "code": code,
-                        }, timeout=30)
+                            "rig": rig_name, "unit": unit, "address": addr, "size": fn_size, "code": code,
+                        }, timeout=30, api_key=api_key)
                     else:
                         res = http_json(f"{server}/submit", payload={
                             "unit": unit, "address": addr, "size": fn_size,
@@ -371,7 +437,7 @@ def main() -> int:
                     break
         finally:
             if not matched:
-                release_lease(server, is_public, worker_id, addr)
+                release_lease(server, is_public, worker_id, addr, api_key=api_key, rig=rig_name)
     return 0
 
 
