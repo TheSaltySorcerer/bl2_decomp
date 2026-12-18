@@ -175,14 +175,27 @@ def call_llm(
     return strip_thinking(content)
 
 
-def release_lease(server: str, is_public: bool, worker_id: str, addr: str, api_key: str | None = None, rig: str = "default") -> None:
+def infer_tier(model_name: str, explicit_tier: int | None) -> int:
+    if explicit_tier is not None:
+        return max(1, min(6, explicit_tier))
+    m = model_name.lower()
+    if any(k in m for k in ("120b", "320b")):
+        return 4
+    if any(k in m for k in ("flash-next", "125b")):
+        return 3
+    if any(k in m for k in ("35b", "30b", "qwen4")):
+        return 2
+    return 1
+
+
+def release_lease(server: str, is_public: bool, worker_id: str, addr: str, api_key: str | None = None, rig: str = "default", exhausted: bool = False, tier: int = 1) -> None:
     if not addr:
         return
     try:
         if is_public:
-            http_json(f"{server}/api/v1/release", payload={"rig": rig, "address": addr}, timeout=5, api_key=api_key)
+            http_json(f"{server}/api/v1/release", payload={"rig": rig, "address": addr, "exhausted": exhausted, "tier": tier}, timeout=5, api_key=api_key)
         else:
-            http_json(f"{server}/release?address={parse.quote(addr)}", timeout=5)
+            http_json(f"{server}/release?address={parse.quote(addr)}&exhausted={'1' if exhausted else '0'}&tier={tier}", timeout=5)
     except Exception:
         pass
 
@@ -242,7 +255,7 @@ def main() -> int:
     ap.add_argument("--rig", default=None, help="Rig label (defaults to sanitized hostname)")
     ap.add_argument("--api-key", default=None, help="Gateway API key (or BL2_API_KEY env / ~/.bl2_runner_creds.json)")
     ap.add_argument("--register", action="store_true", help="Register GitHub username and save ~/.bl2_runner_creds.json")
-    ap.add_argument("--tier", type=int, default=1)
+    ap.add_argument("--tier", type=int, default=None)
     ap.add_argument("--max-pdr", type=float, default=None)
     ap.add_argument("--max-tokens", type=int, default=8192)
     ap.add_argument("--reasoning-mode", choices=("auto", "off", "on"), default="auto")
@@ -258,6 +271,7 @@ def main() -> int:
     rig_name = re.sub(r"[^A-Za-z0-9_-]", "_", raw_rig)[:32] or "default"
     worker_id = rig_name
     api_key = load_api_key(args.api_key)
+    tier = infer_tier(args.model, args.tier)
     is_public = "bl2.cryptid.systems" in args.server or ":8085" in args.server
     max_pdr = infer_max_pdr(args.model, args.max_pdr)
     server = args.server.rstrip("/")
@@ -303,10 +317,10 @@ def main() -> int:
 
         try:
             if is_public:
-                q = parse.urlencode({"rig": rig_name, "max_pdr": max_pdr})
+                q = parse.urlencode({"rig": rig_name, "tier": tier, "max_pdr": max_pdr})
                 task = http_json(f"{server}/api/v1/task?{q}", timeout=15, api_key=api_key)
             else:
-                q = parse.urlencode({"worker_id": worker_id, "tier": args.tier, "max_pdr": max_pdr})
+                q = parse.urlencode({"worker_id": worker_id, "tier": tier, "max_pdr": max_pdr})
                 task = http_json(f"{server}/task?{q}", timeout=15)
         except Exception as exc:
             print(f"[Runner] /task error: {exc}", flush=True)
@@ -331,8 +345,9 @@ def main() -> int:
         stagnant = 0
         prev_code = ""
         prev_pct = -1.0
-        current_cap, max_cap = (3, 10) if pdr <= 3.0 else ((4, 14) if pdr <= 6.0 else (5, 18))
+        current_cap, max_cap = 3, (11 if pdr <= 6.0 else 15)
         matched = False
+        interrupted_by_game = False
         cached_hints_fb = None
         cached_hints_ctx = ""
 
@@ -343,6 +358,7 @@ def main() -> int:
                 if mid_game:
                     print(f"[GamingShield] Active game '{mid_game}' mid-task — unloading VRAM & releasing {addr}.", flush=True)
                     unload_ollama_vram(args.llm, args.model)
+                    interrupted_by_game = True
                     break
 
                 attempt += 1
@@ -393,12 +409,12 @@ def main() -> int:
                     )
                     if is_public:
                         res = http_json(f"{server}/api/v1/submit", payload={
-                            "rig": rig_name, "unit": unit, "address": addr, "size": fn_size, "code": code,
+                            "rig": rig_name, "tier": tier, "unit": unit, "address": addr, "size": fn_size, "code": code,
                         }, timeout=30, api_key=api_key)
                     else:
                         res = http_json(f"{server}/submit", payload={
                             "unit": unit, "address": addr, "size": fn_size,
-                            "code": code, "worker_id": worker_id, "worker_tier": args.tier,
+                            "code": code, "worker_id": worker_id, "worker_tier": tier,
                         }, timeout=30)
                 except Exception as exc:
                     print(f"[Runner] {worker_id} {addr} att={attempt}/{current_cap} error: {exc}", flush=True)
@@ -437,7 +453,11 @@ def main() -> int:
                     break
         finally:
             if not matched:
-                release_lease(server, is_public, worker_id, addr, api_key=api_key, rig=rig_name)
+                release_lease(
+                    server, is_public, worker_id, addr,
+                    api_key=api_key, rig=rig_name,
+                    exhausted=(not interrupted_by_game), tier=tier,
+                )
     return 0
 
 
