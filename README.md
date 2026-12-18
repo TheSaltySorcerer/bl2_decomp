@@ -10,7 +10,7 @@
 
 | Rank | GitHub User | Verified 100% Matches | Share |
 |---:|---|---:|---:|
-| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 289 | 99.7% |
+| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 295 | 99.7% |
 | 2 | [@karadesk](https://github.com/karadesk) | 1 | 0.3% |
 
 [Full Progress Dashboard](docs/PROGRESS.md)
