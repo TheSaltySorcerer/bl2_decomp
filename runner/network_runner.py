@@ -194,7 +194,7 @@ def load_api_key(explicit_key: str | None) -> str | None:
         return os.environ["BL2_API_KEY"].strip()
     if CREDS_PATH.exists():
         try:
-            return (json.loads(CREDS_PATH.read_text(encoding="utf-8")).get("api_key") or "").strip() or None
+            return (json.loads(CREDS_PATH.read_text(encoding="utf-8-sig")).get("api_key") or "").strip() or None
         except Exception:
             pass
     return None
