@@ -7,20 +7,28 @@ import re
 import subprocess
 import sys
 import time
-from pathlib import Path
-from urllib import error, parse, request
+from urllib import parse, request
 
 SYSTEM_PROMPT = (
     "You are a senior C++ reverse-engineering compiler expert targeting MSVC 2010 SP1 (x86 32-bit, Borderlands 2).\n"
     "Output ONLY compilable C++ code matching the exact target function name and x86 assembly.\n"
-    "NEVER use inline __asm, NEVER name a parameter 'this' (use 'this_ptr'), and NEVER output prose."
+    "NEVER use inline __asm, NEVER name a parameter 'this' (use 'this_ptr'), "
+    "NEVER use #include, #define, #pragma, or any '#' preprocessor directive, and NEVER output prose."
 )
 
 GAMING_PROCS = {
-    "borderlands2.exe", "cs2.exe", "valorant.exe", "cyberpunk2077.exe",
+    "borderlands2.exe", "borderlands3.exe", "cs2.exe", "valorant.exe", "cyberpunk2077.exe",
     "eldenring.exe", "helldivers2.exe", "baldursgate3.exe", "starfield.exe",
     "vodka.exe", "gta6.exe", "gtavi.exe",
+    "fsd-win64-shipping.exe", "dontstarve_steam_x64.exe", "factorygame-win64-shipping.exe",
 }
+
+CPP_STARTERS = (
+    "extern", "typedef", "struct", "int", "void", "unsigned", "char",
+    "short", "long", "float", "double", "bool", "__", "//", "/*",
+)
+
+REASONING_MODELS = ("qwen3.8", "gpt-oss", "glm", "deepseek-r1", "qwq", "thinking")
 
 
 def http_json(url: str, payload: dict | None = None, timeout: int = 30) -> dict:
@@ -47,6 +55,17 @@ def detect_active_game() -> str | None:
     return None
 
 
+def unload_ollama_vram(llm_url: str, model: str) -> None:
+    if ":11434" not in llm_url:
+        return
+    try:
+        p = parse.urlparse(llm_url)
+        base = f"{p.scheme}://{p.netloc}"
+        http_json(f"{base}/api/generate", payload={"model": model, "keep_alive": 0}, timeout=5)
+    except Exception:
+        pass
+
+
 def infer_max_pdr(model_name: str, explicit_max_pdr: float | None) -> float:
     if explicit_max_pdr is not None:
         return explicit_max_pdr
@@ -65,8 +84,12 @@ def strip_thinking(text: str) -> str:
         cleaned = m.group(1) if m else re.sub(r"<think>.*$", "", cleaned, flags=re.DOTALL | re.IGNORECASE)
     fences = re.findall(r"```(?:cpp|c\+\+|c)?\s*(.*?)```", cleaned, flags=re.DOTALL | re.IGNORECASE)
     if fences:
-        return max(fences, key=len).strip()
-    return cleaned.strip()
+        cleaned = max(fences, key=len).strip()
+    lines = [ln for ln in cleaned.strip().splitlines() if not ln.lstrip().startswith("#")]
+    for i, ln in enumerate(lines):
+        if ln.lstrip().startswith(CPP_STARTERS):
+            return "\n".join(lines[i:]).strip()
+    return "\n".join(lines).strip()
 
 
 def build_task_prompt(task: dict) -> str:
@@ -78,35 +101,79 @@ def build_task_prompt(task: dict) -> str:
             f"  {i['address']}:  {i['bytes']:12s}  {i['mnemonic']:8s} {i['op_str']}"
             for i in disasm_raw
         )
+
+    inst_section = f"\n[TASK-SPECIFIC INSTRUCTIONS & CONTEXT]:\n{task['task_instructions']}\n" if task.get("task_instructions") else ""
+    if task.get("semantic_flow"):
+        inst_section += f"\n[SEMANTIC DATAFLOW & CALL TARGETS]:\n{task['semantic_flow']}\n"
+    adv_section = f"\n[SUPERVISOR ADVERSARIAL ALERT]:\n{task['adversarial_warning']}\n" if task.get("adversarial_warning") else ""
+
     seed_code = task.get("seed_code", "")
     seed_pct = float(task.get("seed_pct") or 0.0)
-    seed_sec = f"\n[SEED ({seed_pct:.1f}%)]:\n```cpp\n{seed_code}\n```\n" if seed_code else ""
-    hints = f"\n[HINTS]:\n{task['hints']}\n" if task.get("hints") else ""
+    seed_section = ""
+    if seed_code:
+        if seed_pct >= 100.0:
+            seed_section = f"\n[VERIFIED ARCHETYPE SIBLING TEMPLATE - ADAPT THIS WORKING CODE]:\n```cpp\n{seed_code}\n```\n"
+        else:
+            seed_section = f"\n[HIGH-WATER DRAFT ({seed_pct:.1f}% ACCURACY) - REFINE THIS BASE]:\n```cpp\n{seed_code}\n```\n"
+
+    guardrail_section = f"\n[TACTICAL COMPILER GUARDRAIL]:\n{task['tactical_guardrail']}\n" if task.get("tactical_guardrail") else ""
+    hint_section = f"\n[SUPERVISOR ARCHITECTURAL GUIDELINE]:\n{task['hints']}\n" if task.get("hints") else ""
+    fb_section = f"\n[PRIOR COMPILER / TIER FEEDBACK]:\n{task['prior_feedback']}\n" if task.get("prior_feedback") else ""
+
     return (
         f"Target Function: {task.get('name')}\n"
         f"Virtual Address: {task.get('address')}\n"
         f"Size: {task.get('size')} bytes\n"
         f"Signature: {task.get('signature')}\n"
-        f"{seed_sec}{hints}\n"
-        f"x86 Disassembly:\n{disasm_text}\n\n"
-        f"Generate the exact C++ function implementation."
+        f"{inst_section}{adv_section}{seed_section}{guardrail_section}{hint_section}{fb_section}\n"
+        f"x86 Disassembly from Borderlands2.exe:\n{disasm_text}\n\n"
+        f"Please generate the C++ function implementation matching this assembly."
     )
 
 
-def call_llm(llm_url: str, model: str, prompt: str, temperature: float = 0.2) -> str:
+def choose_reasoning_effort(pdr: float, attempt: int) -> str:
+    if pdr <= 3.0:
+        return "low" if attempt <= 2 else "medium"
+    if pdr <= 6.0:
+        return "low" if attempt == 1 else "medium"
+    return "medium" if attempt == 1 else "high"
+
+
+def call_llm(
+    llm_url: str,
+    model: str,
+    prompt: str,
+    temperature: float = 0.2,
+    max_tokens: int = 8192,
+    reasoning_effort: str | None = None,
+) -> str:
     endpoint = llm_url.rstrip("/") + "/chat/completions"
-    payload = {
+    payload: dict = {
         "model": model,
         "messages": [
             {"role": "system", "content": SYSTEM_PROMPT},
             {"role": "user", "content": prompt},
         ],
-        "max_tokens": 2048,
+        "max_tokens": max_tokens,
         "temperature": temperature,
     }
+    if reasoning_effort:
+        payload["reasoning_effort"] = reasoning_effort
     resp = http_json(endpoint, payload=payload, timeout=300)
     content = ((resp.get("choices") or [{}])[0].get("message") or {}).get("content") or ""
     return strip_thinking(content)
+
+
+def release_lease(server: str, is_public: bool, worker_id: str, addr: str) -> None:
+    if not addr:
+        return
+    try:
+        if is_public:
+            http_json(f"{server}/api/v1/release", payload={"handle": worker_id, "address": addr}, timeout=5)
+        else:
+            http_json(f"{server}/release?address={parse.quote(addr)}", timeout=5)
+    except Exception:
+        pass
 
 
 def main() -> int:
@@ -118,6 +185,8 @@ def main() -> int:
     ap.add_argument("--handle", default=None, help="Public contributor handle (alias for --worker-id)")
     ap.add_argument("--tier", type=int, default=1)
     ap.add_argument("--max-pdr", type=float, default=None)
+    ap.add_argument("--max-tokens", type=int, default=8192)
+    ap.add_argument("--reasoning-mode", choices=("auto", "off", "on"), default="auto")
     ap.add_argument("--git-pull", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
@@ -126,6 +195,10 @@ def main() -> int:
     is_public = "bl2.cryptid.systems" in args.server or ":8085" in args.server
     max_pdr = infer_max_pdr(args.model, args.max_pdr)
     server = args.server.rstrip("/")
+    use_reasoning = (
+        args.reasoning_mode == "on"
+        or (args.reasoning_mode == "auto" and any(k in args.model.lower() for k in REASONING_MODELS))
+    )
 
     if args.git_pull:
         subprocess.run(["git", "pull", "--ff-only"], check=False)
@@ -158,8 +231,10 @@ def main() -> int:
         active_game = detect_active_game()
         if active_game:
             print(f"[GamingShield] Active game '{active_game}' — pausing with 0 VRAM.", flush=True)
+            unload_ollama_vram(args.llm, args.model)
             time.sleep(15)
             continue
+
         try:
             if is_public:
                 q = parse.urlencode({"handle": worker_id, "max_pdr": max_pdr})
@@ -185,67 +260,118 @@ def main() -> int:
 
         best_pct = float(task.get("seed_pct") or 0.0)
         best_code = str(task.get("seed_code") or "")
+        best_diff = ""
         last_fb = ""
         stagnant = 0
         prev_code = ""
         prev_pct = -1.0
         current_cap, max_cap = (3, 10) if pdr <= 3.0 else ((4, 14) if pdr <= 6.0 else (5, 18))
+        matched = False
+        cached_hints_fb = None
+        cached_hints_ctx = ""
 
         attempt = 0
-        while attempt < current_cap:
-            attempt += 1
-            aprompt = prompt
-            if attempt > 1 and (best_code or last_fb):
-                aprompt += f"\n\n[FEEDBACK ({best_pct:.1f}%)]:\n{last_fb[:600]}"
-            try:
-                hints_ep = f"{server}/api/v1/hints" if is_public else f"{server}/mv_examples"
-                mv = http_json(hints_ep, payload={
-                    "address": addr,
-                    "disassembly": task.get("disassembly", []),
-                    "opcode_hash": op_hash,
-                    "error_text": last_fb,
-                    "limit": 3,
-                }, timeout=10)
-                if (attempt == 1 and mv.get("has_exact_twin")) or (attempt >= 2 and mv.get("formatted_context")):
-                    aprompt += f"\n\n{mv['formatted_context']}"
-            except Exception:
-                pass
+        try:
+            while attempt < current_cap:
+                mid_game = detect_active_game()
+                if mid_game:
+                    print(f"[GamingShield] Active game '{mid_game}' mid-task — unloading VRAM & releasing {addr}.", flush=True)
+                    unload_ollama_vram(args.llm, args.model)
+                    break
 
-            temp = 0.2 if stagnant == 0 else (0.55 if stagnant == 1 else 0.8)
-            try:
-                code = call_llm(args.llm, args.model, aprompt, temperature=temp)
-                if is_public:
-                    res = http_json(f"{server}/api/v1/submit", payload={
-                        "handle": worker_id, "unit": unit, "address": addr, "size": fn_size, "code": code,
-                    }, timeout=30)
+                attempt += 1
+                t0 = time.time()
+                aprompt = prompt
+                if attempt > 1 and (best_code or last_fb):
+                    fb_parts = []
+                    if best_code and best_pct > 0.0:
+                        fb_parts.append(f"Best partial match so far ({best_pct:.1f}%):\n```cpp\n{best_code[:900]}\n```")
+                    if best_diff:
+                        fb_parts.append(f"Best diff:\n{best_diff[:400]}")
+                    if last_fb:
+                        fb_parts.append(f"Latest feedback:\n{last_fb[:500]}")
+                    if stagnant >= 1:
+                        fb_parts.append(
+                            "STAGNANT-MATCH ALERT: Your previous attempt repeated identical code or match_pct. "
+                            "You MUST change the control flow, stack variable layout, or instruction sequence."
+                        )
+                    aprompt += "\n\n[PREVIOUS ATTEMPT FEEDBACK — REFINE BEST PARTIAL & FIX ERRORS]:\n" + "\n".join(fb_parts)[:1600]
+
+                if attempt == 1 or last_fb != cached_hints_fb:
+                    try:
+                        hints_ep = f"{server}/api/v1/hints" if is_public else f"{server}/mv_examples"
+                        mv = http_json(hints_ep, payload={
+                            "handle": worker_id,
+                            "address": addr,
+                            "disassembly": task.get("disassembly", []),
+                            "opcode_hash": op_hash,
+                            "error_text": last_fb,
+                            "limit": 3,
+                        }, timeout=10)
+                        cached_hints_fb = last_fb
+                        if (attempt == 1 and mv.get("has_exact_twin")) or (attempt >= 2 and mv.get("formatted_context")):
+                            cached_hints_ctx = str(mv.get("formatted_context") or "")
+                        else:
+                            cached_hints_ctx = ""
+                    except Exception:
+                        cached_hints_ctx = ""
+                if cached_hints_ctx:
+                    aprompt += f"\n\n{cached_hints_ctx}"
+
+                temp = 0.2 if stagnant == 0 else (0.55 if stagnant == 1 else 0.8)
+                effort = choose_reasoning_effort(pdr, attempt) if use_reasoning else None
+                try:
+                    code = call_llm(
+                        args.llm, args.model, aprompt,
+                        temperature=temp, max_tokens=args.max_tokens, reasoning_effort=effort,
+                    )
+                    if is_public:
+                        res = http_json(f"{server}/api/v1/submit", payload={
+                            "handle": worker_id, "unit": unit, "address": addr, "size": fn_size, "code": code,
+                        }, timeout=30)
+                    else:
+                        res = http_json(f"{server}/submit", payload={
+                            "unit": unit, "address": addr, "size": fn_size,
+                            "code": code, "worker_id": worker_id, "worker_tier": args.tier,
+                        }, timeout=30)
+                except Exception as exc:
+                    print(f"[Runner] {worker_id} {addr} att={attempt}/{current_cap} error: {exc}", flush=True)
+                    time.sleep(5)
+                    continue
+
+                dt = round(time.time() - t0, 2)
+                pct = float(res.get("match_pct", 0.0) or 0.0)
+                st = str(res.get("status", "unknown"))
+                if res.get("best_code") and float(res.get("best_match_pct", pct) or 0.0) >= best_pct:
+                    best_code = str(res.get("best_code") or "")
+                elif pct >= best_pct and code:
+                    best_code = code
+                if res.get("diff") and pct >= best_pct:
+                    best_diff = str(res.get("diff") or "")
+
+                if pct > best_pct:
+                    best_pct = pct
+                    current_cap = min(max_cap, current_cap + 2)
+                    stagnant = 0
+                elif attempt > 1 and (code.strip() == prev_code.strip() or pct == prev_pct):
+                    stagnant += 1
                 else:
-                    res = http_json(f"{server}/submit", payload={
-                        "unit": unit, "address": addr, "size": fn_size,
-                        "code": code, "worker_id": worker_id, "worker_tier": args.tier,
-                    }, timeout=30)
-            except Exception as exc:
-                print(f"[Runner] attempt {attempt} error: {exc}", flush=True)
-                time.sleep(5)
-                continue
+                    stagnant = 0
+                prev_code, prev_pct = code, pct
 
-            pct = float(res.get("match_pct", 0.0) or 0.0)
-            if pct > best_pct:
-                best_pct = pct
-                best_code = code
-                current_cap = min(max_cap, current_cap + 2)
-                stagnant = 0
-            elif attempt > 1 and (code.strip() == prev_code.strip() or pct == prev_pct):
-                stagnant += 1
-            else:
-                stagnant = 0
-            prev_code, prev_pct = code, pct
-            last_fb = str(res.get("error_snippet") or res.get("diff") or "")
+                fb_vals = [str(res.get(k)) for k in ("error", "reason", "compiler_error", "feedback", "diff", "message", "error_snippet") if res.get(k)]
+                last_fb = " | ".join(fb_vals)[:800]
 
-            if res.get("status") == "accepted" and pct >= 100.0:
-                print(f"[Runner] MATCHED {addr} (100.0%) in {attempt} attempts!", flush=True)
-                break
-            if stagnant >= 3:
-                break
+                print(f"[Runner] {worker_id} {addr} att={attempt}/{current_cap} pct={pct:.1f}% best={best_pct:.1f}% status={st} ({dt}s)", flush=True)
+                if st == "accepted" and pct >= 100.0:
+                    matched = True
+                    print(f"[Runner] MATCHED {addr} (100.0%) in {attempt} attempts!", flush=True)
+                    break
+                if stagnant >= 3:
+                    break
+        finally:
+            if not matched:
+                release_lease(server, is_public, worker_id, addr)
     return 0
 
 
