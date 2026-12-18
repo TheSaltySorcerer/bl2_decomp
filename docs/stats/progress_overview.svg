@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240">
   <rect width="800" height="240" rx="10" fill="#0d1117" stroke="#30363d"/>
   <text x="30" y="34" fill="#e6edf3" font-size="17" font-weight="600" font-family="Segoe UI, Arial, sans-serif">Borderlands 2 Decompilation — Live Progress</text>
-  <text x="770" y="34" text-anchor="end" fill="#8b949e" font-size="12" font-family="Segoe UI, Arial, sans-serif">Updated 2026-12-18 17:33 UTC</text>
+  <text x="770" y="34" text-anchor="end" fill="#8b949e" font-size="12" font-family="Segoe UI, Arial, sans-serif">Updated 2026-12-18 17:48 UTC</text>
   <text x="30" y="64" fill="#58a6ff" font-size="22" font-weight="700" font-family="Segoe UI, Arial, sans-serif">24.13%</text>
   <text x="118" y="64" fill="#e6edf3" font-size="14" font-family="Segoe UI, Arial, sans-serif">21,954 / 90,995 matched functions</text>
-  <text x="770" y="64" text-anchor="end" fill="#3fb950" font-size="13" font-weight="600" font-family="Segoe UI, Arial, sans-serif">+90.6 matches/hr</text>
+  <text x="770" y="64" text-anchor="end" fill="#3fb950" font-size="13" font-weight="600" font-family="Segoe UI, Arial, sans-serif">+89.5 matches/hr</text>
   <rect x="30" y="78" width="740" height="16" rx="6" fill="#161b22" stroke="#30363d"/>
   <rect x="30" y="78" width="178" height="16" rx="6" fill="#3fb950"/>
   <text x="30" y="114" fill="#8b949e" font-size="12" font-weight="600" font-family="Segoe UI, Arial, sans-serif">Remaining Queue by Difficulty Tier</text>
