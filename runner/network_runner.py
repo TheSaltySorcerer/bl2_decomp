@@ -24,7 +24,9 @@ GAMING_PROCS = {
 
 def http_json(url: str, payload: dict | None = None, timeout: int = 30) -> dict:
     data = json.dumps(payload).encode("utf-8") if payload is not None else None
-    headers = {"Content-Type": "application/json"} if payload is not None else {}
+    headers = {"User-Agent": "BL2-NetworkRunner/1.0"}
+    if payload is not None:
+        headers["Content-Type"] = "application/json"
     req = request.Request(url, data=data, headers=headers)
     with request.urlopen(req, timeout=timeout) as resp:
         return json.loads(resp.read().decode("utf-8"))
