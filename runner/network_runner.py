@@ -19,6 +19,7 @@ SYSTEM_PROMPT = (
 GAMING_PROCS = {
     "borderlands2.exe", "cs2.exe", "valorant.exe", "cyberpunk2077.exe",
     "eldenring.exe", "helldivers2.exe", "baldursgate3.exe", "starfield.exe",
+    "vodka.exe", "gta6.exe", "gtavi.exe",
 }
 
 
@@ -154,7 +155,9 @@ def main() -> int:
             pass
 
     while True:
-        if detect_active_game():
+        active_game = detect_active_game()
+        if active_game:
+            print(f"[GamingShield] Active game '{active_game}' — pausing with 0 VRAM.", flush=True)
             time.sleep(15)
             continue
         try:
