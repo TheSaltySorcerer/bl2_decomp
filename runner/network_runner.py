@@ -182,8 +182,25 @@ def call_llm(
     max_tokens: int = 8192,
     reasoning_effort: str | None = None,
 ) -> str:
+    if ":11434" in llm_url and reasoning_effort in (None, "off", "none"):
+        p = parse.urlparse(llm_url)
+        endpoint = f"{p.scheme}://{p.netloc}/api/chat"
+        payload = {
+            "model": model,
+            "messages": [
+                {"role": "system", "content": SYSTEM_PROMPT},
+                {"role": "user", "content": prompt},
+            ],
+            "think": False,
+            "stream": False,
+            "options": {"num_ctx": 6144, "num_predict": max_tokens, "temperature": temperature},
+        }
+        resp = http_json(endpoint, payload=payload, timeout=300)
+        content = (resp.get("message") or {}).get("content") or ""
+        return strip_thinking(content)
+
     endpoint = llm_url.rstrip("/") + "/chat/completions"
-    payload: dict = {
+    payload = {
         "model": model,
         "messages": [
             {"role": "system", "content": SYSTEM_PROMPT},
@@ -195,7 +212,12 @@ def call_llm(
     if reasoning_effort:
         payload["reasoning_effort"] = reasoning_effort
     resp = http_json(endpoint, payload=payload, timeout=300)
-    content = ((resp.get("choices") or [{}])[0].get("message") or {}).get("content") or ""
+    msg = (resp.get("choices") or [{}])[0].get("message") or {}
+    content = msg.get("content") or ""
+    if not content.strip() and msg.get("reasoning"):
+        m = re.search(r"```(?:cpp|c\+\+|c)?\s*(.*?)```", msg["reasoning"], flags=re.DOTALL | re.IGNORECASE)
+        if m:
+            content = m.group(1)
     return strip_thinking(content)
 
 
