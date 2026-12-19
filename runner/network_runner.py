@@ -307,6 +307,7 @@ def main() -> int:
     ap.add_argument("--reasoning-mode", choices=("auto", "off", "on"), default="auto")
     ap.add_argument("--git-pull", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--no-gaming-shield", action="store_true", help="Keep running during games (rely on OS process priority instead of pausing)")
     args = ap.parse_args()
 
     server = args.server.rstrip("/")
@@ -354,7 +355,7 @@ def main() -> int:
             pass
 
     while True:
-        active_game = detect_active_game()
+        active_game = None if args.no_gaming_shield else detect_active_game()
         if active_game:
             print(f"[GamingShield] Active game '{active_game}' — pausing with 0 VRAM.", flush=True)
             unload_ollama_vram(args.llm, args.model)
@@ -400,7 +401,7 @@ def main() -> int:
         attempt = 0
         try:
             while attempt < current_cap:
-                mid_game = detect_active_game()
+                mid_game = None if args.no_gaming_shield else detect_active_game()
                 if mid_game:
                     print(f"[GamingShield] Active game '{mid_game}' mid-task — unloading VRAM & releasing {addr}.", flush=True)
                     unload_ollama_vram(args.llm, args.model)

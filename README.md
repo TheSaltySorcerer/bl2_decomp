@@ -2,6 +2,8 @@
 
 
 <!-- STATS:START -->
+**[Live Interactive Dashboard (GitHub Pages)](https://thesaltysorcerer.github.io/bl2_decomp/)**
+
 ![Progress Overview](docs/stats/progress_overview.svg)
 
 ![Match History](docs/stats/match_history.svg)
