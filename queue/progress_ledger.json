@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-20T01:51:31.284968+00:00",
-  "matched_count": 23673,
-  "high_water_count": 580,
+  "updated_at": "2026-12-20T01:52:49.007264+00:00",
+  "matched_count": 23674,
+  "high_water_count": 581,
   "latest_50_solved": [
     "0x016117F0",
     "0x016102A0",
+    "0x015EF4D0",
     "0x015EF4B0",
     "0x015EF490",
     "0x015EF470",
@@ -51,11 +52,10 @@
     "0x015EEF50",
     "0x015EEF30",
     "0x015EEF10",
-    "0x015EEEF0",
-    "0x015EEED0"
+    "0x015EEEF0"
   ],
   "tier_breakdown": {
-    "1": 17398,
+    "1": 17397,
     "2": 13465,
     "3": 11919,
     "4": 24533
