@@ -1,6 +1,6 @@
 # Borderlands 2 Decompilation — Progress Dashboard
 
-**Overall Progress:** `25,900 / 90,995` functions matched (**28.46%**, `65,095` remaining) | **Recent Pace:** `+0.0/min` (`1/hr`)
+**Overall Progress:** `25,901 / 90,995` functions matched (**28.46%**, `65,094` remaining) | **Recent Pace:** `+0.0/min` (`2/hr`)
 
 ![Progress Overview](stats/progress_overview.svg)
 
@@ -12,13 +12,13 @@
 
 | Rank | GitHub User | Verified 100% Matches | Share |
 |---:|---|---:|---:|
-| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 5,144 | 100.0% |
+| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 5,145 | 100.0% |
 
 ## Difficulty Tier Breakdown (Remaining Unmatched)
 
 | Tier | Description | Remaining Functions |
 |---|---|---:|
-| Tier 1 | Easy | 15,171 |
+| Tier 1 | Easy | 15,170 |
 | Tier 2 | Medium | 13,465 |
 | Tier 3 | Hard | 11,919 |
 | Tier 4 | Expert | 24,533 |
