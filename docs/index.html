@@ -209,8 +209,9 @@
 
     function renderStats() {
       if (!latestStats) return;
-      const matched = latestStats.matched_functions || 0;
-      const total = Math.max(1, latestStats.total_functions || 90995);
+      const wp = latestStats.whole_project || {};
+      const matched = (latestStats.matched_functions ?? wp.matched_functions) || 0;
+      const total = Math.max(1, (latestStats.total_functions ?? wp.total_functions) || 90995);
       const remaining = Math.max(0, total - matched);
       const pct = (100 * matched) / total;
       const vel = computeVelocity(latestHistory);
@@ -222,7 +223,7 @@
         "+" + vel.perMin.toFixed(1) + "/min (" + Math.round(vel.perHr) + "/hr)";
       document.getElementById("main-bar").style.width = Math.min(100, pct).toFixed(2) + "%";
 
-      const tiers = latestStats.tier_counts || {};
+      const tiers = latestStats.tier_counts || latestStats.queue_demand || {};
       const defs = [
         ["Tier 1 (Easy)", tiers["1"] || 0, "#3fb950"],
         ["Tier 2 (Medium)", tiers["2"] || 0, "#58a6ff"],
@@ -260,7 +261,8 @@
       }
       const W = 800, H = 260, padL = 70, padR = 30, padT = 25, padB = 35;
       const plotW = W - padL - padR, plotH = H - padT - padB;
-      const total = Math.max(1, (latestStats && latestStats.total_functions) || 90995);
+      const wp = (latestStats && latestStats.whole_project) || {};
+      const total = Math.max(1, (latestStats && (latestStats.total_functions ?? wp.total_functions)) || 90995);
       const vals = latestHistory.map(p => p.matched_functions);
       const minV = scaleMode === "full" ? 0 : Math.max(0, Math.min(...vals) - 20);
       const maxV = scaleMode === "full" ? total : Math.max(...vals) + 20;
