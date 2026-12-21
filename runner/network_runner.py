@@ -86,10 +86,12 @@ def infer_max_pdr(model_name: str, explicit_max_pdr: float | None) -> float:
     if explicit_max_pdr is not None:
         return explicit_max_pdr
     m = model_name.lower()
-    if any(k in m for k in ("0.5b", "1b", "1.5b", "3b", "7b", "8b")):
-        return 2.5
+    if any(k in m for k in ("0.5b", "1b", "1.5b", "3b", "7b", "8b", "9b", "qwen3.5-9b")):
+        return 3.5 if "9b" in m else 2.5
     if any(k in m for k in ("14b", "12b")):
         return 3.5
+    if any(k in m for k in ("qwen3-coder-30b", "30b")):
+        return 6.5
     return 10.0
 
 
@@ -225,12 +227,14 @@ def infer_tier(model_name: str, explicit_tier: int | None) -> int:
     if explicit_tier is not None:
         return max(1, min(6, explicit_tier))
     m = model_name.lower()
-    if any(k in m for k in ("120b", "320b")):
+    if any(k in m for k in ("120b", "320b", "coder-next", "qwen3-coder-next", "nemochonk", "95b", "80b")):
         return 4
-    if any(k in m for k in ("flash-next", "125b")):
+    if any(k in m for k in ("flash-next", "125b", "qwen4-35b", "35b", "qwen4")):
         return 3
-    if any(k in m for k in ("35b", "30b", "qwen4")):
+    if any(k in m for k in ("qwen3-coder-30b", "30b", "14b", "12b")):
         return 2
+    if any(k in m for k in ("qwen3.5-9b", "9b", "8b", "7b", "3b", "1.5b", "1b", "0.5b", "fast")):
+        return 1
     return 1
 
 
