@@ -1,6 +1,6 @@
 # Borderlands 2 Decompilation — Progress Dashboard
 
-**Overall Progress:** `26,003 / 90,995` functions matched (**28.58%**, `64,992` remaining) | **Recent Pace:** `+0.1/min` (`8/hr`)
+**Overall Progress:** `26,003 / 90,995` functions matched (**28.58%**, `64,992` remaining) | **Recent Pace:** `+0.1/min` (`6/hr`)
 
 ![Progress Overview](stats/progress_overview.svg)
 
