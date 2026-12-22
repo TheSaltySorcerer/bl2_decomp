@@ -225,10 +225,10 @@
 
       const tiers = latestStats.tier_counts || latestStats.queue_demand || {};
       const defs = [
-        ["Tier 1 (Easy)", tiers["1"] || 0, "#3fb950"],
-        ["Tier 2 (Medium)", tiers["2"] || 0, "#58a6ff"],
-        ["Tier 3 (Hard)", tiers["3"] || 0, "#d29922"],
-        ["Tier 4 (Expert)", tiers["4"] || 0, "#f85149"]
+        ["Tier 1 — Leaf / Linear (≤15 insns, 0 loops, 0 vcalls)", tiers["1"] || 0, "#3fb950"],
+        ["Tier 2 — Standard Control Flow (≤45 insns, ≤4 branches, 0 SEH)", tiers["2"] || 0, "#58a6ff"],
+        ["Tier 3 — Complex / FPU / VTable (≤120 insns, FPU/SSE or vcalls)", tiers["3"] || 0, "#d29922"],
+        ["Tier 4 — Heavy / Switch / SEH (>120 insns, jump tables, SEH, or ratcheted)", tiers["4"] || 0, "#f85149"]
       ];
       document.getElementById("tiers-container").innerHTML = defs.map(([lbl, cnt, col]) => {
         const tp = (100 * cnt) / total;
@@ -237,7 +237,7 @@
           <div class="tier-bar-bg"><div class="tier-bar-fill" style="width:${tp.toFixed(2)}%;background:${col};"></div></div>
           <span style="text-align:right;">${cnt.toLocaleString()} left (${tp.toFixed(1)}%)</span>
         </div>`;
-      }).join("");
+      }).join("") + `<div class="muted" style="font-size:12px;margin-top:6px;">Objective x86 structural tiers (CPU-verified; ≥75% cross-match seeds drop 1 tier, stalled tasks ratchet +1).</div>`;
 
       const lb = latestStats.leaderboard || {};
       const rows = Object.entries(lb).sort((a, b) => b[1] - a[1]);
