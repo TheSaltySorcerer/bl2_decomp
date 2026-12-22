@@ -146,9 +146,17 @@ def build_task_prompt(task: dict) -> str:
 
     seed_code = task.get("seed_code", "")
     seed_pct = float(task.get("seed_pct") or 0.0)
+    seed_origin = str(task.get("seed_origin") or "")
+    seed_src = str(task.get("seed_source_addr") or "")
     seed_section = ""
     if seed_code:
-        if seed_pct >= 100.0:
+        if seed_origin == "cpu_cross_match":
+            src_lbl = f" FROM {seed_src}" if seed_src else ""
+            seed_section = (
+                f"\n[CPU CROSS-MATCH HEADSTART ({seed_pct:.1f}% STRUCTURAL OVERLAP{src_lbl}) "
+                f"- USE AS A STARTING POINT & ADAPT TO TARGET ASSEMBLY]:\n```cpp\n{seed_code}\n```\n"
+            )
+        elif seed_pct >= 100.0:
             seed_section = f"\n[VERIFIED ARCHETYPE SIBLING TEMPLATE - ADAPT THIS WORKING CODE]:\n```cpp\n{seed_code}\n```\n"
         else:
             seed_section = f"\n[HIGH-WATER DRAFT ({seed_pct:.1f}% ACCURACY) - REFINE THIS BASE]:\n```cpp\n{seed_code}\n```\n"
@@ -389,7 +397,7 @@ def main() -> int:
         op_hash = str(task.get("opcode_hash") or "")
         prompt = build_task_prompt(task)
 
-        best_pct = float(task.get("seed_pct") or 0.0)
+        best_pct = 0.0 if task.get("seed_origin") == "cpu_cross_match" else float(task.get("seed_pct") or 0.0)
         best_code = str(task.get("seed_code") or "")
         best_diff = ""
         last_fb = ""
