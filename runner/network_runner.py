@@ -346,6 +346,7 @@ def main() -> int:
     ap.add_argument("--rig", default=None, help="Rig label (defaults to sanitized hostname)")
     ap.add_argument("--api-key", default=None, help="Gateway API key (or BL2_API_KEY env / ~/.bl2_runner_creds.json)")
     ap.add_argument("--register", action="store_true", help="Register GitHub username and save ~/.bl2_runner_creds.json")
+    ap.add_argument("--register-guest", default=None, help="Register temporary test handle (e.g. saltytesteshisrig) when enabled on gateway")
     ap.add_argument("--tier", type=int, default=None)
     ap.add_argument("--max-pdr", type=float, default=None)
     ap.add_argument("--max-tokens", type=int, default=8192)
@@ -356,6 +357,18 @@ def main() -> int:
     args = ap.parse_args()
 
     server = args.server.rstrip("/")
+    if args.register_guest:
+        res = http_json(f"{server}/api/v1/register", payload={"guest_handle": args.register_guest}, timeout=15)
+        if not res or not res.get("api_key"):
+            print(f"[Register] Failed: {res}", file=sys.stderr, flush=True)
+            return 1
+        CREDS_PATH.write_text(json.dumps({
+            "server": server,
+            "github_login": res.get("github_login"),
+            "api_key": res.get("api_key"),
+        }, indent=2), encoding="utf-8")
+        print(f"[Register] Registered temp handle {res.get('github_login')} -> {CREDS_PATH}", flush=True)
+        return 0
     if args.register:
         return do_register(server)
 
