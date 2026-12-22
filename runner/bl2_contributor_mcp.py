@@ -297,14 +297,74 @@ def run_mcp_stdio() -> int:
     return 0
 
 
+def _coerce_scalar(val: str) -> Any:
+    s = val.strip()
+    low = s.lower()
+    if low == "true":
+        return True
+    if low == "false":
+        return False
+    if low == "null" or low == "none":
+        return None
+    try:
+        return int(s)
+    except ValueError:
+        pass
+    try:
+        return float(s)
+    except ValueError:
+        pass
+    if (s.startswith('"') and s.endswith('"')) or (s.startswith("'") and s.endswith("'")):
+        return s[1:-1]
+    return s
+
+
+def _parse_cli_args(raw_items: list[str]) -> dict[str, Any]:
+    """Parse JSON, PowerShell-unquoted '{k: v}' pseudo-JSON, or cross-shell 'key=value' pairs."""
+    if not raw_items:
+        return {}
+    if len(raw_items) > 1 or ("=" in raw_items[0] and not raw_items[0].lstrip().startswith("{")):
+        out: dict[str, Any] = {}
+        for item in raw_items:
+            if "=" in item:
+                k, v = item.split("=", 1)
+                out[k.strip()] = _coerce_scalar(v)
+        return out
+
+    raw = raw_items[0].strip()
+    if not raw:
+        return {}
+    try:
+        return json.loads(raw)
+    except json.JSONDecodeError:
+        # Handle Windows PowerShell stripping inner double quotes from single-quoted JSON:
+        # e.g. {tier: 1, max_pdr: 6.0, rig: my_rig}
+        if raw.startswith("{") and raw.endswith("}"):
+            out = {}
+            inner = raw[1:-1].strip()
+            if not inner:
+                return {}
+            for part in inner.split(","):
+                if ":" in part:
+                    k, v = part.split(":", 1)
+                    out[k.strip().strip('"').strip("'")] = _coerce_scalar(v)
+            if out:
+                return out
+        raise
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="BL2 Contributor MCP Server & CLI")
-    parser.add_argument("--cli", nargs=2, metavar=("TOOL", "JSON_ARGS"))
+    parser.add_argument("--cli", nargs="+", metavar="TOOL_AND_ARGS")
+    parser.add_argument("--cli-file", type=Path, help="Read JSON arguments from a file")
     args = parser.parse_args()
 
     if args.cli:
-        tool_name, raw_args = args.cli
-        parsed = json.loads(raw_args) if raw_args else {}
+        tool_name = args.cli[0]
+        if args.cli_file:
+            parsed = json.loads(args.cli_file.read_text(encoding="utf-8-sig"))
+        else:
+            parsed = _parse_cli_args(args.cli[1:])
         res = call_tool(tool_name, parsed)
         print(json.dumps(res, indent=2))
         return 0 if "error" not in res else 1

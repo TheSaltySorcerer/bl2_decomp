@@ -271,7 +271,27 @@ def load_api_key(explicit_key: str | None) -> str | None:
     return None
 
 
+def detect_local_llm_url() -> str:
+    """Auto-detect a running OpenAI-compatible local LLM server (llama-server/Strata, Ollama, LM Studio)."""
+    candidates = [
+        ("http://127.0.0.1:8081/v1", "llama-server / Strata (:8081)"),
+        ("http://127.0.0.1:11434/v1", "Ollama (:11434)"),
+        ("http://127.0.0.1:1234/v1", "LM Studio (:1234)"),
+    ]
+    for base_url, label in candidates:
+        try:
+            req = urllib.request.Request(f"{base_url}/models", headers={"Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=1.5) as resp:
+                if resp.status == 200:
+                    print(f"[Runner] Auto-detected local LLM: {label} -> {base_url}", flush=True)
+                    return base_url
+        except Exception:
+            continue
+    return "http://127.0.0.1:8081/v1"
+
+
 def do_register(server: str) -> int:
+    import webbrowser
     gh_tok = ""
     try:
         gh_tok = subprocess.check_output(["gh", "auth", "token"], text=True, timeout=5, stderr=subprocess.DEVNULL).strip()
@@ -283,9 +303,18 @@ def do_register(server: str) -> int:
         print("[Register] Found gh CLI token; registering with gateway...", flush=True)
         res = http_json(f"{server}/api/v1/register", payload={"github_token": gh_tok}, timeout=15)
     else:
-        choice = input("Register via [1] zero-scope GitHub PAT or [2] GitHub bio/Gist challenge? (1/2): ").strip()
+        pat_url = "https://github.com/settings/tokens/new?description=bl2_decomp&scopes="
+        print("\nGitHub linking is required so every verified match is attributed to your GitHub account.", flush=True)
+        print(f"Quickest option (zero checkboxes needed): {pat_url}", flush=True)
+        choice = input("Register via [1] zero-scope GitHub PAT (recommended) or [2] GitHub bio/Gist challenge? (1/2): ").strip()
         if choice == "1":
-            pat = input("Enter GitHub PAT: ").strip()
+            open_q = input("Open the pre-filled GitHub token page in your browser? (y/N): ").strip().lower()
+            if open_q in ("y", "yes"):
+                try:
+                    webbrowser.open(pat_url)
+                except Exception:
+                    pass
+            pat = input("Paste GitHub PAT: ").strip()
             res = http_json(f"{server}/api/v1/register", payload={"github_token": pat}, timeout=15)
         else:
             uname = input("Enter GitHub username: ").strip()
@@ -293,6 +322,10 @@ def do_register(server: str) -> int:
             print(f"\nChallenge code: {ch['challenge']}\n{ch['instructions']}")
             input("Press Enter once added to your bio or public Gist...")
             res = http_json(f"{server}/api/v1/register/verify", payload={"github_username": uname}, timeout=15)
+
+    if not res or not res.get("api_key"):
+        print(f"[Register] Failed: {res}", file=sys.stderr, flush=True)
+        return 1
 
     CREDS_PATH.write_text(json.dumps({
         "server": server,
@@ -306,7 +339,7 @@ def do_register(server: str) -> int:
 def main() -> int:
     ap = argparse.ArgumentParser(description="BL2 Decomp Expandable Network Runner")
     ap.add_argument("--server", default="https://bl2.cryptid.systems", help="Gateway/server URL")
-    ap.add_argument("--llm", default="http://127.0.0.1:8081/v1", help="OpenAI-compatible LLM base URL")
+    ap.add_argument("--llm", default=None, help="OpenAI-compatible LLM base URL (auto-detects :8081 llama-server, :11434 Ollama, :1234 LM Studio)")
     ap.add_argument("--model", default="qwen2.5-coder:7b", help="Model name")
     ap.add_argument("--worker-id", default=f"net_worker_{os.getpid()}")
     ap.add_argument("--handle", default=None, help="Alias for --rig")
@@ -325,6 +358,9 @@ def main() -> int:
     server = args.server.rstrip("/")
     if args.register:
         return do_register(server)
+
+    llm_url = args.llm or detect_local_llm_url()
+    args.llm = llm_url
 
     raw_rig = args.rig or args.handle or socket.gethostname()
     rig_name = re.sub(r"[^A-Za-z0-9_-]", "_", raw_rig)[:32] or "default"
@@ -358,6 +394,15 @@ def main() -> int:
         }, indent=2))
         return 0
 
+    if is_public and not api_key and not args.dry_run:
+        print(
+            "[Runner] Missing GitHub contributor API key. Run `python runner/network_runner.py --register` "
+            "(or set BL2_API_KEY) so matches are attributed to your GitHub account.",
+            file=sys.stderr,
+            flush=True,
+        )
+        return 1
+
     if not is_public:
         try:
             http_json(f"{server}/register_worker", payload={
@@ -382,7 +427,15 @@ def main() -> int:
                 q = parse.urlencode({"worker_id": worker_id, "tier": tier, "max_pdr": max_pdr})
                 task = http_json(f"{server}/task?{q}", timeout=15)
         except Exception as exc:
-            print(f"[Runner] /task error: {exc}", flush=True)
+            msg = str(exc)
+            print(f"[Runner] /task error: {msg}", flush=True)
+            if is_public and ("401" in msg or "Unauthorized" in msg):
+                print(
+                    "[Runner] Authentication rejected (HTTP 401). Re-run `python runner/network_runner.py --register`.",
+                    file=sys.stderr,
+                    flush=True,
+                )
+                return 1
             time.sleep(5)
             continue
 

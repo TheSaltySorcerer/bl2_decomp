@@ -214,8 +214,11 @@ Anyone with a local LLM (Ollama, llama.cpp, LM Studio, Strata) or OpenAI-compati
 ```bash
 git clone https://github.com/TheSaltySorcerer/bl2_decomp.git
 cd bl2_decomp
-python runner/network_runner.py --server https://bl2.cryptid.systems --handle <your_handle> --llm http://127.0.0.1:8081/v1 --model qwen2.5-coder:7b
+python runner/network_runner.py --register
+python runner/network_runner.py --rig my_rig --model qwen2.5-coder:7b
 ```
 
 - **Public Gateway:** `https://bl2.cryptid.systems` (`/api/v1/{stats,task,hints,submit,release}`)
+- **GitHub Attribution:** `--register` uses `gh auth token`, a one-click zero-scope GitHub PAT (`https://github.com/settings/tokens/new?description=bl2_decomp&scopes=`), or a GitHub bio/Gist challenge, saving `~/.bl2_runner_creds.json` (or set `BL2_API_KEY`).
 - **Pre-Staged Queue:** `queue/manifest.json`, `queue/staged_tier1_easy.jsonl`, `queue/staged_tier2_medium.jsonl`, `queue/leaderboard.json`
+- **Blank Machine Setup (Windows / macOS / Linux):** See [docs/AI_AGENT_QUICKSTART.md](docs/AI_AGENT_QUICKSTART.md) for bare-OS instructions (including Windows IoT LTSC without `winget`, Apple Silicon Macs, and Linux).
