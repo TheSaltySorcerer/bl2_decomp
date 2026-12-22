@@ -12,6 +12,7 @@ from pathlib import Path
 from urllib import error, parse, request
 
 CREDS_PATH = Path.home() / ".bl2_runner_creds.json"
+CURSOR_PATH = Path.home() / ".bl2_rolling_cursor.json"
 
 SYSTEM_PROMPT = (
     "You are a senior C++ reverse-engineering compiler expert targeting MSVC 2010 SP1 (x86 32-bit, Borderlands 2).\n"
@@ -271,6 +272,24 @@ def load_api_key(explicit_key: str | None) -> str | None:
     return None
 
 
+def load_rolling_cursor() -> str:
+    if CURSOR_PATH.exists():
+        try:
+            return str(json.loads(CURSOR_PATH.read_text(encoding="utf-8-sig")).get("cursor") or "").strip()
+        except Exception:
+            pass
+    return ""
+
+
+def save_rolling_cursor(cursor: str) -> None:
+    try:
+        tmp = CURSOR_PATH.with_suffix(".json.tmp")
+        tmp.write_text(json.dumps({"cursor": cursor}, indent=2), encoding="utf-8")
+        os.replace(tmp, CURSOR_PATH)
+    except Exception:
+        pass
+
+
 def detect_local_llm_url() -> str:
     """Auto-detect a running OpenAI-compatible local LLM server (llama-server/Strata, Ollama, LM Studio)."""
     candidates = [
@@ -280,8 +299,8 @@ def detect_local_llm_url() -> str:
     ]
     for base_url, label in candidates:
         try:
-            req = urllib.request.Request(f"{base_url}/models", headers={"Accept": "application/json"})
-            with urllib.request.urlopen(req, timeout=1.5) as resp:
+            req = request.Request(f"{base_url}/models", headers={"Accept": "application/json"})
+            with request.urlopen(req, timeout=1.5) as resp:
                 if resp.status == 200:
                     print(f"[Runner] Auto-detected local LLM: {label} -> {base_url}", flush=True)
                     return base_url
@@ -346,7 +365,8 @@ def main() -> int:
     ap.add_argument("--rig", default=None, help="Rig label (defaults to sanitized hostname)")
     ap.add_argument("--api-key", default=None, help="Gateway API key (or BL2_API_KEY env / ~/.bl2_runner_creds.json)")
     ap.add_argument("--register", action="store_true", help="Register GitHub username and save ~/.bl2_runner_creds.json")
-    ap.add_argument("--register-guest", default=None, help="Register temporary test handle (e.g. saltytesteshisrig) when enabled on gateway")
+    ap.add_argument("--mode", choices=("normal", "rolling-highwater", "rolling_highwater"), default="normal", help="Task selection mode")
+    ap.add_argument("--max-attempts", type=int, default=5, help="Max attempts per function in rolling-highwater mode")
     ap.add_argument("--tier", type=int, default=None)
     ap.add_argument("--max-pdr", type=float, default=None)
     ap.add_argument("--max-tokens", type=int, default=8192)
@@ -357,18 +377,6 @@ def main() -> int:
     args = ap.parse_args()
 
     server = args.server.rstrip("/")
-    if args.register_guest:
-        res = http_json(f"{server}/api/v1/register", payload={"guest_handle": args.register_guest}, timeout=15)
-        if not res or not res.get("api_key"):
-            print(f"[Register] Failed: {res}", file=sys.stderr, flush=True)
-            return 1
-        CREDS_PATH.write_text(json.dumps({
-            "server": server,
-            "github_login": res.get("github_login"),
-            "api_key": res.get("api_key"),
-        }, indent=2), encoding="utf-8")
-        print(f"[Register] Registered temp handle {res.get('github_login')} -> {CREDS_PATH}", flush=True)
-        return 0
     if args.register:
         return do_register(server)
 
@@ -424,6 +432,9 @@ def main() -> int:
         except Exception:
             pass
 
+    mode_param = "rolling_highwater" if args.mode in ("rolling-highwater", "rolling_highwater") else "normal"
+    rolling_cursor = load_rolling_cursor() if mode_param == "rolling_highwater" else ""
+
     while True:
         active_game = None if args.no_gaming_shield else detect_active_game()
         if active_game:
@@ -434,10 +445,20 @@ def main() -> int:
 
         try:
             if is_public:
-                q = parse.urlencode({"rig": rig_name, "tier": tier, "max_pdr": max_pdr})
+                q_params = {"rig": rig_name, "tier": tier, "max_pdr": max_pdr}
+                if mode_param == "rolling_highwater":
+                    q_params["mode"] = "rolling_highwater"
+                    if rolling_cursor:
+                        q_params["cursor"] = rolling_cursor
+                q = parse.urlencode(q_params)
                 task = http_json(f"{server}/api/v1/task?{q}", timeout=35, api_key=api_key)
             else:
-                q = parse.urlencode({"worker_id": worker_id, "tier": tier, "max_pdr": max_pdr})
+                q_params = {"worker_id": worker_id, "tier": tier, "max_pdr": max_pdr}
+                if mode_param == "rolling_highwater":
+                    q_params["mode"] = "rolling_highwater"
+                    if rolling_cursor:
+                        q_params["cursor"] = rolling_cursor
+                q = parse.urlencode(q_params)
                 task = http_json(f"{server}/task?{q}", timeout=15)
         except Exception as exc:
             msg = str(exc)
@@ -453,6 +474,9 @@ def main() -> int:
             continue
 
         if task.get("status") != "assigned":
+            if mode_param == "rolling_highwater" and rolling_cursor:
+                rolling_cursor = ""
+                save_rolling_cursor(rolling_cursor)
             time.sleep(10)
             continue
 
@@ -470,7 +494,11 @@ def main() -> int:
         stagnant = 0
         prev_code = ""
         prev_pct = -1.0
-        current_cap, max_cap = 3, (11 if pdr <= 6.0 else 15)
+        if mode_param == "rolling_highwater":
+            max_att = max(1, int(args.max_attempts or 5))
+            current_cap, max_cap = max_att, max_att
+        else:
+            current_cap, max_cap = 3, (11 if pdr <= 6.0 else 15)
         matched = False
         interrupted_by_game = False
         cached_hints_fb = None
@@ -587,6 +615,9 @@ def main() -> int:
                     api_key=api_key, rig=rig_name,
                     exhausted=(not interrupted_by_game), tier=tier,
                 )
+            if mode_param == "rolling_highwater" and not interrupted_by_game:
+                rolling_cursor = str(task.get("next_cursor") or addr or "")
+                save_rolling_cursor(rolling_cursor)
     return 0
 
 
