@@ -192,18 +192,18 @@
       renderChart();
     }
 
-    function computeVelocity(points) {
-      if (!points || points.length < 2) return { perMin: 0, perHr: 0 };
-      const last = points[points.length - 1];
-      const lastTs = Date.parse(last.timestamp) / 1000;
-      const cutoff = lastTs - 3600;
+    function computeVelocityWindow(points, liveMatched, windowSec) {
+      if (!points || points.length === 0) return { perMin: 0, perHr: 0 };
+      const nowTs = Date.now() / 1000;
+      const curM = liveMatched ?? points[points.length - 1].matched_functions;
+      const cutoff = nowTs - windowSec;
       let anchor = points[0];
       for (const p of points) {
-        if (Date.parse(p.timestamp) / 1000 >= cutoff) { anchor = p; break; }
+        if (Date.parse(p.timestamp) / 1000 <= cutoff) anchor = p;
       }
-      if (anchor === last && points.length >= 2) anchor = points[points.length - 2];
-      const dt = Math.max(60, lastTs - Date.parse(anchor.timestamp) / 1000);
-      const dm = Math.max(0, last.matched_functions - anchor.matched_functions);
+      const anchorTs = Date.parse(anchor.timestamp) / 1000;
+      const dt = Math.max(60, nowTs - anchorTs);
+      const dm = Math.max(0, curM - anchor.matched_functions);
       return { perMin: dm / (dt / 60), perHr: dm / (dt / 3600) };
     }
 
@@ -214,13 +214,15 @@
       const total = Math.max(1, (latestStats.total_functions ?? wp.total_functions) || 90995);
       const remaining = Math.max(0, total - matched);
       const pct = (100 * matched) / total;
-      const vel = computeVelocity(latestHistory);
+      const srvVel = latestStats.velocity;
+      const v15 = srvVel ? { perMin: srvVel.per_min_15m, perHr: srvVel.per_hr_15m } : computeVelocityWindow(latestHistory, matched, 900);
+      const v60 = srvVel ? { perMin: srvVel.per_min_60m, perHr: srvVel.per_hr_60m } : computeVelocityWindow(latestHistory, matched, 3600);
 
       document.getElementById("pct-text").textContent = pct.toFixed(2) + "%";
       document.getElementById("counts-text").textContent =
         matched.toLocaleString() + " / " + total.toLocaleString() + " matched (" + remaining.toLocaleString() + " remaining)";
       document.getElementById("pace-text").textContent =
-        "+" + vel.perMin.toFixed(1) + "/min (" + Math.round(vel.perHr) + "/hr)";
+        "Live 15m: +" + v15.perMin.toFixed(2) + "/min (" + Math.round(v15.perHr) + "/hr) · 1h avg: " + Math.round(v60.perHr) + "/hr";
       document.getElementById("main-bar").style.width = Math.min(100, pct).toFixed(2) + "%";
 
       const tiers = latestStats.tier_counts || latestStats.queue_demand || {};
