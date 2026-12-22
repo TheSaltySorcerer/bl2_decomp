@@ -435,7 +435,7 @@ def main() -> int:
         try:
             if is_public:
                 q = parse.urlencode({"rig": rig_name, "tier": tier, "max_pdr": max_pdr})
-                task = http_json(f"{server}/api/v1/task?{q}", timeout=15, api_key=api_key)
+                task = http_json(f"{server}/api/v1/task?{q}", timeout=35, api_key=api_key)
             else:
                 q = parse.urlencode({"worker_id": worker_id, "tier": tier, "max_pdr": max_pdr})
                 task = http_json(f"{server}/task?{q}", timeout=15)
