@@ -1,6 +1,7 @@
 name: CI Match Check
 
-on:`n  workflow_dispatch:
+on:
+  workflow_dispatch:
 
 jobs:
   match-check:
