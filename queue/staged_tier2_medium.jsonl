@@ -180,7 +180,7 @@
 {"address": "0x009603F0", "size": 31, "slice_id": 28, "unit_name": "Slice_28", "pdr": 3.3, "difficulty_tier": 2, "opcode_hash": "25f2bf5e7598b0b7", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x0139F9E0", "size": 34, "slice_id": 85, "unit_name": "Slice_85", "pdr": 3.3, "difficulty_tier": 2, "opcode_hash": "ed174bde64209256", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x00E3D0E0", "size": 36, "slice_id": 55, "unit_name": "Slice_55", "pdr": 3.3, "difficulty_tier": 2, "opcode_hash": "8b044cfef3725ff6", "tag": "gameplay", "symbol_hint": ""}
-{"address": "0x00701B80", "size": 38, "slice_id": 18, "unit_name": "WillowEngineCombatLogic", "pdr": 3.3, "difficulty_tier": 2, "opcode_hash": "54cf2cd1a4f0dbcb", "tag": "gameplay", "symbol_hint": ""}
+{"address": "0x00701B80", "size": 38, "slice_id": 18, "unit_name": "WillowEngineCombatLogic", "pdr": 3.3, "difficulty_tier": 4, "opcode_hash": "54cf2cd1a4f0dbcb", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x00704660", "size": 38, "slice_id": 18, "unit_name": "WillowEngineCombatLogic", "pdr": 3.3, "difficulty_tier": 2, "opcode_hash": "9f4809290e92f136", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x01610DA0", "size": 41, "slice_id": 93, "unit_name": "Slice_93", "pdr": 3.3, "difficulty_tier": 2, "opcode_hash": "042370f5c8bfae70", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x015AB810", "size": 56, "slice_id": 87, "unit_name": "Slice_87", "pdr": 3.3, "difficulty_tier": 2, "opcode_hash": "f34b8b5896baba91", "tag": "gameplay", "symbol_hint": ""}
