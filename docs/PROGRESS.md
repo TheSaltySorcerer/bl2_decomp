@@ -18,7 +18,7 @@
 
 | Tier | Description | Remaining Functions |
 |---|---|---:|
-| Tier 1 | Easy | 4,674 |
-| Tier 2 | Medium | 15,837 |
-| Tier 3 | Hard | 22,709 |
-| Tier 4 | Expert | 18,069 |
+| Tier 1 | Easy | 4,652 |
+| Tier 2 | Medium | 15,840 |
+| Tier 3 | Hard | 22,715 |
+| Tier 4 | Expert | 18,082 |
