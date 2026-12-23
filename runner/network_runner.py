@@ -192,6 +192,7 @@ def call_llm(
     temperature: float = 0.2,
     max_tokens: int = 8192,
     reasoning_effort: str | None = None,
+    llm_api_key: str | None = None,
 ) -> str:
     if ":11434" in llm_url and reasoning_effort in (None, "off", "none"):
         p = parse.urlparse(llm_url)
@@ -219,10 +220,11 @@ def call_llm(
         ],
         "max_tokens": max_tokens,
         "temperature": temperature,
+        "stream": False,
     }
     if reasoning_effort:
         payload["reasoning_effort"] = reasoning_effort
-    resp = http_json(endpoint, payload=payload, timeout=300)
+    resp = http_json(endpoint, payload=payload, timeout=300, api_key=llm_api_key)
     msg = (resp.get("choices") or [{}])[0].get("message") or {}
     content = msg.get("content") or ""
     if not content.strip() and msg.get("reasoning"):
@@ -364,6 +366,7 @@ def main() -> int:
     ap.add_argument("--handle", default=None, help="Alias for --rig")
     ap.add_argument("--rig", default=None, help="Rig label (defaults to sanitized hostname)")
     ap.add_argument("--api-key", default=None, help="Gateway API key (or BL2_API_KEY env / ~/.bl2_runner_creds.json)")
+    ap.add_argument("--llm-api-key", default=None, help="Optional Bearer API key for --llm endpoint (or LLM_API_KEY env)")
     ap.add_argument("--register", action="store_true", help="Register GitHub username and save ~/.bl2_runner_creds.json")
     ap.add_argument("--mode", choices=("normal", "rolling-highwater", "rolling_highwater"), default="normal", help="Task selection mode")
     ap.add_argument("--max-attempts", type=int, default=5, help="Max attempts per function in rolling-highwater mode")
@@ -432,6 +435,7 @@ def main() -> int:
         except Exception:
             pass
 
+    llm_api_key = (args.llm_api_key or os.environ.get("LLM_API_KEY") or "").strip() or None
     mode_param = "rolling_highwater" if args.mode in ("rolling-highwater", "rolling_highwater") else "normal"
     rolling_cursor = load_rolling_cursor() if mode_param == "rolling_highwater" else ""
 
@@ -559,6 +563,7 @@ def main() -> int:
                     code = call_llm(
                         args.llm, args.model, aprompt,
                         temperature=temp, max_tokens=args.max_tokens, reasoning_effort=effort,
+                        llm_api_key=llm_api_key,
                     )
                     if not code.strip():
                         print(f"[Runner] empty code after strip_thinking (skipping submit)", flush=True)
