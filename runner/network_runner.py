@@ -487,7 +487,7 @@ def main() -> int:
         op_hash = str(task.get("opcode_hash") or "")
         prompt = build_task_prompt(task)
 
-        best_pct = 0.0 if task.get("seed_origin") == "cpu_cross_match" else float(task.get("seed_pct") or 0.0)
+        best_pct = 0.0 if task.get("seed_origin") in ("cpu_cross_match", "archetype", "lifter") else float(task.get("seed_pct") or 0.0)
         best_code = str(task.get("seed_code") or "")
         best_diff = ""
         last_fb = ""
@@ -605,6 +605,16 @@ def main() -> int:
                 if st == "accepted" and pct >= 100.0:
                     matched = True
                     print(f"[Runner] MATCHED {addr} (100.0%) in {attempt} attempts!", flush=True)
+                    try:
+                        if is_public:
+                            sw = http_json(f"{server}/api/v1/sweep", payload={"address": addr, "max_siblings": 25}, timeout=20, api_key=api_key)
+                        else:
+                            sw = http_json(f"{server}/sweep_siblings", payload={"address": addr, "max_siblings": 25}, timeout=20)
+                        scnt = int(sw.get("count") or 0)
+                        if scnt > 0:
+                            print(f"[Runner] SWEEP MULTIPLIER: +{scnt} sibling functions matched from {addr}!", flush=True)
+                    except Exception:
+                        pass
                     break
                 if stagnant >= 3:
                     break
