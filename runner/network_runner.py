@@ -116,7 +116,11 @@ def sanitize_cpp_for_gateway(code: str) -> str:
 
 
 def strip_thinking(text: str) -> str:
-    cleaned = re.sub(r"<think>.*?</think>", "", text, flags=re.DOTALL | re.IGNORECASE)
+    cleaned = re.sub(r"<\|channel>thought[\s\S]*?<channel\|>", "", text, flags=re.IGNORECASE)
+    if re.search(r"<\|channel>thought", cleaned, flags=re.IGNORECASE):
+        m = re.search(r"```(?:cpp|c\+\+|c)?\s*(.*?)```", cleaned, flags=re.DOTALL | re.IGNORECASE)
+        cleaned = m.group(1) if m else re.sub(r"<\|channel>thought[\s\S]*$", "", cleaned, flags=re.IGNORECASE)
+    cleaned = re.sub(r"<think>.*?</think>", "", cleaned, flags=re.DOTALL | re.IGNORECASE)
     if "<think>" in cleaned.lower():
         m = re.search(r"```(?:cpp|c\+\+|c)?\s*(.*?)```", cleaned, flags=re.DOTALL | re.IGNORECASE)
         cleaned = m.group(1) if m else re.sub(r"<think>.*$", "", cleaned, flags=re.DOTALL | re.IGNORECASE)
@@ -223,12 +227,13 @@ def call_llm(
         "stream": False,
     }
     if reasoning_effort:
-        payload["reasoning_effort"] = reasoning_effort
+        payload["reasoning_effort"] = "none" if reasoning_effort == "off" else reasoning_effort
     resp = http_json(endpoint, payload=payload, timeout=300, api_key=llm_api_key)
     msg = (resp.get("choices") or [{}])[0].get("message") or {}
     content = msg.get("content") or ""
-    if not content.strip() and msg.get("reasoning"):
-        m = re.search(r"```(?:cpp|c\+\+|c)?\s*(.*?)```", msg["reasoning"], flags=re.DOTALL | re.IGNORECASE)
+    r_text = msg.get("reasoning") or msg.get("reasoning_content") or ""
+    if not content.strip() and r_text:
+        m = re.search(r"```(?:cpp|c\+\+|c)?\s*(.*?)```", r_text, flags=re.DOTALL | re.IGNORECASE)
         if m:
             content = m.group(1)
     return strip_thinking(content)
@@ -558,7 +563,7 @@ def main() -> int:
                     aprompt += f"\n\n{cached_hints_ctx}"
 
                 temp = 0.2 if stagnant == 0 else (0.55 if stagnant == 1 else 0.8)
-                effort = choose_reasoning_effort(pdr, attempt) if use_reasoning else None
+                effort = "none" if args.reasoning_mode == "off" else (choose_reasoning_effort(pdr, attempt) if use_reasoning else None)
                 try:
                     code = call_llm(
                         args.llm, args.model, aprompt,
