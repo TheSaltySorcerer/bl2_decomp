@@ -20,5 +20,5 @@
 |---|---|---:|
 | Tier 1 | Easy | 4,639 |
 | Tier 2 | Medium | 14,598 |
-| Tier 3 | Hard | 22,702 |
-| Tier 4 | Expert | 19,145 |
+| Tier 3 | Hard | 22,701 |
+| Tier 4 | Expert | 19,146 |
