@@ -26,7 +26,6 @@ GAMING_PROCS = {
     "eldenring.exe", "helldivers2.exe", "baldursgate3.exe", "starfield.exe",
     "vodka.exe", "gta6.exe", "gtavi.exe",
     "fsd-win64-shipping.exe", "dontstarve_steam_x64.exe", "factorygame-win64-shipping.exe",
-    "sort them ducks.exe",
 }
 
 CPP_STARTERS = (
