@@ -374,7 +374,8 @@ def main() -> int:
     ap.add_argument("--llm-api-key", default=None, help="Optional Bearer API key for --llm endpoint (or LLM_API_KEY env)")
     ap.add_argument("--register", action="store_true", help="Register GitHub username and save ~/.bl2_runner_creds.json")
     ap.add_argument("--mode", choices=("normal", "rolling-highwater", "rolling_highwater"), default="normal", help="Task selection mode")
-    ap.add_argument("--max-attempts", type=int, default=5, help="Max attempts per function in rolling-highwater mode")
+    ap.add_argument("--max-attempts", type=int, default=None, help="Max attempts per function (0 = unlimited; default: 0 in normal mode, 5 in rolling_highwater mode)")
+    ap.add_argument("--stagnant-limit", type=int, default=5, help="Early-exit after N identical/flat attempts (0 = never stop early, default 5)")
     ap.add_argument("--tier", type=int, default=None)
     ap.add_argument("--max-pdr", type=float, default=None)
     ap.add_argument("--max-tokens", type=int, default=8192)
@@ -504,10 +505,13 @@ def main() -> int:
         prev_code = ""
         prev_pct = -1.0
         if mode_param == "rolling_highwater":
-            max_att = max(1, int(args.max_attempts or 5))
+            max_att = 5 if args.max_attempts is None else max(0, int(args.max_attempts))
             current_cap, max_cap = max_att, max_att
         else:
-            current_cap, max_cap = 3, (11 if pdr <= 6.0 else 15)
+            max_att = 0 if args.max_attempts is None else max(0, int(args.max_attempts))
+            current_cap, max_cap = max_att, max_att
+        cap_str = "inf" if current_cap == 0 else str(current_cap)
+        stag_lim = max(0, int(args.stagnant_limit))
         matched = False
         interrupted_by_game = False
         cached_hints_fb = None
@@ -515,7 +519,7 @@ def main() -> int:
 
         attempt = 0
         try:
-            while attempt < current_cap:
+            while current_cap == 0 or attempt < current_cap:
                 mid_game = None if args.no_gaming_shield else detect_active_game()
                 if mid_game:
                     print(f"[GamingShield] Active game '{mid_game}' mid-task — unloading VRAM & releasing {addr}.", flush=True)
@@ -577,14 +581,14 @@ def main() -> int:
                     if is_public:
                         res = http_json(f"{server}/api/v1/submit", payload={
                             "rig": rig_name, "tier": tier, "unit": unit, "address": addr, "size": fn_size, "code": code,
-                        }, timeout=30, api_key=api_key)
+                        }, timeout=65, api_key=api_key)
                     else:
                         res = http_json(f"{server}/submit", payload={
                             "unit": unit, "address": addr, "size": fn_size,
                             "code": code, "worker_id": worker_id, "worker_tier": tier,
-                        }, timeout=30)
+                        }, timeout=65)
                 except Exception as exc:
-                    print(f"[Runner] {worker_id} {addr} att={attempt}/{current_cap} error: {exc}", flush=True)
+                    print(f"[Runner] {worker_id} {addr} att={attempt}/{cap_str} error: {exc}", flush=True)
                     time.sleep(5)
                     continue
 
@@ -600,7 +604,6 @@ def main() -> int:
 
                 if pct > best_pct:
                     best_pct = pct
-                    current_cap = min(max_cap, current_cap + 2)
                     stagnant = 0
                 elif attempt > 1 and (code.strip() == prev_code.strip() or pct == prev_pct):
                     stagnant += 1
@@ -611,7 +614,7 @@ def main() -> int:
                 fb_vals = [str(res.get(k)) for k in ("error", "reason", "compiler_error", "feedback", "diff", "message", "error_snippet") if res.get(k)]
                 last_fb = " | ".join(fb_vals)[:800]
 
-                print(f"[Runner] {worker_id} {addr} att={attempt}/{current_cap} pct={pct:.1f}% best={best_pct:.1f}% status={st} ({dt}s)", flush=True)
+                print(f"[Runner] {worker_id} {addr} att={attempt}/{cap_str} pct={pct:.1f}% best={best_pct:.1f}% status={st} ({dt}s)", flush=True)
                 if st == "accepted" and pct >= 100.0:
                     matched = True
                     print(f"[Runner] MATCHED {addr} (100.0%) in {attempt} attempts!", flush=True)
@@ -626,7 +629,7 @@ def main() -> int:
                     except Exception:
                         pass
                     break
-                if stagnant >= 3:
+                if stag_lim > 0 and stagnant >= stag_lim:
                     break
         finally:
             if not matched:
