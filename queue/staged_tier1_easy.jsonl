@@ -411,7 +411,6 @@
 {"address": "0x00F2AFB0", "size": 4, "slice_id": 60, "unit_name": "Slice_60", "pdr": 1.19, "difficulty_tier": 1, "opcode_hash": "12ad3dcd8cbf4ad2", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x00F3D400", "size": 4, "slice_id": 61, "unit_name": "Slice_61", "pdr": 1.19, "difficulty_tier": 1, "opcode_hash": "44e1621e05f05a52", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x00F3D410", "size": 4, "slice_id": 61, "unit_name": "Slice_61", "pdr": 1.19, "difficulty_tier": 1, "opcode_hash": "59eae4e31f369aad", "tag": "gameplay", "symbol_hint": ""}
-{"address": "0x00F3D5B0", "size": 4, "slice_id": 61, "unit_name": "Slice_61", "pdr": 1.19, "difficulty_tier": 1, "opcode_hash": "e35f9bb44c9c3fa3", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x00F3D5C0", "size": 4, "slice_id": 61, "unit_name": "Slice_61", "pdr": 1.19, "difficulty_tier": 1, "opcode_hash": "57337dfefb4399c4", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x00F3D640", "size": 4, "slice_id": 61, "unit_name": "Slice_61", "pdr": 1.19, "difficulty_tier": 1, "opcode_hash": "c73a920c79da155c", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x00F3D8C0", "size": 4, "slice_id": 61, "unit_name": "Slice_61", "pdr": 1.19, "difficulty_tier": 1, "opcode_hash": "818bcd94fa36c6d0", "tag": "gameplay", "symbol_hint": ""}
@@ -498,3 +497,4 @@
 {"address": "0x014CF7F0", "size": 5, "slice_id": 86, "unit_name": "Slice_86", "pdr": 1.19, "difficulty_tier": 1, "opcode_hash": "8cedcc12a179b9b1", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x014F10A0", "size": 5, "slice_id": 86, "unit_name": "Slice_86", "pdr": 1.19, "difficulty_tier": 1, "opcode_hash": "1e9221e7b575b97a", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x0047E040", "size": 6, "slice_id": 4, "unit_name": "Slice_4", "pdr": 1.19, "difficulty_tier": 1, "opcode_hash": "75e86d7108e0b624", "tag": "gameplay", "symbol_hint": ""}
+{"address": "0x004ABAC0", "size": 6, "slice_id": 4, "unit_name": "Slice_4", "pdr": 1.19, "difficulty_tier": 1, "opcode_hash": "b9ec2ff6cc6cbac5", "tag": "gameplay", "symbol_hint": ""}
