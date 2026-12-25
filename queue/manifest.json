@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T11:55:31.737214+00:00",
+  "updated_at": "2026-12-25T12:16:00.977995+00:00",
   "total_functions": 90995,
-  "matched_functions": 32915,
-  "unmatched_functions": 58080,
+  "matched_functions": 32916,
+  "unmatched_functions": 58079,
   "tier_counts": {
     "1": 4638,
-    "2": 7078,
+    "2": 7009,
     "3": 22312,
-    "4": 24045
+    "4": 24113
   },
   "staged_files": [
     "staged_tier1_easy.jsonl",
