@@ -32,13 +32,30 @@ This saves your verified GitHub API key to `~/.bl2_runner_creds.json` (or set `B
 - **Never name a parameter `this`** in free functions — use `this_ptr`.
 - Preserve exact calling convention (`__thiscall`, `__stdcall`, `__cdecl`) and `ret N` stack cleanup.
 
-## 4. Recommended 3-Try + Escalation Loop
+## 4. Unlimited Retries, Easiest-First Ordering & Timeout Budget
+
+- **Easiest-First Global Ordering:** `/api/v1/task` assigns the easiest unmatched functions globally first (`pdr ASC, size ASC`), ensuring high-water partials never jump ahead of easier low-PDR functions.
+- **Default Unlimited Retries (`[ATTEMPT BUDGET]`):** Both `network_runner.py` (`--max-attempts 0` in normal mode, `--stagnant-limit 5`) and `server.py` (`BL2_ENABLE_ATTEMPT_LIMITS=0`) default to **unlimited retries** (no artificial 3-try/cooldown cap). Every prompt includes `[ATTEMPT BUDGET]` showing the current attempt and remaining retries.
+- **Optional Legacy Attempt Limits:** Pass `--enable-attempt-limits` on `network_runner.py` (3 base tries, `+2` on improvement up to `11`/`15` by PDR, `--stagnant-limit 3`) or set `BL2_ENABLE_ATTEMPT_LIMITS=1` / `--enable-attempt-limits` on `server.py`. Override anytime with `--max-attempts N` and `--stagnant-limit N` (`0` = disabled).
 
 1. Call `bl2_get_task` to lease an unmatched function (includes `seed_code` / `seed_pct` if a partial match exists).
 2. If `seed_pct > 0`, refine `seed_code` rather than starting from scratch.
 3. Call `bl2_get_hints` to fetch verified `matched=1 100.0%` structural twins from the server.
-4. Submit via `bl2_submit_code` (base 3 tries; extend `+2` tries whenever `match_pct` improves).
+4. Submit via `bl2_submit_code` (every attempt sees `[ATTEMPT BUDGET]` and full compiler/diff feedback).
 5. On **100.0% match**, call `bl2_sweep_siblings` to sweep identical/template siblings for extra leaderboard credit!
-6. If exhausted without 100%, call `bl2_release_task` with `exhausted: true` so the function escalates to `tier + 1`.
+6. If stopping early or preempted, call `bl2_release_task` (`exhausted: true` if exhausted, `false` if interrupted).
+
+### Hop-by-Hop Timeout & Lease Table (Seconds)
+
+| Hop / Operation | Timeout / TTL | Notes |
+|---|---:|---|
+| Client `submit` (`network_runner.py`) | `135s` | Waits cleanly past Gateway (`110s`) |
+| Cloudflare Edge (`HTTP 524` ceiling) | `100s` | Hard proxy ceiling per HTTP request |
+| Caddy `read_timeout` / `response_header_timeout` | `130s` | `write_timeout: 30s`, `dial_timeout: 5s` |
+| Gateway `POST /api/v1/submit` | `110s` | `GET /api/v1/task`: `70s`, `POST /api/v1/sweep`: `60s`, socket: `30s` |
+| Wine MSVC 2010 `cl.exe` compile | `60s` | `BL2_CL_TIMEOUT=60` |
+| Server / Gateway Lease TTL | `600s` / `3600s` | Refreshed on every `/api/v1/submit` |
+
+**Quick Troubleshooting:** `524` = Cloudflare 100s edge timeout (retry); `502` = upstream gateway/server restart; `403` = expired/missing lease (re-call `bl2_get_task`); `429` = rate limit or lease cap reached (back off briefly).
 
 See [docs/AI_AGENT_QUICKSTART.md](docs/AI_AGENT_QUICKSTART.md) for full examples.

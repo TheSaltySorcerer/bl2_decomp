@@ -259,9 +259,9 @@ def release_lease(server: str, is_public: bool, worker_id: str, addr: str, api_k
         return
     try:
         if is_public:
-            http_json(f"{server}/api/v1/release", payload={"rig": rig, "address": addr, "exhausted": exhausted, "tier": tier}, timeout=5, api_key=api_key)
+            http_json(f"{server}/api/v1/release", payload={"rig": rig, "address": addr, "exhausted": exhausted, "tier": tier}, timeout=10, api_key=api_key)
         else:
-            http_json(f"{server}/release?address={parse.quote(addr)}&exhausted={'1' if exhausted else '0'}&tier={tier}", timeout=5)
+            http_json(f"{server}/release?address={parse.quote(addr)}&exhausted={'1' if exhausted else '0'}&tier={tier}", timeout=10)
     except Exception:
         pass
 
@@ -375,7 +375,8 @@ def main() -> int:
     ap.add_argument("--register", action="store_true", help="Register GitHub username and save ~/.bl2_runner_creds.json")
     ap.add_argument("--mode", choices=("normal", "rolling-highwater", "rolling_highwater"), default="normal", help="Task selection mode")
     ap.add_argument("--max-attempts", type=int, default=None, help="Max attempts per function (0 = unlimited; default: 0 in normal mode, 5 in rolling_highwater mode)")
-    ap.add_argument("--stagnant-limit", type=int, default=5, help="Early-exit after N identical/flat attempts (0 = never stop early, default 5)")
+    ap.add_argument("--enable-attempt-limits", action="store_true", help="Re-enable legacy artificial attempt limits (3 base tries, +2 on improvement up to 11/15 by PDR, stagnant-limit 3). Off by default (unlimited).")
+    ap.add_argument("--stagnant-limit", type=int, default=None, help="Early-exit after N identical/flat attempts (0 = never stop early; default 5, or 3 with --enable-attempt-limits)")
     ap.add_argument("--tier", type=int, default=None)
     ap.add_argument("--max-pdr", type=float, default=None)
     ap.add_argument("--max-tokens", type=int, default=8192)
@@ -411,6 +412,9 @@ def main() -> int:
     if args.dry_run:
         status_ep = f"{server}/api/v1/stats" if is_public else f"{server}/status"
         status = http_json(status_ep, timeout=5)
+        mode_param_dr = "rolling_highwater" if args.mode in ("rolling-highwater", "rolling_highwater") else "normal"
+        eff_max_att = (3 if args.enable_attempt_limits else (5 if mode_param_dr == "rolling_highwater" else 0)) if args.max_attempts is None else max(0, int(args.max_attempts))
+        eff_stag = (3 if args.enable_attempt_limits else 5) if args.stagnant_limit is None else max(0, int(args.stagnant_limit))
         print(json.dumps({
             "dry_run": True,
             "server": server,
@@ -419,6 +423,10 @@ def main() -> int:
             "worker_id": worker_id,
             "tier": args.tier,
             "max_pdr": max_pdr,
+            "enable_attempt_limits": bool(args.enable_attempt_limits),
+            "max_attempts": eff_max_att,
+            "stagnant_limit": eff_stag,
+            "timeouts_seconds": {"submit": 135, "task": 75, "hints": 20, "sweep": 40, "release": 10},
             "server_status": status.get("whole_project", {}),
             "active_game": detect_active_game(),
         }, indent=2))
@@ -461,7 +469,7 @@ def main() -> int:
                     if rolling_cursor:
                         q_params["cursor"] = rolling_cursor
                 q = parse.urlencode(q_params)
-                task = http_json(f"{server}/api/v1/task?{q}", timeout=35, api_key=api_key)
+                task = http_json(f"{server}/api/v1/task?{q}", timeout=75, api_key=api_key)
             else:
                 q_params = {"worker_id": worker_id, "tier": tier, "max_pdr": max_pdr}
                 if mode_param == "rolling_highwater":
@@ -469,7 +477,7 @@ def main() -> int:
                     if rolling_cursor:
                         q_params["cursor"] = rolling_cursor
                 q = parse.urlencode(q_params)
-                task = http_json(f"{server}/task?{q}", timeout=15)
+                task = http_json(f"{server}/task?{q}", timeout=75)
         except Exception as exc:
             msg = str(exc)
             print(f"[Runner] /task error: {msg}", flush=True)
@@ -504,14 +512,21 @@ def main() -> int:
         stagnant = 0
         prev_code = ""
         prev_pct = -1.0
-        if mode_param == "rolling_highwater":
-            max_att = 5 if args.max_attempts is None else max(0, int(args.max_attempts))
-            current_cap, max_cap = max_att, max_att
+        if args.enable_attempt_limits:
+            if args.max_attempts is None:
+                current_cap, max_cap = (3, 11 if pdr <= 6.0 else 15)
+            else:
+                max_att = max(0, int(args.max_attempts))
+                current_cap, max_cap = max_att, max_att
+            stag_lim = 3 if args.stagnant_limit is None else max(0, int(args.stagnant_limit))
         else:
-            max_att = 0 if args.max_attempts is None else max(0, int(args.max_attempts))
+            if mode_param == "rolling_highwater":
+                max_att = 5 if args.max_attempts is None else max(0, int(args.max_attempts))
+            else:
+                max_att = 0 if args.max_attempts is None else max(0, int(args.max_attempts))
             current_cap, max_cap = max_att, max_att
+            stag_lim = 5 if args.stagnant_limit is None else max(0, int(args.stagnant_limit))
         cap_str = "inf" if current_cap == 0 else str(current_cap)
-        stag_lim = max(0, int(args.stagnant_limit))
         matched = False
         interrupted_by_game = False
         cached_hints_fb = None
@@ -555,7 +570,7 @@ def main() -> int:
                             "opcode_hash": op_hash,
                             "error_text": last_fb,
                             "limit": 3,
-                        }, timeout=10, api_key=api_key if is_public else None)
+                        }, timeout=20, api_key=api_key if is_public else None)
                         cached_hints_fb = last_fb
                         if (attempt == 1 and mv.get("has_exact_twin")) or (attempt >= 2 and mv.get("formatted_context")):
                             cached_hints_ctx = str(mv.get("formatted_context") or "")
@@ -565,6 +580,14 @@ def main() -> int:
                         cached_hints_ctx = ""
                 if cached_hints_ctx:
                     aprompt += f"\n\n{cached_hints_ctx}"
+
+                if current_cap > 0:
+                    remaining = max(0, current_cap - attempt)
+                    ext_note = f" (improves extend +2 up to {max_cap})" if args.enable_attempt_limits and current_cap < max_cap else ""
+                    budget_line = f"[ATTEMPT BUDGET]: Attempt {attempt}/{current_cap} ({remaining} retries remaining after this attempt{ext_note}; stagnant_limit={'off' if stag_lim == 0 else stag_lim})."
+                else:
+                    budget_line = f"[ATTEMPT BUDGET]: Attempt {attempt} (unlimited retries; stagnant_limit={'off' if stag_lim == 0 else stag_lim})."
+                aprompt += f"\n\n{budget_line}"
 
                 temp = 0.2 if stagnant == 0 else (0.55 if stagnant == 1 else 0.8)
                 effort = "none" if args.reasoning_mode == "off" else (choose_reasoning_effort(pdr, attempt) if use_reasoning else None)
@@ -581,12 +604,12 @@ def main() -> int:
                     if is_public:
                         res = http_json(f"{server}/api/v1/submit", payload={
                             "rig": rig_name, "tier": tier, "unit": unit, "address": addr, "size": fn_size, "code": code,
-                        }, timeout=65, api_key=api_key)
+                        }, timeout=135, api_key=api_key)
                     else:
                         res = http_json(f"{server}/submit", payload={
                             "unit": unit, "address": addr, "size": fn_size,
                             "code": code, "worker_id": worker_id, "worker_tier": tier,
-                        }, timeout=65)
+                        }, timeout=135)
                 except Exception as exc:
                     print(f"[Runner] {worker_id} {addr} att={attempt}/{cap_str} error: {exc}", flush=True)
                     time.sleep(5)
@@ -605,6 +628,9 @@ def main() -> int:
                 if pct > best_pct:
                     best_pct = pct
                     stagnant = 0
+                    if args.enable_attempt_limits and current_cap > 0 and current_cap < max_cap:
+                        current_cap = min(max_cap, current_cap + 2)
+                        cap_str = str(current_cap)
                 elif attempt > 1 and (code.strip() == prev_code.strip() or pct == prev_pct):
                     stagnant += 1
                 else:
@@ -620,9 +646,9 @@ def main() -> int:
                     print(f"[Runner] MATCHED {addr} (100.0%) in {attempt} attempts!", flush=True)
                     try:
                         if is_public:
-                            sw = http_json(f"{server}/api/v1/sweep", payload={"address": addr, "max_siblings": 25}, timeout=20, api_key=api_key)
+                            sw = http_json(f"{server}/api/v1/sweep", payload={"address": addr, "max_siblings": 25}, timeout=40, api_key=api_key)
                         else:
-                            sw = http_json(f"{server}/sweep_siblings", payload={"address": addr, "max_siblings": 25}, timeout=20)
+                            sw = http_json(f"{server}/sweep_siblings", payload={"address": addr, "max_siblings": 25}, timeout=40)
                         scnt = int(sw.get("count") or 0)
                         if scnt > 0:
                             print(f"[Runner] SWEEP MULTIPLIER: +{scnt} sibling functions matched from {addr}!", flush=True)

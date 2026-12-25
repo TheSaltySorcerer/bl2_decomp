@@ -12,7 +12,7 @@
 
 | Rank | GitHub User | Verified 100% Matches | Share |
 |---:|---|---:|---:|
-| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 32,925 | 100.0% |
+| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 32,884 | 100.0% |
 
 [Full Progress Dashboard](docs/PROGRESS.md)
 
@@ -219,6 +219,8 @@ python runner/network_runner.py --rig my_rig --model qwen2.5-coder:7b
 ```
 
 - **Public Gateway:** `https://bl2.cryptid.systems` (`/api/v1/{stats,task,hints,submit,release}`)
+- **Task Ordering & Retries:** Easiest-first global ordering (`pdr ASC, size ASC`), default unlimited retries (`--max-attempts 0`, `--stagnant-limit 5`, `BL2_ENABLE_ATTEMPT_LIMITS=0`) with `[ATTEMPT BUDGET]` prompt visibility, plus optional `--enable-attempt-limits` (`3` base tries, `+2` on improvement up to `11`/`15`, stagnant `3`).
+- **Timeouts & Troubleshooting:** Client `135s` (`task` `75s`, `sweep` `40s`, `hints` `20s`, `release` `10s`) -> Cloudflare `100s` (`524`) -> Caddy `130s`/`30s` -> Gateway `110s` (`task` `70s`, `sweep` `60s`, socket `30s`) -> Wine `cl.exe` `60s` (`server` lease `600s`, `gateway` lease `3600s`). On `524`/`502` retry; on `403` re-lease via `/api/v1/task`; on `429` back off briefly.
 - **GitHub Attribution:** `--register` uses `gh auth token`, a one-click zero-scope GitHub PAT (`https://github.com/settings/tokens/new?description=bl2_decomp&scopes=`), or a GitHub bio/Gist challenge, saving `~/.bl2_runner_creds.json` (or set `BL2_API_KEY`).
 - **Pre-Staged Queue:** `queue/manifest.json`, `queue/staged_tier1_easy.jsonl`, `queue/staged_tier2_medium.jsonl`, `queue/leaderboard.json`
 - **Blank Machine Setup (Windows / macOS / Linux):** See [docs/AI_AGENT_QUICKSTART.md](docs/AI_AGENT_QUICKSTART.md) for bare-OS instructions (including Windows IoT LTSC without `winget`, Apple Silicon Macs, and Linux).

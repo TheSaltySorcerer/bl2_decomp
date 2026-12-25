@@ -92,3 +92,22 @@ cd bl2_decomp
 python3 runner/network_runner.py --register
 python3 runner/network_runner.py --rig linux_rig --model qwen2.5-coder:7b
 ```
+
+---
+
+## Task Ordering, Retry Flags & Timeout Reference
+
+- **Easiest-First Global Ordering:** Tasks are assigned globally by `pdr ASC, size ASC` (high-water partials never jump ahead of easier low-PDR functions).
+- **Default Unlimited Retries:** `network_runner.py` defaults to unlimited attempts (`--max-attempts 0`, `--stagnant-limit 5`) and `server.py` has artificial attempt caps disabled by default (`BL2_ENABLE_ATTEMPT_LIMITS=0`). Every prompt includes `[ATTEMPT BUDGET]` showing the current attempt and remaining retries.
+- **Optional Legacy Attempt Limits:** Pass `--enable-attempt-limits` (`3` base tries, `+2` on improvement up to `11`/`15` by PDR, `--stagnant-limit 3`), or set `--max-attempts N` / `--stagnant-limit N` (`0` = disabled), or `BL2_ENABLE_ATTEMPT_LIMITS=1` on `server.py`.
+
+| Hop / Operation | Timeout / TTL | Notes |
+|---|---:|---|
+| Client `submit` (`network_runner.py`) | `135s` | `task`: `75s`, `sweep`: `40s`, `hints`: `20s`, `release`: `10s` |
+| Cloudflare Edge (`HTTP 524` ceiling) | `100s` | Hard edge timeout per HTTP request |
+| Caddy `read_timeout` / `response_header_timeout` | `130s` | `write_timeout: 30s`, `dial_timeout: 5s` |
+| Gateway `POST /api/v1/submit` | `110s` | `task`: `70s`, `sweep`: `60s`, socket: `30s` |
+| Wine MSVC 2010 `cl.exe` compile | `60s` | `BL2_CL_TIMEOUT=60` |
+| Server / Gateway Lease TTL | `600s` / `3600s` | Refreshed on every `/api/v1/submit` |
+
+**Troubleshooting HTTP Codes:** `524` = Cloudflare 100s edge timeout (safe to retry); `502` = upstream gateway/server restart; `403` = expired/missing lease (re-fetch `/api/v1/task`); `429` = rate limit or lease cap reached (back off briefly).
