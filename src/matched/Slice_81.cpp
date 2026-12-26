@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_81 (155 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_81 (168 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -281,6 +281,50 @@ int __cdecl Sub_01271390() {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x01271850 | Size: 135 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+extern int __cdecl Sub_0123C030(...);
+struct _FF65_00782F40 { BYTE pad[0x14]; void* Obj; BYTE* Code; void __thiscall Sub_00583770(void*, void*); };
+struct _H00782F40 {
+    int __thiscall Sub_0123C030(int, int, int);
+    void __thiscall Sub_01271850(_FF65_00782F40& Stack, int* Result);
+};
+void __thiscall _H00782F40::Sub_01271850(_FF65_00782F40& Stack, int* Result) {
+    int a = 0;
+    Stack.Sub_00583770(Stack.Obj, &a);
+    int b = 0;
+    Stack.Sub_00583770(Stack.Obj, &b);
+    int c = 0;
+    Stack.Sub_00583770(Stack.Obj, &c);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Sub_00583770(Stack.Obj, 0);
+    *Result = Sub_0123C030(a, b, c);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01271A10 | Size: 135 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+extern int __cdecl Sub_0123C570(...);
+struct _FF65_00782F40 { BYTE pad[0x14]; void* Obj; BYTE* Code; void __thiscall Sub_00583770(void*, void*); };
+struct _H00782F40 {
+    int __thiscall Sub_0123C570(int, int, int);
+    void __thiscall Sub_01271A10(_FF65_00782F40& Stack, int* Result);
+};
+void __thiscall _H00782F40::Sub_01271A10(_FF65_00782F40& Stack, int* Result) {
+    int a = 0;
+    Stack.Sub_00583770(Stack.Obj, &a);
+    int b = 0;
+    Stack.Sub_00583770(Stack.Obj, &b);
+    int c = 0;
+    Stack.Sub_00583770(Stack.Obj, &c);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Sub_00583770(Stack.Obj, 0);
+    *Result = Sub_0123C570(a, b, c);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x012723E0 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_011dea60(...);
@@ -376,6 +420,23 @@ int __cdecl Sub_012759F0()
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x01275A20 | Size: 84 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+extern int __cdecl Sub_01204BD0(...);
+struct _HS { void Sub_00583770(void*, float*); };
+struct _HO { void Sub_01204BD0(float); };
+void __fastcall Sub_01275A20(BYTE* self, void* _edx, BYTE* Stack, void* Result) {
+    float f = 0.0f;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), &f);
+    (*reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO*>(self)->Sub_01204BD0(f);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x01275AB0 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_011debe0(...);
@@ -392,6 +453,78 @@ int __cdecl Sub_01275AB0()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01275B70 | Size: 140 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+extern int __cdecl Sub_01210120(...);
+void __cdecl Sub_01210120(int, int, int, int);
+struct _FF68_01242C90 { BYTE pad[0x14]; void* Obj; BYTE* Code; void __thiscall Sub_00583770(void*, void*); };
+struct _H01242C90 { void __thiscall Sub_01275B70(_FF68_01242C90& Stack, void* Result); };
+void __thiscall _H01242C90::Sub_01275B70(_FF68_01242C90& Stack, void* Result) {
+    int a0 = 0;
+    Stack.Sub_00583770(Stack.Obj, &a0);
+    int a1 = 0;
+    Stack.Sub_00583770(Stack.Obj, &a1);
+    int a2 = 0;
+    Stack.Sub_00583770(Stack.Obj, &a2);
+    int a3 = 0;
+    Stack.Sub_00583770(Stack.Obj, &a3);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Sub_00583770(Stack.Obj, 0);
+    Sub_01210120(a0, a1, a2, a3);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01275C00 | Size: 73 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, DWORD*); };
+extern int __cdecl Sub_012101E0(...);
+void __stdcall Sub_01275C00(BYTE* Stack, DWORD* Result) {
+    DWORD v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    Sub_012101E0(v);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01275C50 | Size: 73 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, DWORD*); };
+extern int __cdecl Sub_01210210(...);
+void __stdcall Sub_01275C50(BYTE* Stack, DWORD* Result) {
+    DWORD v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    Sub_01210210(v);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01275E80 | Size: 65 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+extern int __cdecl Sub_011FA600(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO779980 { DWORD* Sub_011FA600(DWORD*); };
+void __fastcall Sub_01275E80(BYTE* self, void* _edx, BYTE* Stack, DWORD* Result) {
+    (*reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    DWORD tmp[2];
+    DWORD* r = reinterpret_cast<_HO779980*>(self)->Sub_011FA600(tmp);
+    Result[0] = r[0];
+    Result[1] = r[1];
 }
 
 // ----------------------------------------------------------------------------
@@ -1681,6 +1814,20 @@ int __cdecl Sub_01277580()
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x01277610 | Size: 42 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+extern int __cdecl Sub_00F86040(...);
+void __stdcall Sub_01277610(BYTE* Stack, DWORD* Result) {
+    (*reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    *Result = Sub_00F86040();
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x01277640 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00f7bc50(...);
@@ -1792,6 +1939,24 @@ int __cdecl Sub_012777D0()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01277860 | Size: 65 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+extern int __cdecl Sub_01192460(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO779980 { DWORD* Sub_01192460(DWORD*); };
+void __fastcall Sub_01277860(BYTE* self, void* _edx, BYTE* Stack, DWORD* Result) {
+    (*reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    DWORD tmp[2];
+    DWORD* r = reinterpret_cast<_HO779980*>(self)->Sub_01192460(tmp);
+    Result[0] = r[0];
+    Result[1] = r[1];
 }
 
 // ----------------------------------------------------------------------------
@@ -2753,6 +2918,60 @@ int __cdecl Sub_01278990()
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x01278AC0 | Size: 65 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+extern int __cdecl Sub_011D2950(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO779980 { DWORD* Sub_011D2950(DWORD*); };
+void __fastcall Sub_01278AC0(BYTE* self, void* _edx, BYTE* Stack, DWORD* Result) {
+    (*reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    DWORD tmp[2];
+    DWORD* r = reinterpret_cast<_HO779980*>(self)->Sub_011D2950(tmp);
+    Result[0] = r[0];
+    Result[1] = r[1];
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01278B10 | Size: 65 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+extern int __cdecl Sub_011D2A50(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO779980 { DWORD* Sub_011D2A50(DWORD*); };
+void __fastcall Sub_01278B10(BYTE* self, void* _edx, BYTE* Stack, DWORD* Result) {
+    (*reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    DWORD tmp[2];
+    DWORD* r = reinterpret_cast<_HO779980*>(self)->Sub_011D2A50(tmp);
+    Result[0] = r[0];
+    Result[1] = r[1];
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01279430 | Size: 65 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+extern int __cdecl Sub_0103F800(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO779980 { DWORD* Sub_0103F800(DWORD*); };
+void __fastcall Sub_01279430(BYTE* self, void* _edx, BYTE* Stack, DWORD* Result) {
+    (*reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    DWORD tmp[2];
+    DWORD* r = reinterpret_cast<_HO779980*>(self)->Sub_0103F800(tmp);
+    Result[0] = r[0];
+    Result[1] = r[1];
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x012796A0 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00fcb670(...);
@@ -2871,5 +3090,22 @@ int __cdecl Sub_0127AC50()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0127ACC0 | Size: 84 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+extern int __cdecl Sub_01113C90(...);
+struct _HS { void Sub_00583770(void*, float*); };
+struct _HO { void Sub_01113C90(float); };
+void __fastcall Sub_0127ACC0(BYTE* self, void* _edx, BYTE* Stack, void* Result) {
+    float f = 0.0f;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), &f);
+    (*reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO*>(self)->Sub_01113C90(f);
 }
 
