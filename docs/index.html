@@ -163,6 +163,9 @@
           <tr><td colspan="4" class="muted">Loading...</td></tr>
         </tbody>
       </table>
+      <div id="leaderboard-footer" class="muted" style="font-size:12px;margin-top:10px;">
+        <a href="./leaderboard.html">View Full Searchable Leaderboard →</a>
+      </div>
     </div>
 
     <div class="card">
@@ -244,7 +247,8 @@
       const lb = latestStats.leaderboard || {};
       const rows = Object.entries(lb).sort((a, b) => b[1] - a[1]);
       const sumLb = Math.max(1, rows.reduce((s, r) => s + r[1], 0));
-      document.getElementById("leaderboard-body").innerHTML = rows.map(([user, cnt], i) => {
+      const topRows = rows.slice(0, 20);
+      document.getElementById("leaderboard-body").innerHTML = topRows.map(([user, cnt], i) => {
         const share = (100 * cnt) / sumLb;
         return `<tr>
           <td>${i + 1}</td>
@@ -253,6 +257,10 @@
           <td class="num">${share.toFixed(1)}%</td>
         </tr>`;
       }).join("");
+      const lbFoot = document.getElementById("leaderboard-footer");
+      if (lbFoot) {
+        lbFoot.innerHTML = `Showing top ${topRows.length} of ${rows.length.toLocaleString()} contributors &nbsp;·&nbsp; <a href="./leaderboard.html">View Full Searchable Leaderboard →</a>`;
+      }
     }
 
     function renderChart() {
