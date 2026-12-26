@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_86 (227 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_86 (236 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -817,6 +817,14 @@ int __fastcall Sub_014CBE90(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x014CBEA0 | Size: 9 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_014CBEA0(void* this_ptr, void* _edx) {
+    (void)_edx;
+    return (*reinterpret_cast<int*>(static_cast<unsigned char*>(this_ptr) + 0x8) != 0) ? 1 : 0;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x014CBF30 | Size: 4 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __fastcall Sub_014CBF30(void* this_ptr, void* _edx) {
@@ -853,6 +861,26 @@ int __fastcall Sub_014CD1F0(void* this_ptr, void* _edx)
             reinterpret_cast<unsigned char*>(
                 *reinterpret_cast<unsigned int*>(obj)
             ) + 0x190
+        )
+    )(obj);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x014CE840 | Size: 13 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_014CE840(void* this_ptr, void* _edx)
+{
+    void* obj = reinterpret_cast<void*>(
+        *reinterpret_cast<unsigned int*>(
+            reinterpret_cast<unsigned char*>(this_ptr) + 0xc
+        )
+    );
+
+    return reinterpret_cast<int (__thiscall *)(void*)>(
+        *reinterpret_cast<unsigned int*>(
+            reinterpret_cast<unsigned char*>(
+                *reinterpret_cast<unsigned int*>(obj)
+            ) + 0x230
         )
     )(obj);
 }
@@ -1081,6 +1109,26 @@ float __fastcall Sub_014D06C0(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x014D0880 | Size: 13 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_014D0880(void* this_ptr, void* _edx)
+{
+    void* obj = reinterpret_cast<void*>(
+        *reinterpret_cast<unsigned int*>(
+            reinterpret_cast<unsigned char*>(this_ptr) + 0xc
+        )
+    );
+
+    return reinterpret_cast<int (__thiscall *)(void*)>(
+        *reinterpret_cast<unsigned int*>(
+            reinterpret_cast<unsigned char*>(
+                *reinterpret_cast<unsigned int*>(obj)
+            ) + 0x230
+        )
+    )(obj);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x014D2530 | Size: 7 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct T_014D2530 { int val; void Sub_014D2530(); }; void T_014D2530::Sub_014D2530() { val = 26218748; }
@@ -1207,6 +1255,28 @@ int __fastcall Sub_014D2760(void* this_ptr, void* _edx)
             ) + 0x198
         )
     )(obj);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x014D2790 | Size: 13 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_014D2790(void* this_ptr, void* _edx)
+{
+    void* obj = reinterpret_cast<void*>(
+        *reinterpret_cast<unsigned int*>(
+            reinterpret_cast<unsigned char*>(this_ptr) + 0x8
+        )
+    );
+
+    void* func = reinterpret_cast<void*>(
+        *reinterpret_cast<unsigned int*>(
+            reinterpret_cast<unsigned char*>(
+                *reinterpret_cast<unsigned int*>(obj)
+            ) + 0x98
+        )
+    );
+
+    return reinterpret_cast<int (__thiscall *)(void*)>(func)(obj);
 }
 
 // ----------------------------------------------------------------------------
@@ -1343,6 +1413,26 @@ int __fastcall Sub_014D2C80(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x014D2CA0 | Size: 13 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_014D2CA0(void* this_ptr, void* _edx)
+{
+    void* obj = reinterpret_cast<void*>(
+        *reinterpret_cast<unsigned int*>(
+            reinterpret_cast<unsigned char*>(this_ptr) + 0xc
+        )
+    );
+
+    return reinterpret_cast<int (__thiscall *)(void*)>(
+        *reinterpret_cast<unsigned int*>(
+            reinterpret_cast<unsigned char*>(
+                *reinterpret_cast<unsigned int*>(obj)
+            ) + 0x230
+        )
+    )(obj);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x014D4B80 | Size: 40 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_014b6622(...);
@@ -1360,6 +1450,26 @@ void __fastcall Sub_014d4b80(void* this_ptr, void* _edx) {
 // Address: 0x014D4BE0 | Size: 7 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct T_014D4BE0 { int val; void Sub_014D4BE0(); }; void T_014D4BE0::Sub_014D4BE0() { val = 26220068; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x014D4CB0 | Size: 13 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_014D4CB0(void* this_ptr, void* _edx)
+{
+    void* obj = reinterpret_cast<void*>(
+        *reinterpret_cast<unsigned int*>(
+            reinterpret_cast<unsigned char*>(this_ptr) + 0xc
+        )
+    );
+
+    return reinterpret_cast<int (__thiscall *)(void*)>(
+        *reinterpret_cast<unsigned int*>(
+            reinterpret_cast<unsigned char*>(
+                *reinterpret_cast<unsigned int*>(obj)
+            ) + 0x230
+        )
+    )(obj);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x014D4CD0 | Size: 4 bytes | Match: 100.0%
@@ -1926,9 +2036,54 @@ int __fastcall Sub_014DDFA0(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x014DE3F0 | Size: 26 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_014DE3F0(void* this_ptr, void* _edx)
+{
+    void* ptr_0x14 = *reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(this_ptr) + 0x14);
+    if (ptr_0x14 != 0)
+    {
+        void** vtbl = *reinterpret_cast<void***>(ptr_0x14);
+        typedef int (__thiscall* tFunc)(void*);
+        return reinterpret_cast<tFunc>(vtbl[0xa4 / 4])(ptr_0x14);
+    }
+    return *reinterpret_cast<int*>(reinterpret_cast<unsigned char*>(this_ptr) + 0x94);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x014DE410 | Size: 26 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __fastcall Sub_014DE410(void* this_ptr, void* _edx)
+{
+    void* ptr_0x14 = *reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(this_ptr) + 0x14);
+    if (ptr_0x14 != 0)
+    {
+        void** vtbl = *reinterpret_cast<void***>(ptr_0x14);
+        typedef int (__thiscall* tFunc)(void*);
+        return reinterpret_cast<tFunc>(vtbl[0xa4 / 4])(ptr_0x14);
+    }
+    return *reinterpret_cast<int*>(reinterpret_cast<unsigned char*>(this_ptr) + 0x94);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x014DE600 | Size: 26 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_014DE600(void* this_ptr, void* _edx)
+{
+    void* ptr_0x14 = *reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(this_ptr) + 0x14);
+    if (ptr_0x14 != 0)
+    {
+        void** vtbl = *reinterpret_cast<void***>(ptr_0x14);
+        typedef int (__thiscall* tFunc)(void*);
+        return reinterpret_cast<tFunc>(vtbl[0xa4 / 4])(ptr_0x14);
+    }
+    return *reinterpret_cast<int*>(reinterpret_cast<unsigned char*>(this_ptr) + 0x94);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x014DE620 | Size: 26 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_014DE620(void* this_ptr, void* _edx)
 {
     void* ptr_0x14 = *reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(this_ptr) + 0x14);
     if (ptr_0x14 != 0)
