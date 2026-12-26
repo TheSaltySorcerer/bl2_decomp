@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_7 (97 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_7 (101 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1088,6 +1088,72 @@ void __stdcall Sub_00577F20(int a0, BYTE* a1, BYTE* a2, int* a3) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00577FB0 | Size: 129 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00576EB0(...);
+extern int __cdecl Sub_00577990(...);
+struct _B69_00577F20 {
+    virtual void v0(void*);
+    void __thiscall Sub_00577990(int, int);
+    void __thiscall Sub_00576EB0(int, int, void*, int, void*);
+};
+void __stdcall Sub_00577FB0(int a0, BYTE* a1, BYTE* a2, int* a3) {
+    if (*a3 == 0) {
+        reinterpret_cast<_B69_00577F20*>(reinterpret_cast<BYTE*>(a2) + 0x1c)->Sub_00577990(a0, *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(a2) + 0x48));
+        *a3 = 1;
+    }
+    for (int i = 0; i < ((*reinterpret_cast<BYTE*>(reinterpret_cast<BYTE*>(a2) + 0x2c) & 4) ? 2 : 1); ++i) {
+        BYTE* p = *reinterpret_cast<BYTE**>(a1);
+        reinterpret_cast<_B69_00577F20*>(reinterpret_cast<BYTE*>(a2) + 0x1c)->Sub_00576EB0(a0, *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(p) + 0x74), p, i, a1 + 4);
+        reinterpret_cast<_B69_00577F20*>(reinterpret_cast<BYTE*>(a2) + 0x1c)->v0(*reinterpret_cast<BYTE**>(a1));
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00578040 | Size: 129 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00577660(...);
+extern int __cdecl Sub_00577BB0(...);
+struct _B69_00577F20 {
+    virtual void v0(void*);
+    void __thiscall Sub_00577BB0(int, int);
+    void __thiscall Sub_00577660(int, int, void*, int, void*);
+};
+void __stdcall Sub_00578040(int a0, BYTE* a1, BYTE* a2, int* a3) {
+    if (*a3 == 0) {
+        reinterpret_cast<_B69_00577F20*>(reinterpret_cast<BYTE*>(a2) + 0x1c)->Sub_00577BB0(a0, *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(a2) + 0x48));
+        *a3 = 1;
+    }
+    for (int i = 0; i < ((*reinterpret_cast<BYTE*>(reinterpret_cast<BYTE*>(a2) + 0x2c) & 4) ? 2 : 1); ++i) {
+        BYTE* p = *reinterpret_cast<BYTE**>(a1);
+        reinterpret_cast<_B69_00577F20*>(reinterpret_cast<BYTE*>(a2) + 0x1c)->Sub_00577660(a0, *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(p) + 0x74), p, i, a1 + 4);
+        reinterpret_cast<_B69_00577F20*>(reinterpret_cast<BYTE*>(a2) + 0x1c)->v0(*reinterpret_cast<BYTE**>(a1));
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x005780D0 | Size: 129 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_005770A0(...);
+extern int __cdecl Sub_00577D10(...);
+struct _B69_00577F20 {
+    virtual void v0(void*);
+    void __thiscall Sub_00577D10(int, int);
+    void __thiscall Sub_005770A0(int, int, void*, int, void*);
+};
+void __stdcall Sub_005780D0(int a0, BYTE* a1, BYTE* a2, int* a3) {
+    if (*a3 == 0) {
+        reinterpret_cast<_B69_00577F20*>(reinterpret_cast<BYTE*>(a2) + 0x1c)->Sub_00577D10(a0, *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(a2) + 0x48));
+        *a3 = 1;
+    }
+    for (int i = 0; i < ((*reinterpret_cast<BYTE*>(reinterpret_cast<BYTE*>(a2) + 0x2c) & 4) ? 2 : 1); ++i) {
+        BYTE* p = *reinterpret_cast<BYTE**>(a1);
+        reinterpret_cast<_B69_00577F20*>(reinterpret_cast<BYTE*>(a2) + 0x1c)->Sub_005770A0(a0, *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(p) + 0x74), p, i, a1 + 4);
+        reinterpret_cast<_B69_00577F20*>(reinterpret_cast<BYTE*>(a2) + 0x1c)->v0(*reinterpret_cast<BYTE**>(a1));
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00578160 | Size: 484 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern void __cdecl appFailAssert_578160(const char* a, const char* b, int line, const char* d);
@@ -1164,6 +1230,92 @@ UBOOL Target_578160::Sub_00578160(void* Arg1, FlagsArr_578160& Flags) {
         for (INT i = 0; i < NumElems; ++i, ++IndexPtr) {
             if (Flags(*IndexPtr) != 0) {
                 Sub_00577f20(Arg1, &CurBatch->GetElem(i), CurBatch, &FirstIdx);
+                bAnyDrawn = TRUE;
+            }
+        }
+    }
+    return bAnyDrawn;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00578730 | Size: 484 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_005780D0(...);
+
+extern void __cdecl appFailAssert_578160(const char* a, const char* b, int line, const char* d);
+
+struct Elem12_578160 {
+    INT a, b, c;
+};
+
+struct Batch_578160 {
+    INT pad00;
+    INT* IndicesData;   // +0x04
+    INT IndicesNum;     // +0x08
+    INT pad0C;
+    Elem12_578160* ElemsData; // +0x10
+    INT NumElems;       // +0x14
+    Elem12_578160& GetElem(INT i) {
+        if (!(i >= 0 && (i < NumElems || (i == 0 && NumElems == 0)))) {
+            appFailAssert_578160("i>=0", "Array.h", 0x263, "");
+        }
+        return ElemsData[i];
+    }
+    INT* GetIndicesData(INT& OutZero) {
+        INT n = IndicesNum;
+        OutZero = 0;
+        if (!(n > 0 || n == 0)) {
+            appFailAssert_578160("Indices", "Array.h", 0x263, "");
+        }
+        return IndicesData;
+    }
+};
+
+struct FlagsArr_578160 {
+    BYTE* Data;
+    INT ArrayNum;
+    BYTE operator()(INT i) {
+        if (!(i >= 0 && (i < ArrayNum || (i == 0 && ArrayNum == 0)))) {
+            appFailAssert_578160("i>=0", "Array.h", 0x263, "");
+        }
+        return Data[i];
+    }
+};
+
+struct Target_578160 {
+    Batch_578160** Data;
+    INT ArrayNum;
+    Batch_578160* operator()(INT i) {
+        if (!(i >= 0 && (i < ArrayNum || (i == 0 && ArrayNum == 0)))) {
+            appFailAssert_578160("i>=0", "Array.h", 0x263, "");
+        }
+        return Data[i];
+    }
+    void Sub_005780D0(void* Arg1, Elem12_578160* Elem, Batch_578160* Batch, INT* FirstIdx);
+    UBOOL Sub_00578730(void* Arg1, FlagsArr_578160& Flags);
+};
+
+UBOOL Target_578160::Sub_00578730(void* Arg1, FlagsArr_578160& Flags) {
+    UBOOL bAnyDrawn = FALSE;
+    for (INT BatchIdx = 0; BatchIdx < ArrayNum; ++BatchIdx) {
+        if (BatchIdx + 2 < ArrayNum) {
+            if (BatchIdx + 2 < 0) {
+                appFailAssert_578160("i>=0", "Array.h", 0x263, "");
+            }
+            const char* p2 = (const char*)Data[BatchIdx + 2];
+            _mm_prefetch(p2, _MM_HINT_T0);
+            _mm_prefetch(p2 + 0x80, _MM_HINT_T0);
+            Batch_578160* p1 = (*this)(BatchIdx + 1);
+            _mm_prefetch((const char*)p1->ElemsData, _MM_HINT_T0);
+            _mm_prefetch((const char*)p1->IndicesData, _MM_HINT_T0);
+        }
+        Batch_578160* CurBatch = (*this)(BatchIdx);
+        INT NumElems = CurBatch->NumElems;
+        INT FirstIdx;
+        INT* IndexPtr = CurBatch->GetIndicesData(FirstIdx);
+        for (INT i = 0; i < NumElems; ++i, ++IndexPtr) {
+            if (Flags(*IndexPtr) != 0) {
+                Sub_005780D0(Arg1, &CurBatch->GetElem(i), CurBatch, &FirstIdx);
                 bAnyDrawn = TRUE;
             }
         }
