@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_3 (58 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_3 (61 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -584,6 +584,16 @@ DWORD __fastcall Sub_0046E810(BYTE* self, void* _edx, DWORD a, DWORD b, DWORD c,
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0046E8F0 | Size: 47 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0046C9A0(...);extern int __cdecl Sub_0045EB40(...);
+struct _H0046E810 { DWORD Sub_0046C9A0(DWORD, DWORD, DWORD); };
+DWORD __fastcall Sub_0046E8F0(BYTE* self, void* _edx, DWORD a, DWORD b, DWORD c, DWORD d) {
+    DWORD r = Sub_0045EB40(*reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x34), a, b);
+    return reinterpret_cast<_H0046E810*>(self)->Sub_0046C9A0(r, c, d);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0046EEE0 | Size: 58 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004ac0c0();
@@ -655,6 +665,61 @@ DWORD __fastcall Sub_00470FC0(_H00470FC0* self, void* _edx, DWORD a, DWORD b) {
     _FN00470FC0 tmp;
     _FN00470FC0* q = tmp.Sub_00494b90(b, 0, 1);
     return self->Sub_00470e50(a, *q);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00471120 | Size: 50 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00471000(...);
+extern int __cdecl Sub_00494B90(...);
+struct _FN00470FC0 { DWORD a, b; _FN00470FC0* Sub_00494B90(DWORD, DWORD, DWORD); };
+struct _H00470FC0 { DWORD Sub_00471000(DWORD, _FN00470FC0 ); };
+DWORD __fastcall Sub_00471120(_H00470FC0* self, void* _edx, DWORD a, DWORD b) {
+    _FN00470FC0 tmp;
+    _FN00470FC0* q = tmp.Sub_00494B90(b, 0, 1);
+    return self->Sub_00471000(a, *q);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00471410 | Size: 147 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00470940(...);
+
+static FORCEINLINE UINT appCountLeadingZeros_415540(UINT Value) {
+    if (Value == 0) {
+        return 32;
+    }
+    DWORD Log2;
+    _BitScanReverse(&Log2, Value);
+    return 31 - Log2;
+}
+
+static FORCEINLINE UINT appCeilLog2_415540(UINT Arg) {
+    INT Bitmask = ((INT)(appCountLeadingZeros_415540(Arg) << 26)) >> 31;
+    return (32 - appCountLeadingZeros_415540(Arg - 1)) & (~Bitmask);
+}
+
+static FORCEINLINE UINT appRoundUpToPowerOfTwo_415540(UINT Arg) {
+    return 1 << appCeilLog2_415540(Arg);
+}
+
+struct Target_415540 {
+    unsigned char pad[0x38];
+    INT HashSize;
+    void Sub_00470940();
+    UBOOL Sub_00471410(INT NumHashedElements, UBOOL bAllowShrink);
+};
+
+UBOOL Target_415540::Sub_00471410(INT NumHashedElements, UBOOL bAllowShrink) {
+    INT DesiredHashSize = ((UINT)NumHashedElements >= 4)
+        ? appRoundUpToPowerOfTwo_415540((UINT)NumHashedElements / 2 + 8)
+        : 1;
+    if (NumHashedElements > 0 && (!HashSize || HashSize < DesiredHashSize || (HashSize > DesiredHashSize && bAllowShrink))) {
+        HashSize = DesiredHashSize;
+        Sub_00470940();
+        return TRUE;
+    }
+    return FALSE;
 }
 
 // ----------------------------------------------------------------------------
