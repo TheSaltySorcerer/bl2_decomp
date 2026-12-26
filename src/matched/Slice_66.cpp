@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_66 (109 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_66 (112 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -211,6 +211,12 @@ int __fastcall Sub_00FFE880(void* this_ptr, void* _edx)
 
     return esi != *reinterpret_cast<DWORD*>(0x1acc88c);
 }
+
+// ----------------------------------------------------------------------------
+// Address: 0x01000BE0 | Size: 26 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00F7A4D0(...);
+struct _Sub2 { int pad[15]; int m3c; }; struct _S { int m0; _Sub2* m4; }; struct _Sub { int __thiscall Sub_00F7A4D0(void*, _S*); }; struct _H { int pad[15]; _Sub m3c; int __thiscall Sub_01000BE0(_S* s); }; int __thiscall _H::Sub_01000BE0(_S* s) { return m3c.Sub_00F7A4D0(&s->m4->m3c, s); }
 
 // ----------------------------------------------------------------------------
 // Address: 0x01002710 | Size: 38 bytes | Match: 100.0%
@@ -562,6 +568,27 @@ int __fastcall Sub_010059F0(void* this_ptr, void* _edx)
     }
 
     return esi != *reinterpret_cast<DWORD*>(0x1acc978);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01005CC0 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_01004B50(...);
+struct H2 { void __thiscall Sub_01004B50(int a1, void* self, int one); };
+struct V {
+    void* pad[0x5cc / 4];
+};
+struct S {
+    char pad[0x1084];
+    void*** f1084;
+    void __thiscall Target(int a1);
+};
+void __thiscall S::Target(int a1) {
+    if (f1084) {
+        typedef H2* (__thiscall *Fn)(void*);
+        H2* p = ((Fn)((*f1084)[0x5cc / 4]))(f1084);
+        if (p) p->Sub_01004B50(a1, this, 1);
+    }
 }
 
 // ----------------------------------------------------------------------------
@@ -1306,6 +1333,12 @@ float __thiscall Sub_01007C00::f(int a, int b) {
 extern int __cdecl Sub_00d81c20();
 
 int __cdecl Sub_00d81c20(int, int); struct _H { int pad[15]; int m3c; int __thiscall Sub_01007c30(int a, int b); }; int __thiscall _H::Sub_01007c30(int a, int b) { if (m3c) return Sub_00d81c20(m3c, b); return 0; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x01007C60 | Size: 33 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00D81C70(...);
+int __cdecl Sub_00D81C70(int, int); struct _H { int pad[15]; int m3c; int __thiscall Sub_01007C60(int a, int b); }; int __thiscall _H::Sub_01007C60(int a, int b) { if (m3c) return Sub_00D81C70(m3c, b); return 0; }
 
 // ----------------------------------------------------------------------------
 // Address: 0x01007CF0 | Size: 37 bytes | Match: 100.0%
