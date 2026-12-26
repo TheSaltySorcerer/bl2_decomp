@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_33 (73 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_33 (78 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -21,6 +21,71 @@ void* SubContainer_00A3A5B0::Function(void* a1) {
 void __fastcall Sub_00A3A5B0(void* this_ptr, void* _edx, void* a1)
 {
     reinterpret_cast<SubContainer_00A3A5B0*>(this_ptr)->Function(a1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00A3A5D0 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Helper_00A348B0 {
+    void* __thiscall Call(void* a1, int a2);
+};
+
+void __fastcall Sub_00A3A5D0(void* this_ptr, void* _edx, void* a1)
+{
+    void* target_ecx = reinterpret_cast<void*>(reinterpret_cast<char*>(this_ptr) + 8);
+    reinterpret_cast<Helper_00A348B0*>(target_ecx)->Call(a1, 0x2c);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00A3A5F0 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Helper_00A34CB0 {
+    void* __thiscall Call(void* a1, int a2);
+};
+
+void __fastcall Sub_00A3A5F0(void* this_ptr, void* _edx, void* a1)
+{
+    void* target_ecx = reinterpret_cast<void*>(reinterpret_cast<char*>(this_ptr) + 8);
+    reinterpret_cast<Helper_00A34CB0*>(target_ecx)->Call(a1, 0x1c);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00A3A610 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Helper_00A350E0 {
+    void* __thiscall Call(void* a1, int a2);
+};
+
+void __fastcall Sub_00A3A610(void* this_ptr, void* _edx, void* a1)
+{
+    void* target_ecx = reinterpret_cast<void*>(reinterpret_cast<char*>(this_ptr) + 8);
+    reinterpret_cast<Helper_00A350E0*>(target_ecx)->Call(a1, 0x24);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00A3A630 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Helper_00A35540 {
+    void* __thiscall Call(void* a1, int a2);
+};
+
+void __fastcall Sub_00A3A630(void* this_ptr, void* _edx, void* a1)
+{
+    void* target_ecx = reinterpret_cast<void*>(reinterpret_cast<char*>(this_ptr) + 8);
+    reinterpret_cast<Helper_00A35540*>(target_ecx)->Call(a1, 0x2c);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00A3A650 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Helper_00A35A90 {
+    void* __thiscall Call(void* a1, unsigned int a2);
+};
+
+void __fastcall Sub_00A3A650(void* this_ptr, void* _edx, void* a1)
+{
+    void* target_ecx = reinterpret_cast<void*>(reinterpret_cast<char*>(this_ptr) + 8);
+    reinterpret_cast<Helper_00A35A90*>(target_ecx)->Call(a1, 0x34);
 }
 
 // ----------------------------------------------------------------------------
