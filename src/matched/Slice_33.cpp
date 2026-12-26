@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_33 (67 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_33 (72 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -9,6 +9,172 @@ struct _T00A2B980 { void __thiscall Sub_00A3A710(int a); };
 struct _H00A2B980 { void __thiscall Sub_00A3A710(int a); };
 void __thiscall _H00A2B980::Sub_00A3A710(int a) {
     reinterpret_cast<_T00A2B980*>(reinterpret_cast<BYTE*>(this) + 0x24)->Sub_00A3A710(a);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00A3C280 | Size: 153 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0055AED0(...);
+int __cdecl Sub_004867b0(int, int, int, int);
+void __cdecl Init_004050f0();
+struct _GM { virtual void v0(); virtual void v1(); virtual void* Realloc(void*, unsigned int, unsigned int); };
+struct _El_00693970 {
+    BYTE pad[0x34];
+    void __thiscall Sub_0055AED0();
+};
+struct _H00693970 {
+    _El_00693970* Data;
+    int Num;
+    int Max;
+    _El_00693970& operator()(int i) {
+        if (i < 0 || (i >= Num && (i != 0 || Num != 0))) {
+            Sub_004867b0(0x16540b8, 0x16540e4, 0x25d, 0x1653dd8);
+        }
+        return Data[i];
+    }
+    void __thiscall Sub_00A3C280(int Slack);
+};
+void __thiscall _H00693970::Sub_00A3C280(int Slack) {
+    int n = Num;
+    for (int i = 0; i < n; ++i) {
+        (*this)(i).Sub_0055AED0();
+    }
+    Num = 0;
+    if (Max != Slack) {
+        void* oldData = Data;
+        Max = Slack;
+        if (oldData || Slack) {
+            _GM* gm = *reinterpret_cast<_GM**>(0x19f29a4);
+            if (!gm) { Init_004050f0(); gm = *reinterpret_cast<_GM**>(0x19f29a4); }
+            Data = reinterpret_cast<_El_00693970*>(gm->Realloc(oldData, Slack * 0x34, 8));
+        }
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00A3C460 | Size: 147 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00A37FE0(...);
+
+static FORCEINLINE UINT appCountLeadingZeros_415540(UINT Value) {
+    if (Value == 0) {
+        return 32;
+    }
+    DWORD Log2;
+    _BitScanReverse(&Log2, Value);
+    return 31 - Log2;
+}
+
+static FORCEINLINE UINT appCeilLog2_415540(UINT Arg) {
+    INT Bitmask = ((INT)(appCountLeadingZeros_415540(Arg) << 26)) >> 31;
+    return (32 - appCountLeadingZeros_415540(Arg - 1)) & (~Bitmask);
+}
+
+static FORCEINLINE UINT appRoundUpToPowerOfTwo_415540(UINT Arg) {
+    return 1 << appCeilLog2_415540(Arg);
+}
+
+struct Target_415540 {
+    unsigned char pad[0x38];
+    INT HashSize;
+    void Sub_00A37FE0();
+    UBOOL Sub_00A3C460(INT NumHashedElements, UBOOL bAllowShrink);
+};
+
+UBOOL Target_415540::Sub_00A3C460(INT NumHashedElements, UBOOL bAllowShrink) {
+    INT DesiredHashSize = ((UINT)NumHashedElements >= 4)
+        ? appRoundUpToPowerOfTwo_415540((UINT)NumHashedElements / 2 + 8)
+        : 1;
+    if (NumHashedElements > 0 && (!HashSize || HashSize < DesiredHashSize || (HashSize > DesiredHashSize && bAllowShrink))) {
+        HashSize = DesiredHashSize;
+        Sub_00A37FE0();
+        return TRUE;
+    }
+    return FALSE;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00A49700 | Size: 147 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00A3BB20(...);
+
+static FORCEINLINE UINT appCountLeadingZeros_415540(UINT Value) {
+    if (Value == 0) {
+        return 32;
+    }
+    DWORD Log2;
+    _BitScanReverse(&Log2, Value);
+    return 31 - Log2;
+}
+
+static FORCEINLINE UINT appCeilLog2_415540(UINT Arg) {
+    INT Bitmask = ((INT)(appCountLeadingZeros_415540(Arg) << 26)) >> 31;
+    return (32 - appCountLeadingZeros_415540(Arg - 1)) & (~Bitmask);
+}
+
+static FORCEINLINE UINT appRoundUpToPowerOfTwo_415540(UINT Arg) {
+    return 1 << appCeilLog2_415540(Arg);
+}
+
+struct Target_415540 {
+    unsigned char pad[0x38];
+    INT HashSize;
+    void Sub_00A3BB20();
+    UBOOL Sub_00A49700(INT NumHashedElements, UBOOL bAllowShrink);
+};
+
+UBOOL Target_415540::Sub_00A49700(INT NumHashedElements, UBOOL bAllowShrink) {
+    INT DesiredHashSize = ((UINT)NumHashedElements >= 4)
+        ? appRoundUpToPowerOfTwo_415540((UINT)NumHashedElements / 2 + 8)
+        : 1;
+    if (NumHashedElements > 0 && (!HashSize || HashSize < DesiredHashSize || (HashSize > DesiredHashSize && bAllowShrink))) {
+        HashSize = DesiredHashSize;
+        Sub_00A3BB20();
+        return TRUE;
+    }
+    return FALSE;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00A497A0 | Size: 147 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00A3BC80(...);
+
+static FORCEINLINE UINT appCountLeadingZeros_415540(UINT Value) {
+    if (Value == 0) {
+        return 32;
+    }
+    DWORD Log2;
+    _BitScanReverse(&Log2, Value);
+    return 31 - Log2;
+}
+
+static FORCEINLINE UINT appCeilLog2_415540(UINT Arg) {
+    INT Bitmask = ((INT)(appCountLeadingZeros_415540(Arg) << 26)) >> 31;
+    return (32 - appCountLeadingZeros_415540(Arg - 1)) & (~Bitmask);
+}
+
+static FORCEINLINE UINT appRoundUpToPowerOfTwo_415540(UINT Arg) {
+    return 1 << appCeilLog2_415540(Arg);
+}
+
+struct Target_415540 {
+    unsigned char pad[0x38];
+    INT HashSize;
+    void Sub_00A3BC80();
+    UBOOL Sub_00A497A0(INT NumHashedElements, UBOOL bAllowShrink);
+};
+
+UBOOL Target_415540::Sub_00A497A0(INT NumHashedElements, UBOOL bAllowShrink) {
+    INT DesiredHashSize = ((UINT)NumHashedElements >= 4)
+        ? appRoundUpToPowerOfTwo_415540((UINT)NumHashedElements / 2 + 8)
+        : 1;
+    if (NumHashedElements > 0 && (!HashSize || HashSize < DesiredHashSize || (HashSize > DesiredHashSize && bAllowShrink))) {
+        HashSize = DesiredHashSize;
+        Sub_00A3BC80();
+        return TRUE;
+    }
+    return FALSE;
 }
 
 // ----------------------------------------------------------------------------
@@ -196,6 +362,43 @@ SetObj* __cdecl Sub_00A50FC0(SetObj* dst, SetObj* src) {
         src->fn_cf3be0(src->m4 - src->m2c, 0);
     }
     return dst;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00A543F0 | Size: 101 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FMalloc {
+    virtual void* __thiscall dtor(int) = 0;
+    virtual void* __thiscall Malloc(unsigned int, unsigned int) = 0;
+    virtual void* __thiscall Realloc(void*, unsigned int, unsigned int) = 0;
+    virtual void __thiscall Free(void*) = 0;
+};
+void __cdecl fn_4050f0();
+#define GMalloc (*(FMalloc**)0x019F29A4)
+
+struct Elem557 {
+    void __thiscall fn_54c2a0();
+};
+struct Cls557CC0 {
+    Elem557** Data;
+    void __thiscall fn_9ba8f0(int idx, int count);
+    void __thiscall Sub_00A543F0(int idx, int count);
+};
+void __thiscall Cls557CC0::Sub_00A543F0(int idx, int count) {
+    int end = idx + count;
+    for (int i = idx; i < end; i++) {
+        Elem557* p = Data[i];
+        if (p) {
+            p->fn_54c2a0();
+            FMalloc* m = GMalloc;
+            if (!m) {
+                fn_4050f0();
+                m = GMalloc;
+            }
+            m->Free(p);
+        }
+    }
+    fn_9ba8f0(idx, count);
 }
 
 // ----------------------------------------------------------------------------
