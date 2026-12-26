@@ -12,14 +12,14 @@
 
 | Rank | GitHub User | Verified 100% Matches | Share |
 |---:|---|---:|---:|
-| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 32,966 | 100.0% |
+| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 32,967 | 100.0% |
 | 2 | [@TheSaltySorcerer-Test](https://github.com/TheSaltySorcerer-Test) | 2 | 0.0% |
 
 ## Difficulty Tier Breakdown (Remaining Unmatched)
 
 | Tier | Description | Remaining Functions |
 |---|---|---:|
-| Tier 1 | Easy | 12,485 |
-| Tier 2 | Medium | 9,039 |
-| Tier 3 | Hard | 23,428 |
-| Tier 4 | Expert | 25,656 |
+| Tier 1 | Easy | 12,483 |
+| Tier 2 | Medium | 9,037 |
+| Tier 3 | Hard | 23,431 |
+| Tier 4 | Expert | 25,657 |
