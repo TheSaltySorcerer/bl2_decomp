@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_66 (110 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_66 (109 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -374,42 +374,20 @@ void __cdecl Sub_01003720() {
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
 typedef unsigned char BYTE;
-extern int __cdecl Sub_00ff0600(...);
-extern int __cdecl Sub_00fcaa50(...);
+extern int __cdecl Sub_010011A0(...);
+extern int __cdecl Sub_00FCA9F0(...);
 int __fastcall Sub_01004090(void* this_ptr, void* _edx)
 {
     DWORD eax = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this_ptr) + 0x34);
     DWORD esi = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(eax) + 0x48);
 
     if (*reinterpret_cast<DWORD*>(0x1acc90c) == 0) {
-        int res = Sub_00ff0600(L"WillowGame");
+        int res = Sub_010011A0(L"WillowGame");
         *reinterpret_cast<DWORD*>(0x1acc90c) = res;
-        Sub_00fcaa50();
+        Sub_00FCA9F0();
     }
 
     return esi != *reinterpret_cast<DWORD*>(0x1acc90c);
-}
-
-// ----------------------------------------------------------------------------
-// Address: 0x010041F0 | Size: 52 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-typedef unsigned long DWORD;
-typedef unsigned char BYTE;
-extern int __cdecl Sub_00ff0600(...);
-extern int __cdecl Sub_00fcaa50(...);
-extern int __cdecl Sub_00fcb5b0(...);
-int __fastcall Sub_010041F0(void* this_ptr, void* _edx)
-{
-    DWORD eax = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this_ptr) + 0x34);
-    DWORD esi = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(eax) + 0x48);
-
-    if (*reinterpret_cast<DWORD*>(0x1acc968) == 0) {
-        int res = Sub_00ff0600(L"WillowGame");
-        *reinterpret_cast<DWORD*>(0x1acc968) = res;
-        Sub_00fcb5b0();
-    }
-
-    return esi != *reinterpret_cast<DWORD*>(0x1acc968);
 }
 
 // ----------------------------------------------------------------------------

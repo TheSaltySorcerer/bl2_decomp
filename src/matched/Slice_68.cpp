@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_68 (108 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_68 (107 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1274,27 +1274,6 @@ int __fastcall Sub_01054170(void* this_ptr, void* _edx)
     }
 
     return esi != *reinterpret_cast<DWORD*>(0x1AC42DC);
-}
-
-// ----------------------------------------------------------------------------
-// Address: 0x01054210 | Size: 52 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-typedef unsigned long DWORD;
-typedef unsigned char BYTE;
-extern int __cdecl Sub_0104d250(...);
-extern int __cdecl Sub_0100d150(...);
-int __fastcall Sub_01054210(void* this_ptr, void* _edx)
-{
-    DWORD eax = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this_ptr) + 0x34);
-    DWORD esi = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(eax) + 0x48);
-
-    if (*reinterpret_cast<DWORD*>(0x1AC42FC) == 0) {
-        int res = Sub_0104d250(L"GearboxFramework");
-        *reinterpret_cast<DWORD*>(0x1AC42FC) = res;
-        Sub_0100d150();
-    }
-
-    return esi != *reinterpret_cast<DWORD*>(0x1AC42FC);
 }
 
 // ----------------------------------------------------------------------------

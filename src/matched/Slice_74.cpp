@@ -482,24 +482,23 @@ void __stdcall Sub_01192440(DWORD a, DWORD b) {
 // ----------------------------------------------------------------------------
 // Address: 0x01192480 | Size: 15 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_004c1390(...);
-
-int __fastcall Sub_004c1390(void* a, void* b);
+extern int __cdecl Sub_009C1070(...);
+int __fastcall Sub_009C1070(void* a, void* b);
 
 int __fastcall Sub_01192480(void* this_ptr, void* _edx) {
     *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0xb4) = 0;
-    return Sub_004c1390(this_ptr, _edx);
+    return Sub_009C1070(this_ptr, _edx);
 }
 
 // ----------------------------------------------------------------------------
 // Address: 0x011924F0 | Size: 15 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_004c1390(...);
-int __fastcall Sub_004c1390(void* a, void* b);
+extern int __cdecl Sub_0084E120(...);
+int __fastcall Sub_0084E120(void* a, void* b);
 
 int __fastcall Sub_011924F0(void* this_ptr, void* _edx) {
     *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x148) = 0;
-    return Sub_004c1390(this_ptr, _edx);
+    return Sub_0084E120(this_ptr, _edx);
 }
 
 // ----------------------------------------------------------------------------

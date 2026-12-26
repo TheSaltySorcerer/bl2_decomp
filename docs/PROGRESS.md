@@ -1,6 +1,6 @@
 # Borderlands 2 Decompilation — Progress Dashboard
 
-**Overall Progress:** `20,381 / 90,995` functions matched (**22.40%**, `70,614` remaining) | **Recent Pace:** `+0.0/min` (`0/hr`)
+**Overall Progress:** `20,377 / 90,995` functions matched (**22.39%**, `70,618` remaining) | **Recent Pace:** `+0.0/min` (`0/hr`)
 
 ![Progress Overview](stats/progress_overview.svg)
 
@@ -19,7 +19,7 @@
 
 | Tier | Description | Remaining Functions |
 |---|---|---:|
-| Tier 1 | Easy | 12,481 |
-| Tier 2 | Medium | 9,039 |
-| Tier 3 | Hard | 23,430 |
-| Tier 4 | Expert | 25,657 |
+| Tier 1 | Easy | 12,480 |
+| Tier 2 | Medium | 9,042 |
+| Tier 3 | Hard | 23,431 |
+| Tier 4 | Expert | 25,658 |

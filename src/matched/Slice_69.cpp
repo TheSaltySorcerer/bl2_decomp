@@ -249,17 +249,17 @@ int __cdecl Sub_01075550()
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
 typedef unsigned char BYTE;
-extern int __cdecl Sub_010736d0(...);
-extern int __cdecl Sub_01055a0(...);
+extern int __cdecl Sub_010736D0(...);
+extern int __cdecl Sub_010555A0(...);
 int __fastcall Sub_01075820(void* this_ptr, void* _edx)
 {
     DWORD eax = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this_ptr) + 0x34);
     DWORD esi = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(eax) + 0x48);
 
     if (*reinterpret_cast<DWORD*>(0x1ACD164) == 0) {
-        int res = Sub_010736d0(L"WillowGame");
+        int res = Sub_010736D0(L"WillowGame");
         *reinterpret_cast<DWORD*>(0x1ACD164) = res;
-        Sub_01055a0();
+        Sub_010555A0();
     }
 
     return esi != *reinterpret_cast<DWORD*>(0x1ACD164);
