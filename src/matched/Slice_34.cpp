@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_34 (66 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_34 (73 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -190,6 +190,97 @@ void* __fastcall Sub_00AAA960(void* this_ptr, void* _edx, void* a1)
 {
     void* target_ecx = reinterpret_cast<void*>(reinterpret_cast<char*>(this_ptr) + 8);
     return reinterpret_cast<Helper_00AAA960*>(target_ecx)->Call(a1, 0x14);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AAA9A0 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Helper_00AA4830 {
+    void* __thiscall Call(void* a1, int a2);
+};
+
+void* __fastcall Sub_00AAA9A0(void* this_ptr, void* _edx, void* a1)
+{
+    void* target_ecx = reinterpret_cast<void*>(reinterpret_cast<char*>(this_ptr) + 8);
+    return reinterpret_cast<Helper_00AA4830*>(target_ecx)->Call(a1, 0x1c);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AAA9E0 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Helper_00AA4FB0 {
+    void* __thiscall Call(void* a1, int a2);
+};
+
+void* __fastcall Sub_00AAA9E0(void* this_ptr, void* _edx, void* a1)
+{
+    void* target_ecx = reinterpret_cast<void*>(reinterpret_cast<char*>(this_ptr) + 8);
+    return reinterpret_cast<Helper_00AA4FB0*>(target_ecx)->Call(a1, 0x1C);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AAAA00 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Helper_00AA5340 {
+    void* __thiscall Call(void* a1, int a2);
+};
+
+void* __fastcall Sub_00AAAA00(void* this_ptr, void* _edx, void* a1)
+{
+    void* target_ecx = reinterpret_cast<void*>(reinterpret_cast<char*>(this_ptr) + 8);
+    return reinterpret_cast<Helper_00AA5340*>(target_ecx)->Call(a1, 0x24);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AAAA20 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Helper_00AA56A0 {
+    void* __thiscall Call(void* a1, int a2);
+};
+
+void* __fastcall Sub_00AAAA20(void* this_ptr, void* _edx, void* a1)
+{
+    void* target_ecx = reinterpret_cast<void*>(reinterpret_cast<char*>(this_ptr) + 8);
+    return reinterpret_cast<Helper_00AA56A0*>(target_ecx)->Call(a1, 0x2C);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AAAA80 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Helper_00AA6110 {
+    void* __thiscall Call(void* a1, int a2);
+};
+
+void* __fastcall Sub_00AAAA80(void* this_ptr, void* _edx, void* a1)
+{
+    void* target_ecx = reinterpret_cast<void*>(reinterpret_cast<char*>(this_ptr) + 8);
+    return reinterpret_cast<Helper_00AA6110*>(target_ecx)->Call(a1, 0x14);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AAAAC0 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Helper_00AA6870 {
+    void* __thiscall Call(void* a1, int a2);
+};
+
+void* __fastcall Sub_00AAAAC0(void* this_ptr, void* _edx, void* a1)
+{
+    void* target_ecx = reinterpret_cast<void*>(reinterpret_cast<char*>(this_ptr) + 8);
+    return reinterpret_cast<Helper_00AA6870*>(target_ecx)->Call(a1, 0x10);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AAAB00 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Helper_00AA7050 {
+    void* __thiscall Call(void* a1, int a2);
+};
+
+void __fastcall Sub_00AAAB00(void* this_ptr, void* _edx, void* a1)
+{
+    void* target_ecx = reinterpret_cast<void*>(reinterpret_cast<char*>(this_ptr) + 8);
+    reinterpret_cast<Helper_00AA7050*>(target_ecx)->Call(a1, 0x20);
 }
 
 // ----------------------------------------------------------------------------
