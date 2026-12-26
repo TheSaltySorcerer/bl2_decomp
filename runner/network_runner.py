@@ -406,6 +406,7 @@ def main() -> int:
     ap.add_argument("--reasoning-mode", choices=("auto", "off", "on"), default="auto")
     ap.add_argument("--git-pull", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--test", action="store_true", help="Fetch one practice task (mode=test), run 1 non-mutating verification, and exit")
     ap.add_argument("--no-gaming-shield", action="store_true", help="Keep running during games (rely on OS process priority instead of pausing)")
     args = ap.parse_args()
 
@@ -453,6 +454,32 @@ def main() -> int:
             "server_status": status.get("whole_project", {}),
             "active_game": detect_active_game(),
         }, indent=2))
+        return 0
+
+    if args.test:
+        if is_public and not api_key:
+            print("[Runner] Missing GitHub contributor API key. Run `python runner/network_runner.py --register` first.", file=sys.stderr, flush=True)
+            return 1
+        t_ep = f"{server}/api/v1/task?mode=test" if is_public else f"{server}/task?tier=1&max_pdr=2.0"
+        t_obj = http_json(t_ep, headers=({"Authorization": f"Bearer {api_key}"} if api_key else None), timeout=30)
+        if t_obj.get("status") != "assigned":
+            print(json.dumps({"test_mode": True, "status": t_obj.get("status", "empty")}, indent=2))
+            return 0
+        print(f"[Practice] Got {t_obj.get('address')} ({t_obj.get('size')}B, unit={t_obj.get('unit')}). Querying {args.model}...")
+        prompt = build_prompt(t_obj)
+        llm_out = call_llm(args.llm, args.model, prompt, max_tokens=args.max_tokens, llm_api_key=args.llm_api_key, use_reasoning=use_reasoning)
+        cand = extract_cpp_code(llm_out)
+        if not cand:
+            print("[Practice] LLM did not return a C++ block; pipeline connectivity OK.")
+            return 0
+        sub_ep = f"{server}/api/v1/submit" if is_public else f"{server}/submit"
+        sub_res = http_json(
+            sub_ep,
+            payload={"unit": t_obj.get("unit"), "address": t_obj.get("address"), "size": t_obj.get("size"), "code": cand, "test_mode": True, "rig": rig_name},
+            headers=({"Authorization": f"Bearer {api_key}"} if api_key else None),
+            timeout=110,
+        )
+        print(json.dumps({"test_mode": True, "address": t_obj.get("address"), "result": sub_res}, indent=2))
         return 0
 
     if is_public and not api_key and not args.dry_run:

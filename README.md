@@ -65,6 +65,12 @@ Inspired directly by the architecture and methodology of [**`momusdigital/fnv_de
 2. **Game Preservation & Historical Reference:** Create an authoritative, fully documented reference of Gearbox Software's **WillowEngine** (a customized Unreal Engine 3 fork), preserving procedural weapon generation, combat scaling, AI behavior trees, and the New-U state machine for future generations.
 3. **Foundation for Native 64-Bit Recompilation:** A complete 1:1 C++ decompilation serves as the launchpad for modern native 64-bit engine ports (`OpenWillow`), native Linux/Steam Deck execution, unconstrained physics framerates, and true multiplayer/co-op overhauls.
 
+### Project Scope & Realistic Expectations
+
+- **Phased Reality:** **Phase 1** (active now) is 1:1 byte-exact + COFF relocation + Windows IAT + `.rdata` constant-verified C++ function matching. **Phase 3** handles shared UE3 header deduplication, symbol cleanup, and whole-binary relinking — this repository is a long-term community engineering effort, not a drop-in playable `.exe` tomorrow.
+- **In-Scope Game Code vs. Static Libraries:** `queue/manifest.json` tracks total functions alongside a conservative `scope_breakdown` separating **Gearbox / WillowEngine game code** from identified **MSVC 2010 CRT and third-party static middleware** (`Scaleform`, `PhysX`, `FaceFX`, `zlib`, `Bink`, `Wwise`, etc.).
+- **Practice First:** New contributors can verify their local LLM or API setup without taking a real queue lease by running `python runner/network_runner.py --test`.
+
 ---
 
 ## ⚖️ Legal & Clean-Room Statement
