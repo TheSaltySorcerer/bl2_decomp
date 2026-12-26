@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_86 (237 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_86 (239 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2941,6 +2941,19 @@ int __cdecl Sub_014F5B60() {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x014F5BA0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FBaseHelper_014f5ba0 {
+    void Sub_014f3f90();
+};
+extern int __cdecl Sub_014f3f90(...);
+int __fastcall Sub_014F5BA0(void* this_ptr, void* _edx) {
+    reinterpret_cast<FBaseHelper_014f5ba0*>(this_ptr)->Sub_014f3f90();
+    *reinterpret_cast<DWORD*>(this_ptr) = 0x1903a6c;
+    return (int)(uintptr_t)this_ptr;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x014F5C40 | Size: 34 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_014efbc0();
@@ -3047,6 +3060,19 @@ int __cdecl Sub_014F61F0() {
     val = Sub_014f6160();
     *reinterpret_cast<int*>(0x1ae5524) = val;
     return val;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x014F6230 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FBaseHelper_014f6230 {
+    void Sub_014f3f90();
+};
+extern int __cdecl Sub_014f3f90(...);
+int __fastcall Sub_014F6230(void* this_ptr, void* _edx) {
+    reinterpret_cast<FBaseHelper_014f6230*>(this_ptr)->Sub_014f3f90();
+    *reinterpret_cast<DWORD*>(this_ptr) = 0x1903af0;
+    return (int)(uintptr_t)this_ptr;
 }
 
 // ----------------------------------------------------------------------------
