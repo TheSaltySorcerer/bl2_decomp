@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_23 (50 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_23 (58 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -383,6 +383,45 @@ void __fastcall Sub_007BF190(BYTE* self, void* _edx, DWORD a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x007BF1C0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_007B0AA0(...);
+extern int __cdecl Sub_007B5F60(...);
+struct _H { void Sub_007B5F60(DWORD, int); void Sub_007B0AA0(float); };
+void __fastcall Sub_007BF1C0(BYTE* self, void* _edx, DWORD a1) {
+    _H* m = reinterpret_cast<_H*>(reinterpret_cast<BYTE*>(self) + 8);
+    m->Sub_007B5F60(a1, 1);
+    m->Sub_007B0AA0(0.0f);
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 4) |= 2;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007BF1F0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_007AF9F0(...);
+extern int __cdecl Sub_00A34670(...);
+struct _H { void Sub_00A34670(DWORD, int); void Sub_007AF9F0(float); };
+void __fastcall Sub_007BF1F0(BYTE* self, void* _edx, DWORD a1) {
+    _H* m = reinterpret_cast<_H*>(reinterpret_cast<BYTE*>(self) + 8);
+    m->Sub_00A34670(a1, 1);
+    m->Sub_007AF9F0(0.0f);
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 4) |= 2;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007BF2B0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_007B5FF0(...);
+extern int __cdecl Sub_007B6800(...);
+struct _H { void Sub_007B6800(DWORD, int); void Sub_007B5FF0(float); };
+void __fastcall Sub_007BF2B0(BYTE* self, void* _edx, DWORD a1) {
+    _H* m = reinterpret_cast<_H*>(reinterpret_cast<BYTE*>(self) + 8);
+    m->Sub_007B6800(a1, 1);
+    m->Sub_007B5FF0(0.0f);
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 4) |= 2;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x007C1200 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_006B7930();
@@ -439,6 +478,48 @@ DWORD __fastcall Sub_007C5DB0(BYTE* self, void* _edx, DWORD a1, float a2) {
     _H* m = reinterpret_cast<_H*>(reinterpret_cast<BYTE*>(self) + 8);
     DWORD r = m->Sub_007c28a0(a1, a2);
     m->Sub_007b0160(0.0f);
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 4) |= 2;
+    return r;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007C5DF0 | Size: 63 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_007B0AA0(...);
+extern int __cdecl Sub_007C29D0(...);
+struct _H { DWORD Sub_007C29D0(DWORD, float); void Sub_007B0AA0(float); };
+DWORD __fastcall Sub_007C5DF0(BYTE* self, void* _edx, DWORD a1, float a2) {
+    _H* m = reinterpret_cast<_H*>(reinterpret_cast<BYTE*>(self) + 8);
+    DWORD r = m->Sub_007C29D0(a1, a2);
+    m->Sub_007B0AA0(0.0f);
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 4) |= 2;
+    return r;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007C5E30 | Size: 63 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_007AF9F0(...);
+extern int __cdecl Sub_007C2720(...);
+struct _H { DWORD Sub_007C2720(DWORD, float); void Sub_007AF9F0(float); };
+DWORD __fastcall Sub_007C5E30(BYTE* self, void* _edx, DWORD a1, float a2) {
+    _H* m = reinterpret_cast<_H*>(reinterpret_cast<BYTE*>(self) + 8);
+    DWORD r = m->Sub_007C2720(a1, a2);
+    m->Sub_007AF9F0(0.0f);
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 4) |= 2;
+    return r;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007C5E70 | Size: 63 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_007B5FF0(...);
+extern int __cdecl Sub_007C2B10(...);
+struct _H { DWORD Sub_007C2B10(DWORD, float); void Sub_007B5FF0(float); };
+DWORD __fastcall Sub_007C5E70(BYTE* self, void* _edx, DWORD a1, float a2) {
+    _H* m = reinterpret_cast<_H*>(reinterpret_cast<BYTE*>(self) + 8);
+    DWORD r = m->Sub_007C2B10(a1, a2);
+    m->Sub_007B5FF0(0.0f);
     *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 4) |= 2;
     return r;
 }
@@ -536,6 +617,48 @@ int __cdecl Sub_007CA320()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007CF340 | Size: 147 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_007C8B80(...);
+
+static FORCEINLINE UINT appCountLeadingZeros_415540(UINT Value) {
+    if (Value == 0) {
+        return 32;
+    }
+    DWORD Log2;
+    _BitScanReverse(&Log2, Value);
+    return 31 - Log2;
+}
+
+static FORCEINLINE UINT appCeilLog2_415540(UINT Arg) {
+    INT Bitmask = ((INT)(appCountLeadingZeros_415540(Arg) << 26)) >> 31;
+    return (32 - appCountLeadingZeros_415540(Arg - 1)) & (~Bitmask);
+}
+
+static FORCEINLINE UINT appRoundUpToPowerOfTwo_415540(UINT Arg) {
+    return 1 << appCeilLog2_415540(Arg);
+}
+
+struct Target_415540 {
+    unsigned char pad[0x38];
+    INT HashSize;
+    void Sub_007C8B80();
+    UBOOL Sub_007CF340(INT NumHashedElements, UBOOL bAllowShrink);
+};
+
+UBOOL Target_415540::Sub_007CF340(INT NumHashedElements, UBOOL bAllowShrink) {
+    INT DesiredHashSize = ((UINT)NumHashedElements >= 4)
+        ? appRoundUpToPowerOfTwo_415540((UINT)NumHashedElements / 2 + 8)
+        : 1;
+    if (NumHashedElements > 0 && (!HashSize || HashSize < DesiredHashSize || (HashSize > DesiredHashSize && bAllowShrink))) {
+        HashSize = DesiredHashSize;
+        Sub_007C8B80();
+        return TRUE;
+    }
+    return FALSE;
 }
 
 // ----------------------------------------------------------------------------
@@ -956,6 +1079,18 @@ extern "C" int __fastcall Sub_0081D540(void* this_ptr, void* _edx)
     }
 
     return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0081DA60 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004864B0(...);
+void __cdecl Sub_004864B0(void* self, int a1, int a2, double a3, double a4);
+struct S {
+    void __thiscall Target(int a1, int a2, float a3, float a4);
+};
+void __thiscall S::Target(int a1, int a2, float a3, float a4) {
+    Sub_004864B0(this, a1, a2, (double)a3, (double)a4);
 }
 
 // ----------------------------------------------------------------------------

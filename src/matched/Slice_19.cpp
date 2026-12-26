@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_19 (112 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_19 (114 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -530,6 +530,24 @@ void __thiscall Sub_00736030::f(int a, int b, int c) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00736060 | Size: 37 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00B0C030(...);
+struct Helper_00B0CA50 {
+    void __thiscall Sub_00B0C030(void* p, int a, int b, int c);
+};
+struct Sub_00736060 {
+    char p1[0x90];
+    int m90;
+    char p2[0x180];
+    Helper_00B0CA50 m214;
+    void __thiscall f(int a, int b, int c);
+};
+void __thiscall Sub_00736060::f(int a, int b, int c) {
+    m214.Sub_00B0C030(&m90, a, b, c);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00736BF0 | Size: 40 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern void __cdecl Sub_00661be0(int, void*);
@@ -838,6 +856,48 @@ Target_010FC1F0* Target_010FC1F0::Sub_00743800(char flags) {
 // Address: 0x00745400 | Size: 10 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 float __stdcall Sub_00745400(float a) { return a; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00749580 | Size: 147 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00748260(...);
+
+static FORCEINLINE UINT appCountLeadingZeros_415540(UINT Value) {
+    if (Value == 0) {
+        return 32;
+    }
+    DWORD Log2;
+    _BitScanReverse(&Log2, Value);
+    return 31 - Log2;
+}
+
+static FORCEINLINE UINT appCeilLog2_415540(UINT Arg) {
+    INT Bitmask = ((INT)(appCountLeadingZeros_415540(Arg) << 26)) >> 31;
+    return (32 - appCountLeadingZeros_415540(Arg - 1)) & (~Bitmask);
+}
+
+static FORCEINLINE UINT appRoundUpToPowerOfTwo_415540(UINT Arg) {
+    return 1 << appCeilLog2_415540(Arg);
+}
+
+struct Target_415540 {
+    unsigned char pad[0x38];
+    INT HashSize;
+    void Sub_00748260();
+    UBOOL Sub_00749580(INT NumHashedElements, UBOOL bAllowShrink);
+};
+
+UBOOL Target_415540::Sub_00749580(INT NumHashedElements, UBOOL bAllowShrink) {
+    INT DesiredHashSize = ((UINT)NumHashedElements >= 4)
+        ? appRoundUpToPowerOfTwo_415540((UINT)NumHashedElements / 2 + 8)
+        : 1;
+    if (NumHashedElements > 0 && (!HashSize || HashSize < DesiredHashSize || (HashSize > DesiredHashSize && bAllowShrink))) {
+        HashSize = DesiredHashSize;
+        Sub_00748260();
+        return TRUE;
+    }
+    return FALSE;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00749690 | Size: 92 bytes | Match: 100.0%
