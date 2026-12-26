@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_47 (81 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_47 (83 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -470,6 +470,48 @@ struct Derived_012B4480 : public Base_012B4480 { Derived_012B4480() {} virtual v
 void __cdecl Sub_00D3E160(void* p) { if (p) new (p) Derived_012B4480(); }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00D3F430 | Size: 147 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00D3CFF0(...);
+
+static FORCEINLINE UINT appCountLeadingZeros_415540(UINT Value) {
+    if (Value == 0) {
+        return 32;
+    }
+    DWORD Log2;
+    _BitScanReverse(&Log2, Value);
+    return 31 - Log2;
+}
+
+static FORCEINLINE UINT appCeilLog2_415540(UINT Arg) {
+    INT Bitmask = ((INT)(appCountLeadingZeros_415540(Arg) << 26)) >> 31;
+    return (32 - appCountLeadingZeros_415540(Arg - 1)) & (~Bitmask);
+}
+
+static FORCEINLINE UINT appRoundUpToPowerOfTwo_415540(UINT Arg) {
+    return 1 << appCeilLog2_415540(Arg);
+}
+
+struct Target_415540 {
+    unsigned char pad[0x38];
+    INT HashSize;
+    void Sub_00D3CFF0();
+    UBOOL Sub_00D3F430(INT NumHashedElements, UBOOL bAllowShrink);
+};
+
+UBOOL Target_415540::Sub_00D3F430(INT NumHashedElements, UBOOL bAllowShrink) {
+    INT DesiredHashSize = ((UINT)NumHashedElements >= 4)
+        ? appRoundUpToPowerOfTwo_415540((UINT)NumHashedElements / 2 + 8)
+        : 1;
+    if (NumHashedElements > 0 && (!HashSize || HashSize < DesiredHashSize || (HashSize > DesiredHashSize && bAllowShrink))) {
+        HashSize = DesiredHashSize;
+        Sub_00D3CFF0();
+        return TRUE;
+    }
+    return FALSE;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00D3F9A0 | Size: 89 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct HashAlloc {
@@ -852,6 +894,23 @@ int __cdecl Sub_00D51170()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D51A30 | Size: 84 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+extern int __cdecl Sub_00DAD420(...);
+struct _HS { void Sub_00583770(void*, float*); };
+struct _HO { void Sub_00DAD420(float); };
+void __fastcall Sub_00D51A30(BYTE* self, void* _edx, BYTE* Stack, void* Result) {
+    float f = 0.0f;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), &f);
+    (*reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO*>(self)->Sub_00DAD420(f);
 }
 
 // ----------------------------------------------------------------------------

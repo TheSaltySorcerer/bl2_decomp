@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_49 (61 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_49 (63 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -19,6 +19,44 @@ void __thiscall _H00D6CE90::Sub_00D6CE90(_FF74_00D6CE90& Stack, void* Result) {
     Stack.Code++;
     if (*Stack.Code == 0x41) Stack.Sub_00583770(Stack.Obj, 0);
     Sub_00dfec10(a, &b);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D6CF00 | Size: 111 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+extern int __cdecl Sub_00DFFC30(...);
+struct _P2_74_00D6CE90 { int a, b; };
+struct _FF74_00D6CE90 { BYTE pad[0x14]; void* Obj; BYTE* Code; void __thiscall Sub_00583770(void*, void*); };
+struct _H00D6CE90 {
+    void __thiscall Sub_00DFFC30(int, _P2_74_00D6CE90*);
+    void __thiscall Sub_00D6CF00(_FF74_00D6CE90& Stack, void* Result);
+};
+void __thiscall _H00D6CE90::Sub_00D6CF00(_FF74_00D6CE90& Stack, void* Result) {
+    int a = 0; Stack.Sub_00583770(Stack.Obj, &a);
+    _P2_74_00D6CE90 b; b.a = 0; b.b = 0; Stack.Sub_00583770(Stack.Obj, &b);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Sub_00583770(Stack.Obj, 0);
+    Sub_00DFFC30(a, &b);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D6CFD0 | Size: 111 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+extern int __cdecl Sub_00DFFD40(...);
+struct _P2_74_00D6CE90 { int a, b; };
+struct _FF74_00D6CE90 { BYTE pad[0x14]; void* Obj; BYTE* Code; void __thiscall Sub_00583770(void*, void*); };
+struct _H00D6CE90 {
+    void __thiscall Sub_00DFFD40(int, _P2_74_00D6CE90*);
+    void __thiscall Sub_00D6CFD0(_FF74_00D6CE90& Stack, void* Result);
+};
+void __thiscall _H00D6CE90::Sub_00D6CFD0(_FF74_00D6CE90& Stack, void* Result) {
+    int a = 0; Stack.Sub_00583770(Stack.Obj, &a);
+    _P2_74_00D6CE90 b; b.a = 0; b.b = 0; Stack.Sub_00583770(Stack.Obj, &b);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Sub_00583770(Stack.Obj, 0);
+    Sub_00DFFD40(a, &b);
 }
 
 // ----------------------------------------------------------------------------

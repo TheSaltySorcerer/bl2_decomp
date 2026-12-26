@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_48 (171 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_48 (176 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -151,6 +151,23 @@ int __cdecl Sub_00D53890()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D54AF0 | Size: 84 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+extern int __cdecl Sub_00DA8710(...);
+struct _HS { void Sub_00583770(void*, float*); };
+struct _HO { void Sub_00DA8710(float); };
+void __fastcall Sub_00D54AF0(BYTE* self, void* _edx, BYTE* Stack, void* Result) {
+    float f = 0.0f;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), &f);
+    (*reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO*>(self)->Sub_00DA8710(f);
 }
 
 // ----------------------------------------------------------------------------
@@ -663,6 +680,25 @@ int __cdecl Sub_00D570D0()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D579E0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+extern int __cdecl Sub_00DA9F00(...);
+extern DWORD g_Dword_019dffd4;
+struct _H79A110S { void Sub_00583770(void*, BYTE*); };
+struct _H79A110O { DWORD Sub_00DA9F00(BYTE); };
+void __fastcall Sub_00D579E0(BYTE* self, void* _edx, BYTE* Stack, DWORD* Result) {
+    g_Dword_019dffd4 &= ~2u;
+    BYTE b = 0;
+    reinterpret_cast<_H79A110S*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), &b);
+    (*reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_H79A110S*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    *Result = reinterpret_cast<_H79A110O*>(self)->Sub_00DA9F00(b);
 }
 
 // ----------------------------------------------------------------------------
@@ -1681,6 +1717,28 @@ int __cdecl Sub_00D59620()
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00D59F20 | Size: 135 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+extern int __cdecl Sub_00DE7870(...);
+struct _FF65_00782F40 { BYTE pad[0x14]; void* Obj; BYTE* Code; void __thiscall Sub_00583770(void*, void*); };
+struct _H00782F40 {
+    int __thiscall Sub_00DE7870(int, int, int);
+    void __thiscall Sub_00D59F20(_FF65_00782F40& Stack, int* Result);
+};
+void __thiscall _H00782F40::Sub_00D59F20(_FF65_00782F40& Stack, int* Result) {
+    int a = 0;
+    Stack.Sub_00583770(Stack.Obj, &a);
+    int b = 0;
+    Stack.Sub_00583770(Stack.Obj, &b);
+    int c = 0;
+    Stack.Sub_00583770(Stack.Obj, &c);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Sub_00583770(Stack.Obj, 0);
+    *Result = Sub_00DE7870(a, b, c);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00D5A150 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00dfa650(...);
@@ -2530,6 +2588,21 @@ int __thiscall Sub_00D61C00::f(int a, int b) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00D61C30 | Size: 42 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004F69D0(...);
+struct H_004F6950 { int __thiscall Sub_004F69D0(); };
+struct Sub_00D61C30 {
+    virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14(); virtual void v15(); virtual void v16(); virtual void v17(); virtual void v18(); virtual void v19(); virtual void v20(); virtual void v21(); virtual void v22(); virtual void v23(); virtual void v24(); virtual void v25(); virtual void v26(); virtual void v27(); virtual void v28(); virtual void v29(); virtual void v30(); virtual void v31(); virtual void v32(); virtual void v33(); virtual void v34(); virtual void v35(); virtual void v36(); virtual void v37(); virtual void v38(); virtual void v39(); virtual void v40(); virtual void v41(); virtual void v42(); virtual void v43(); virtual void v44(); virtual void v45(); virtual void v46(); virtual void v47(); virtual void v48(); virtual void v49(); virtual void v50(); virtual void v51(); virtual void v52(); virtual void v53(); virtual void v54(); virtual void v55(); virtual void v56(); virtual void v57(); virtual void v58(); virtual void v59(); virtual void v60(); virtual void v61(); virtual void v62(); virtual void v63(); virtual void v64(); virtual void v65(); virtual void v66(); virtual void v67(); virtual void v68(); virtual void v69(); virtual void v70(); virtual void v71(); virtual void v72(); virtual void v73(); virtual void v74(); virtual void v75(); virtual void v76(); virtual void v77(); virtual void v78(); virtual void v79(); virtual void v80(); virtual void v81(); virtual void v82(); virtual void v83(); virtual void v84(); virtual void v85(); virtual void v86(); virtual void v87(); virtual struct H_004F6950* v88(int, int);
+    int __thiscall f(int a, int b);
+};
+int __thiscall Sub_00D61C30::f(int a, int b) {
+    H_004F6950* p = v88(a, b);
+    if (p) return p->Sub_004F69D0();
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00D62480 | Size: 36 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern void __cdecl Sub_00ce2d70(float, void*, int, int);
@@ -2986,6 +3059,12 @@ int __fastcall Sub_00D6B230(void* this_ptr, void* _edx)
 
     return esi != *reinterpret_cast<DWORD*>(0x1a9fe98);
 }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D6B270 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0088A980(...);
+int __stdcall Sub_0088A980(float, int); int __stdcall Sub_00D6B270(float f, int a) { return Sub_0088A980(f, a); }
 
 // ----------------------------------------------------------------------------
 // Address: 0x00D6B2F0 | Size: 52 bytes | Match: 100.0%

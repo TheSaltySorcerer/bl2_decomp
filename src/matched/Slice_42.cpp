@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_42 (59 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_42 (66 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -54,6 +54,13 @@ int __cdecl Target(int unused, Obj* o) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00C39C60 | Size: 33 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00C35240(...);
+struct _H00C09A00 { void __thiscall Sub_00C35240(int, int, float, int); void __thiscall Sub_00C39C60(int a, int b, float c); };
+void __thiscall _H00C09A00::Sub_00C39C60(int a, int b, float c) { Sub_00C35240(a, b, c, 0); }
+
+// ----------------------------------------------------------------------------
 // Address: 0x00C3AC30 | Size: 9 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Tgt_014F64E0(int a1);
@@ -80,6 +87,27 @@ struct Sub_00C3D7B0 {
 };
 void __thiscall Sub_00C3D7B0::f(int a, int b) {
     if (m44->mAC > 0) m44->Sub_00C3AA00(a);
+    Sub_00C3D5A0(a, b);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C3D7E0 | Size: 46 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00C3AA60(...);
+extern int __cdecl Sub_00C3D5A0(...);
+struct H_00C3AA00 {
+    char pad[0xac];
+    int mAC;
+    void __thiscall Sub_00C3AA60(int a);
+};
+struct Sub_00C3D7E0 {
+    char pad[0x44];
+    H_00C3AA00* m44;
+    void __thiscall Sub_00C3D5A0(int a, int b);
+    void __thiscall f(int a, int b);
+};
+void __thiscall Sub_00C3D7E0::f(int a, int b) {
+    if (m44->mAC > 0) m44->Sub_00C3AA60(a);
     Sub_00C3D5A0(a, b);
 }
 
@@ -349,6 +377,25 @@ float __thiscall S::Target(float a1) {
     int d = fac;
     float r = Sub_00C22620(a1);
     Sub_00C4F490(a1, d);
+    return r;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C4FC00 | Size: 63 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00C22620(...);
+extern int __cdecl Sub_00C4F8A0(...);
+struct S {
+    char pad[0xac];
+    int fac;
+    float __thiscall Sub_00C22620(float a1);
+    void __thiscall Sub_00C4F8A0(float a1, int d);
+    float __thiscall Target(float a1);
+};
+float __thiscall S::Target(float a1) {
+    int d = fac;
+    float r = Sub_00C22620(a1);
+    Sub_00C4F8A0(a1, d);
     return r;
 }
 
@@ -1053,6 +1100,46 @@ void __thiscall _Hc6::Sub_00c64210(int a) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00C65260 | Size: 50 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00C64EF0(...);
+struct V {
+    virtual void f0(); virtual void f1(); virtual void f2(); virtual void f3();
+    virtual void f4(); virtual void f5(); virtual void f6(); virtual void f7();
+    virtual void f8(); virtual void f9(); virtual void f10(); virtual void f11();
+    virtual void f12(); virtual void f13(); virtual void f14(); virtual void f15();
+    virtual void f16(); virtual void f17(); virtual void f18();
+    virtual int __thiscall vf4c(void*);
+};
+struct S {
+    void __thiscall Sub_00C64EF0(V* a1, int a2, float a3, int a4);
+    void __thiscall Target(V* a1, int a2, float a3);
+};
+void __thiscall S::Target(V* a1, int a2, float a3) {
+    Sub_00C64EF0(a1, a2, a3, a1->vf4c(this));
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C653F0 | Size: 50 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00C652B0(...);
+struct V {
+    virtual void f0(); virtual void f1(); virtual void f2(); virtual void f3();
+    virtual void f4(); virtual void f5(); virtual void f6(); virtual void f7();
+    virtual void f8(); virtual void f9(); virtual void f10(); virtual void f11();
+    virtual void f12(); virtual void f13(); virtual void f14(); virtual void f15();
+    virtual void f16(); virtual void f17(); virtual void f18();
+    virtual int __thiscall vf4c(void*);
+};
+struct S {
+    void __thiscall Sub_00C652B0(V* a1, int a2, float a3, int a4);
+    void __thiscall Target(V* a1, int a2, float a3);
+};
+void __thiscall S::Target(V* a1, int a2, float a3) {
+    Sub_00C652B0(a1, a2, a3, a1->vf4c(this));
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00C6B430 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -1073,6 +1160,20 @@ int __fastcall Sub_00C6B430(void* this_ptr, void* _edx)
 
     return esi != *reinterpret_cast<DWORD*>(0x1abdd74);
 }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C6B7D0 | Size: 33 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00C64EF0(...);
+struct _H00C09A00 { void __thiscall Sub_00C64EF0(int, int, float, int); void __thiscall Sub_00C6B7D0(int a, int b, float c); };
+void __thiscall _H00C09A00::Sub_00C6B7D0(int a, int b, float c) { Sub_00C64EF0(a, b, c, 0); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C6B800 | Size: 33 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00C652B0(...);
+struct _H00C09A00 { void __thiscall Sub_00C652B0(int, int, float, int); void __thiscall Sub_00C6B800(int a, int b, float c); };
+void __thiscall _H00C09A00::Sub_00C6B800(int a, int b, float c) { Sub_00C652B0(a, b, c, 0); }
 
 // ----------------------------------------------------------------------------
 // Address: 0x00C6DC70 | Size: 52 bytes | Match: 100.0%
