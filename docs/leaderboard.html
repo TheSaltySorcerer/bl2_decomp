@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Borderlands 2 Decompilation — Full Contributor Leaderboard</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --purple: #bc8cff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    h1 { margin: 0 0 6px; font-size: 26px; }
+    .sub { color: var(--muted); font-size: 14px; margin-bottom: 18px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .controls-left { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+    input[type="search"], select {
+      background: #0d1117;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-size: 13px;
+    }
+    input[type="search"] { min-width: 220px; }
+    button {
+      background: #21262d;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 5px 11px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    button:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+    button:disabled { opacity: 0.45; cursor: default; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { color: var(--muted); font-weight: 600; }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .muted { color: var(--muted); }
+    .pager {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 14px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>GitHub Contributor Leaderboard</h1>
+    <div class="sub">
+      <a href="./">← Back to Main Dashboard</a> &nbsp;|&nbsp;
+      <span id="summary-line" class="muted">Loading contributors...</span>
+    </div>
+
+    <div class="card">
+      <div class="controls">
+        <div class="controls-left">
+          <input id="search-box" type="search" placeholder="Search GitHub username..." />
+          <label class="muted" style="font-size:13px;">
+            Per page:
+            <select id="page-size">
+              <option value="25" selected>25</option>
+              <option value="50">50</option>
+              <option value="100">100</option>
+            </select>
+          </label>
+        </div>
+        <div class="muted" id="filter-count" style="font-size:12px;"></div>
+      </div>
+
+      <table>
+        <thead>
+          <tr><th>Rank</th><th>GitHub User</th><th class="num">Verified 100% Matches</th><th class="num">Share</th></tr>
+        </thead>
+        <tbody id="leaderboard-body">
+          <tr><td colspan="4" class="muted">Loading...</td></tr>
+        </tbody>
+      </table>
+
+      <div class="pager">
+        <div class="muted" id="page-info">Page 1</div>
+        <div style="display:flex;gap:8px;">
+          <button id="prev-btn" type="button">← Prev</button>
+          <button id="next-btn" type="button">Next →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const API_URL = "https://bl2.cryptid.systems/api/v1/stats";
+    const FALLBACK_URL = "https://raw.githubusercontent.com/TheSaltySorcerer/bl2_decomp/main/queue/leaderboard.json";
+
+    let allRows = [];
+    let totalMatches = 1;
+    let currentPage = 1;
+
+    function renderTable() {
+      const q = document.getElementById("search-box").value.trim().toLowerCase();
+      const pageSize = parseInt(document.getElementById("page-size").value, 10) || 25;
+      const filtered = q ? allRows.filter(r => r.user.toLowerCase().includes(q)) : allRows;
+      const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
+      if (currentPage > totalPages) currentPage = totalPages;
+      if (currentPage < 1) currentPage = 1;
+
+      const start = (currentPage - 1) * pageSize;
+      const slice = filtered.slice(start, start + pageSize);
+
+      const tbody = document.getElementById("leaderboard-body");
+      if (slice.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="4" class="muted">No matching contributors found.</td></tr>`;
+      } else {
+        tbody.innerHTML = slice.map(r => {
+          const share = (100 * r.count) / totalMatches;
+          return `<tr>
+            <td>${r.rank}</td>
+            <td><a href="https://github.com/${encodeURIComponent(r.user)}" target="_blank">@${r.user}</a></td>
+            <td class="num">${r.count.toLocaleString()}</td>
+            <td class="num">${share.toFixed(1)}%</td>
+          </tr>`;
+        }).join("");
+      }
+
+      document.getElementById("filter-count").textContent =
+        q ? `${filtered.length.toLocaleString()} matching / ${allRows.length.toLocaleString()} total`
+          : `${allRows.length.toLocaleString()} contributors`;
+      document.getElementById("page-info").textContent = `Page ${currentPage} of ${totalPages}`;
+      document.getElementById("prev-btn").disabled = currentPage <= 1;
+      document.getElementById("next-btn").disabled = currentPage >= totalPages;
+    }
+
+    async function loadData() {
+      let lb = null;
+      try {
+        const res = await fetch(API_URL, { cache: "no-store" });
+        if (res.ok) {
+          const data = await res.json();
+          lb = data.leaderboard || {};
+        }
+      } catch (_) {}
+      if (!lb) {
+        try {
+          const res = await fetch(FALLBACK_URL, { cache: "no-store" });
+          if (res.ok) lb = await res.json();
+        } catch (_) {}
+      }
+      lb = lb || {};
+      const sorted = Object.entries(lb).sort((a, b) => Number(b[1]) - Number(a[1]));
+      totalMatches = Math.max(1, sorted.reduce((s, r) => s + Number(r[1] || 0), 0));
+      allRows = sorted.map(([user, count], idx) => ({ rank: idx + 1, user, count: Number(count || 0) }));
+      document.getElementById("summary-line").textContent =
+        `${allRows.length.toLocaleString()} contributors · ${totalMatches.toLocaleString()} verified 100% matches`;
+      renderTable();
+    }
+
+    document.getElementById("search-box").addEventListener("input", () => { currentPage = 1; renderTable(); });
+    document.getElementById("page-size").addEventListener("change", () => { currentPage = 1; renderTable(); });
+    document.getElementById("prev-btn").addEventListener("click", () => { currentPage--; renderTable(); });
+    document.getElementById("next-btn").addEventListener("click", () => { currentPage++; renderTable(); });
+
+    loadData();
+    setInterval(loadData, 30000);
+  </script>
+</body>
+</html>
