@@ -12,8 +12,8 @@
 
 | Rank | GitHub User | Verified 100% Matches | Share |
 |---:|---|---:|---:|
-| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 32,957 | 100.0% |
-| 2 | [@TheSaltySorcerer-Test](https://github.com/TheSaltySorcerer-Test) | 1 | 0.0% |
+| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 32,959 | 100.0% |
+| 2 | [@TheSaltySorcerer-Test](https://github.com/TheSaltySorcerer-Test) | 2 | 0.0% |
 
 [Full Progress Dashboard](docs/PROGRESS.md)
 
