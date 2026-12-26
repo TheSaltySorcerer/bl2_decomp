@@ -1,5 +1,17 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (242 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (246 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
+
+// ----------------------------------------------------------------------------
+// Address: 0x012E1460 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_012E0C40(...);
+struct _HE2ED60 { void Sub_012E0C40(void*); };
+void __fastcall Sub_012E1460(void* self, void* _edx, void* a1) {
+    if (a1 != self) {
+        (*reinterpret_cast<void(__thiscall***)(void*)>(self))[0xc / 4](self);
+        reinterpret_cast<_HE2ED60*>(self)->Sub_012E0C40(a1);
+    }
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x012E1490 | Size: 9 bytes | Match: 100.0%
@@ -910,6 +922,12 @@ struct T_01389550 { int val; void Sub_01389550(); }; void T_01389550::Sub_013895
 extern int __cdecl Sub_01389560();
 
 int __cdecl Sub_01389560(int, int, void*); struct _H { int __thiscall Sub_01389620(int a, int b); }; int __thiscall _H::Sub_01389620(int a, int b) { return Sub_01389560(a, b, this); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x01389C40 | Size: 24 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_01389B80(...);
+int __cdecl Sub_01389B80(int, int, void*); struct _H { int __thiscall Sub_01389C40(int a, int b); }; int __thiscall _H::Sub_01389C40(int a, int b) { return Sub_01389B80(a, b, this); }
 
 // ----------------------------------------------------------------------------
 // Address: 0x01389CA0 | Size: 30 bytes | Match: 100.0%
@@ -2220,6 +2238,14 @@ int __cdecl Sub_014B8E60(int a1, int a2, int a3, int a4) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x014B8E80 | Size: 25 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_014B65C6(...);
+int __cdecl Sub_014B8E80(int a1, int a2, int a3, int a4) {
+    return Sub_014B65C6(a2, a3, a4);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x014B8EA0 | Size: 39 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct S_014B8EA0 { char pad[0x240]; int m240, m244, m248; };
@@ -2455,6 +2481,15 @@ struct _B { int pad[3]; int mc; }; int __cdecl Sub_014bb210(int a, _B* b) { if (
 // Address: 0x014BC070 | Size: 25 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct _S { int pad[27]; int m6c; int pad2[17]; int mb4; }; void __cdecl Sub_014bc070(_S* s, int v) { if (s) { s->m6c |= 2; s->mb4 = v; } }
+
+// ----------------------------------------------------------------------------
+// Address: 0x014BC4F0 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_014BC090(...);
+extern int __cdecl Sub_014BC090(...);
+void __cdecl Sub_014BC4F0(int a, int b, int c, int d) {
+    Sub_014BC090(a, b, c, d, 0, 0, 0);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x014BC520 | Size: 45 bytes | Match: 100.0%
