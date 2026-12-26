@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_86 (230 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_86 (227 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2760,19 +2760,6 @@ void __stdcall Sub_014F59A0(void* a1) {
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x014F59F0 | Size: 18 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-struct FBaseHelper_004ac0c0 {
-    void Sub_004ac0c0();
-};
-
-int __fastcall Sub_00D09C40(void* this_ptr, void* _edx) {
-    reinterpret_cast<FBaseHelper_004ac0c0*>(this_ptr)->Sub_004ac0c0();
-    *reinterpret_cast<DWORD*>(this_ptr) = 0x1903a48;
-    return (int)(uintptr_t)this_ptr;
-}
-
-// ----------------------------------------------------------------------------
 // Address: 0x014F5B60 | Size: 20 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_014f5a20(...);
@@ -2783,19 +2770,6 @@ int __cdecl Sub_014F5B60() {
     val = Sub_014f5a20();
     *reinterpret_cast<int*>(0x1ae5518) = val;
     return val;
-}
-
-// ----------------------------------------------------------------------------
-// Address: 0x014F5BA0 | Size: 18 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-struct FBaseHelper_004ac0c0 {
-    void Sub_004ac0c0();
-};
-
-int __fastcall Sub_00D09C40(void* this_ptr, void* _edx) {
-    reinterpret_cast<FBaseHelper_004ac0c0*>(this_ptr)->Sub_004ac0c0();
-    *reinterpret_cast<DWORD*>(this_ptr) = 0x1903a6c;
-    return (int)(uintptr_t)this_ptr;
 }
 
 // ----------------------------------------------------------------------------
@@ -2905,19 +2879,6 @@ int __cdecl Sub_014F61F0() {
     val = Sub_014f6160();
     *reinterpret_cast<int*>(0x1ae5524) = val;
     return val;
-}
-
-// ----------------------------------------------------------------------------
-// Address: 0x014F6230 | Size: 18 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-struct FBaseHelper_004ac0c0 {
-    void Sub_004ac0c0();
-};
-extern int __cdecl Sub_014f3f90(...);
-int __fastcall Sub_014F6230(void* this_ptr, void* _edx) {
-    reinterpret_cast<FBaseHelper_004ac0c0*>(this_ptr)->Sub_004ac0c0();
-    *reinterpret_cast<DWORD*>(this_ptr) = 0x1903af0;
-    return (int)(uintptr_t)this_ptr;
 }
 
 // ----------------------------------------------------------------------------

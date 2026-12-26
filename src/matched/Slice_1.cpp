@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_1 (82 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_1 (85 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1095,6 +1095,90 @@ UBOOL Target_415540::Sub_00415540(INT NumHashedElements, UBOOL bAllowShrink) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x004158F0 | Size: 147 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00410A50(...);
+
+static FORCEINLINE UINT appCountLeadingZeros_415540(UINT Value) {
+    if (Value == 0) {
+        return 32;
+    }
+    DWORD Log2;
+    _BitScanReverse(&Log2, Value);
+    return 31 - Log2;
+}
+
+static FORCEINLINE UINT appCeilLog2_415540(UINT Arg) {
+    INT Bitmask = ((INT)(appCountLeadingZeros_415540(Arg) << 26)) >> 31;
+    return (32 - appCountLeadingZeros_415540(Arg - 1)) & (~Bitmask);
+}
+
+static FORCEINLINE UINT appRoundUpToPowerOfTwo_415540(UINT Arg) {
+    return 1 << appCeilLog2_415540(Arg);
+}
+
+struct Target_415540 {
+    unsigned char pad[0x38];
+    INT HashSize;
+    void Sub_00410A50();
+    UBOOL Sub_004158F0(INT NumHashedElements, UBOOL bAllowShrink);
+};
+
+UBOOL Target_415540::Sub_004158F0(INT NumHashedElements, UBOOL bAllowShrink) {
+    INT DesiredHashSize = ((UINT)NumHashedElements >= 4)
+        ? appRoundUpToPowerOfTwo_415540((UINT)NumHashedElements / 2 + 8)
+        : 1;
+    if (NumHashedElements > 0 && (!HashSize || HashSize < DesiredHashSize || (HashSize > DesiredHashSize && bAllowShrink))) {
+        HashSize = DesiredHashSize;
+        Sub_00410A50();
+        return TRUE;
+    }
+    return FALSE;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00415990 | Size: 147 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00410BB0(...);
+
+static FORCEINLINE UINT appCountLeadingZeros_415540(UINT Value) {
+    if (Value == 0) {
+        return 32;
+    }
+    DWORD Log2;
+    _BitScanReverse(&Log2, Value);
+    return 31 - Log2;
+}
+
+static FORCEINLINE UINT appCeilLog2_415540(UINT Arg) {
+    INT Bitmask = ((INT)(appCountLeadingZeros_415540(Arg) << 26)) >> 31;
+    return (32 - appCountLeadingZeros_415540(Arg - 1)) & (~Bitmask);
+}
+
+static FORCEINLINE UINT appRoundUpToPowerOfTwo_415540(UINT Arg) {
+    return 1 << appCeilLog2_415540(Arg);
+}
+
+struct Target_415540 {
+    unsigned char pad[0x38];
+    INT HashSize;
+    void Sub_00410BB0();
+    UBOOL Sub_00415990(INT NumHashedElements, UBOOL bAllowShrink);
+};
+
+UBOOL Target_415540::Sub_00415990(INT NumHashedElements, UBOOL bAllowShrink) {
+    INT DesiredHashSize = ((UINT)NumHashedElements >= 4)
+        ? appRoundUpToPowerOfTwo_415540((UINT)NumHashedElements / 2 + 8)
+        : 1;
+    if (NumHashedElements > 0 && (!HashSize || HashSize < DesiredHashSize || (HashSize > DesiredHashSize && bAllowShrink))) {
+        HashSize = DesiredHashSize;
+        Sub_00410BB0();
+        return TRUE;
+    }
+    return FALSE;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00417470 | Size: 89 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct HashAlloc {
@@ -1237,6 +1321,14 @@ void* __cdecl Sub_0042AD90(void* dst, const void* src, int n) {
 extern DWORD __cdecl Sub_004ce810(DWORD, DWORD, DWORD, DWORD*, DWORD*);
 DWORD __cdecl Sub_0042ADF0(DWORD a1, DWORD a2, DWORD a3) {
     return Sub_004ce810(a1, 0x400, 0x3ff, &a2, &a3);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0042AE20 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004CE840(...);
+DWORD __cdecl Sub_0042AE20(DWORD a1, DWORD a2, DWORD a3) {
+    return Sub_004CE840(a1, 0x400, 0x3ff, &a2, &a3);
 }
 
 // ----------------------------------------------------------------------------
