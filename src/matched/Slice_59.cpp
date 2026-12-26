@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_59 (50 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_59 (52 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -252,6 +252,17 @@ void __cdecl Sub_00EDABE0(wchar_t* s) {
         if (s[i] >= L'A' && s[i] <= L'Z') {
             s[i] += 0x20;
         }
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00EDC220 | Size: 30 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00F97860(...);
+struct _H849D20 { void Sub_00F97860(int, int); };
+void __fastcall Sub_00EDC220(void* self, void* _edx, int idx) {
+    if (idx >= 0 && idx < *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(self) + 0x6c)) {
+        reinterpret_cast<_H849D20*>(reinterpret_cast<BYTE*>(self) + 0x68)->Sub_00F97860(idx, 1);
     }
 }
 
@@ -738,6 +749,17 @@ DWORD __stdcall Sub_00eef240(DWORD a0) {
         return 0;
     }
     return *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(a0) + 4);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00EEF280 | Size: 26 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _H00eef280 { DWORD __thiscall Sub_00eef280(DWORD a0, DWORD a1, DWORD a2); };
+DWORD __thiscall _H00eef280::Sub_00eef280(DWORD a0, DWORD a1, DWORD a2) {
+    volatile int f = 0;
+    DWORD* v1 = (DWORD*)a0;
+    *v1 = 0;
+    return (DWORD)v1;
 }
 
 // ----------------------------------------------------------------------------
