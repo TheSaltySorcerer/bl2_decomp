@@ -313,8 +313,20 @@
       }
     }
 
+    function refreshStaticSvgs() {
+      const ts = Date.now();
+      document.querySelectorAll('img[src*="stats/"]').forEach(img => {
+        const base = img.getAttribute('src').split('?')[0];
+        img.setAttribute('src', base + '?t=' + ts);
+      });
+    }
+
     poll();
+    refreshStaticSvgs();
     setInterval(poll, 10000);
+    setInterval(() => {
+      if (document.visibilityState === 'visible') refreshStaticSvgs();
+    }, 60000);
   </script>
 </body>
 </html>
