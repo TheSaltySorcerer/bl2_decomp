@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_22 (595 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_22 (598 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -11245,6 +11245,22 @@ void __thiscall Sub_007B3280::f(int a, int b) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x007B3430 | Size: 28 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_007B0920(void*);
+
+void __fastcall Sub_007B3430(void* this_ptr, void* _edx)
+{
+    (void)_edx;
+    int ret = reinterpret_cast<int (__fastcall *)(void*)>(reinterpret_cast<void**>(*reinterpret_cast<void**>(this_ptr))[0x44/4])(this_ptr);
+    if (ret)
+    {
+        Sub_007B0920(reinterpret_cast<char*>(this_ptr) + 8);
+        *reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this_ptr) + 4) |= 2u;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x007B3520 | Size: 58 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct Vec2 { float x, y; };
@@ -11260,6 +11276,22 @@ void* __thiscall Cls7B3520::fn_7b3520(void* out, float f, int unused) {
     v.y = 0.0f;
     m50.fn_467220(out, f, &v, 0);
     return out;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007B37B0 | Size: 28 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_007B12D0(void*);
+
+void __fastcall Sub_007B37B0(void* this_ptr, void* _edx)
+{
+    (void)_edx;
+    int ret = reinterpret_cast<int (__fastcall *)(void*)>(reinterpret_cast<void**>(*reinterpret_cast<void**>(this_ptr))[0x44/4])(this_ptr);
+    if (ret)
+    {
+        Sub_007B12D0(reinterpret_cast<char*>(this_ptr) + 8);
+        *reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this_ptr) + 4) |= 2u;
+    }
 }
 
 // ----------------------------------------------------------------------------
@@ -11290,5 +11322,21 @@ void __thiscall _H7b::Sub_007b3ba0(int idx, unsigned char b) {
     Arr(idx).m28 = b;
     Arr.Sub_007af9f0(0.0f);
     m4 |= 2;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007B3CF0 | Size: 28 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_007B00F0(void*);
+
+void __fastcall Sub_007B3CF0(void* this_ptr, void* _edx)
+{
+    (void)_edx;
+    int ret = reinterpret_cast<int (__fastcall *)(void*)>(reinterpret_cast<void**>(*reinterpret_cast<void**>(this_ptr))[0x44/4])(this_ptr);
+    if (ret)
+    {
+        Sub_007B00F0(reinterpret_cast<char*>(this_ptr) + 8);
+        *reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this_ptr) + 4) |= 2u;
+    }
 }
 
