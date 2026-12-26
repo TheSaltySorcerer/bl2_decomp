@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_54 (78 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_54 (84 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -972,6 +972,15 @@ void __cdecl Sub_00E2C340(BYTE* a1, int a2, int a3) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00E2C360 | Size: 24 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00E29A90(...);
+struct _H { void Sub_00E29A90(int, int); };
+void __cdecl Sub_00E2C360(BYTE* a1, int a2, int a3) {
+    reinterpret_cast<_H*>(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(a1) + 0xc))->Sub_00E29A90(a2, a3);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00E2ED60 | Size: 35 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00e2eca0();
@@ -981,6 +990,66 @@ void __fastcall Sub_00E2ED60(void* self, void* _edx, void* a1) {
     if (a1 != self) {
         (*reinterpret_cast<void(__thiscall***)(void*)>(self))[0xc / 4](self);
         reinterpret_cast<_HE2ED60*>(self)->Sub_00e2eca0(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E2EEA0 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00E2ED90(...);
+struct _HE2ED60 { void Sub_00E2ED90(void*); };
+void __fastcall Sub_00E2EEA0(void* self, void* _edx, void* a1) {
+    if (a1 != self) {
+        (*reinterpret_cast<void(__thiscall***)(void*)>(self))[0xc / 4](self);
+        reinterpret_cast<_HE2ED60*>(self)->Sub_00E2ED90(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E2F0E0 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00E2EFD0(...);
+struct _HE2ED60 { void Sub_00E2EFD0(void*); };
+void __fastcall Sub_00E2F0E0(void* self, void* _edx, void* a1) {
+    if (a1 != self) {
+        (*reinterpret_cast<void(__thiscall***)(void*)>(self))[0xc / 4](self);
+        reinterpret_cast<_HE2ED60*>(self)->Sub_00E2EFD0(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E2F230 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00E2F110(...);
+struct _HE2ED60 { void Sub_00E2F110(void*); };
+void __fastcall Sub_00E2F230(void* self, void* _edx, void* a1) {
+    if (a1 != self) {
+        (*reinterpret_cast<void(__thiscall***)(void*)>(self))[0xc / 4](self);
+        reinterpret_cast<_HE2ED60*>(self)->Sub_00E2F110(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E2F380 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00E2F260(...);
+struct _HE2ED60 { void Sub_00E2F260(void*); };
+void __fastcall Sub_00E2F380(void* self, void* _edx, void* a1) {
+    if (a1 != self) {
+        (*reinterpret_cast<void(__thiscall***)(void*)>(self))[0xc / 4](self);
+        reinterpret_cast<_HE2ED60*>(self)->Sub_00E2F260(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E2F480 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00E2F3B0(...);
+struct _HE2ED60 { void Sub_00E2F3B0(void*); };
+void __fastcall Sub_00E2F480(void* self, void* _edx, void* a1) {
+    if (a1 != self) {
+        (*reinterpret_cast<void(__thiscall***)(void*)>(self))[0xc / 4](self);
+        reinterpret_cast<_HE2ED60*>(self)->Sub_00E2F3B0(a1);
     }
 }
 

@@ -1,3 +1,4 @@
+{"address": "0x00E00340", "size": 44, "slice_id": 53, "unit_name": "Slice_53", "pdr": 3.01, "difficulty_tier": 2, "opcode_hash": "fabbcd1517faf29a", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x00452C00", "size": 58, "slice_id": 2, "unit_name": "Slice_2", "pdr": 3.01, "difficulty_tier": 2, "opcode_hash": "dd23942a49db0441", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x00452C40", "size": 58, "slice_id": 2, "unit_name": "Slice_2", "pdr": 3.01, "difficulty_tier": 2, "opcode_hash": "67fde33af31974f3", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x0079AF50", "size": 58, "slice_id": 22, "unit_name": "Slice_22", "pdr": 3.01, "difficulty_tier": 2, "opcode_hash": "aa625f5ce1e06148", "tag": "gameplay", "symbol_hint": ""}
@@ -55,6 +56,7 @@
 {"address": "0x0133D7B0", "size": 17, "slice_id": 85, "unit_name": "Slice_85", "pdr": 3.07, "difficulty_tier": 4, "opcode_hash": "a19bc690e510d0d4", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x01600A20", "size": 32, "slice_id": 92, "unit_name": "Slice_92", "pdr": 3.07, "difficulty_tier": 4, "opcode_hash": "6c19d33feca7c074", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x0160F600", "size": 32, "slice_id": 93, "unit_name": "Slice_93", "pdr": 3.07, "difficulty_tier": 4, "opcode_hash": "b51fea0104bd8cbd", "tag": "gameplay", "symbol_hint": ""}
+{"address": "0x00DACA30", "size": 39, "slice_id": 51, "unit_name": "Slice_51", "pdr": 3.09, "difficulty_tier": 2, "opcode_hash": "f677b1096f3e73d7", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x00584B80", "size": 68, "slice_id": 8, "unit_name": "Slice_8", "pdr": 3.09, "difficulty_tier": 2, "opcode_hash": "ad1c8a06cee576d1", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x013B8AA0", "size": 15, "slice_id": 85, "unit_name": "Slice_85", "pdr": 3.1, "difficulty_tier": 4, "opcode_hash": "36c24c42c29cde41", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x01487EB0", "size": 15, "slice_id": 85, "unit_name": "Slice_85", "pdr": 3.1, "difficulty_tier": 4, "opcode_hash": "e1f151a6cb2abd5c", "tag": "gameplay", "symbol_hint": ""}
@@ -246,5 +248,3 @@
 {"address": "0x00ACC7D0", "size": 48, "slice_id": 34, "unit_name": "Slice_34", "pdr": 3.23, "difficulty_tier": 2, "opcode_hash": "ebc35666e5a0ab1d", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x00ACC800", "size": 48, "slice_id": 34, "unit_name": "Slice_34", "pdr": 3.23, "difficulty_tier": 2, "opcode_hash": "e4ae58e1c5f9e2ad", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x00ACC850", "size": 48, "slice_id": 34, "unit_name": "Slice_34", "pdr": 3.23, "difficulty_tier": 2, "opcode_hash": "af9a4887c36a792a", "tag": "gameplay", "symbol_hint": ""}
-{"address": "0x00ACC880", "size": 48, "slice_id": 34, "unit_name": "Slice_34", "pdr": 3.23, "difficulty_tier": 2, "opcode_hash": "70dcb9d5dcccf5fd", "tag": "gameplay", "symbol_hint": ""}
-{"address": "0x00ACC8B0", "size": 48, "slice_id": 34, "unit_name": "Slice_34", "pdr": 3.23, "difficulty_tier": 2, "opcode_hash": "fef702e01a13c805", "tag": "gameplay", "symbol_hint": ""}

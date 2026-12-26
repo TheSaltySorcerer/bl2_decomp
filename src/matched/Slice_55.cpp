@@ -1,5 +1,41 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_55 (37 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_55 (41 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E33A50 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00E339A0(...);
+struct _HE2ED60 { void Sub_00E339A0(void*); };
+void __fastcall Sub_00E33A50(void* self, void* _edx, void* a1) {
+    if (a1 != self) {
+        (*reinterpret_cast<void(__thiscall***)(void*)>(self))[0xc / 4](self);
+        reinterpret_cast<_HE2ED60*>(self)->Sub_00E339A0(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E33BE0 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00E33B30(...);
+struct _HE2ED60 { void Sub_00E33B30(void*); };
+void __fastcall Sub_00E33BE0(void* self, void* _edx, void* a1) {
+    if (a1 != self) {
+        (*reinterpret_cast<void(__thiscall***)(void*)>(self))[0xc / 4](self);
+        reinterpret_cast<_HE2ED60*>(self)->Sub_00E33B30(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E33CF0 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00E33C10(...);
+struct _HE2ED60 { void Sub_00E33C10(void*); };
+void __fastcall Sub_00E33CF0(void* self, void* _edx, void* a1) {
+    if (a1 != self) {
+        (*reinterpret_cast<void(__thiscall***)(void*)>(self))[0xc / 4](self);
+        reinterpret_cast<_HE2ED60*>(self)->Sub_00E33C10(a1);
+    }
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00E38E90 | Size: 28 bytes | Match: 100.0%
@@ -7,6 +43,12 @@
 extern int __cdecl Sub_00e377f0();
 
 struct _S { int __thiscall Sub_00e377f0(int, int, int); }; int __cdecl Sub_00e38e90(int a, int b, int c) { return (*(_S**)0x1ac5914)->Sub_00e377f0(a, b, c); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E38EB0 | Size: 28 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00E37970(...);
+struct _S { int __thiscall Sub_00E37970(int, int, int); }; int __cdecl Sub_00E38EB0(int a, int b, int c) { return (*(_S**)0x1ac5914)->Sub_00E37970(a, b, c); }
 
 // ----------------------------------------------------------------------------
 // Address: 0x00E38ED0 | Size: 20 bytes | Match: 100.0%
