@@ -352,35 +352,25 @@ def do_register(server: str) -> int:
         res = None
 
     if not res:
-        gh_tok = ""
-        try:
-            gh_tok = subprocess.check_output(["gh", "auth", "token"], text=True, timeout=5, stderr=subprocess.DEVNULL).strip()
-        except Exception:
-            gh_tok = ""
-
-        if gh_tok:
-            print("[Register] Found gh CLI token; registering with gateway...", flush=True)
-            res = http_json(f"{server}/api/v1/register", payload={"github_token": gh_tok}, timeout=15)
+        pat_url = "https://github.com/settings/tokens/new?description=bl2_decomp&scopes="
+        print("\nGitHub linking is required so every verified match is attributed to your GitHub account.", flush=True)
+        print(f"Quickest option (zero checkboxes needed): {pat_url}", flush=True)
+        choice = input("Register via [1] zero-scope GitHub PAT (recommended) or [2] GitHub bio/Gist challenge? (1/2): ").strip()
+        if choice == "1":
+            open_q = input("Open the pre-filled GitHub token page in your browser? (y/N): ").strip().lower()
+            if open_q in ("y", "yes"):
+                try:
+                    webbrowser.open(pat_url)
+                except Exception:
+                    pass
+            pat = input("Paste GitHub PAT: ").strip()
+            res = http_json(f"{server}/api/v1/register", payload={"github_token": pat}, timeout=15)
         else:
-            pat_url = "https://github.com/settings/tokens/new?description=bl2_decomp&scopes="
-            print("\nGitHub linking is required so every verified match is attributed to your GitHub account.", flush=True)
-            print(f"Quickest option (zero checkboxes needed): {pat_url}", flush=True)
-            choice = input("Register via [1] zero-scope GitHub PAT (recommended) or [2] GitHub bio/Gist challenge? (1/2): ").strip()
-            if choice == "1":
-                open_q = input("Open the pre-filled GitHub token page in your browser? (y/N): ").strip().lower()
-                if open_q in ("y", "yes"):
-                    try:
-                        webbrowser.open(pat_url)
-                    except Exception:
-                        pass
-                pat = input("Paste GitHub PAT: ").strip()
-                res = http_json(f"{server}/api/v1/register", payload={"github_token": pat}, timeout=15)
-            else:
-                uname = input("Enter GitHub username: ").strip()
-                ch = http_json(f"{server}/api/v1/register/challenge", payload={"github_username": uname}, timeout=15)
-                print(f"\nChallenge code: {ch['challenge']}\n{ch['instructions']}")
-                input("Press Enter once added to your bio or public Gist...")
-                res = http_json(f"{server}/api/v1/register/verify", payload={"github_username": uname}, timeout=15)
+            uname = input("Enter GitHub username: ").strip()
+            ch = http_json(f"{server}/api/v1/register/challenge", payload={"github_username": uname}, timeout=15)
+            print(f"\nChallenge code: {ch['challenge']}\n{ch['instructions']}")
+            input("Press Enter once added to your bio or public Gist...")
+            res = http_json(f"{server}/api/v1/register/verify", payload={"github_username": uname}, timeout=15)
 
     if not res or not res.get("api_key"):
         print(f"[Register] Failed: {res}", file=sys.stderr, flush=True)

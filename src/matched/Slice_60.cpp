@@ -1,0 +1,929 @@
+// Auto-exported verified 100% MSVC 2010 matches for Slice_60 (95 functions)
+// Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
+
+// ----------------------------------------------------------------------------
+// Address: 0x00EFCDA0 | Size: 147 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00415540
+
+// ----------------------------------------------------------------------------
+// Address: 0x00EFD790 | Size: 26 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Ref_EF { int pad; int cnt; };
+void __stdcall Sub_00EFD790(char* p) {
+    Ref_EF* r = p ? (Ref_EF*)(p - 8) : 0;
+    r->cnt++;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00EFD840 | Size: 26 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Ref_EF8 { int pad; int cnt; int pad2; }; void __stdcall Sub_00EFD840(char* p) { Ref_EF8* r = p ? (Ref_EF8*)(p - 12) : 0; r->cnt++; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00EFE030 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void* __cdecl GMalloc_Init();
+extern void*** g_GMalloc;
+struct Target_010FC1F0 {
+    void BaseDtor();
+    Target_010FC1F0* Sub_00EFE030(char flags);
+};
+Target_010FC1F0* Target_010FC1F0::Sub_00EFE030(char flags) {
+    BaseDtor();
+    if (flags & 1) {
+        if (!g_GMalloc) GMalloc_Init();
+        typedef void (__thiscall *tFree_010FC1F0)(void*, void*);
+        ((tFree_010FC1F0)(*g_GMalloc)[3])(g_GMalloc, this);
+    }
+    return this;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00EFE960 | Size: 123 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x004059E0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00EFE9E0 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct V_00EFE9E0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(int); };
+int __stdcall Sub_00EFE9E0(int a, int b) {
+    V_00EFE9E0* p = *(V_00EFE9E0**)0x019F29A4;
+    if (!p) {
+        Init_004050f0();
+        p = *(V_00EFE9E0**)0x019F29A4;
+    }
+    p->v3(b);
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F02370 | Size: 37 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00F02370()
+{
+    int ecx = *reinterpret_cast<int*>(0x1ACA1F0);
+    int eax = *reinterpret_cast<int*>(0x1ACA1AC);
+    ecx--;
+    if (ecx < eax)
+    {
+        eax--;
+        *reinterpret_cast<int*>(0x1ACA1AC) = eax;
+    }
+    if (eax < 0)
+    {
+        *reinterpret_cast<int*>(0x1ACA1AC) = 0;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F02B20 | Size: 22 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00f02b20(unsigned char b) { if (*(int*)0x1aca1c4) *(unsigned char*)0x1aca1a6 = b; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F02CA0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00F02CA0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F03D30 | Size: 128 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00405620
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F07930 | Size: 370 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007B79D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F09620 | Size: 182 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007BC050
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F16F70 | Size: 269 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007B79D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F19C20 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00401920
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F19C80 | Size: 52 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+typedef unsigned long DWORD;
+typedef unsigned char BYTE;
+extern int __cdecl Sub_0059cee0(...);
+extern int __cdecl Sub_005837a0(...);
+int __fastcall Sub_00F19C80(void* this_ptr, void* _edx)
+{
+    DWORD* ptr = reinterpret_cast<DWORD*>(this_ptr);
+    DWORD eax = ptr[0x34 / 4];
+    DWORD esi = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(eax) + 0x48);
+
+    if (*reinterpret_cast<DWORD*>(0x1A95398) == 0) {
+        int res = Sub_0059cee0(reinterpret_cast<const wchar_t*>(0x1653C58));
+        *reinterpret_cast<DWORD*>(0x1A95398) = res;
+        Sub_005837a0();
+    }
+
+    return esi != *reinterpret_cast<DWORD*>(0x1A95398);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F19CC0 | Size: 89 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00F19CC0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F19D20 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0043C710
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F19D50 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00637750
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F19DB0 | Size: 52 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+typedef unsigned long DWORD;
+typedef unsigned char BYTE;
+extern int __cdecl Sub_0073dac0(...);
+extern int __cdecl Sub_00733560(...);
+int __fastcall Sub_00F19DB0(void* this_ptr, void* _edx)
+{
+    DWORD* ptr = reinterpret_cast<DWORD*>(this_ptr);
+    DWORD eax = ptr[0x34 / 4];
+    DWORD esi = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(eax) + 0x48);
+
+    if (*reinterpret_cast<DWORD*>(0x1AA5B28) == 0) {
+        int res = Sub_0073dac0(reinterpret_cast<const wchar_t*>(0x1653C58));
+        *reinterpret_cast<DWORD*>(0x1AA5B28) = res;
+        Sub_00733560();
+    }
+
+    return esi != *reinterpret_cast<DWORD*>(0x1AA5B28);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F1ACC0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _Base { virtual void v0(); virtual void v1(); virtual void v2(); }; struct _H { int pad[291]; int m48c; void __thiscall Sub_00f1acc0(int a); }; void __thiscall _H::Sub_00f1acc0(int a) { m48c = a; ((_Base*)((unsigned char*)this - 4))->v2(); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F1ACE0 | Size: 16 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00F1ACE0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F1AF90 | Size: 7 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct T_00F1AF90 { unsigned char pad[1288]; float val; float Sub_00F1AF90(); }; float T_00F1AF90::Sub_00F1AF90() { return val; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F1B0A0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007AA3A0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F1B100 | Size: 52 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+typedef unsigned long DWORD;
+typedef unsigned char BYTE;
+extern int __cdecl Sub_007af6f0(...);
+extern int __cdecl Sub_007aa3a0(...);
+int __fastcall Sub_00F1B100(void* this_ptr, void* _edx)
+{
+    DWORD* ptr = reinterpret_cast<DWORD*>(this_ptr);
+    DWORD eax = ptr[0x34 / 4];
+    DWORD esi = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(eax) + 0x48);
+
+    if (*reinterpret_cast<DWORD*>(0x1AAA928) == 0) {
+        int res = Sub_007af6f0(reinterpret_cast<const wchar_t*>(0x1653C58));
+        *reinterpret_cast<DWORD*>(0x1AAA928) = res;
+        Sub_007aa3a0();
+    }
+
+    return esi != *reinterpret_cast<DWORD*>(0x1AAA928);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F1B2F0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00F1B2F0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F1B600 | Size: 43 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00F1A590();
+
+struct Helper_00F1A590 { void __thiscall Sub_00F1A590(); };
+struct Sub_00F1B600 {
+    virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14(); virtual void v15(); virtual void v16(); virtual void v17(); virtual void v18(); virtual void v19(); virtual void v20(); virtual void v21(); virtual void v22(); virtual void v23(); virtual void v24(); virtual void v25(); virtual void v26(); virtual void v27(); virtual void v28(); virtual void v29(); virtual void v30(); virtual void v31(); virtual void v32(); virtual void v33(); virtual void v34(); virtual void v35(); virtual void v36(); virtual void v37(); virtual void v38(); virtual void v39(); virtual void v40(); virtual void v41(); virtual void v42(); virtual void v43(); virtual void v44(); virtual void v45(); virtual void v46(); virtual void v47(); virtual void v48(); virtual void v49(); virtual void v50(); virtual void v51(); virtual void v52(); virtual void v53(); virtual void v54(); virtual void v55(); virtual void v56(); virtual void v57(); virtual void v58(); virtual void v59(); virtual void v60(); virtual void v61(); virtual void v62(); virtual void v63(); virtual void v64(); virtual void v65(); virtual void v66(); virtual void v67(); virtual void v68(); virtual void v69(); virtual void v70(); virtual void v71(); virtual void v72(); virtual void v73(); virtual void v74(); virtual void v75(); virtual void v76(); virtual void v77(); virtual void v78(); virtual void v79(); virtual void v80(); virtual void v81(); virtual void v82(); virtual void v83(); virtual void v84(); virtual void v85(); virtual void v86(); virtual void v87(); virtual void v88(); virtual void v89(); virtual void v90();
+    void __thiscall f(char* p);
+};
+void __thiscall Sub_00F1B600::f(char* p) {
+    v90();
+    ((Helper_00F1A590*)(p ? p - 4 : 0))->Sub_00F1A590();
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F1B6F0 | Size: 181 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x004059E0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F1C5D0 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00F1C5D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F1DD90 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00544580
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F1DDC0 | Size: 25 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00f1d630();
+
+struct _S { void __thiscall Sub_00f1d630(int); }; void __stdcall Sub_00f1ddc0(int a, _S* b, int c, int d, int e) { if (c == 0x64) b->Sub_00f1d630(d); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F1E2E0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00F1E2E0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F1EF60 | Size: 184 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x004059E0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F21250 | Size: 147 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00415540
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F253C0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00F253C0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F253E0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00537D90
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F25410 | Size: 184 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x004059E0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F257B0 | Size: 7 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct T_00F257B0 { int val; void Sub_00F257B0(); }; void T_00F257B0::Sub_00F257B0() { val = 24994128; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F257C0 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00F257C0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F25870 | Size: 7 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct T_00F25870 { int val; void Sub_00F25870(); }; void T_00F25870::Sub_00F25870() { val = 24994208; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F25880 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00F25880
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F25AF0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0064A5F0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F25B50 | Size: 52 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+typedef unsigned long DWORD;
+typedef unsigned char BYTE;
+extern int __cdecl Sub_00730210(...);
+extern int __cdecl Sub_006f9cf0(...);
+int __fastcall Sub_00F25B50(void* this_ptr, void* _edx)
+{
+    DWORD* ptr = reinterpret_cast<DWORD*>(this_ptr);
+    DWORD eax = ptr[0x34 / 4];
+    DWORD esi = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(eax) + 0x48);
+
+    if (*reinterpret_cast<DWORD*>(0x1AA5A1C) == 0) {
+        int res = Sub_00730210(reinterpret_cast<const wchar_t*>(0x1653C58));
+        *reinterpret_cast<DWORD*>(0x1AA5A1C) = res;
+        Sub_006f9cf0();
+    }
+
+    return esi != *reinterpret_cast<DWORD*>(0x1AA5A1C);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F25F20 | Size: 10 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __stdcall Sub_00F25F20(int a, int b) { return b; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F25F90 | Size: 20 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void (__stdcall *g_fn_f90)(char*) = 0;
+void __stdcall Sub_00F25F90(char* p) {
+    g_fn_f90(p + 0x1c);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F25FB0 | Size: 47 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int (__stdcall *g_16172e8)(int* p);
+struct Sub_00F25FB0_T {
+    virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();
+    virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7();
+    virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11();
+    virtual void v12(); virtual void v13();
+    virtual void v14(int x);
+    char pad[0x18];
+    int f1c;
+};
+int __stdcall Sub_00F25FB0(Sub_00F25FB0_T* p) {
+    int r = g_16172e8(&p->f1c);
+    if (!r && p) p->v14(1);
+    return r;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F27090 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00F27090
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F274A0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00F274A0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F27E70 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct S {
+    int f00, f04, f08, f0c, f10, f14, f18, f1c, f20, f24, f28, f2c;
+    S* __thiscall Target(int a1);
+};
+S* __thiscall S::Target(int a1) {
+    f04 = 0; f08 = 0; f0c = 0; f10 = 0; f14 = 0; f18 = 0; f1c = 0;
+    f00 = 0x17d6b54;
+    f20 = a1;
+    f24 = 0; f28 = 0; f2c = 0;
+    return this;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F29020 | Size: 191 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007BC050
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F290E0 | Size: 255 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007BC050
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2A370 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00581F90
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2A8E0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00F2A8E0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2A900 | Size: 184 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x004059E0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2AA20 | Size: 67 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Obj {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21();
+    virtual void v22();
+    virtual int v5c();
+    virtual void w0();
+    virtual void w1();
+    virtual void w2();
+    virtual void w3();
+    virtual void w4();
+    virtual void w5();
+    virtual void w6();
+    virtual void w7();
+    virtual void w8();
+    virtual float v84(float f);
+};
+int __stdcall Target(Obj* o, float f) {
+    if (o && o->v5c() == 3) {
+        o->v84(f);
+        return 0;
+    }
+    return 0x80004005;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2ACE0 | Size: 22 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _Item { virtual void v0(int); }; int __stdcall Sub_00f2ace0(int a, int b, _Item* it) { it->v0(b); return 0; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2AD60 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _Item { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual int v10(); }; int __stdcall Sub_00f2ad60(_Item* it) { if (it) return it->v10(); return 0; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2AEC0 | Size: 7 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct T_00F2AEC0 { int val; void Sub_00F2AEC0(); }; void T_00F2AEC0::Sub_00F2AEC0() { val = 24999272; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2AED0 | Size: 19 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _H00F2AED0 { void __thiscall Sub_00F2AED0(DWORD a0, DWORD a1); };
+void __thiscall _H00F2AED0::Sub_00F2AED0(DWORD a0, DWORD a1) {
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this) + 0xc) = a0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this) + 0x10) = a1;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2AF40 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _P { int a, b; }; struct _H { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual int v7(_P*); int __thiscall Sub_00f2af40(int a, int b); }; int __thiscall _H::Sub_00f2af40(int a, int b) { _P p; p.a = a; p.b = b; return v7(&p); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2AF70 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_00F2AF70(void* self, void* _edx, DWORD* a1) {
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x1c) = a1[0];
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x20) = a1[1];
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2AF90 | Size: 19 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _H00F2AF90 {
+    int __thiscall Sub_00F2AF90(void* a1, void* a2);
+};
+
+int __thiscall _H00F2AF90::Sub_00F2AF90(void* a1, void* a2) {
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this) + 0x1c) = (DWORD)a1;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this) + 0x20) = (DWORD)a2;
+    return (int)a1;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2AFC0 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_00F2AFC0(void* self, void* _edx, DWORD* a1) {
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x24) = a1[0];
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x28) = a1[1];
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2AFE0 | Size: 19 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _H00F2AFE0 { void __thiscall Sub_00F2AFE0(DWORD a0, DWORD a1); };
+void __thiscall _H00F2AFE0::Sub_00F2AFE0(DWORD a0, DWORD a1) {
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this) + 0x24) = a0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this) + 0x28) = a1;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2B000 | Size: 13 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00F2B000
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2B010 | Size: 13 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00F2B010
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2B020 | Size: 13 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00F2B020
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2B030 | Size: 13 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00F2B030
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2B040 | Size: 13 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Target_00F2B040 {
+    unsigned char pad[0x34];
+    int Field_0x4C;
+    int __thiscall Sub_00F2B040(void* self);
+};
+
+int Target_00F2B040::Sub_00F2B040(void* self) {
+    Field_0x4C = (int)self;
+    return (int)self;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2B270 | Size: 4 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_00F2B270(void* this_ptr, void* _edx) {
+    DWORD* ptr1 = reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x1c);
+    DWORD* ptr2 = reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0xc);
+    DWORD value = *reinterpret_cast<DWORD*>((BYTE*)ptr2 + 0x20);
+    return value;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2B2F0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_00F2B2F0(void* this_ptr, void* _edx) {
+    void* inner = *reinterpret_cast<void**>((BYTE*)this_ptr + 0x38);
+    if (inner) {
+        void** vtbl = *reinterpret_cast<void***>(inner);
+        reinterpret_cast<void(__thiscall*)(void*, int)>(vtbl[0])(inner, 1);
+        *reinterpret_cast<void**>((BYTE*)this_ptr + 0x38) = 0;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2B310 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_00F2B310(void* this_ptr, void* _edx) {
+    void* inner = *reinterpret_cast<void**>((BYTE*)this_ptr + 0x30);
+    if (inner) {
+        void** vtbl = *reinterpret_cast<void***>(inner);
+        reinterpret_cast<void(__thiscall*)(void*, int)>(vtbl[0])(inner, 1);
+        *reinterpret_cast<void**>((BYTE*)this_ptr + 0x30) = 0;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2B470 | Size: 43 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_014b65c0(...);
+int __fastcall Sub_00F2B470(void* this_ptr, void* _edx) {
+    int eax = *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(this_ptr) + 0x4);
+    if (eax) {
+        int ecx = *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(this_ptr) + 0xc);
+        ecx *= *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(this_ptr) + 0x8);
+        ecx += ecx;
+        ecx += ecx;
+        int edx = *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(this_ptr) + 0x20);
+        eax += 4;
+        Sub_014b65c0(eax, edx, ecx);
+    }
+    return *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(this_ptr) + 0x4);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2B7D0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00F2B7D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2B7F0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00F2B7D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2B900 | Size: 19 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _H00F2B900 { void __thiscall Sub_00F2B900(DWORD a0, DWORD a1); };
+void __thiscall _H00F2B900::Sub_00F2B900(DWORD a0, DWORD a1) {
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this) + 0x3c) = a0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this) + 0x40) = a1;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2B920 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_00F2B920(void* self, void* _edx, DWORD* a1) {
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x3c) = a1[0];
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x40) = a1[1];
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2B9A0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _H00F2B9A0 { void __thiscall Sub_00F2B9A0(DWORD a); };
+void __thiscall _H00F2B9A0::Sub_00F2B9A0(DWORD a) {
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this) + 0x48) = (a != 0);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2B9C0 | Size: 13 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Target_00F2B9C0 {
+    unsigned char pad[0x48];
+    int Field_0x4C;
+    int __thiscall Sub_00F2B9C0(void* self);
+};
+
+int Target_00F2B9C0::Sub_00F2B9C0(void* self) {
+    Field_0x4C = (int)self;
+    return (int)self;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2B9D0 | Size: 122 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00f2b860(...);
+
+struct _BaseF2B860 {
+    void Sub_00f2b860();
+};
+
+int __fastcall Sub_00F2B9D0(void* this_ptr, void* _edx) {
+    BYTE* esi = reinterpret_cast<BYTE*>(this_ptr);
+    reinterpret_cast<_BaseF2B860*>(esi)->Sub_00f2b860();
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x58) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x64) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x70) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x7c) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x8c) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x98) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0xa4) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x5c) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x60) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x68) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x6c) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x74) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x78) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x80) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x84) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x88) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x90) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x94) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x9c) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0xa0) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0xa8) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0xac) = 0;
+    *reinterpret_cast<DWORD*>(esi) = 0x17d7728;
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2BF50 | Size: 30 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _H { virtual void v0(); virtual void v1(); virtual void v2(); virtual int v3(int, int); int m4, m8, mc, m10; int __thiscall Sub_00f2bf50(int a, int b); }; int __thiscall _H::Sub_00f2bf50(int a, int b) { mc = a; m10 = b; return v3(a, b); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2BF70 | Size: 20 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_00F2BF70(BYTE* self, void* _edx, DWORD a1) {
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x70) = 1;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x2c) = a1;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2BF90 | Size: 20 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_00F2BF90(BYTE* self, void* _edx, DWORD a1) {
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x70) = 1;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x38) = a1;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2BFB0 | Size: 20 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_00F2BFB0(BYTE* self, void* _edx, DWORD a1) {
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x70) = 1;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x34) = a1;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2C1E0 | Size: 52 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void (__stdcall *g_161701c)(void* h);
+extern void* (__stdcall *g_1617020)(int a);
+struct Sub_00F2C1E0_T {
+    char pad0[0x58];
+    void* f58;
+    char pad1[0x64 - 0x5c];
+    int f64;
+    void __thiscall Sub_00F2C1E0(int a);
+};
+void __thiscall Sub_00F2C1E0_T::Sub_00F2C1E0(int a) {
+    if (f58) {
+        g_161701c(f58);
+        f58 = 0;
+    }
+    f58 = g_1617020(a);
+    f64 = 1;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2C3B0 | Size: 26 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _H { int pad[24]; int m60; int pad2[6]; int m7c; void __thiscall Sub_00f2c3b0(int a); }; void __thiscall _H::Sub_00f2c3b0(int a) { m60 = (m60 & ~m7c) | a; m7c = a; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2C410 | Size: 46 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Obj_F2C {
+    unsigned char pad0[0x23C];
+    int f23C;
+    int f240;
+    int f244;
+    unsigned char pad1[0xC8];
+    int f310;
+    __declspec(noinline) void __thiscall Sub_00F2C410(int mode);
+};
+__declspec(noinline) void __thiscall Obj_F2C::Sub_00F2C410(int mode) {
+    switch (mode) {
+        case 0: f310 = f244; break;
+        case 1: f310 = f23C; break;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2C440 | Size: 71 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Obj {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v18(int b, int c);
+    virtual void w0();
+    virtual void w1();
+    virtual void w2();
+    virtual void w3();
+    virtual void w4();
+    virtual void w5();
+    virtual void w6();
+    virtual void w7();
+    virtual void w8();
+    virtual void w9();
+    virtual void w10();
+    virtual void w11();
+    virtual void w12();
+    virtual void w13();
+    virtual void w14();
+    virtual void w15();
+    virtual int v5c();
+    char pad[0x58 - 4];
+    int f58;
+    int f5c;
+    int f60;
+};
+int __stdcall Target(Obj* o, int a, int b, int c) {
+    if (o && o->v5c() == 3) {
+        o->f58 = a;
+        o->f5c = c;
+        o->f60 = b;
+        o->v18(b, c);
+        return 0;
+    }
+    return 0x80004005;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2C520 | Size: 66 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Obj {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21();
+    virtual void v22();
+    virtual int v5c();
+    char pad[0x7c - 4];
+    int f7c;
+    int f80;
+    int f84;
+};
+int __stdcall Target(Obj* o, int a, int b, int c) {
+    if (o && o->v5c() == 3) {
+        o->f7c = a;
+        o->f80 = c;
+        o->f84 = b;
+        return 0;
+    }
+    return 0x80004005;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2C570 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _S { int pad[15]; int m3c; }; unsigned int __stdcall Sub_00f2c570(_S* a, int b) { if (b && a) { a->m3c = b; return 0; } return 0x80004005u; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2C5F0 | Size: 31 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _S { int pad[20]; int m50; }; unsigned int __stdcall Sub_00f2c5f0(_S* s, int b) { if (s) { s->m50 = b; return 0; } return 0x80004005u; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2CF90 | Size: 28 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_00F2CF90(void* this_ptr, void* _edx) {
+    int result1 = *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(this_ptr) + 0x310);
+    int result2 = *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(this_ptr) + 0x244);
+
+    if (result1 == result2) {
+        return *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(this_ptr) + 0x2b8);
+    } else {
+        return *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(this_ptr) + 0x2bc);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2D030 | Size: 34 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0067c810();
+
+void __cdecl Sub_0067c810(void*); struct _H { int vptr; _H* __thiscall Sub_00f2d030(unsigned char flags); }; _H* __thiscall _H::Sub_00f2d030(unsigned char flags) { vptr = 0x17d7568; if (flags & 1) Sub_0067c810(this); return this; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2E910 | Size: 33 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x008BCE60
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2E940 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00f2e360(...);
+extern int __cdecl Sub_0067c810(...);
+void __fastcall Sub_00F2E940(void* this_ptr, void* _edx)
+{
+    void* esi = this_ptr;
+    Sub_00f2e360();
+    int eax = *reinterpret_cast<int*>(esi);
+    Sub_0067c810(eax);
+    *reinterpret_cast<int*>(esi) = 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2ED20 | Size: 33 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00b83160();
+
+struct _H5E5030 { void Sub_00b83160(); };
+extern void __cdecl Sub_00b809c0(void*);
+void* __fastcall Sub_00F2ED20(void* self, void* _edx, int flags) {
+    reinterpret_cast<_H5E5030*>(self)->Sub_00b83160();
+    if (flags & 1) {
+        Sub_00b809c0(self);
+    }
+    return self;
+}
+

@@ -1,0 +1,1751 @@
+// Auto-exported verified 100% MSVC 2010 matches for Slice_14 (182 functions)
+// Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
+
+// ----------------------------------------------------------------------------
+// Address: 0x00650EA0 | Size: 121 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Obj_650E {
+    int f0, f4, f8, fC;
+    unsigned int b10_0 : 1;
+    unsigned int b10_1 : 1;
+    int f14, f18;
+    unsigned int b1C_0 : 1;
+    unsigned int b1C_1 : 1;
+    unsigned int b1C_2 : 1;
+    int f20, f24, f28;
+    __declspec(noinline) int __thiscall Sub_00650EA0(const Obj_650E& o);
+};
+__declspec(noinline) int __thiscall Obj_650E::Sub_00650EA0(const Obj_650E& o) {
+    if (f4 == o.f4 && f8 == o.f8 && b10_0 == o.b10_0 && b10_1 == o.b10_1 &&
+        f20 == o.f20 && f24 == o.f24 && f18 == o.f18 && f28 == o.f28 &&
+        b1C_0 == o.b1C_0 && b1C_2 == o.b1C_2) {
+        return 1;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00650F20 | Size: 79 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl GCreateMalloc();
+struct FMalloc {
+    virtual void v0();
+    virtual void v1();
+    virtual void* __thiscall Realloc(void* Original, unsigned int Count, unsigned int Alignment);
+};
+struct Elem24 { int d[6]; };
+struct Cls650F20 {
+    Elem24* Data;
+    int Num;
+    int Max;
+    void __thiscall fn_650f20(int Number);
+};
+void __thiscall Cls650F20::fn_650f20(int Number) {
+    if (Number > Max) {
+        Elem24* OldData = Data;
+        Max = Number;
+        if (OldData || Number) {
+            FMalloc* m = *(FMalloc**)0x19f29a4;
+            if (!m) {
+                GCreateMalloc();
+                m = *(FMalloc**)0x19f29a4;
+            }
+            Data = (Elem24*)m->Realloc(OldData, Number * sizeof(Elem24), 8);
+        }
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00650F70 | Size: 22 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _H { int m0, m4; int* m8; int __thiscall Sub_00650f70(int a); }; int __thiscall _H::Sub_00650f70(int a) { return a == *m8; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00650F90 | Size: 163 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00B86BD0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00652980 | Size: 129 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00577F20
+
+// ----------------------------------------------------------------------------
+// Address: 0x00652A10 | Size: 129 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00577F20
+
+// ----------------------------------------------------------------------------
+// Address: 0x00652AA0 | Size: 129 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00577F20
+
+// ----------------------------------------------------------------------------
+// Address: 0x00652B30 | Size: 129 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00577F20
+
+// ----------------------------------------------------------------------------
+// Address: 0x00652C00 | Size: 484 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00578160
+
+// ----------------------------------------------------------------------------
+// Address: 0x00652DF0 | Size: 484 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00578160
+
+// ----------------------------------------------------------------------------
+// Address: 0x00652FE0 | Size: 484 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00578160
+
+// ----------------------------------------------------------------------------
+// Address: 0x006531D0 | Size: 484 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00578160
+
+// ----------------------------------------------------------------------------
+// Address: 0x00653500 | Size: 80 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00578EC0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00653FF0 | Size: 47 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00578F10
+
+// ----------------------------------------------------------------------------
+// Address: 0x00654200 | Size: 13 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_00654200(void* this_ptr, void* _edx) {
+    (void)_edx;
+    DWORD value = *reinterpret_cast<DWORD*>(static_cast<BYTE*>(this_ptr) + 0x1D0);
+    return static_cast<int>((value >> 2) & 1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00654B80 | Size: 59 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Obj_654 {
+    int f0, f4, f8, fC;
+    __declspec(noinline) void __thiscall Sub_00654B80(int mode);
+};
+__declspec(noinline) void __thiscall Obj_654::Sub_00654B80(int mode) {
+    fC = mode;
+    int v;
+    if (mode == 13) v = 0;
+    else if (mode == 14) v = 2;
+    else if (mode == 15) v = 1;
+    else v = 3;
+    f8 = v;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00654C70 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0069b320(...);
+extern int __cdecl Sub_0069c3f0(...);
+int __cdecl Sub_00654C70()
+{
+    int* const g_ptr = reinterpret_cast<int*>(0x1A9B3E4);
+    int eax = *g_ptr;
+    if (eax == 0)
+    {
+        eax = Sub_0069b320(reinterpret_cast<const wchar_t*>(0x1653C58));
+        *g_ptr = eax;
+        Sub_0069c3f0();
+        eax = *g_ptr;
+    }
+    return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00654CA0 | Size: 69 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00654D40
+
+// ----------------------------------------------------------------------------
+// Address: 0x00654CF0 | Size: 69 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00654D40
+
+// ----------------------------------------------------------------------------
+// Address: 0x00654D40 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void* __fastcall Sub_00654D40(BYTE* self, void* _edx, BYTE* a, BYTE* b) {
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 4) = 0;
+    *reinterpret_cast<DWORD*>(self) = 0x169e860;
+    *reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(self) + 8) = a;
+    if (a) *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(a) + 4) += 1;
+    *reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(self) + 0xc) = b;
+    if (b) *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(b) + 4) += 1;
+    return self;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00654D80 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00654D40
+
+// ----------------------------------------------------------------------------
+// Address: 0x00654DC0 | Size: 66 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00654D40
+
+// ----------------------------------------------------------------------------
+// Address: 0x00654E10 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00654D40
+
+// ----------------------------------------------------------------------------
+// Address: 0x00654EB0 | Size: 83 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" void __cdecl appFailAssert(const char*, const char*, int, const wchar_t*);
+struct Elem654EB0 {
+    unsigned char pad[0x1c];
+    int m1c;
+    unsigned char pad2[0xc];
+};
+struct Arr654EB0 {
+    Elem654EB0* Data;
+    int Num;
+    int Max;
+};
+struct S654EB0 {
+    int m00, m04, m08, m0c;
+    unsigned char pad[0x4a8];
+    Arr654EB0 arr[1];
+    int __thiscall fn_00654EB0(int i);
+};
+int __thiscall S654EB0::fn_00654EB0(int i) {
+    Arr654EB0* a = &arr[m0c];
+    if (i < 0 || (i >= a->Num && (i != 0 || a->Num != 0))) {
+        appFailAssert((const char*)0x16540b8, (const char*)0x16540e4, 0x263, (const wchar_t*)0x1653dd8);
+    }
+    return a->Data[i].m1c;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00654F10 | Size: 83 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00654EB0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00654F70 | Size: 83 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00654EB0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00654FE0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004867b0();
+
+int __cdecl Sub_004867b0(int, int, int, int);
+struct _El { int d[9]; int m24; int m28; };
+struct _Arr {
+    _El* Data; int Num; int Max;
+    _El& operator()(int i) {
+        if (i < 0 || (i >= Num && (i != 0 || Num != 0))) {
+            Sub_004867b0(0x16540b8, 0x16540e4, 0x25d, 0x1653dd8);
+        }
+        return Data[i];
+    }
+};
+struct _H65 {
+    int pad[3];
+    int mc;
+    int pad2[298];
+    _Arr Arrs[1];
+    int __thiscall Sub_00654fe0(int idx);
+};
+int __thiscall _H65::Sub_00654fe0(int idx) {
+    if (idx != -1) return Arrs[mc](idx).m24;
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00655080 | Size: 174 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0065B910
+
+// ----------------------------------------------------------------------------
+// Address: 0x00655130 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00407f10();
+
+struct _HM00655130 { void Sub_00407f10(DWORD); };
+extern _HM00655130* __cdecl Sub_00c0e990(DWORD, DWORD);
+int __fastcall Sub_00655130(BYTE* self, void* _edx, DWORD a) {
+    _HM00655130* m = Sub_00c0e990(0xc, *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x10) + 0x10);
+    if (m) m->Sub_00407f10(a);
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 4) = 0;
+    return -1;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00655170 | Size: 98 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00654FE0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00655C80 | Size: 117 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x004F38E0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00655D00 | Size: 105 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x004F38E0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00656E70 | Size: 42 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0062fa70(...);
+extern int __cdecl Sub_00641660(...);
+void __fastcall Sub_00656E70(void* this_ptr, void* _edx)
+{
+    if (*reinterpret_cast<int*>(reinterpret_cast<char*>(this_ptr) + 0x8) != 3)
+    {
+        Sub_0062fa70(this_ptr, reinterpret_cast<void*>(0x16a4270));
+        return;
+    }
+
+    Sub_00641660(this_ptr, 4, 0, 0, reinterpret_cast<void*>(0x16a46b8));
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00656EA0 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00641660(...);
+int __fastcall Sub_00656EA0(void* this_ptr, void* _edx) {
+    return Sub_00641660(this_ptr, 4, 0, 0, (void*)0x16a46f8);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00656EC0 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00641660(...);
+int __fastcall Sub_00656EC0(void* this_ptr, void* _edx) {
+    return Sub_00641660(this_ptr, 8, 0, 0, (void*)0x16a4718);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00656EE0 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00641660(...);
+int __fastcall Sub_00656EE0(void* this_ptr, void* _edx) {
+    return Sub_00641660(this_ptr, 8, 0, 0, (void*)0x16a4738);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00656F00 | Size: 42 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0062fa70(...);
+extern int __cdecl Sub_00641660(...);
+void __fastcall Sub_00656F00(void* this_ptr, void* _edx)
+{
+    if (*reinterpret_cast<int*>(reinterpret_cast<char*>(this_ptr) + 0x8) != 3)
+    {
+        Sub_0062fa70(this_ptr, L"Invalid node used in vertex/hull/domain ");
+        return;
+    }
+
+    Sub_00641660(this_ptr, 4, 0, 0, L"Parameters.TangentLightVector");
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00656F30 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl fn_62fa70(void* self, void* msg);
+void __cdecl fn_6553c0(void* self, int a, int b, int c, void* msg);
+void __cdecl fn_641660(void* self, int a, int b, int c, void* msg);
+struct Cls656F30 {
+    int m0, m4, m8;
+    void __thiscall fn_656f30(int flag);
+};
+void __thiscall Cls656F30::fn_656f30(int flag) {
+    if (m8 != 3) {
+        fn_62fa70(this, (void*)0x16a4270);
+        return;
+    }
+    if (flag) {
+        fn_6553c0(this, 8, 0, 0, (void*)0x16a47d0);
+    } else {
+        fn_641660(this, 8, 0, 0, (void*)0x16a479c);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00656F90 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00656F30
+
+// ----------------------------------------------------------------------------
+// Address: 0x00657020 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00641660(...);
+int __fastcall Sub_00657020(void* this_ptr, void* _edx) {
+    return Sub_00641660(this_ptr, 4, 0, 0, (void*)0x16a48f8);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00657040 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00641660(...);
+int __fastcall Sub_00657040(void* this_ptr, void* _edx) {
+    return Sub_00641660(this_ptr, 0xf, 0, 0, 0x16a493c);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006573B0 | Size: 399 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007B79D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00658980 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00641660(...);
+int __fastcall Sub_00658980(void* this_ptr, void* _edx) {
+    return Sub_00641660(this_ptr, 8, 0, 0, (void*)0x16a5318);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065B720 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00641660(...);
+void __fastcall Sub_0065B720(void* this_ptr, void* _edx) {
+    Sub_00641660(this_ptr, 4, 0, 0, (void*)0x169c684);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065B740 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00641660(...);
+void __fastcall Sub_0065B740(void* this_ptr, void* _edx) {
+    Sub_00641660(this_ptr, 8, 0, 0, (void*)0x169c6a8);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065B760 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00641660(...);
+void __fastcall Sub_0065B760(void* this_ptr, void* _edx) {
+    Sub_00641660(this_ptr, 4, 0, 0, (void*)0x169c6d4);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065B780 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00641660(...);
+void __fastcall Sub_0065B780(void* this_ptr, void* _edx) {
+    Sub_00641660(this_ptr, 8, 0, 0, (void*)0x169c708);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065B8E0 | Size: 42 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0062fa70(...);
+extern int __cdecl Sub_00641660(...);
+void __fastcall Sub_0065B8E0(void* this_ptr, void* _edx)
+{
+    if (*reinterpret_cast<int*>(reinterpret_cast<char*>(this_ptr) + 0x8) == 3)
+    {
+        Sub_0062fa70(this_ptr, reinterpret_cast<const char*>(0x16a6118));
+        return;
+    }
+
+    Sub_00641660(this_ptr, 4, 0, 0, reinterpret_cast<const char*>(0x16a6088));
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065B910 | Size: 129 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" void __cdecl appFailAssert(const char*, const char*, int, const wchar_t*);
+extern "C" void __cdecl fn_6553c0(void*, int, int, int, const void*, int);
+struct Elem {
+    unsigned char pad[0x1c];
+    int m1c;
+    unsigned char pad2[0xc];
+};
+struct Arr { Elem* Data; int Num; int Max; };
+struct S {
+    virtual void v_0();
+    virtual void v_4();
+    virtual void v_8();
+    virtual void v_c();
+    virtual void v_10();
+    virtual void v_14();
+    virtual void v_18();
+    virtual void v_1c();
+    virtual void v_20();
+    virtual void v_24();
+    virtual void v_28();
+    virtual void v_2c();
+    virtual void v_30();
+    virtual void v_34();
+    virtual void v_38();
+    virtual void v_3c();
+    virtual void v_40();
+    virtual void v_44();
+    virtual void v_48();
+    virtual void v_4c();
+    virtual void v_50();
+    virtual void v_54();
+    virtual void v_58();
+    virtual void v_5c();
+    virtual void v_60();
+    virtual void v_64();
+    virtual void v_68();
+    virtual void v_6c();
+    virtual void v_70();
+    virtual void v_74();
+    virtual void v_78();
+    virtual void v_7c();
+    virtual void v_80();
+    virtual void v_84();
+    virtual void v_88();
+    virtual void v_8c();
+    virtual void v_90();
+    virtual void v_94();
+    virtual void v_98();
+    virtual void v_9c();
+    virtual void v_a0();
+    virtual void v_a4();
+    virtual void v_a8();
+    virtual void v_ac();
+    virtual void v_b0();
+    virtual void v_b4();
+    virtual void v_b8();
+    virtual void v_bc();
+    virtual void v_c0();
+    virtual void v_c4();
+    virtual void v_c8();
+    virtual void v_cc();
+    virtual void v_d0();
+    virtual void v_d4();
+    virtual void v_d8();
+    virtual void v_dc();
+    virtual void v_e0();
+    virtual void v_e4();
+    virtual void v_e8();
+    virtual void v_ec();
+    virtual void v_f0();
+    virtual void v_f4();
+    virtual void v_f8();
+    virtual void v_fc();
+    virtual void v_100();
+    virtual void v_104();
+    virtual void v_108();
+    virtual void v_10c();
+    virtual void v_110();
+    virtual void v_114();
+    virtual void v_118();
+    virtual void v_11c();
+    virtual void v_120();
+    virtual void v_124();
+    virtual void v_128();
+    virtual void v_12c();
+    virtual void v_130();
+    virtual void v_134();
+    virtual void v_138();
+    virtual void v_13c();
+    virtual void v_140();
+    virtual void v_144();
+    virtual void v_148();
+    virtual void v_14c();
+    virtual void v_150();
+    virtual void v_154();
+    virtual void v_158();
+    virtual void v_15c();
+    virtual void v_160();
+    virtual void v_164();
+    virtual void v_168();
+    virtual void v_16c();
+    virtual void v_170();
+    virtual void v_174();
+    virtual void v_178();
+    virtual void v_17c();
+    virtual void v_180();
+    virtual void v_184();
+    virtual void v_188();
+    virtual void v_18c();
+    virtual void v_190();
+    virtual void v_194();
+    virtual void v_198();
+    virtual void v_19c();
+    virtual void v_1a0();
+    virtual void v_1a4();
+    virtual int v1a8(int);
+    int m04, m08, m0c;
+    unsigned char pad[0x4a8];
+    Arr arr[1];
+    int __thiscall fn_654fe0(int);
+    void __thiscall fn_0065B910(int i);
+};
+void __thiscall S::fn_0065B910(int i) {
+    Arr* a = &arr[m0c];
+    if (i < 0) goto fail;
+    {
+        int n = *(volatile int*)&a->Num;
+        if (i >= n && (i != 0 || n != 0)) {
+        fail:
+            appFailAssert((const char*)0x16540b8, (const char*)0x16540e4, 0x263, (const wchar_t*)0x1653dd8);
+        }
+    }
+    int v = a->Data[i].m1c;
+    fn_6553c0(this, v, 0, fn_654fe0(i), (const void*)0x16a6184, v1a8(i));
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065B9A0 | Size: 129 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0065B910
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065BC20 | Size: 42 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0062fa70(...);
+extern int __cdecl Sub_00641660(...);
+void __fastcall Sub_0065BC20(void* this_ptr, void* _edx)
+{
+    if (*reinterpret_cast<int*>(reinterpret_cast<char*>(this_ptr) + 0x8) != 3)
+    {
+        Sub_0062fa70(this_ptr, L"Invalid node used in vertex/hull/domain ");
+        return;
+    }
+
+    Sub_00641660(this_ptr, 1, 0, 0, L"Parameters.VertexColor.x");
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065BDA0 | Size: 236 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007B79D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065BE90 | Size: 236 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007B79D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065BF90 | Size: 372 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007B44C0
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065C110 | Size: 236 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007B79D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065C200 | Size: 236 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007B79D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065C2F0 | Size: 236 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007B79D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065C3E0 | Size: 236 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007B79D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065C4D0 | Size: 236 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007B79D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065C5C0 | Size: 236 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007B79D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065C6B0 | Size: 236 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007B79D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065C7A0 | Size: 236 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007B79D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065C890 | Size: 236 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007B79D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065C980 | Size: 236 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007B79D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065E460 | Size: 9 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0065E460
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065F3B0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0065F3B0
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065FA40 | Size: 6 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __stdcall Sub_0065FA40() { return 23753456; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065FA50 | Size: 7 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct T_0065FA50 { int val; void Sub_0065FA50(); }; void T_0065FA50::Sub_0065FA50() { val = 23753568; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065FAA0 | Size: 33 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_006c3550();
+
+struct _Item { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14(); virtual void v15(); virtual void v16(); virtual void v17(); virtual void v18(); virtual void v19(); virtual void v20(); virtual void v21(); virtual void v22(); virtual void v23(); virtual void v24(); virtual void v25(); virtual void v26(); virtual void v27(); virtual void v28(); virtual void v29(void*); }; struct _H { int pad[19]; _Item* m4c; int __thiscall Sub_006c3550(int); int __thiscall Sub_0065faa0(int a); }; int __thiscall _H::Sub_0065faa0(int a) { m4c->v29(this); return Sub_006c3550(a); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065FAD0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __fastcall Sub_006b7fb0(void*);
+int __fastcall Sub_0065FAD0(void* self, void* _edx, DWORD a1) {
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x5c) = a1;
+    return Sub_006b7fb0(self);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065FAF0 | Size: 22 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_006b7fb0();
+
+struct _H { int pad[25]; float m64; void __thiscall Sub_006b7fb0(); void __thiscall Sub_0065faf0(float f); }; void __thiscall _H::Sub_0065faf0(float f) { m64 = f; Sub_006b7fb0(); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065FB10 | Size: 22 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_006b7fb0();
+
+struct _H { int pad[26]; float m68; void __thiscall Sub_006b7fb0(); void __thiscall Sub_0065fb10(float f); }; void __thiscall _H::Sub_0065fb10(float f) { m68 = f; Sub_006b7fb0(); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065FB30 | Size: 22 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_006b7fb0();
+
+struct _H { int pad[27]; float m6c; void __thiscall Sub_006b7fb0(); void __thiscall Sub_0065fb30(float f); }; void __thiscall _H::Sub_0065fb30(float f) { m6c = f; Sub_006b7fb0(); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065FB50 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_006b7fb0();
+
+struct _H { int pad[30]; unsigned int b0 : 1; unsigned int b1 : 1; void __thiscall Sub_006b7fb0(); void __thiscall Sub_0065fb50(unsigned int a); }; void __thiscall _H::Sub_0065fb50(unsigned int a) { b1 = a; Sub_006b7fb0(); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065FBA0 | Size: 50 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_0065FBA0(void* this_ptr, void* _edx)
+{
+    void** obj = static_cast<void**>(this_ptr);
+    void* ptr = *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(obj) + 0x8);
+
+    if (ptr)
+    {
+        void** global_obj = *reinterpret_cast<void***>(0x19f29a4);
+        if (!global_obj)
+        {
+            Init_004050f0();
+            global_obj = *reinterpret_cast<void***>(0x19f29a4);
+        }
+        (*reinterpret_cast<void(__thiscall***)(void*, void*)>(global_obj))[0xc / 4](global_obj, ptr);
+    }
+    *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(obj) + 0x8) = nullptr;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065FC10 | Size: 6 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __stdcall Sub_0065FC10() { return 23753636; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065FD80 | Size: 6 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __stdcall Sub_0065FD80() { return 23753860; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065FD90 | Size: 6 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __stdcall Sub_0065FD90() { return 23753888; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065FF10 | Size: 91 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x005B5810
+
+// ----------------------------------------------------------------------------
+// Address: 0x006602F0 | Size: 6 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __stdcall Sub_006602F0() { return 27897184; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00660330 | Size: 24 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00b7f560();
+
+struct _Sub { void __thiscall Sub_00b7f560(); }; struct _S { int pad[4]; _Sub* m10; unsigned char m14; }; void __stdcall Sub_00660330(_S* s) { if (!(s->m14 & 2)) s->m10->Sub_00b7f560(); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00660350 | Size: 9 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Tgt_014F64E0(int a1);
+int __cdecl Sub_00660350(int a1) {
+    return Tgt_014F64E0(a1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00660360 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00477860
+
+// ----------------------------------------------------------------------------
+// Address: 0x00660A70 | Size: 50 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x006622A0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00660AB0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0096a860(...);
+extern int __cdecl Sub_00944210(...);
+int __cdecl Sub_00660AB0()
+{
+    int* const g_ptr = reinterpret_cast<int*>(0x1AAD3D4);
+    int eax = *g_ptr;
+    if (eax == 0)
+    {
+        eax = Sub_0096a860(reinterpret_cast<const wchar_t*>(0x1653C58));
+        *g_ptr = eax;
+        Sub_00944210();
+        eax = *g_ptr;
+    }
+    return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00660AE0 | Size: 96 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x005444C0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00660B40 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0043C710
+
+// ----------------------------------------------------------------------------
+// Address: 0x00660B70 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00660B70
+
+// ----------------------------------------------------------------------------
+// Address: 0x00660BD0 | Size: 96 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00545220
+
+// ----------------------------------------------------------------------------
+// Address: 0x00660C30 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0043C710
+
+// ----------------------------------------------------------------------------
+// Address: 0x00660CD0 | Size: 96 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00545220
+
+// ----------------------------------------------------------------------------
+// Address: 0x00660D30 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0043C710
+
+// ----------------------------------------------------------------------------
+// Address: 0x00660E50 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00637750
+
+// ----------------------------------------------------------------------------
+// Address: 0x00660EB0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _Blk00660EB0 { DWORD d[16]; };
+void __fastcall Sub_00660EB0(BYTE* self, void* _edx, const _Blk00660EB0* src) {
+    *reinterpret_cast<_Blk00660EB0*>(reinterpret_cast<BYTE*>(self) + 0x80) = *src;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006614B0 | Size: 22 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __cdecl Sub_006614B0() {
+    void* obj = *reinterpret_cast<void***>(0x1a942b0);
+    void** vtbl = *reinterpret_cast<void***>(obj);
+    void(__thiscall* sub_538560)(void*) = reinterpret_cast<void(__thiscall*)(void*)>(vtbl[0x264 / 4]);
+    sub_538560(obj);
+    return 4;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006619A0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0064CEA0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00661AB0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x006377B0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00661BA0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x004682F0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00661D30 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x005EFF30
+
+// ----------------------------------------------------------------------------
+// Address: 0x00661D90 | Size: 52 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_005e5c20(...);
+extern int __cdecl Sub_005eb7a0(...);
+
+int __fastcall Sub_00661D90(void* this_ptr, void* _edx)
+{
+    DWORD* ptr = reinterpret_cast<DWORD*>(this_ptr);
+    DWORD eax = ptr[0x34 / 4];
+    DWORD esi = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(eax) + 0x48);
+
+    if (*reinterpret_cast<DWORD*>(0x1A989F0) == 0) {
+        int res = Sub_005eb7a0(reinterpret_cast<const wchar_t*>(0x1653C58));
+        *reinterpret_cast<DWORD*>(0x1A989F0) = res;
+        Sub_005e5c20();
+    }
+
+    return esi != *reinterpret_cast<DWORD*>(0x1A989F0);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00662250 | Size: 68 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x005764D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x006622A0 | Size: 63 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct A3 { char pad[0x18]; unsigned char f18; };
+int __cdecl Target(int a1, void*** a2, A3* a3) {
+    typedef int (__thiscall *Fn)(void*);
+    if (((Fn)((*a2)[0xf0/4]))(a2) != 2 && (a3->f18 & 2) && !((Fn)((*a2)[0x88/4]))(a2))
+        ((Fn)((*a2)[0x4c/4]))(a2);
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006622E0 | Size: 76 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x006622A0
+
+// ----------------------------------------------------------------------------
+// Address: 0x006624B0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00581F90
+
+// ----------------------------------------------------------------------------
+// Address: 0x00662560 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00662560
+
+// ----------------------------------------------------------------------------
+// Address: 0x00662590 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00662590
+
+// ----------------------------------------------------------------------------
+// Address: 0x006625C0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00580D80
+
+// ----------------------------------------------------------------------------
+// Address: 0x006625F0 | Size: 181 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x004059E0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00662F10 | Size: 12 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00662d80(...);
+int __fastcall Sub_00662f10(void* this_ptr, void* _edx) {
+    Sub_00662d80();
+    return *reinterpret_cast<int*>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006637F0 | Size: 13 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00663290(...);
+void __fastcall Sub_006637F0(void* this_ptr, void* _edx) {
+    if (--(*reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this_ptr) + 0x70)) != 0) {
+        return;
+    }
+    Sub_00663290(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00663800 | Size: 181 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x004059E0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00663B90 | Size: 181 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x004059E0
+
+// ----------------------------------------------------------------------------
+// Address: 0x006641D0 | Size: 102 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00406210
+
+// ----------------------------------------------------------------------------
+// Address: 0x00664240 | Size: 102 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Out406 {
+    virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4();
+    virtual void __thiscall v14(int, int);
+};
+struct Cls4061A0 {
+    int pad0;
+    int m4, m8;
+    char pad1[0x14];
+    int m20, m24;
+    char pad2[0x10];
+    int m38;
+    void __thiscall Sub_00664240(Out406* a);
+};
+void __thiscall Cls4061A0::Sub_00664240(Out406* a) {
+    a->v14(m4 * 0x4c, m8 * 0x4c);
+    a->v14((m20 / 32) * 4, (m24 / 32) * 4);
+    a->v14(m38 * 4, m38 * 4);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00664690 | Size: 51 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_00664690(void* this_ptr, void* _edx) {
+    void* dest = *reinterpret_cast<void**>((BYTE*)this_ptr + 0x4);
+    float* src = reinterpret_cast<float*>(this_ptr);
+    
+    *reinterpret_cast<float*>((BYTE*)dest + 0x44) = src[2];
+    *reinterpret_cast<float*>((BYTE*)dest + 0x48) = src[3];
+    *reinterpret_cast<float*>((BYTE*)dest + 0x4c) = src[4];
+    *reinterpret_cast<float*>((BYTE*)dest + 0x50) = src[5];
+    *reinterpret_cast<float*>((BYTE*)dest + 0x54) = src[6];
+    *reinterpret_cast<float*>((BYTE*)dest + 0x58) = src[7];
+    *reinterpret_cast<float*>((BYTE*)dest + 0x5c) = src[8];
+    
+    return 0x24;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006649E0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void* __cdecl GMalloc_Init();
+extern void*** g_GMalloc;
+struct Target_010FC1F0 {
+    void BaseDtor();
+    Target_010FC1F0* Sub_006649E0(char flags);
+};
+Target_010FC1F0* Target_010FC1F0::Sub_006649E0(char flags) {
+    BaseDtor();
+    if (flags & 1) {
+        if (!g_GMalloc) GMalloc_Init();
+        typedef void (__thiscall *tFree_010FC1F0)(void*, void*);
+        ((tFree_010FC1F0)(*g_GMalloc)[3])(g_GMalloc, this);
+    }
+    return this;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00665190 | Size: 55 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00489360();
+
+struct FString { int a, b, c; ~FString(); };
+FString __cdecl Sub_00489360(int a2, int a3, int a4, int a5, int a6, int a7);
+FString __cdecl Target(int a2, int a3, int a4, int a5, int a6, int a7) {
+    return Sub_00489360(a2, a3, a4, a5, a6, a7);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006666A0 | Size: 45 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __thiscall Sub_006661c0(void* this_ptr, const wchar_t* fmt, const wchar_t* str, void* arg);
+
+int __thiscall Sub_006666A0(void* this_ptr, int a1) {
+    volatile int f = 0;
+    int result = Sub_006661c0(this_ptr, L"LocalShaderCache", L"%s%s-%s.%s", reinterpret_cast<void*>(a1));
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006666D0 | Size: 45 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x006666A0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00666DD0 | Size: 110 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00666DD0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00666E40 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x004041B0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00667650 | Size: 96 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x005384D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x006676B0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0043C710
+
+// ----------------------------------------------------------------------------
+// Address: 0x00667F80 | Size: 26 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0055ed00();
+
+struct _Sub { void __thiscall Sub_0055ed00(int*, int); }; struct _S { int pad[6]; _Sub m18; }; int* __cdecl Sub_00667f80(int* out, _S* s) { s->m18.Sub_0055ed00(out, 2); return out; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00669810 | Size: 497 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007BC050
+
+// ----------------------------------------------------------------------------
+// Address: 0x0066A570 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0066A570
+
+// ----------------------------------------------------------------------------
+// Address: 0x0066A730 | Size: 57 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0055f870();
+
+struct _H567490 { void Sub_0055f870(); };
+void* __fastcall Sub_0066A730(void* self, void* _edx, int flags) {
+    reinterpret_cast<_H567490*>(self)->Sub_0055f870();
+    if ((flags & 1) && self) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        (*reinterpret_cast<void(__thiscall***)(void*, void*)>(g_GlobalObj_19f29a4))[3](g_GlobalObj_19f29a4, self);
+    }
+    return self;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0066A770 | Size: 57 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0055f870();
+
+struct _H567490 { void Sub_0055f870(); };
+void* __fastcall Sub_0066A770(void* self, void* _edx, int flags) {
+    reinterpret_cast<_H567490*>(self)->Sub_0055f870();
+    if ((flags & 1) && self) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        (*reinterpret_cast<void(__thiscall***)(void*, void*)>(g_GlobalObj_19f29a4))[3](g_GlobalObj_19f29a4, self);
+    }
+    return self;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0066AFE0 | Size: 158 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00693970
+
+// ----------------------------------------------------------------------------
+// Address: 0x0066B080 | Size: 34 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0066B080
+
+// ----------------------------------------------------------------------------
+// Address: 0x0066B450 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* __fastcall Sub_006676E0(void* this_ptr);
+void __cdecl Init_004050f0();
+
+int __cdecl Sub_0066B450()
+{
+    void* obj = g_GlobalObj_19f29a4;
+    if (!obj)
+    {
+        Init_004050f0();
+        obj = g_GlobalObj_19f29a4;
+    }
+    void** vtable = *reinterpret_cast<void***>(obj);
+    void* result = (*reinterpret_cast<void*(__thiscall***)(void*, int, int)>(obj))[4 / 4](obj, 0x158, 4);
+    if (result)
+    {
+        return reinterpret_cast<int>(Sub_006676E0(result));
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0066B490 | Size: 57 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0066B490(...);
+struct _H567490 { void Sub_0066B490(); };
+void* __fastcall Sub_0066B490(void* self, void* _edx, int flags) {
+    reinterpret_cast<_H567490*>(self)->Sub_0066B490();
+    if ((flags & 1) && self) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        (*reinterpret_cast<void(__thiscall***)(void*, void*)>(g_GlobalObj_19f29a4))[3](g_GlobalObj_19f29a4, self);
+    }
+    return self;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0066B790 | Size: 181 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x004059E0
+
+// ----------------------------------------------------------------------------
+// Address: 0x0066B850 | Size: 181 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x004059E0
+
+// ----------------------------------------------------------------------------
+// Address: 0x0066C920 | Size: 147 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00415540
+
+// ----------------------------------------------------------------------------
+// Address: 0x0066CAF0 | Size: 147 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00415540
+
+// ----------------------------------------------------------------------------
+// Address: 0x0066CD70 | Size: 89 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct HashAlloc {
+    int Inline;
+    int* Secondary;
+    inline int* Get() {
+        int* s = Secondary;
+        unsigned int m = (unsigned int)(-(int)(s == 0));
+        return (int*)(((unsigned int)this & m) | (unsigned int)s);
+    }
+};
+struct ClsT {
+    char pad[0x30];
+    HashAlloc Hash;
+    int HashSize;
+    void __thiscall fn_66b0b0(int a);
+    int __thiscall fn_e5b8b0(int a, int b);
+    void __thiscall Sub_0066CD70(int a);
+};
+void __thiscall ClsT::Sub_0066CD70(int a) {
+    fn_66b0b0(a);
+    if (!fn_e5b8b0(a, 1)) {
+        if (HashSize) {
+            for (int i = 0; i < HashSize; i++) {
+                Hash.Get()[i & (HashSize - 1)] = -1;
+            }
+        }
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0066D640 | Size: 107 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FMalloc {
+    virtual void* __thiscall dtor(int) = 0;
+    virtual void* __thiscall Malloc(unsigned int, unsigned int) = 0;
+    virtual void* __thiscall Realloc(void*, unsigned int, unsigned int) = 0;
+    virtual void __thiscall Free(void*) = 0;
+};
+void __cdecl fn_4050f0();
+#define GMalloc (*(FMalloc**)0x019F29A4)
+
+struct HashAlloc {
+    int Inline;
+    int* Secondary;
+    inline void Resize(int NewMax) {
+        int* Old = Secondary;
+        if (Old || NewMax) {
+            FMalloc* m = GMalloc;
+            if (!m) {
+                fn_4050f0();
+                m = GMalloc;
+            }
+            Secondary = (int*)m->Realloc(Old, NewMax * 4, 8);
+        }
+    }
+};
+
+struct SetObj {
+    int pad0;
+    int m4;
+    char pad1[0xc];
+    int m14;
+    char pad2[0x14];
+    int m2c;
+    HashAlloc Hash;
+    int m38;
+    void __thiscall fn_9056d0(int a, int b);
+};
+void __cdecl fn_66a910(SetObj*, SetObj*);
+SetObj* __cdecl Sub_0066D640(SetObj* dst, SetObj* src) {
+    fn_66a910(dst, src);
+    if (dst->m14) {
+        if (src->Hash.Secondary) {
+            src->Hash.Resize(0);
+        }
+        src->m38 = 0;
+        src->fn_9056d0(src->m4 - src->m2c, 0);
+    }
+    return dst;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0066E470 | Size: 9 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0066E470
+
+// ----------------------------------------------------------------------------
+// Address: 0x0066E9C0 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_008B8AB0();
+
+struct P { int a, b; };
+struct H { void __thiscall Sub_008B8AB0(int* p1, P* p2, int z); };
+struct Obj {
+    char pad[0x7c];
+    H f7c;
+};
+void __cdecl Target(int a1, int a2, int a3) {
+    Obj* p = ((Obj**)0x1a9a3ac)[a3];
+    if (p) {
+        P q;
+        q.a = a1;
+        q.b = a2;
+        p->f7c.Sub_008B8AB0(&a3, &q, 0);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0066FFB0 | Size: 169 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00B86BD0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00671100 | Size: 129 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00577F20
+
+// ----------------------------------------------------------------------------
+// Address: 0x00671190 | Size: 129 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00577F20
+
+// ----------------------------------------------------------------------------
+// Address: 0x00671220 | Size: 129 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00577F20
+
+// ----------------------------------------------------------------------------
+// Address: 0x006712B0 | Size: 129 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00577F20
+
+// ----------------------------------------------------------------------------
+// Address: 0x00671340 | Size: 484 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00578160
+
+// ----------------------------------------------------------------------------
+// Address: 0x00671530 | Size: 484 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00578160
+
+// ----------------------------------------------------------------------------
+// Address: 0x00671720 | Size: 484 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00578160
+
+// ----------------------------------------------------------------------------
+// Address: 0x00671910 | Size: 484 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00578160
+
+// ----------------------------------------------------------------------------
+// Address: 0x00672180 | Size: 80 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00578EC0
+
+// ----------------------------------------------------------------------------
+// Address: 0x006721D0 | Size: 47 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00578F10
+
+// ----------------------------------------------------------------------------
+// Address: 0x00672DB0 | Size: 6 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __stdcall Sub_00672DB0() { return 96; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00673040 | Size: 424 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x007B79D0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00674900 | Size: 51 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00B7F560();
+
+struct H {
+    char pad0[0x3c];
+    int f3c;
+    char pad1[0x98 - 0x40];
+    void* f98;
+    void __thiscall Sub_00B7F560();
+};
+struct A {
+    char pad[0x10];
+    H* f10;
+};
+struct S {
+    void __thiscall Target(A* a1);
+};
+void __thiscall S::Target(A* a1) {
+    if (a1->f10->f98 == this) {
+        a1->f10->f98 = 0;
+        a1->f10->f3c &= ~0x20000;
+        a1->f10->Sub_00B7F560();
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00674940 | Size: 74 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Inner {
+    char pad[0x3c];
+    unsigned int pad_bits : 17;
+    unsigned int b17 : 1;
+    char pad2[0x84 - 0x40];
+    int f84;
+    char pad3[0x98 - 0x88];
+    void* f98;
+    void __thiscall fn();
+};
+struct Outer { char pad[0x10]; Inner* f10; };
+struct S {
+    char pad[0x148];
+    int f148;
+    char pad2[0x3ec - 0x14c];
+    unsigned int f3ec;
+    void __thiscall Target(Outer* o);
+};
+void __thiscall S::Target(Outer* o) {
+    if (f148 && f148 == o->f10->f84) {
+        o->f10->f98 = this;
+        o->f10->b17 = f3ec;
+        o->f10->fn();
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00674990 | Size: 20 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void* __fastcall Sub_00674990(BYTE* self, void* _edx, int idx) {
+    return self + 0x25c + idx * 0x64;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00674B50 | Size: 127 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0054D0C0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00674BD0 | Size: 127 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0054D0C0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00674C50 | Size: 127 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0054D0C0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00674CD0 | Size: 127 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0054D0C0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00674D50 | Size: 127 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0054D0C0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00674F00 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00674F00
+
+// ----------------------------------------------------------------------------
+// Address: 0x00675000 | Size: 127 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0054D0C0
+
+// ----------------------------------------------------------------------------
+// Address: 0x006752B0 | Size: 127 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0054D0C0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00675550 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00675550
+
+// ----------------------------------------------------------------------------
+// Address: 0x00675B60 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00675B60
+
+// ----------------------------------------------------------------------------
+// Address: 0x00675C30 | Size: 56 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00675760();
+extern int __cdecl Sub_00AC1410();
+extern int __cdecl Sub_00B29890();
+
+int __stdcall Sub_00675760(void* a1);
+int __cdecl Sub_00AC1410(void* a1, void* p);
+void __cdecl Sub_00B29890(void* a1, void* p);
+struct S {
+    char pad0[0x74];
+    char f74[0x20];
+    char f94[4];
+    int __thiscall Target(void* a1);
+};
+int __thiscall S::Target(void* a1) {
+    int r = Sub_00675760(a1);
+    r |= Sub_00AC1410(a1, f74);
+    Sub_00B29890(a1, f94);
+    return r;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00675C70 | Size: 87 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __stdcall fn_675760(void*);
+void __cdecl fn_661be0(void*, int*);
+void __cdecl fn_bcf240(void*, int*);
+void __cdecl fn_b29c10(void*, int*);
+struct Cls675C70 {
+    char pad0[0x74];
+    int m74, m78, m7c, m80;
+    char pad1[0x20];
+    int ma4;
+    int __thiscall fn_675c70(void* a);
+};
+int __thiscall Cls675C70::fn_675c70(void* a) {
+    int r = fn_675760(a);
+    fn_661be0(a, &m74);
+    fn_661be0(a, &m78);
+    fn_661be0(a, &m7c);
+    fn_bcf240(a, &m80);
+    fn_b29c10(a, &ma4);
+    return r;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00675CD0 | Size: 184 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x004059E0
+
+// ----------------------------------------------------------------------------
+// Address: 0x006783D0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x0046D4E0
+
+// ----------------------------------------------------------------------------
+// Address: 0x00678410 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00675cd0(...);
+extern int __cdecl Sub_0065ff10(...);
+int __cdecl Sub_00678410()
+{
+    int* const g_ptr = reinterpret_cast<int*>(0x1A9A468);
+    int eax = *g_ptr;
+    if (eax == 0)
+    {
+        eax = Sub_00675cd0(reinterpret_cast<const wchar_t*>(0x1653C58));
+        *g_ptr = eax;
+        Sub_0065ff10();
+        eax = *g_ptr;
+    }
+    return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00678440 | Size: 63 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern DWORD g_Dword_019f7ec0;
+extern DWORD __cdecl Sub_004764f0(DWORD);
+extern void __cdecl Sub_00453ff0();
+extern int __cdecl Sub_004b7500(DWORD, int, int, int);
+
+int __cdecl Sub_00678440(int a1, int a2, int a3) {
+    if (!g_Dword_019f7ec0) {
+        g_Dword_019f7ec0 = Sub_004764f0(0x1653c58);
+        Sub_00453ff0();
+    }
+    return Sub_004b7500(g_Dword_019f7ec0, a1, a2, a3);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00678C10 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __cdecl Sub_00678480(int);
+DWORD __cdecl Sub_00678C10(int i) {
+    if (!reinterpret_cast<DWORD*>(0x1a9a3ac)[i]) Sub_00678480(i);
+    return reinterpret_cast<DWORD*>(0x1a9a3c8)[i];
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00678C40 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+match:0x00678C10
+
+// ----------------------------------------------------------------------------
+// Address: 0x00679CD0 | Size: 107 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FMalloc {
+    virtual void* __thiscall dtor(int) = 0;
+    virtual void* __thiscall Malloc(unsigned int, unsigned int) = 0;
+    virtual void* __thiscall Realloc(void*, unsigned int, unsigned int) = 0;
+    virtual void __thiscall Free(void*) = 0;
+};
+void __cdecl fn_4050f0();
+#define GMalloc (*(FMalloc**)0x019F29A4)
+
+struct HashAlloc {
+    int Inline;
+    int* Secondary;
+    inline void Resize(int NewMax) {
+        int* Old = Secondary;
+        if (Old || NewMax) {
+            FMalloc* m = GMalloc;
+            if (!m) {
+                fn_4050f0();
+                m = GMalloc;
+            }
+            Secondary = (int*)m->Realloc(Old, NewMax * 4, 8);
+        }
+    }
+};
+
+struct SetObj {
+    int pad0;
+    int m4;
+    char pad1[0xc];
+    int m14;
+    char pad2[0x14];
+    int m2c;
+    HashAlloc Hash;
+    int m38;
+    void __thiscall fn_9056d0(int a, int b);
+};
+void __cdecl fn_6792a0(SetObj*, SetObj*);
+SetObj* __cdecl Sub_00679CD0(SetObj* dst, SetObj* src) {
+    fn_6792a0(dst, src);
+    if (dst->m14) {
+        if (src->Hash.Secondary) {
+            src->Hash.Resize(0);
+        }
+        src->m38 = 0;
+        src->fn_9056d0(src->m4 - src->m2c, 0);
+    }
+    return dst;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00679E40 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0064E870();
+extern int __cdecl Sub_00679CD0();
+
+struct V {
+    virtual void f0();
+    virtual void __thiscall vf04(void* p, int one);
+};
+void __cdecl Sub_00679CD0(V* a1, void* self);
+void __cdecl Sub_0064E870(int a2, int z, V* a1);
+struct S {
+    char pad[0x3c];
+    char f3c[4];
+    void __thiscall Target(V* a1, int a2);
+};
+void __thiscall S::Target(V* a1, int a2) {
+    a1->vf04(f3c, 1);
+    Sub_00679CD0(a1, this);
+    Sub_0064E870(a2, 0, a1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0067AF00 | Size: 26 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __cdecl Sub_0067AF00(int a1) {
+    if (a1 == 0 || a1 == 3) return 1;
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0067AFC0 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_006e21e0();
+
+struct _H { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14(); virtual void v15(); virtual void v16(); virtual void v17(); virtual void v18(); virtual void v19(); virtual void v20(); virtual void v21(); virtual void v22(); virtual void v23(); virtual void v24(); virtual void v25(); virtual void v26(); virtual void v27(); virtual void v28(); virtual void v29(); virtual void v30(); virtual void v31(); virtual void v32(); virtual void v33(); virtual void v34(); virtual void v35(); virtual void v36(); virtual void v37(); virtual void v38(); virtual void v39(); virtual void v40(); virtual void v41(); virtual void v42(); virtual void v43(); virtual void v44(); virtual void v45(); virtual void v46(); virtual void v47(); virtual void v48(); virtual void v49(); virtual void v50(); virtual void v51(); virtual void v52(); virtual void v53(); virtual void v54(); virtual void v55(); virtual void v56(); virtual void v57(); virtual void v58(); virtual void v59(); virtual void v60(); virtual void v61(); virtual void v62(); virtual void v63(); virtual void v64(); virtual void v65(); virtual void v66(); virtual void v67(); virtual void v68(); virtual void v69(); virtual void v70(); virtual void v71(); virtual void v72(); virtual void v73(); virtual void v74(); virtual void v75(); virtual void v76(); virtual void v77(); virtual void v78(); virtual void v79(); virtual void v80(); virtual void v81(); virtual void v82(); virtual void v83(); virtual void v84(); virtual void v85(); virtual void v86(); virtual void v87(); virtual void v88(); virtual void v89(); virtual void v90(); virtual void v91(); virtual void v92(); virtual void v93(); virtual void v94(); virtual void v95(); virtual void v96(); virtual void v97(); virtual void v98(); virtual void v99(); virtual void v100(); virtual void v101(); virtual void v102(); virtual void v103(); virtual void v104(); virtual void v105(); virtual void v106(); virtual void v107(); virtual void v108(); virtual void v109(); virtual void v110(); virtual void v111(); virtual void v112(); virtual void v113(); virtual void v114(); virtual void v115(); virtual void v116(); virtual void v117(); virtual void v118(); virtual void v119(); virtual void v120(); virtual void v121(); virtual void v122(); virtual void v123(); virtual void v124(); virtual void v125(); virtual void v126(); virtual void v127(); virtual void v128(); virtual void v129(); virtual void v130(); virtual void v131(); virtual void v132(); virtual void v133(); virtual void v134(); virtual void v135(); virtual void v136(); virtual void v137(); virtual void v138(); virtual void v139(); virtual void v140(); virtual void v141(); virtual void v142(); virtual void v143(); virtual void v144(); virtual void v145(); virtual void v146(); virtual void v147(); virtual void v148(); virtual void v149(); virtual void v150(); virtual void v151(); virtual void v152(); virtual void v153(); virtual void v154(); virtual void v155(); virtual void v156(); virtual void v157(); virtual void v158(); virtual void v159(); virtual void v160(); virtual void v161(); virtual void v162(); virtual void v163(); virtual void v164(); virtual void v165(); virtual void v166(); virtual void v167(); virtual void v168(); virtual void v169(); virtual void v170(); virtual void v171(); virtual void v172(); virtual void v173(); virtual void v174(); virtual void v175(); virtual void v176(); virtual void v177(); virtual void v178(); virtual void v179(); virtual void v180(); virtual void v181(); virtual void v182(); virtual void v183(); virtual void v184(); virtual void v185(); virtual void v186(); virtual void v187(); virtual void v188(); virtual void v189(); virtual void v190(); virtual void v191(); virtual void v192(); virtual void v193(); virtual void v194(); virtual void v195(); virtual void v196(); virtual void v197(); virtual void v198(); virtual void v199(); virtual void v200(); virtual void v201(); virtual void v202(); virtual void v203(); virtual void v204(); virtual void v205(); virtual void v206(); virtual void v207(); virtual void v208(); virtual void v209(); virtual void v210(); virtual void v211(); virtual void v212(); virtual void v213(); virtual void v214(); virtual void v215(); virtual void v216(); virtual void v217(); virtual void v218(); virtual void v219(); virtual void v220(); virtual void v221(); virtual void v222(); virtual void v223(); virtual void v224(); virtual void v225(); virtual void v226(); virtual void v227(); virtual void v228(); virtual void v229(); virtual void v230(); virtual void v231(); virtual void v232(); virtual void v233(); virtual void v234(); virtual void v235(); virtual void v236(); virtual void v237(); virtual void v238(); virtual void v239(); virtual void v240(); virtual void v241(); virtual void v242(); virtual void v243(); virtual void v244(); virtual void v245(); virtual void v246(); virtual void v247(); virtual void v248(); virtual void v249(); virtual void v250(); virtual void v251(); virtual void v252(); virtual void v253(); virtual void v254(); virtual void v255(); virtual void v256(); virtual void v257(); virtual void v258(); virtual void v259(); virtual void v260(); virtual void v261(); virtual void v262(); virtual void v263(); virtual void v264(); virtual void v265(); virtual void v266(); virtual void v267(); virtual void v268(); virtual void v269(); virtual void v270(); virtual void v271(); virtual void v272(); virtual int v273(int); void __thiscall Sub_006e21e0(int); int __thiscall Sub_0067afc0(int a); }; int __thiscall _H::Sub_0067afc0(int a) { Sub_006e21e0(a); return v273(a); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x0067AFF0 | Size: 34 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_006c1680();
+
+struct _H0067AFF0 { void Sub_006c1680(DWORD); };
+void __fastcall Sub_0067AFF0(BYTE* self, void* _edx, DWORD a) {
+    reinterpret_cast<_H0067AFF0*>(self)->Sub_006c1680(a);
+    reinterpret_cast<void(__thiscall*)(void*, DWORD)>((*reinterpret_cast<void***>(self))[273])(self, 1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0067B110 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0059c640();
+
+struct _H { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14(); virtual void v15(); virtual void v16(); virtual void v17(); virtual void v18(); virtual void v19(); virtual void v20(); virtual void v21(); virtual void v22(); virtual void v23(); virtual void v24(); virtual void v25(); virtual void v26(); virtual void v27(); virtual void v28(); virtual void v29(); virtual void v30(); virtual void v31(); virtual void v32(); virtual void v33(); virtual void v34(); virtual void v35(); virtual void v36(); virtual void v37(); virtual void v38(); virtual void v39(); virtual void v40(); virtual void v41(); virtual void v42(); virtual void v43(); virtual void v44(); virtual void v45(); virtual void v46(); virtual void v47(); virtual void v48(); virtual void v49(); virtual void v50(); virtual void v51(); virtual void v52(); virtual void v53(); virtual void v54(); virtual void v55(); virtual void v56(); virtual void v57(); virtual void v58(); virtual void v59(); virtual void v60(); virtual void v61(); virtual void v62(); virtual void v63(); virtual void v64(); virtual void v65(); virtual void v66(); virtual void v67(); virtual void v68(); virtual void v69(); virtual void v70(); virtual void v71(); virtual void v72(); virtual void v73(); virtual void v74(); virtual void v75(); virtual void v76(); virtual void v77(); virtual void v78(); virtual void v79(); virtual void v80(); virtual void v81(); virtual void v82(); virtual void v83(); virtual void v84(); virtual void v85(); virtual void v86(); virtual void v87(); virtual void v88(); virtual void v89(); virtual void v90(); virtual void v91(); virtual void v92(); virtual void v93(); virtual void v94(); virtual void v95(); virtual void v96(); virtual void v97(); virtual void v98(); virtual void v99(); virtual void v100(); virtual void v101(); virtual void v102(); virtual void v103(); virtual void v104(); virtual void v105(); virtual void v106(); virtual void v107(); virtual void v108(); virtual void v109(); virtual void v110(); virtual void v111(); virtual void v112(); virtual void v113(); virtual void v114(); virtual void v115(); virtual void v116(); virtual void v117(); virtual void v118(); virtual void v119(); virtual void v120(); virtual void v121(); virtual void v122(); virtual void v123(); virtual void v124(); virtual void v125(); virtual void v126(); virtual void v127(); virtual void v128(); virtual void v129(); virtual void v130(); virtual void v131(); virtual void v132(); virtual void v133(); virtual void v134(); virtual void v135(); virtual void v136(); virtual void v137(); virtual void v138(); virtual void v139(); virtual void v140(); virtual void v141(); virtual void v142(); virtual void v143(); virtual void v144(); virtual void v145(); virtual void v146(); virtual void v147(); virtual void v148(); virtual void v149(); virtual void v150(); virtual void v151(); virtual void v152(); virtual void v153(); virtual void v154(); virtual void v155(); virtual void v156(); virtual void v157(); virtual void v158(); virtual void v159(); virtual void v160(); virtual void v161(); virtual void v162(); virtual void v163(); virtual void v164(); virtual void v165(); virtual void v166(); virtual void v167(); virtual void v168(); virtual void v169(); virtual void v170(); virtual void v171(); virtual void v172(); virtual void v173(); virtual void v174(); virtual void v175(); virtual void v176(); virtual void v177(); virtual void v178(); virtual void v179(); virtual void v180(); virtual void v181(); virtual void v182(); virtual void v183(); virtual void v184(); virtual void v185(); virtual void v186(); virtual void v187(); virtual void v188(); virtual void v189(); virtual void v190(); virtual void v191(); virtual void v192(); virtual void v193(); virtual void v194(); virtual void v195(); virtual void v196(); virtual void v197(); virtual void v198(); virtual void v199(); virtual void v200(); virtual void v201(); virtual void v202(); virtual void v203(); virtual void v204(); virtual void v205(); virtual void v206(); virtual void v207(); virtual void v208(); virtual void v209(); virtual void v210(); virtual void v211(); virtual void v212(); virtual void v213(); virtual void v214(); virtual void v215(); virtual void v216(); virtual void v217(); virtual void v218(); virtual void v219(); virtual void v220(); virtual void v221(); virtual void v222(); virtual void v223(); virtual void v224(); virtual void v225(); virtual void v226(); virtual void v227(); virtual void v228(); virtual void v229(); virtual void v230(); virtual void v231(); virtual void v232(); virtual void v233(); virtual void v234(); virtual void v235(); virtual void v236(); virtual void v237(); virtual void v238(); virtual void v239(); virtual void v240(); virtual void v241(); virtual void v242(); virtual void v243(); virtual void v244(); virtual void v245(); virtual void v246(); virtual void v247(); virtual void v248(); virtual void v249(); virtual void v250(); virtual void v251(); virtual void v252(); virtual void v253(); virtual void v254(); virtual void v255(); virtual void v256(); virtual void v257(); virtual void v258(); virtual void v259(); virtual void v260(); virtual void v261(); virtual void v262(); virtual void v263(); virtual void v264(); virtual void v265(); virtual void v266(); virtual void v267(); virtual void v268(); virtual void v269(); virtual void v270(); virtual void v271(); virtual void v272(); virtual void v273(); virtual void v274(); virtual void v275(); virtual void v276(); virtual void v277(); virtual void v278(); virtual void v279(); virtual void v280(); virtual void v281(); virtual void v282(); virtual void v283(); virtual void v284(); virtual void v285(); virtual void v286(); virtual void v287(); int __thiscall Sub_0059c640(int); int __thiscall Sub_0067b110(int a); }; int __thiscall _H::Sub_0067b110(int a) { v287(); return Sub_0059c640(a); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x0067B2E0 | Size: 6 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __stdcall Sub_0067B2E0() { return 23766416; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x0067B2F0 | Size: 8 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __stdcall Sub_0067B2F0(int a0, int a1, int a2, int a3, int a4) { return 1; }
+

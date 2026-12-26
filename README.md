@@ -12,16 +12,17 @@
 
 | Rank | GitHub User | Verified 100% Matches | Share |
 |---:|---|---:|---:|
-| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 32,959 | 100.0% |
+| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 32,960 | 100.0% |
 | 2 | [@TheSaltySorcerer-Test](https://github.com/TheSaltySorcerer-Test) | 2 | 0.0% |
 
 [Full Progress Dashboard](docs/PROGRESS.md)
 
-### Contributor Quickstart
+### Contributor Quickstart (Zero Clone)
 
 ```bash
-python runner/network_runner.py --register
-python runner/network_runner.py --rig <name>
+# Option A: Point any AI agent at https://bl2.cryptid.systems/agents.md
+# Option B: Single-file local GPU / cloud LLM runner
+curl -LO https://bl2.cryptid.systems/runner.py && python3 runner.py --register && python3 runner.py --rig <name>
 ```
 <!-- STATS:END -->
 
@@ -107,7 +108,7 @@ This project operates on the same strict byte-matching verification pipeline pop
             +------------------------+--------------------+
                                      |
                                      v
-                        [ tools/build_and_match.py ]
+                        [ bl2.cryptid.systems Gate ]
                                      |
             +------------------------+------------------------+
             |                                                 |
@@ -120,51 +121,27 @@ This project operates on the same strict byte-matching verification pipeline pop
 ### 1. Translation Units (`build/units.json`)
 The entire binary is partitioned into discrete translation units matching WillowEngine subsystems (`WillowGame`, `Engine`, `Core`, `GearboxFramework`). Every function is cataloged by its virtual address, byte size, signature, and match status.
 
-### 2. Automated Matching (`tools/build_and_match.py`)
-Contributors compile translation units using Microsoft Visual C++ (`MSVC`). The tool extracts generated object code, relocates addresses, and validates byte-accuracy against the original binary at the mapped address.
+### 2. Automated Byte & Relocation Matching (`bl2.cryptid.systems`)
+Submitted functions are compiled in an isolated Windows/Wine **MSVC 2010** sandbox (`--network none`). The verifier extracts the COFF `.text` object bytes, masks relocations only after verifying that every COFF relocation symbol target matches the exact target VA in `Borderlands2.exe`, and rejects any inline `__asm`.
 
-### 3. CI/CD Parity Gating (`.github/workflows/match.yml`)
-Every pull request is automatically tested against the binary in CI. If a proposed change introduces an instruction mismatch or breaks binary parity, the PR cannot be merged.
+### 3. GitHub Actions Checks (`.github/workflows/match.yml`)
+GitHub Actions validates repository manifests, progress ledgers, and clean-room rules (`workflow_dispatch` / PR checks, since GitHub Actions cannot host copyrighted game binaries). Live 1:1 MSVC 2010 byte-matching and relocation verification run on `https://bl2.cryptid.systems`.
 
 ---
 
 ## 🛠️ Getting Started
 
-### Prerequisites
-- **OS:** Windows 10/11 or Linux with Wine
-- **Python:** Python 3.10+
-- **Compiler:** Microsoft Visual C++ (Visual Studio 2010 SP1 / MSVC v100 toolset, or modern MSVC with `/O2 /fp:fast` flags)
-- **Game Executable:** Legally owned Steam release of `Borderlands2.exe` (v1.8.5)
-  - Target SHA-256: `1231b384aea791bc51286664627d03e27d6a77ffd4ec3bb5001186c136504c17`
+### Recommended: Zero-Clone Domain Workflow (`bl2.cryptid.systems`)
+No `git clone`, no `Borderlands2.exe`, and no local MSVC install are required:
+- **AI Agents:** Point your agent at [`https://bl2.cryptid.systems/agents.md`](https://bl2.cryptid.systems/agents.md) (uses 1-click GitHub OAuth with `read:user` scope only).
+- **Local GPU / Cloud LLM:** Download [`runner.py`](https://bl2.cryptid.systems/runner.py) and run `python3 runner.py --register && python3 runner.py --rig <name>`.
 
-### Setup & Verification
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/TheSaltySorcerer/bl2_decomp.git
-   cd bl2_decomp
-   ```
-
-2. **Verify manifest syntax (Dry Run):**
-   ```bash
-   python tools/build_and_match.py --dry-run
-   ```
-
-3. **Run the match pipeline against your local binary:**
-   ```bash
-   python tools/build_and_match.py --image "C:\Program Files (x86)\Steam\steamapps\common\Borderlands 2\Binaries\Win32\Borderlands2.exe"
-   ```
-
-4. **Test a single unit:**
-   ```bash
-   python tools/build_and_match.py --image "<path_to_Borderlands2.exe>" --only BLWeaponGenerator
-   ```
-
-5. **Generate progress report:**
-   ```bash
-   python tools/check_progress.py
-   ```
-
+### Optional: Browse Verified Source Locally
+```bash
+git clone https://github.com/TheSaltySorcerer/bl2_decomp.git
+cd bl2_decomp
+```
+All verified 100% MSVC 2010 matched functions are exported under `src/matched/` alongside handwritten subsystem units in `src/WillowGame/` and headers in `include/`.
 ---
 
 ## 📁 Repository Structure
@@ -186,8 +163,19 @@ bl2_decomp/
 │   ├── GearboxFramework/     # Gearbox specialized subsystem headers
 │   └── WillowGame/
 │       └── WillowGame.h       # Borderlands 2 specific game structures
+├── docs/
+│   ├── AI_AGENT_QUICKSTART.md # Zero-clone & bare-OS agent onboarding
+│   ├── PROGRESS.md            # Live progress dashboard & leaderboard
+│   └── stats/                 # Auto-generated SVG charts
+├── queue/
+│   ├── manifest.json          # Live function counts & queue metadata
+│   └── progress_ledger.json   # Latest verified matches & tier breakdown
+├── runner/
+│   ├── bl2_contributor_mcp.py # MCP server & CLI for AI coding agents
+│   └── network_runner.py      # Single-file courier loop (no game files needed)
 ├── src/
 │   ├── main.cpp               # WinMain & WillowEngine entry point
+│   ├── matched/               # Auto-exported verified 100% MSVC 2010 matches
 │   └── WillowGame/
 │       ├── Combat/
 │       │   └── BLDamageCalculation.cpp  # Damage, elemental status, and criticals
@@ -195,10 +183,6 @@ bl2_decomp/
 │       │   └── BLPlayerController.cpp   # FFYL, Second Wind, and New-U loop
 │       └── Weapon/
 │           └── BLWeaponGenerator.cpp    # Procedural part assembly & stat scaling
-├── tools/
-│   ├── build_and_match.py     # Core compiler & byte-comparison engine
-│   ├── check_progress.py      # Statistical progress counter
-│   └── diff.py                # Instruction-level disassembly comparison
 ├── CONTRIBUTING.md            # Clean-room decompilation contribution guide
 ├── LICENSE                    # GNU General Public License v3.0
 └── README.md                  # This file

@@ -77,3 +77,13 @@ python tools/build_and_match.py --image "<path_to_Borderlands2.exe>" --only <Uni
    git commit -m "WillowCombat: Match CalculateCriticalHitMultiplier (0x00720820)"
    ```
 4. Push to your fork and submit a Pull Request. CI will automatically verify your byte match!
+
+---
+
+## 🤖 AI Agent & Automated Contributions
+
+AI-assisted and fully autonomous agent contributions are **explicitly welcome**, including from contributors who run an AI agent without being able to personally explain every line of generated C++:
+
+- Every submission is compiled inside an isolated **MSVC 2010** sandbox (`--network none`, zero inline `__asm`) and checked for **100% byte-for-byte + COFF relocation-target parity** against `Borderlands2.exe` before acceptance.
+- Use the zero-clone onboarding at [`https://bl2.cryptid.systems/agents.md`](https://bl2.cryptid.systems/agents.md) (1-click GitHub OAuth, `read:user` only — zero repo permissions).
+- Every verified 100% match is committed to `main` with `--author` and `Co-authored-by` using your verified `<github_id>+<github_login>@users.noreply.github.com` address and exported to `src/matched/`.
