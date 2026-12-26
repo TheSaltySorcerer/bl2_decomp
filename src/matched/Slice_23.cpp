@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_23 (52 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_23 (50 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -367,30 +367,6 @@ void Target_7BC050::Sub_007BC050(FFrame_7BC050& Stack, void* Result) {
 extern int __cdecl Sub_007bd630();
 
 int __cdecl Sub_007bd630(int, int*); int __cdecl Sub_007bd730(int a, int* b) { int v = *b; return Sub_007bd630(a, &v); }
-
-// ----------------------------------------------------------------------------
-// Address: 0x007BF150 | Size: 52 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-typedef unsigned long DWORD;
-typedef unsigned char BYTE;
-extern int __cdecl Sub_007b2f70(...);
-extern int __cdecl Sub_007a7f50(...);
-extern int __cdecl Sub_00405aa0(...);
-extern int __cdecl Sub_00401980(...);
-int __fastcall Sub_007BF150(void* this_ptr, void* _edx)
-{
-    DWORD* ptr = reinterpret_cast<DWORD*>(this_ptr);
-    DWORD eax = ptr[0x34 / 4];
-    DWORD esi = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(eax) + 0x48);
-
-    if (*reinterpret_cast<DWORD*>(0x1aaa818) == 0) {
-        int res = Sub_007b2f70(reinterpret_cast<const wchar_t*>(0x1653c58));
-        *reinterpret_cast<DWORD*>(0x1aaa818) = res;
-        Sub_00401980();
-    }
-
-    return esi != *reinterpret_cast<DWORD*>(0x1aaa818);
-}
 
 // ----------------------------------------------------------------------------
 // Address: 0x007BF190 | Size: 48 bytes | Match: 100.0%
@@ -893,30 +869,6 @@ int __cdecl Sub_007DEA30()
         eax = *g_ptr;
     }
     return eax;
-}
-
-// ----------------------------------------------------------------------------
-// Address: 0x007DEC00 | Size: 52 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-typedef unsigned long DWORD;
-typedef unsigned char BYTE;
-extern int __cdecl Sub_007de970(...);
-extern int __cdecl Sub_00781f30(...);
-extern int __cdecl Sub_00405aa0(...);
-extern int __cdecl Sub_00401980(...);
-int __fastcall Sub_007DEC00(void* this_ptr, void* _edx)
-{
-    DWORD* ptr = reinterpret_cast<DWORD*>(this_ptr);
-    DWORD eax = ptr[0x34 / 4];
-    DWORD esi = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(eax) + 0x48);
-
-    if (*reinterpret_cast<DWORD*>(0x1aaa918) == 0) {
-        int res = Sub_007de970(reinterpret_cast<const wchar_t*>(0x1653c58));
-        *reinterpret_cast<DWORD*>(0x1aaa918) = res;
-        Sub_00401980();
-    }
-
-    return esi != *reinterpret_cast<DWORD*>(0x1aaa918);
 }
 
 // ----------------------------------------------------------------------------

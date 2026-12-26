@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_35 (37 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_35 (36 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -227,30 +227,6 @@ void __thiscall Sub_00AE4080::f(int a) {
 // Address: 0x00AE82F0 | Size: 7 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct T_00AE82F0 { int val; void Sub_00AE82F0(); }; void T_00AE82F0::Sub_00AE82F0() { val = 26221744; }
-
-// ----------------------------------------------------------------------------
-// Address: 0x00AE8FB0 | Size: 52 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-typedef unsigned long DWORD;
-typedef unsigned char BYTE;
-extern int __cdecl Sub_00acdf00(...);
-extern int __cdecl Sub_00aba180(...);
-extern int __cdecl Sub_006dd370(...);
-extern int __cdecl Sub_006ab9c0(...);
-int __fastcall Sub_00AE8FB0(void* this_ptr, void* _edx)
-{
-    DWORD* ptr = reinterpret_cast<DWORD*>(this_ptr);
-    DWORD eax = ptr[0x34 / 4];
-    DWORD esi = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(eax) + 0x48);
-
-    if (*reinterpret_cast<DWORD*>(0x1AAE074) == 0) {
-        int res = Sub_006dd370(reinterpret_cast<const wchar_t*>(0x1653C58));
-        *reinterpret_cast<DWORD*>(0x1AAE074) = res;
-        Sub_006ab9c0();
-    }
-
-    return esi != *reinterpret_cast<DWORD*>(0x1AAE074);
-}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00AE9360 | Size: 13 bytes | Match: 100.0%

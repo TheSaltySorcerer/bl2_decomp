@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_86 (231 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_86 (230 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2754,9 +2754,9 @@ int __cdecl Sub_014F5960() {
 // ----------------------------------------------------------------------------
 // Address: 0x014F59A0 | Size: 20 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern void __stdcall Sub_00dc62a0(void*);
+extern void __stdcall Sub_014F3AF0(void*);
 void __stdcall Sub_014F59A0(void* a1) {
-    if (a1) Sub_00dc62a0(a1);
+    if (a1) Sub_014F3AF0(a1);
 }
 
 // ----------------------------------------------------------------------------
@@ -2770,26 +2770,6 @@ int __fastcall Sub_00D09C40(void* this_ptr, void* _edx) {
     reinterpret_cast<FBaseHelper_004ac0c0*>(this_ptr)->Sub_004ac0c0();
     *reinterpret_cast<DWORD*>(this_ptr) = 0x1903a48;
     return (int)(uintptr_t)this_ptr;
-}
-
-// ----------------------------------------------------------------------------
-// Address: 0x014F5B30 | Size: 41 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-extern int __cdecl Sub_014F5A10(...);
-
-extern int __cdecl Sub_014f3e70(...);
-extern int __cdecl Sub_014e3680(...);
-struct Sub_014F67D0 {
-    int vtbl;
-    void __thiscall Sub_014F5A10();
-    void* __thiscall f(unsigned char flags);
-};
-
-void* __thiscall Sub_014F67D0::f(unsigned char flags) {
-    vtbl = 0x01903a48;
-    Sub_014F5A10();
-    if (flags & 1) Sub_014e3680(this, 0x40);
-    return this;
 }
 
 // ----------------------------------------------------------------------------

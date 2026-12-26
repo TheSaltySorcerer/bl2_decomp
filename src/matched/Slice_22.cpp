@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_22 (589 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_22 (588 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -10578,29 +10578,6 @@ int __cdecl Sub_007A7F20()
         eax = *g_ptr;
     }
     return eax;
-}
-
-// ----------------------------------------------------------------------------
-// Address: 0x007A8090 | Size: 52 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-typedef unsigned long DWORD;
-typedef unsigned char BYTE;
-extern int __cdecl Sub_004059e0(...);
-extern int __cdecl Sub_00401920(...);
-extern int __cdecl Sub_007498e0(...);
-int __fastcall Sub_007A8090(void* this_ptr, void* _edx)
-{
-    DWORD* ptr = reinterpret_cast<DWORD*>(this_ptr);
-    DWORD eax = ptr[0x34 / 4];
-    DWORD esi = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(eax) + 0x48);
-
-    if (*reinterpret_cast<DWORD*>(0x19f299c) == 0) {
-        int res = Sub_007498e0(reinterpret_cast<const wchar_t*>(0x1653c4c));
-        *reinterpret_cast<DWORD*>(0x19f299c) = res;
-        Sub_00401920();
-    }
-
-    return esi != *reinterpret_cast<DWORD*>(0x19f299c);
 }
 
 // ----------------------------------------------------------------------------

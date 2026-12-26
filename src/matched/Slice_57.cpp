@@ -370,13 +370,13 @@ int __fastcall Sub_00E94FB0(void* this_ptr, void* _edx) {
 // ----------------------------------------------------------------------------
 // Address: 0x00E9C200 | Size: 18 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_005d73f0(...);
-struct _H5d73f0 { void __thiscall Sub_005d73f0(void*); };
+extern int __cdecl Sub_00E96D70(...);
+struct _H5d73f0 { void __thiscall Sub_00E96D70(void*); };
 
 int __fastcall Sub_00E9C200(void* this_ptr, void* _edx) {
     DWORD field8 = *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x8);
     void* newThis = *reinterpret_cast<void**>((BYTE*)this_ptr + 0x4);
-    reinterpret_cast<_H5d73f0*>(newThis)->Sub_005d73f0((void*)field8);
+    reinterpret_cast<_H5d73f0*>(newThis)->Sub_00E96D70((void*)field8);
     return 0xC;
 }
 
