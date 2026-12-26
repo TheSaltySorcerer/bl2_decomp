@@ -1,115 +1,5 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_68 (341 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_68 (108 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104B400 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00DCF0A0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104B4E0 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043B5A0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104B820 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00475F20
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104B900 | Size: 35 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00401670
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104B9C0 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004041B0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104BA80 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004682F0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104BB40 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004041B0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104BD40 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x009909C0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104BD80 | Size: 96 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00FF98B0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104BDE0 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104BE20 | Size: 96 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00FF9810
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104BE80 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104BFC0 | Size: 35 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C680
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104C220 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0046D4E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104C250 | Size: 89 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104C250
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104C2B0 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104C2E0 | Size: 89 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104C2E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104C340 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104C370 | Size: 89 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104C370
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104C3D0 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104C4A0 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00401670
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104C6B0 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x009909C0
 
 // ----------------------------------------------------------------------------
 // Address: 0x0104C6E0 | Size: 33 bytes | Match: 100.0%
@@ -118,11 +8,6 @@ extern int __cdecl Sub_006c3550();
 extern int __cdecl Sub_0104a700();
 
 struct _H { int pad[30]; int m78; void __thiscall Sub_006c3550(int); int __thiscall Sub_0104a700(int); int __thiscall Sub_0104c6e0(int a); }; int __thiscall _H::Sub_0104c6e0(int a) { Sub_006c3550(a); m78 &= ~8; return Sub_0104a700(0); }
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104C7F0 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104C7F0
 
 // ----------------------------------------------------------------------------
 // Address: 0x0104C810 | Size: 55 bytes | Match: 100.0%
@@ -142,46 +27,6 @@ void __cdecl Sub_0104C810(BYTE* a1) {
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x0104C850 | Size: 41 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104C850
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104C880 | Size: 67 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104C880
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104C8D0 | Size: 67 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104C8D0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104C9B0 | Size: 41 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104C9B0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104C9E0 | Size: 41 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104C9E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104CA10 | Size: 41 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104CA10
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104CA40 | Size: 18 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104CA40
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104CA60 | Size: 18 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104CA60
-
-// ----------------------------------------------------------------------------
 // Address: 0x0104CA80 | Size: 47 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004ac0c0();
@@ -195,141 +40,6 @@ void __cdecl Sub_0104CA80(BYTE* a1) {
         p[0 / 4] = 0x1815200;
     }
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104CAB0 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104CAB0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104CAD0 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104CAD0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104CAF0 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00FFCAF0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104CB10 | Size: 18 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104CB10
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104CB30 | Size: 41 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104CB30
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104CB60 | Size: 47 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104CB60
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104CB90 | Size: 185 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00557C00
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104CC50 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104CD10 | Size: 184 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104CDD0 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104CE90 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104CF50 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104D010 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104D0D0 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104D190 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104D250 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104D310 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104D3D0 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104D490 | Size: 184 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104D550 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104D610 | Size: 178 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104D6D0 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104D790 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104D850 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104D910 | Size: 178 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104DF80 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104E040 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
 
 // ----------------------------------------------------------------------------
 // Address: 0x0104E100 | Size: 38 bytes | Match: 100.0%
@@ -370,16 +80,6 @@ int __cdecl Sub_0104E140()
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x0104E170 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0064AD70
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104E1D0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005E4FD0
-
-// ----------------------------------------------------------------------------
 // Address: 0x0104E230 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -399,11 +99,6 @@ int __fastcall Sub_0104E230(void* this_ptr, void* _edx)
 
     return esi != *reinterpret_cast<DWORD*>(0x1ACCC70);
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104E320 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00401920
 
 // ----------------------------------------------------------------------------
 // Address: 0x0104E380 | Size: 52 bytes | Match: 100.0%
@@ -427,11 +122,6 @@ int __fastcall Sub_0104E380(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x0104E3C0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005E4DC0
-
-// ----------------------------------------------------------------------------
 // Address: 0x0104E420 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -453,16 +143,6 @@ int __fastcall Sub_0104E420(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x0104E4B0 | Size: 96 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104E4B0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104E510 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
-
-// ----------------------------------------------------------------------------
 // Address: 0x0104E540 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_0104d010(...);
@@ -480,21 +160,6 @@ int __cdecl Sub_0104E540()
     }
     return eax;
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104E570 | Size: 104 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104E570
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104E5E0 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004041B0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104ECF0 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
 
 // ----------------------------------------------------------------------------
 // Address: 0x0104EDB0 | Size: 50 bytes | Match: 100.0%
@@ -586,31 +251,6 @@ void __thiscall S::Target(unsigned char a1) {
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x0104F420 | Size: 34 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104F420
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104F450 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0104F450
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104F470 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104F530 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0104F5F0 | Size: 74 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x012883F0
-
-// ----------------------------------------------------------------------------
 // Address: 0x01050F60 | Size: 44 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_01052450();
@@ -647,36 +287,6 @@ struct Sub_01050FD0 {
     _S __thiscall f();
 };
 _S __thiscall Sub_01050FD0::f() { return s; }
-
-// ----------------------------------------------------------------------------
-// Address: 0x01051050 | Size: 23 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00D62F00
-
-// ----------------------------------------------------------------------------
-// Address: 0x01051C50 | Size: 91 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x006F9550
-
-// ----------------------------------------------------------------------------
-// Address: 0x01051CB0 | Size: 91 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005E51B0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01051D10 | Size: 91 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005B5810
-
-// ----------------------------------------------------------------------------
-// Address: 0x01051D70 | Size: 91 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00401570
-
-// ----------------------------------------------------------------------------
-// Address: 0x01051DD0 | Size: 91 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x011D7ED0
 
 // ----------------------------------------------------------------------------
 // Address: 0x01051E70 | Size: 41 bytes | Match: 100.0%
@@ -724,11 +334,6 @@ void __stdcall Sub_01052230(int* p) {
 // Address: 0x01052250 | Size: 41 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __cdecl Sub_01052250(int x) { switch (x) { case -1: return 2; case 0: return 3; default: return x == 1; } }
-
-// ----------------------------------------------------------------------------
-// Address: 0x01052280 | Size: 105 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x012883F0
 
 // ----------------------------------------------------------------------------
 // Address: 0x01052430 | Size: 20 bytes | Match: 100.0%
@@ -926,16 +531,6 @@ int __fastcall Sub_01052D40(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x01052D60 | Size: 36 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01052DB0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01052D90 | Size: 26 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01052D40
-
-// ----------------------------------------------------------------------------
 // Address: 0x01052DB0 | Size: 35 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct V_01052DB0 { virtual unsigned char v0(); virtual unsigned char v1(); virtual unsigned char v2(); virtual unsigned char v3(); virtual unsigned char v4(); virtual unsigned char v5(); virtual unsigned char v6(); virtual unsigned char v7(); virtual unsigned char v8(); virtual unsigned char v9(); virtual unsigned char v10(); virtual unsigned char v11(); virtual unsigned char v12(); virtual unsigned char v13(); virtual unsigned char v14(); virtual unsigned char v15(); virtual unsigned char v16(); virtual unsigned char v17(); virtual unsigned char v18(); virtual unsigned char v19(); virtual unsigned char v20(); virtual unsigned char v21(); virtual unsigned char v22(); virtual unsigned char v23(); virtual unsigned char v24(); virtual unsigned char v25(); virtual unsigned char v26(); virtual unsigned char v27(); virtual unsigned char v28(); virtual unsigned char v29(); virtual unsigned char v30(); virtual unsigned char v31(); virtual unsigned char v32(); virtual unsigned char v33(); virtual unsigned char v34(); virtual unsigned char v35(); virtual unsigned char v36(); virtual unsigned char v37(); virtual unsigned char v38(); virtual unsigned char v39(); virtual unsigned char v40(); virtual unsigned char v41(); virtual unsigned char v42(); virtual unsigned char v43(); virtual unsigned char v44(); virtual unsigned char v45(); virtual unsigned char v46(); virtual unsigned char v47(); virtual unsigned char v48(); virtual unsigned char v49(); virtual unsigned char v50(); virtual unsigned char v51(); virtual unsigned char v52(); virtual unsigned char v53(); virtual unsigned char v54(); virtual unsigned char v55(); virtual unsigned char v56(); virtual unsigned char v57(); virtual unsigned char v58(); virtual unsigned char v59(); virtual unsigned char v60(); virtual unsigned char v61(); virtual unsigned char v62(); virtual unsigned char v63(); virtual unsigned char v64(); virtual unsigned char v65(); virtual unsigned char v66(); virtual unsigned char v67(); virtual unsigned char v68(); virtual unsigned char v69(); virtual unsigned char v70(); virtual unsigned char v71(); virtual unsigned char v72(); virtual unsigned char v73(); virtual unsigned char v74(); virtual unsigned char v75(); virtual unsigned char v76(); virtual unsigned char v77(); virtual unsigned char v78(); virtual unsigned char v79(); virtual unsigned char v80(); virtual unsigned char v81(); virtual unsigned char v82(); virtual unsigned char v83(); virtual unsigned char v84(); virtual unsigned char v85(); virtual unsigned char v86(); virtual unsigned char v87(); virtual unsigned char v88(); virtual unsigned char v89(); virtual unsigned char v90(); virtual unsigned char v91(); virtual unsigned char v92(); virtual unsigned char v93(); virtual unsigned char v94(); virtual unsigned char v95(); virtual unsigned char v96(); virtual unsigned char v97(); virtual unsigned char v98(); virtual unsigned char v99(); virtual unsigned char v100(); virtual unsigned char v101(); virtual unsigned char v102(); virtual unsigned char v103(); virtual unsigned char v104(); virtual unsigned char v105(); virtual unsigned char v106(); virtual unsigned char v107(); virtual unsigned char v108(); virtual unsigned char v109(); virtual unsigned char v110(); virtual unsigned char v111(); virtual unsigned char v112(); virtual unsigned char v113(); virtual unsigned char v114(); virtual unsigned char v115(); virtual unsigned char v116(); virtual unsigned char v117(); virtual unsigned char v118(); virtual unsigned char v119(); virtual unsigned char v120(); virtual unsigned char v121(); virtual unsigned char v122(); virtual unsigned char v123(); virtual unsigned char v124(); virtual unsigned char v125(); virtual unsigned char v126(); virtual unsigned char v127(); virtual unsigned char v128(); virtual unsigned char v129(); virtual unsigned char v130(); virtual unsigned char v131(); virtual unsigned char v132(); virtual unsigned char v133(); virtual unsigned char v134(); virtual unsigned char v135(); virtual unsigned char v136(); virtual unsigned char v137(); virtual unsigned char v138(); virtual unsigned char v139(); virtual unsigned char v140(); virtual unsigned char v141(); virtual unsigned char v142(); virtual unsigned char v143(); virtual unsigned char v144(); virtual unsigned char v145(); virtual unsigned char v146(); virtual unsigned char v147(); virtual unsigned char v148(); virtual unsigned char v149(); virtual unsigned char v150(); virtual unsigned char v151(); virtual unsigned char v152(); virtual unsigned char v153(); virtual unsigned char v154(); virtual unsigned char v155(); virtual unsigned char v156(); virtual unsigned char v157(); virtual unsigned char v158(); virtual unsigned char v159(); virtual unsigned char v160(); virtual unsigned char v161(); virtual unsigned char v162(); virtual unsigned char v163(); virtual unsigned char v164(); virtual unsigned char v165(); virtual unsigned char v166(); virtual unsigned char v167(); virtual unsigned char v168(); virtual unsigned char v169(); virtual unsigned char v170(); virtual unsigned char v171(); virtual unsigned char v172(); virtual unsigned char v173(); virtual unsigned char v174(); virtual unsigned char v175(); virtual unsigned char v176(); virtual unsigned char v177(); virtual unsigned char v178(); virtual unsigned char v179(); virtual unsigned char v180(); virtual unsigned char v181(); virtual unsigned char v182(); virtual unsigned char v183(); virtual unsigned char v184(); virtual unsigned char v185(); virtual unsigned char v186(); virtual unsigned char v187(); virtual unsigned char v188(); virtual unsigned char v189(); virtual unsigned char v190(); virtual unsigned char v191(); virtual unsigned char v192(); virtual unsigned char v193(); virtual unsigned char v194(); virtual unsigned char v195(); virtual unsigned char v196(); virtual unsigned char v197(); virtual unsigned char v198(); virtual unsigned char v199(); virtual unsigned char v200(); virtual unsigned char v201(); virtual unsigned char v202(); virtual unsigned char v203(); virtual unsigned char v204(); virtual unsigned char v205(); virtual unsigned char v206(); virtual unsigned char v207(); virtual unsigned char v208(); virtual unsigned char v209(); virtual unsigned char v210(); virtual unsigned char v211(); virtual unsigned char v212(); virtual unsigned char v213(); virtual unsigned char v214(); virtual unsigned char v215(); virtual unsigned char v216(); virtual unsigned char v217(); virtual unsigned char v218(); virtual unsigned char v219(); virtual unsigned char v220(); virtual unsigned char v221(); virtual unsigned char v222(); virtual unsigned char v223(); virtual unsigned char v224(); virtual unsigned char v225(); virtual unsigned char v226(); virtual unsigned char v227(); virtual unsigned char v228(); virtual unsigned char v229(); virtual unsigned char v230(); virtual unsigned char v231(); virtual unsigned char v232(); virtual unsigned char v233(); virtual unsigned char v234(); virtual unsigned char v235(); virtual unsigned char v236(); virtual unsigned char v237(); virtual unsigned char v238(); virtual unsigned char v239(); virtual unsigned char v240(); virtual unsigned char v241(); virtual unsigned char v242(); virtual unsigned char v243(); virtual unsigned char v244(); virtual unsigned char v245(); virtual unsigned char v246(); virtual unsigned char v247(); virtual unsigned char v248(); virtual unsigned char v249(); virtual unsigned char v250(); virtual unsigned char v251(); virtual unsigned char v252(); virtual unsigned char v253(); virtual unsigned char v254(); virtual unsigned char v255(); virtual unsigned char v256(); virtual unsigned char v257(); virtual unsigned char v258(); virtual unsigned char v259(); virtual unsigned char v260(); virtual unsigned char v261(); virtual unsigned char v262(); virtual unsigned char v263(); virtual unsigned char v264(); virtual unsigned char v265(); virtual unsigned char v266(); virtual unsigned char v267(); virtual unsigned char v268(); virtual unsigned char v269(); virtual unsigned char v270(); virtual unsigned char v271(); virtual unsigned char v272(); virtual unsigned char v273(); virtual unsigned char v274(); virtual unsigned char v275(); virtual unsigned char v276(); virtual unsigned char v277(); virtual unsigned char v278(); virtual unsigned char v279(); virtual unsigned char v280(); virtual unsigned char v281(); virtual unsigned char v282(); virtual unsigned char v283(); virtual unsigned char v284(); virtual unsigned char v285(); virtual unsigned char v286(); virtual unsigned char v287(); virtual unsigned char v288(); virtual unsigned char v289(); virtual unsigned char v290(); virtual unsigned char v291(); virtual unsigned char v292(); virtual unsigned char v293(); virtual unsigned char v294(); virtual unsigned char v295(); virtual unsigned char v296(); virtual unsigned char v297(); virtual unsigned char v298(); virtual unsigned char v299(); virtual unsigned char v300(); virtual unsigned char v301(); virtual unsigned char v302(); virtual unsigned char v303(); virtual unsigned char v304(); virtual unsigned char v305(); virtual unsigned char v306(); virtual unsigned char v307(); virtual unsigned char v308(); virtual unsigned char v309(); virtual unsigned char v310(); virtual unsigned char v311(); virtual unsigned char v312(); virtual unsigned char v313(); virtual unsigned char v314(); virtual unsigned char v315(); virtual unsigned char v316(); virtual unsigned char v317(); virtual unsigned char v318(); virtual unsigned char v319(); virtual unsigned char v320(); virtual unsigned char v321(); virtual unsigned char v322(); virtual unsigned char v323(); virtual unsigned char v324(); virtual unsigned char v325(); virtual unsigned char v326(); virtual unsigned char v327(); virtual unsigned char v328(); virtual unsigned char v329(); virtual unsigned char v330(); virtual unsigned char v331(); virtual unsigned char v332(); virtual unsigned char v333(); virtual unsigned char v334(); virtual unsigned char v335(); virtual unsigned char v336(); virtual unsigned char v337(); virtual unsigned char v338(); virtual unsigned char v339(); virtual unsigned char v340(); virtual unsigned char v341(); virtual unsigned char v342(); virtual unsigned char v343(); virtual unsigned char v344(); virtual unsigned char v345(); virtual unsigned char v346(); virtual unsigned char v347(); virtual unsigned char v348(); virtual unsigned char v349(); virtual unsigned char v350(); virtual unsigned char v351(); virtual unsigned char v352(); virtual unsigned char v353(); virtual unsigned char v354(); virtual unsigned char v355(); virtual unsigned char v356(); virtual unsigned char v357(); virtual unsigned char v358(); virtual unsigned char v359(); virtual unsigned char v360(); virtual unsigned char v361(); virtual unsigned char v362(); virtual unsigned char v363(); virtual unsigned char v364(); virtual unsigned char v365(); virtual unsigned char v366(); virtual unsigned char v367(); virtual unsigned char v368(); virtual unsigned char v369(); virtual unsigned char v370(); virtual unsigned char v371(); virtual unsigned char v372(); virtual unsigned char v373(); virtual unsigned char v374(); virtual unsigned char v375(); virtual unsigned char v376(); virtual unsigned char v377(); virtual unsigned char v378(); virtual unsigned char v379(); virtual unsigned char v380(); virtual unsigned char v381(); virtual unsigned char v382(); virtual unsigned char v383(); virtual unsigned char v384(); virtual unsigned char v385(); virtual unsigned char v386(); virtual unsigned char v387(); virtual unsigned char v388(); virtual unsigned char v389(); virtual unsigned char v390(); virtual unsigned char v391(); virtual unsigned char v392(); };
@@ -948,11 +543,6 @@ void __thiscall Sub_01052DB0::f(unsigned char v) {
     unsigned char idx = mB4->v392();
     ((unsigned char*)0x01ACD25C)[idx] = v;
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x01052E20 | Size: 91 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00735720
 
 // ----------------------------------------------------------------------------
 // Address: 0x01052E80 | Size: 51 bytes | Match: 100.0%
@@ -990,11 +580,6 @@ void __thiscall Sub_01053040::f(int a) {
     if (m160) m160->Sub_00F76950(a);
     Sub_00D6B010(a);
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x01053070 | Size: 104 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x012883F0
 
 // ----------------------------------------------------------------------------
 // Address: 0x01053150 | Size: 19 bytes | Match: 100.0%
@@ -1185,16 +770,6 @@ int __cdecl Sub_010536F0()
     }
     return eax;
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x01053720 | Size: 89 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00CC2630
-
-// ----------------------------------------------------------------------------
-// Address: 0x01053780 | Size: 35 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
 
 // ----------------------------------------------------------------------------
 // Address: 0x010537B0 | Size: 38 bytes | Match: 100.0%
@@ -1489,11 +1064,6 @@ int __fastcall Sub_01053B00(void* this_ptr, void* _edx) {
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x01053B40 | Size: 35 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00401670
-
-// ----------------------------------------------------------------------------
 // Address: 0x01053B70 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00f7e5a0(...);
@@ -1511,21 +1081,6 @@ int __cdecl Sub_01053B70()
     }
     return eax;
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x01053BA0 | Size: 89 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01053BA0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01053C00 | Size: 35 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
-
-// ----------------------------------------------------------------------------
-// Address: 0x01053C30 | Size: 71 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x006A96C0
 
 // ----------------------------------------------------------------------------
 // Address: 0x01053C80 | Size: 38 bytes | Match: 100.0%
@@ -1661,26 +1216,6 @@ int __cdecl Sub_01053DA0()
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x01053DD0 | Size: 71 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x006A96C0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01053F30 | Size: 89 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005B68D0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01053F90 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
-
-// ----------------------------------------------------------------------------
-// Address: 0x01053FD0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005E4FD0
-
-// ----------------------------------------------------------------------------
 // Address: 0x01054030 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -1702,11 +1237,6 @@ int __fastcall Sub_01054030(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x01054070 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0064AD70
-
-// ----------------------------------------------------------------------------
 // Address: 0x010540D0 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00d6ef40(...);
@@ -1724,11 +1254,6 @@ int __fastcall Sub_010540D0(void* this_ptr, void* _edx)
 
     return esi != *reinterpret_cast<DWORD*>(0x1AC42E0);
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x01054110 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005B7E10
 
 // ----------------------------------------------------------------------------
 // Address: 0x01054170 | Size: 52 bytes | Match: 100.0%
@@ -1752,11 +1277,6 @@ int __fastcall Sub_01054170(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x010541B0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x006377B0
-
-// ----------------------------------------------------------------------------
 // Address: 0x01054210 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -1776,21 +1296,6 @@ int __fastcall Sub_01054210(void* this_ptr, void* _edx)
 
     return esi != *reinterpret_cast<DWORD*>(0x1AC42FC);
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x01054250 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00637750
-
-// ----------------------------------------------------------------------------
-// Address: 0x010542B0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x006377B0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01054310 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005B7E10
 
 // ----------------------------------------------------------------------------
 // Address: 0x01054370 | Size: 6 bytes | Match: 100.0%
@@ -1819,11 +1324,6 @@ int __fastcall Sub_01054380(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x010543C0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005E4DC0
-
-// ----------------------------------------------------------------------------
 // Address: 0x01054420 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -1843,31 +1343,6 @@ int __fastcall Sub_01054420(void* this_ptr, void* _edx)
 
     return esi != *reinterpret_cast<DWORD*>(0x1AC4314);
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x01054460 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00477860
-
-// ----------------------------------------------------------------------------
-// Address: 0x010544C0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005E4DC0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01054520 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00401920
-
-// ----------------------------------------------------------------------------
-// Address: 0x01054580 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00401980
-
-// ----------------------------------------------------------------------------
-// Address: 0x010545E0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0064CDE0
 
 // ----------------------------------------------------------------------------
 // Address: 0x01054640 | Size: 52 bytes | Match: 100.0%
@@ -1891,26 +1366,6 @@ int __fastcall Sub_01054640(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x010547E0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0064CDE0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01054840 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005B7D40
-
-// ----------------------------------------------------------------------------
-// Address: 0x010548A0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0064CEA0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01054900 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00636C00
-
-// ----------------------------------------------------------------------------
 // Address: 0x01054960 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -1930,36 +1385,6 @@ int __fastcall Sub_01054960(void* this_ptr, void* _edx)
 
     return esi != *reinterpret_cast<DWORD*>(0x1AAC824);
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x010549A0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0064CEA0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01054A00 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00636C00
-
-// ----------------------------------------------------------------------------
-// Address: 0x01054A60 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00477860
-
-// ----------------------------------------------------------------------------
-// Address: 0x01054AC0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005E4DC0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01054B20 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00401920
-
-// ----------------------------------------------------------------------------
-// Address: 0x01054B80 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00401980
 
 // ----------------------------------------------------------------------------
 // Address: 0x01054BE0 | Size: 52 bytes | Match: 100.0%
@@ -1983,11 +1408,6 @@ int __fastcall Sub_01054BE0(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x01054C20 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00401920
-
-// ----------------------------------------------------------------------------
 // Address: 0x01054C80 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00f614e0(...);
@@ -2005,16 +1425,6 @@ int __fastcall Sub_01054C80(void* this_ptr, void* _edx)
     
     return esi != *reinterpret_cast<DWORD*>(0x01acc224);
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x01054E10 | Size: 91 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005B5810
-
-// ----------------------------------------------------------------------------
-// Address: 0x01054E70 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0064AD70
 
 // ----------------------------------------------------------------------------
 // Address: 0x01054ED0 | Size: 52 bytes | Match: 100.0%
@@ -2038,11 +1448,6 @@ int __fastcall Sub_01054ED0(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x01054FD0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005E4FD0
-
-// ----------------------------------------------------------------------------
 // Address: 0x01055030 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -2062,11 +1467,6 @@ int __fastcall Sub_01055030(void* this_ptr, void* _edx)
 
     return esi != *reinterpret_cast<DWORD*>(0x1AAE97C);
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x010550C0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005E4DC0
 
 // ----------------------------------------------------------------------------
 // Address: 0x01055120 | Size: 52 bytes | Match: 100.0%
@@ -2090,11 +1490,6 @@ int __fastcall Sub_01055120(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x010554E0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0064CDE0
-
-// ----------------------------------------------------------------------------
 // Address: 0x01055560 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -2114,26 +1509,6 @@ int __fastcall Sub_01055560(void* this_ptr, void* _edx)
 
     return esi != *reinterpret_cast<DWORD*>(0x1AC5224);
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x010555A0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0064CEA0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01055620 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00401920
-
-// ----------------------------------------------------------------------------
-// Address: 0x01055680 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00401980
-
-// ----------------------------------------------------------------------------
-// Address: 0x010556E0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0064CDE0
 
 // ----------------------------------------------------------------------------
 // Address: 0x01055740 | Size: 52 bytes | Match: 100.0%
@@ -2157,26 +1532,6 @@ int __fastcall Sub_01055740(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x01055780 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00401980
-
-// ----------------------------------------------------------------------------
-// Address: 0x010557E0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00F8A5E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01055840 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005B7D40
-
-// ----------------------------------------------------------------------------
-// Address: 0x010558A0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0064CEA0
-
-// ----------------------------------------------------------------------------
 // Address: 0x01055900 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -2196,31 +1551,6 @@ int __fastcall Sub_01055900(void* this_ptr, void* _edx)
 
     return esi != *reinterpret_cast<DWORD*>(0x1AC5240);
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x01055940 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005B7D40
-
-// ----------------------------------------------------------------------------
-// Address: 0x010559A0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0064CEA0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01055A00 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00F89E00
-
-// ----------------------------------------------------------------------------
-// Address: 0x01055A60 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00EA2360
-
-// ----------------------------------------------------------------------------
-// Address: 0x01055AC0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01075DC0
 
 // ----------------------------------------------------------------------------
 // Address: 0x01055B20 | Size: 95 bytes | Match: 100.0%
@@ -2281,31 +1611,6 @@ void __cdecl Sub_01055B80() {
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x01055BE0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00F8A5E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01055C40 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00F8A640
-
-// ----------------------------------------------------------------------------
-// Address: 0x01055CA0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00F754A0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01058CD0 | Size: 108 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x014B8FA0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01058E90 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005E6F90
-
-// ----------------------------------------------------------------------------
 // Address: 0x01058EF0 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -2327,11 +1632,6 @@ int __fastcall Sub_01058EF0(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x01058F30 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005EFF30
-
-// ----------------------------------------------------------------------------
 // Address: 0x01058F90 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -2351,26 +1651,6 @@ int __fastcall Sub_01058F90(void* this_ptr, void* _edx)
 
     return esi != *reinterpret_cast<DWORD*>(0x1AC439C);
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x01058FD0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005E4FD0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059030 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005EFF30
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059090 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005E6F90
-
-// ----------------------------------------------------------------------------
-// Address: 0x010590F0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0064A5F0
 
 // ----------------------------------------------------------------------------
 // Address: 0x01059150 | Size: 52 bytes | Match: 100.0%
@@ -2396,31 +1676,6 @@ int __fastcall Sub_01059150(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x01059190 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005E6F90
-
-// ----------------------------------------------------------------------------
-// Address: 0x010591F0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0064A5F0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059250 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00637750
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059420 | Size: 53 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01053400
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059460 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00477860
-
-// ----------------------------------------------------------------------------
 // Address: 0x010594C0 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -2440,16 +1695,6 @@ int __fastcall Sub_010594C0(void* this_ptr, void* _edx)
 
     return esi != *reinterpret_cast<DWORD*>(0x1ACD938);
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059500 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00636C00
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059560 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00477860
 
 // ----------------------------------------------------------------------------
 // Address: 0x010595C0 | Size: 52 bytes | Match: 100.0%
@@ -2473,111 +1718,6 @@ int __fastcall Sub_010595C0(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x010596B0 | Size: 85 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x010596B0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059710 | Size: 85 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01059710
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059770 | Size: 85 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01059770
-
-// ----------------------------------------------------------------------------
-// Address: 0x010597D0 | Size: 85 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x010597D0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059830 | Size: 85 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01059830
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059890 | Size: 85 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01059890
-
-// ----------------------------------------------------------------------------
-// Address: 0x010598F0 | Size: 85 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x010598F0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059950 | Size: 85 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01059950
-
-// ----------------------------------------------------------------------------
-// Address: 0x010599B0 | Size: 85 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x010599B0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059A10 | Size: 85 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01059A10
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059A70 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01059A70
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059A90 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01059A90
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059AB0 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01059AB0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059AD0 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01059AD0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059AF0 | Size: 178 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059BB0 | Size: 178 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059C70 | Size: 178 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01059FB0 | Size: 178 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0105A200 | Size: 178 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0105A860 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0105A920 | Size: 178 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
 // Address: 0x0105DE20 | Size: 35 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern void __cdecl Sub_0042ae50(int, int, int, int);
@@ -2586,11 +1726,6 @@ extern int __cdecl Sub_0042ae50();
 void __stdcall Sub_0105DE20(int* a) {
     Sub_0042ae50(a[0], a[1], 0xc4, 0x01052BA0);
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x0105E6F0 | Size: 157 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00ECD0C0
 
 // ----------------------------------------------------------------------------
 // Address: 0x0105E790 | Size: 50 bytes | Match: 100.0%
@@ -2625,11 +1760,6 @@ int __cdecl Sub_0105F280()
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x0105F2B0 | Size: 95 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x006377B0
-
-// ----------------------------------------------------------------------------
 // Address: 0x0105F310 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -2649,56 +1779,6 @@ int __fastcall Sub_0105F310(void* this_ptr, void* _edx)
 
     return esi != *reinterpret_cast<DWORD*>(0x1ACD0E4);
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x01061810 | Size: 342 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x007B79D0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01061B40 | Size: 85 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01061B40
-
-// ----------------------------------------------------------------------------
-// Address: 0x01062520 | Size: 89 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01062520
-
-// ----------------------------------------------------------------------------
-// Address: 0x01062580 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
-
-// ----------------------------------------------------------------------------
-// Address: 0x010625B0 | Size: 89 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x010625B0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01062610 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
-
-// ----------------------------------------------------------------------------
-// Address: 0x01062700 | Size: 35 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00544580
-
-// ----------------------------------------------------------------------------
-// Address: 0x01062CA0 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01062CA0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01062FF0 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00597A00
-
-// ----------------------------------------------------------------------------
-// Address: 0x010638F0 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x010638F0
 
 // ----------------------------------------------------------------------------
 // Address: 0x01063B30 | Size: 76 bytes | Match: 100.0%
@@ -3223,11 +2303,6 @@ DWORD __cdecl Sub_01065bd0(DWORD a1, DWORD a2) {
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x01066560 | Size: 537 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x007BC050
-
-// ----------------------------------------------------------------------------
 // Address: 0x01067120 | Size: 28 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00db8ea0();
@@ -3238,81 +2313,6 @@ void __fastcall Sub_01067120(BYTE* self, void* _edx, DWORD a1) {
         reinterpret_cast<_H*>(reinterpret_cast<BYTE*>(self) + 0x198)->Sub_00db8ea0(&a1);
     }
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x01068FD0 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00DD8FD0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01068FF0 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00DD8FF0
-
-// ----------------------------------------------------------------------------
-// Address: 0x010690D0 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x010690D0
-
-// ----------------------------------------------------------------------------
-// Address: 0x010691B0 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x010691B0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01069260 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004682F0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01069290 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x01069290
-
-// ----------------------------------------------------------------------------
-// Address: 0x010692B0 | Size: 89 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00E82800
-
-// ----------------------------------------------------------------------------
-// Address: 0x01069310 | Size: 35 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
-
-// ----------------------------------------------------------------------------
-// Address: 0x01069340 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00E99340
-
-// ----------------------------------------------------------------------------
-// Address: 0x01069360 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x01069420 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106AEF0 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106AFB0 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106C370 | Size: 181 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106C430 | Size: 178 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
 
 // ----------------------------------------------------------------------------
 // Address: 0x0106C540 | Size: 37 bytes | Match: 100.0%
@@ -3333,21 +2333,6 @@ void __thiscall Sub_0106C540::f(int a) {
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x0106C6D0 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005B3230
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106C790 | Size: 35 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004682F0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106C8B0 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004A1E30
-
-// ----------------------------------------------------------------------------
 // Address: 0x0106C8E0 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_0106c370(...);
@@ -3365,154 +2350,4 @@ int __cdecl Sub_0106C8E0()
     }
     return eax;
 }
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106CAC0 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004682F0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106CB80 | Size: 35 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004682F0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106CD70 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00581F90
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106CDB0 | Size: 96 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005384D0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106CE10 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106CF40 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00544580
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106D080 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004A1E30
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106D0B0 | Size: 89 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0106D0B0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106D110 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106D270 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x005B3230
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106D340 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00401670
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106D370 | Size: 89 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00E82800
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106D3D0 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106D400 | Size: 89 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00E82800
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106D460 | Size: 35 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106D490 | Size: 89 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00E82800
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106D4F0 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106D520 | Size: 89 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00DF0BD0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106D580 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106D680 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0046D4E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106D6B0 | Size: 89 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0106D6B0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106D710 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043C710
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106D810 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0046D4E0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106DA60 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00675550
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106DB30 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00401670
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106DD50 | Size: 38 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00D4F2D0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106DE10 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00DCDE10
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106DE30 | Size: 35 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x0043B5A0
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106DE60 | Size: 188 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x00557C00
-
-// ----------------------------------------------------------------------------
-// Address: 0x0106E240 | Size: 178 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-match:0x004059E0
 
