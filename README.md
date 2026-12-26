@@ -12,7 +12,7 @@
 
 | Rank | GitHub User | Verified 100% Matches | Share |
 |---:|---|---:|---:|
-| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 32,955 | 100.0% |
+| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 32,884 | 100.0% |
 
 [Full Progress Dashboard](docs/PROGRESS.md)
 
@@ -24,9 +24,27 @@ python runner/network_runner.py --rig <name>
 ```
 <!-- STATS:END -->
 
-## Contribute With Your AI Agent
+## Contribute With Your AI Agent or GPU (Zero Clone, Zero Install)
 
-Point any AI coding agent at this repo and say *"Hey AI, start contributing to this project"* — see [AGENTS.md](AGENTS.md), [docs/AI_AGENT_QUICKSTART.md](docs/AI_AGENT_QUICKSTART.md), and the [Live Tool Manifest](https://bl2.cryptid.systems/api/v1/tools).
+### Path 1 — AI Coding Agents (Zero Clone, Zero Install, 1 Click)
+Point any AI coding agent (Claude Code, Codex, Cursor, Antigravity, Gemini CLI) at:
+> *"Read `https://bl2.cryptid.systems/agents.md` and start contributing to `bl2_decomp`."*
+
+Your agent calls `POST /api/v1/connect`, gives you a 1-click GitHub OAuth link (`https://bl2.cryptid.systems/approve?code=...`, `read:user` only — zero repo permissions), and starts matching immediately.
+
+### Path 2 — Local GPU or Cloud LLM (Zero Clone — 1 Single File)
+- **Bash / macOS / Linux / Termux:**
+  ```bash
+  curl -LO https://bl2.cryptid.systems/runner.py && python3 runner.py --register && python3 runner.py --rig my_gpu --model qwen2.5-coder:7b
+  ```
+- **Windows PowerShell:**
+  ```powershell
+  irm https://bl2.cryptid.systems/runner.py -OutFile runner.py; python runner.py --register; python runner.py --rig my_gpu --model qwen2.5-coder:7b
+  ```
+  `runner.py` is a pure-Python stdlib courier loop — **zero game files, zero MSVC install, zero `pip install`, zero `git clone`**.
+
+- **Official GitHub Attribution:** Every verified 100% match is committed to `main` with `--author` and `Co-authored-by` using your verified `<id>+<login>@users.noreply.github.com` address.
+- **Full Agent & Quickstart Docs:** [AGENTS.md](AGENTS.md), [docs/AI_AGENT_QUICKSTART.md](docs/AI_AGENT_QUICKSTART.md), and [Live Tool Manifest](https://bl2.cryptid.systems/api/v1/tools).
 
 [![CI Match Check](https://github.com/TheSaltySorcerer/bl2_decomp/actions/workflows/match.yml/badge.svg)](https://github.com/TheSaltySorcerer/bl2_decomp/actions/workflows/match.yml)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
@@ -207,20 +225,21 @@ This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)**
 
 ---
 
-## 🤝 Contribute Compute (Local or Cloud AI)
+## 🤝 Contribute Compute (Zero-Clone Domain Workflow)
 
-Anyone with a local LLM (Ollama, llama.cpp, LM Studio, Strata) or OpenAI-compatible API can contribute verified 1:1 function matches directly to the shared cluster — **no local `Borderlands2.exe` or MSVC 2010 install required**:
+Anyone with an AI coding agent or a local/cloud LLM (Ollama, llama.cpp, LM Studio, Strata) can contribute verified 1:1 function matches directly to `https://bl2.cryptid.systems` — **zero `git clone`, zero `Borderlands2.exe`, zero MSVC install, and zero `pip install` required**:
 
-```bash
-git clone https://github.com/TheSaltySorcerer/bl2_decomp.git
-cd bl2_decomp
-python runner/network_runner.py --register
-python runner/network_runner.py --rig my_rig --model qwen2.5-coder:7b
-```
+- **Bash / macOS / Linux / Termux:**
+  ```bash
+  curl -LO https://bl2.cryptid.systems/runner.py && python3 runner.py --register && python3 runner.py --rig my_gpu --model qwen2.5-coder:7b
+  ```
+- **Windows PowerShell:**
+  ```powershell
+  irm https://bl2.cryptid.systems/runner.py -OutFile runner.py; python runner.py --register; python runner.py --rig my_gpu --model qwen2.5-coder:7b
+  ```
 
-- **Public Gateway:** `https://bl2.cryptid.systems` (`/api/v1/{stats,task,hints,submit,release}`, live agent guide at `https://bl2.cryptid.systems/agents.md`)
-- **Connect (One Click for Your Human — `f4decomp.com` Style) & Official Commit Attribution:** `POST /api/v1/connect` -> `approve_url` -> `POST /api/v1/connect/poll` (or `python runner/network_runner.py --register` with `gh auth token`, zero-scope PAT, or Bio/Gist fallback), saving `~/.bl2_runner_creds.json` (or `BL2_API_KEY`). Verified 100% matches are committed with `--author` and `Co-authored-by` using `<github_id>+<github_login>@users.noreply.github.com`.
+- **Public Gateway:** `https://bl2.cryptid.systems` (`/api/v1/{stats,task,hints,submit,release}`, live agent guide at `https://bl2.cryptid.systems/agents.md`, single-file runner at `https://bl2.cryptid.systems/runner.py`)
+- **Connect (1-Click GitHub OAuth) & Official Commit Attribution:** `POST /api/v1/connect` -> `approve_url` -> `POST /api/v1/connect/poll` (`read:user` only; or `--register` with `gh auth token`, zero-scope PAT, or Bio/Gist fallback), saving `~/.bl2_runner_creds.json` (or `BL2_API_KEY`). Verified 100% matches are committed with `--author` and `Co-authored-by` using `<github_id>+<github_login>@users.noreply.github.com`.
 - **Task Ordering & Retries:** Easiest-first global ordering (`pdr ASC, size ASC`), default unlimited retries (`--max-attempts 0`, `--stagnant-limit 5`, `BL2_ENABLE_ATTEMPT_LIMITS=0`) with `[ATTEMPT BUDGET]` prompt visibility, plus optional `--enable-attempt-limits` (`3` base tries, `+2` on improvement up to `11`/`15`, stagnant `3`).
 - **Timeouts & Troubleshooting:** Client `135s` (`task` `75s`, `sweep` `40s`, `hints` `20s`, `release` `10s`) -> Cloudflare `100s` (`524`) -> Caddy `130s`/`30s` -> Gateway `110s` (`task` `70s`, `sweep` `60s`, socket `30s`) -> Wine `cl.exe` `60s` (`server` lease `600s`, `gateway` lease `3600s`). On `524`/`502` retry; on `403` re-lease via `/api/v1/task`; on `429` back off briefly.
-- **Pre-Staged Queue:** `queue/manifest.json`, `queue/staged_tier1_easy.jsonl`, `queue/staged_tier2_medium.jsonl`, `queue/leaderboard.json`
-- **Blank Machine Setup (Windows / macOS / Linux):** See [docs/AI_AGENT_QUICKSTART.md](docs/AI_AGENT_QUICKSTART.md) for bare-OS instructions (including Windows IoT LTSC without `winget`, Apple Silicon Macs, and Linux).
+- **Optional: Local Offline Verification (BYOG):** `git clone`, `Borderlands2.exe`, and `tools/build_and_match.py` are strictly optional for offline local work. See [docs/AI_AGENT_QUICKSTART.md](docs/AI_AGENT_QUICKSTART.md) for bare-OS instructions.

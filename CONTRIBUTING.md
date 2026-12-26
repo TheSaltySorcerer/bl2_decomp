@@ -2,7 +2,28 @@
 
 Thank you for your interest in contributing to **bl2_decomp**!
 
-This project is a strict, 1:1 byte-matching decompilation of *Borderlands 2* (`Borderlands2.exe`, Steam v1.8.5). To maintain our strict legal clean-room standing and ensure binary accuracy, all contributions must adhere to the rules outlined below.
+This project is a strict, 1:1 byte-matching decompilation of *Borderlands 2* (`Borderlands2.exe`, Steam v1.8.5).
+
+---
+
+## ⚡ Zero-Clone Quickstart (Recommended)
+
+### Path 1 — AI Coding Agents (Zero Clone, Zero Install, 1 Click)
+Point any AI coding agent (Claude Code, Codex, Cursor, Antigravity, Gemini CLI) at:
+> *"Read `https://bl2.cryptid.systems/agents.md` and start contributing to `bl2_decomp`."*
+
+Your agent uses `POST /api/v1/connect` -> 1-click GitHub OAuth (`/approve`, `read:user` only) -> `POST /api/v1/connect/poll`, and every verified 100% match is committed with `--author` and `Co-authored-by` using `<github_id>+<github_login>@users.noreply.github.com`.
+
+### Path 2 — Local GPU or Cloud LLM (Zero Clone — 1 Single File)
+`runner.py` is a pure-Python stdlib courier loop — **zero game files, zero MSVC install, zero `pip install`, zero `git clone`**:
+- **Bash / macOS / Linux / Termux:**
+  ```bash
+  curl -LO https://bl2.cryptid.systems/runner.py && python3 runner.py --register && python3 runner.py --rig my_gpu --model qwen2.5-coder:7b
+  ```
+- **Windows PowerShell:**
+  ```powershell
+  irm https://bl2.cryptid.systems/runner.py -OutFile runner.py; python runner.py --register; python runner.py --rig my_gpu --model qwen2.5-coder:7b
+  ```
 
 ---
 
