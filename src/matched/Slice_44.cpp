@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_44 (68 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_44 (67 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -71,14 +71,13 @@ UObject_00942060* __cdecl Sub_00CB50E0(UObject_00942060* Src) {
 // ----------------------------------------------------------------------------
 // Address: 0x00CB7710 | Size: 33 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_00b83160();
-
-struct _H5E5030 { void Sub_00b83160(); };
-extern void __cdecl Sub_00b809c0(void*);
+extern int __cdecl Sub_00CB6230(...);
+struct _H5E5030 { void Sub_00CB6230(); };
+extern int __cdecl Sub_00B809C0(...);
 void* __fastcall Sub_00CB7710(void* self, void* _edx, int flags) {
-    reinterpret_cast<_H5E5030*>(self)->Sub_00b83160();
+    reinterpret_cast<_H5E5030*>(self)->Sub_00CB6230();
     if (flags & 1) {
-        Sub_00b809c0(self);
+        Sub_00B809C0(self);
     }
     return self;
 }
@@ -350,26 +349,6 @@ struct _H00cc2bd0 { void Sub_00cc2bd0(); };
 int __fastcall Sub_00CC2E20(void* this_ptr, void* _edx) {
     reinterpret_cast<_H00cc2bd0*>(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(this_ptr) + 4))->Sub_00cc2bd0();
     return 8;
-}
-
-// ----------------------------------------------------------------------------
-// Address: 0x00CC4410 | Size: 74 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-extern void* __stdcall Sub_00675760(void* a1);
-extern void __cdecl Sub_00b83500(void* a1, void* a2);
-extern void __cdecl Sub_00661be0(void* a1, void* a2);
-extern void __cdecl Sub_00bcf240(void* a1, void* a2);
-
-int __fastcall Sub_00CC4410(void* _this, void* edx_unused, void* a1)
-{
-    void* ebx_result = Sub_00675760(a1);
-
-    Sub_00b83500(a1, reinterpret_cast<BYTE*>(_this) + 0x74);
-    Sub_00661be0(a1, reinterpret_cast<BYTE*>(_this) + 0x78);
-    Sub_00bcf240(a1, reinterpret_cast<BYTE*>(_this) + 0x80);
-    Sub_00661be0(a1, reinterpret_cast<BYTE*>(_this) + 0x7c);
-
-    return reinterpret_cast<int>(ebx_result);
 }
 
 // ----------------------------------------------------------------------------

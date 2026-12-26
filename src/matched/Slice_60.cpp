@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_60 (55 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_60 (56 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -364,6 +364,19 @@ void __thiscall _H00F2AFE0::Sub_00F2AFE0(DWORD a0, DWORD a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00F2B000 | Size: 13 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Sub_00F2B000_Struct {
+    unsigned char pad[0x14];
+    int Field_0x14;
+};
+
+int __fastcall Sub_00F2B000(void* this_ptr, void* _edx, int a1) {
+    reinterpret_cast<Sub_00F2B000_Struct*>(this_ptr)->Field_0x14 = a1;
+    return a1;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00F2B040 | Size: 13 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct Target_00F2B040 {
@@ -715,14 +728,13 @@ void __fastcall Sub_00F2E940(void* this_ptr, void* _edx)
 // ----------------------------------------------------------------------------
 // Address: 0x00F2ED20 | Size: 33 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_00b83160();
-
-struct _H5E5030 { void Sub_00b83160(); };
-extern void __cdecl Sub_00b809c0(void*);
+extern int __cdecl Sub_00F2E6E0(...);
+struct _H5E5030 { void Sub_00F2E6E0(); };
+extern int __cdecl Sub_0067C810(...);
 void* __fastcall Sub_00F2ED20(void* self, void* _edx, int flags) {
-    reinterpret_cast<_H5E5030*>(self)->Sub_00b83160();
+    reinterpret_cast<_H5E5030*>(self)->Sub_00F2E6E0();
     if (flags & 1) {
-        Sub_00b809c0(self);
+        Sub_0067C810(self);
     }
     return self;
 }

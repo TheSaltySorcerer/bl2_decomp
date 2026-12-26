@@ -148,11 +148,10 @@ void __stdcall Sub_00ED8590(int a) {
 // ----------------------------------------------------------------------------
 // Address: 0x00ED89A0 | Size: 17 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_004ce470();
-
-struct _H { void Sub_004ce470(); };
+extern int __cdecl Sub_00ED88C0(...);
+struct _H { void Sub_00ED88C0(); };
 int __stdcall Sub_00ED89A0(void* a1) {
-    reinterpret_cast<_H*>(a1)->Sub_004ce470();
+    reinterpret_cast<_H*>(a1)->Sub_00ED88C0();
     return 0;
 }
 
@@ -271,11 +270,10 @@ void __thiscall S::Target(Obj* a) {
 // ----------------------------------------------------------------------------
 // Address: 0x00EDE4F0 | Size: 22 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_00db8ea0();
-
-struct _H488030 { int Sub_00db8ea0(int*); };
+extern int __cdecl Sub_00EDD810(...);
+struct _H488030 { int Sub_00EDD810(int*); };
 int __fastcall Sub_00EDE4F0(void* self, void* _edx, int a1) {
-    return reinterpret_cast<_H488030*>(reinterpret_cast<BYTE*>(self) + 0x194)->Sub_00db8ea0(&a1);
+    return reinterpret_cast<_H488030*>(reinterpret_cast<BYTE*>(self) + 0x194)->Sub_00EDD810(&a1);
 }
 
 // ----------------------------------------------------------------------------
@@ -584,11 +582,10 @@ void __thiscall _H00EE5C40::Sub_00EE5C40(int a) {
 // ----------------------------------------------------------------------------
 // Address: 0x00EE6A20 | Size: 22 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_00db8ea0();
-
-struct _H488030 { int Sub_00db8ea0(int*); };
+extern int __cdecl Sub_00EDD810(...);
+struct _H488030 { int Sub_00EDD810(int*); };
 int __fastcall Sub_00EE6A20(void* self, void* _edx, int a1) {
-    return reinterpret_cast<_H488030*>(reinterpret_cast<BYTE*>(self) + 0xc0)->Sub_00db8ea0(&a1);
+    return reinterpret_cast<_H488030*>(reinterpret_cast<BYTE*>(self) + 0xc0)->Sub_00EDD810(&a1);
 }
 
 // ----------------------------------------------------------------------------

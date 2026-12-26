@@ -1146,12 +1146,11 @@ unsigned char __thiscall S::Target(int a1, int a2) {
 // ----------------------------------------------------------------------------
 // Address: 0x00E76980 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_00e6f3e0();
-
-struct _HE72A60 { void Sub_00e6f3e0(); };
+extern int __cdecl Sub_013A0C90(...);
+struct _HE72A60 { void Sub_013A0C90(); };
 extern DWORD g_Dword_01ad4b48;
 void* __fastcall Sub_00E76980(void* self, void* _edx, int flags) {
-    reinterpret_cast<_HE72A60*>(self)->Sub_00e6f3e0();
+    reinterpret_cast<_HE72A60*>(self)->Sub_013A0C90();
     if (flags & 1) {
         (*reinterpret_cast<void(__thiscall***)(void*, void*)>(g_Dword_01ad4b48))[0x30 / 4](reinterpret_cast<void*>(g_Dword_01ad4b48), self);
     }

@@ -7,7 +7,7 @@
 struct Target_012C24D0 {
     void Method_012C24D0();
 };
-void __cdecl Sub_012C24D0(Target_012C24D0* p) {
+void __cdecl Sub_010BC6D0(Target_012C24D0* p) {
     if (p) p->Method_012C24D0();
 }
 
@@ -47,7 +47,7 @@ int __fastcall Sub_010C2240(void* this_ptr, void* _edx) {
 struct Target_012C24D0 {
     void Method_012C24D0();
 };
-void __cdecl Sub_012C24D0(Target_012C24D0* p) {
+void __cdecl Sub_010C3FB0(Target_012C24D0* p) {
     if (p) p->Method_012C24D0();
 }
 

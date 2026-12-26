@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_45 (53 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_45 (51 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -355,19 +355,6 @@ int __fastcall Sub_00CF0190(void* this_ptr, void* _edx)
 extern int __cdecl Sub_00cee690();
 
 struct _S { int __thiscall Sub_00cee690(int*, int); }; int __stdcall Sub_00cf0790(_S* s, int b, int c, int d) { return s->Sub_00cee690(&b, d); }
-
-// ----------------------------------------------------------------------------
-// Address: 0x00CF2F80 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-extern int __cdecl Sub_00684180();
-extern int __cdecl Sub_006a2b70();
-
-struct _H6A3470 { void Sub_00684180(); int Sub_006a2b70(int); };
-int __fastcall Sub_00CF2F80(void* self, void* _edx, int a1) {
-    _H6A3470* s = reinterpret_cast<_H6A3470*>(self);
-    s->Sub_00684180();
-    return s->Sub_006a2b70(a1);
-}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00CF3E50 | Size: 52 bytes | Match: 100.0%
@@ -766,21 +753,6 @@ int __fastcall Sub_00CFF0B0(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x00CFF0F0 | Size: 72 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-extern DWORD g_Dword_01abe2f0;
-extern DWORD __cdecl Sub_00cdd870(DWORD);
-extern void __cdecl Sub_00cc1ae0();
-extern int __cdecl Sub_004cd4c0(DWORD, int, int, int, int, int);
-int __cdecl Sub_00CFF0F0(int a1, int a2, int a3, int a4, int a5) {
-    if (!g_Dword_01abe2f0) {
-        g_Dword_01abe2f0 = Sub_00cdd870(0x1653c58);
-        Sub_00cc1ae0();
-    }
-    return Sub_004cd4c0(g_Dword_01abe2f0, a1, a2, a3, a4, a5);
-}
-
-// ----------------------------------------------------------------------------
 // Address: 0x00CFFA10 | Size: 13 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00cff260(...);
@@ -859,14 +831,13 @@ DWORD __thiscall _H00d01000::Sub_00d01000() {
 // ----------------------------------------------------------------------------
 // Address: 0x00D014B0 | Size: 33 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_00b83160();
-
-struct _H5E5030 { void Sub_00b83160(); };
-extern void __cdecl Sub_00b809c0(void*);
+extern int __cdecl Sub_00D004F0(...);
+struct _H5E5030 { void Sub_00D004F0(); };
+extern int __cdecl Sub_00B809C0(...);
 void* __fastcall Sub_00D014B0(void* self, void* _edx, int flags) {
-    reinterpret_cast<_H5E5030*>(self)->Sub_00b83160();
+    reinterpret_cast<_H5E5030*>(self)->Sub_00D004F0();
     if (flags & 1) {
-        Sub_00b809c0(self);
+        Sub_00B809C0(self);
     }
     return self;
 }

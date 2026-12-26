@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_73 (66 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_73 (65 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -176,9 +176,9 @@ void __thiscall _H0115D6E0::Sub_0115D6E0(int a) {
 // ----------------------------------------------------------------------------
 // Address: 0x0115D700 | Size: 19 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_00b7f420(...);
+extern int __cdecl Sub_010D1E40(...);
 int __stdcall Sub_0115D700(DWORD a1) {
-    return Sub_00b7f420(a1);
+    return Sub_010D1E40(a1);
 }
 
 // ----------------------------------------------------------------------------
@@ -314,9 +314,9 @@ int __stdcall Sub_0115e540(unsigned int mask) { int c = 0; unsigned int bit = 1;
 // ----------------------------------------------------------------------------
 // Address: 0x0115E560 | Size: 19 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_00b7f420(...);
+extern int __cdecl Sub_00F8C440(...);
 int __stdcall Sub_0115E560(DWORD a1) {
-    return Sub_00b7f420(a1);
+    return Sub_00F8C440(a1);
 }
 
 // ----------------------------------------------------------------------------
@@ -752,23 +752,6 @@ int __fastcall Sub_01163650(void* this_ptr, void* _edx)
     }
 
     return esi != *reinterpret_cast<DWORD*>(0x1AAE564);
-}
-
-// ----------------------------------------------------------------------------
-// Address: 0x011643A0 | Size: 63 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-extern int __cdecl Sub_00fac190(int);
-
-extern DWORD g_Dword_01acc348;
-extern void __cdecl Sub_00f43840();
-extern int __cdecl Sub_004b7500(DWORD, int, int, int);
-
-int __cdecl Sub_011643A0(int a1, int a2, int a3) {
-    if (!g_Dword_01acc348) {
-        g_Dword_01acc348 = Sub_00fac190(0x1662d48);
-        Sub_00f43840();
-    }
-    return Sub_004b7500(g_Dword_01acc348, a1, a2, a3);
 }
 
 // ----------------------------------------------------------------------------

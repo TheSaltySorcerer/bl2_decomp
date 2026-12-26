@@ -120,7 +120,7 @@ int __cdecl Sub_01182FB0()
 struct Target_012C24D0 {
     void Method_012C24D0();
 };
-void __cdecl Sub_012C24D0(Target_012C24D0* p) {
+void __cdecl Sub_01182BE0(Target_012C24D0* p) {
     if (p) p->Method_012C24D0();
 }
 

@@ -818,11 +818,10 @@ int __thiscall S::Target(int a) {
 // ----------------------------------------------------------------------------
 // Address: 0x00ACB3B0 | Size: 57 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_0055f870();
-
-struct _H567490 { void Sub_0055f870(); };
+extern int __cdecl Sub_00AC7930(...);
+struct _H567490 { void Sub_00AC7930(); };
 void* __fastcall Sub_00ACB3B0(void* self, void* _edx, int flags) {
-    reinterpret_cast<_H567490*>(self)->Sub_0055f870();
+    reinterpret_cast<_H567490*>(self)->Sub_00AC7930();
     if ((flags & 1) && self) {
         if (!g_GlobalObj_19f29a4) Init_004050f0();
         (*reinterpret_cast<void(__thiscall***)(void*, void*)>(g_GlobalObj_19f29a4))[3](g_GlobalObj_19f29a4, self);

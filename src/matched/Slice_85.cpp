@@ -1011,14 +1011,13 @@ void __stdcall Sub_0138BC70(Target_0138BC70* p) {
 // ----------------------------------------------------------------------------
 // Address: 0x0138BF60 | Size: 33 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_00b83160();
-
-struct _H5E5030 { void Sub_00b83160(); };
-extern void __cdecl Sub_00b809c0(void*);
+extern int __cdecl Sub_0138C2C0(...);
+struct _H5E5030 { void Sub_0138C2C0(); };
+extern int __cdecl Sub_0067C810(...);
 void* __fastcall Sub_0138BF60(void* self, void* _edx, int flags) {
-    reinterpret_cast<_H5E5030*>(self)->Sub_00b83160();
+    reinterpret_cast<_H5E5030*>(self)->Sub_0138C2C0();
     if (flags & 1) {
-        Sub_00b809c0(self);
+        Sub_0067C810(self);
     }
     return self;
 }

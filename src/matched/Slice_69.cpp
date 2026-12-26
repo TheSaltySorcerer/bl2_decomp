@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_69 (60 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_69 (59 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -444,7 +444,7 @@ int __cdecl Sub_01077100()
 struct Target_012C24D0 {
     void Method_012C24D0();
 };
-void __cdecl Sub_012C24D0(Target_012C24D0* p) {
+void __cdecl Sub_01074F90(Target_012C24D0* p) {
     if (p) p->Method_012C24D0();
 }
 
@@ -699,19 +699,6 @@ int __cdecl Sub_0107E9C0()
         eax = *g_ptr;
     }
     return eax;
-}
-
-// ----------------------------------------------------------------------------
-// Address: 0x0107F400 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-extern int __cdecl Sub_00684180();
-extern int __cdecl Sub_006a2b70();
-
-struct _H6A3470 { void Sub_00684180(); int Sub_006a2b70(int); };
-int __fastcall Sub_0107F400(void* self, void* _edx, int a1) {
-    _H6A3470* s = reinterpret_cast<_H6A3470*>(self);
-    s->Sub_00684180();
-    return s->Sub_006a2b70(a1);
 }
 
 // ----------------------------------------------------------------------------
@@ -1022,14 +1009,13 @@ float __fastcall Sub_01088EB0(BYTE* self) {
 // ----------------------------------------------------------------------------
 // Address: 0x01093B70 | Size: 53 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern DWORD __cdecl Sub_010605a0(DWORD a1, DWORD a2);
-extern DWORD __cdecl Sub_01060740(DWORD a1, DWORD a2);
-extern DWORD __cdecl Sub_01060650(DWORD a1, DWORD a2);
-
+extern int __cdecl Sub_010605A0(...);
+extern int __cdecl Sub_01091CF0(...);
+extern int __cdecl Sub_01060650(...);
 DWORD __cdecl Sub_01093B70(DWORD a1, DWORD a2) {
-    DWORD result = Sub_010605a0(a1, a2);
+    DWORD result = Sub_010605A0(a1, a2);
     if (result == 0) {
-        result = Sub_01060740(a1, a2);
+        result = Sub_01091CF0(a1, a2);
         if (result == 0) {
             result = Sub_01060650(a1, a2);
         }
@@ -1128,14 +1114,14 @@ int __cdecl Sub_01095E10(int a1, int a2) {
     int result;
 
     // Call Sub_01095570
-    extern int Sub_01095570(int, int);
+extern int __cdecl Sub_01095570(...);
     result = Sub_01095570(a1, a2);
 
     // Check if the result is -1
     if (result == -1) {
-        // Call Sub_010956c0
-        extern int Sub_010956c0(int, int);
-        result = Sub_010956c0(a1, a2);
+        // Call Sub_010958B0
+extern int __cdecl Sub_010958B0(...);
+        result = Sub_010958B0(a1, a2);
     }
 
     return result;
@@ -1148,14 +1134,14 @@ int __cdecl Sub_01095E40(int a1, int a2) {
     int result;
 
     // Call Sub_01095570
-    extern int Sub_01095570(int, int);
+extern int __cdecl Sub_01095570(...);
     result = Sub_01095570(a1, a2);
 
     // Check if the result is -1
     if (result == -1) {
-        // Call Sub_010956c0
-        extern int Sub_010956c0(int, int);
-        result = Sub_010956c0(a1, a2);
+        // Call Sub_01095970
+extern int __cdecl Sub_01095970(...);
+        result = Sub_01095970(a1, a2);
     }
 
     return result;

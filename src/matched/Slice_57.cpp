@@ -157,12 +157,11 @@ int __fastcall Sub_00E86A90(void* this_ptr, void* _edx) {
 // ----------------------------------------------------------------------------
 // Address: 0x00E87140 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_00e6f3e0();
-
-struct _HE72A60 { void Sub_00e6f3e0(); };
+extern int __cdecl Sub_013A3550(...);
+struct _HE72A60 { void Sub_013A3550(); };
 extern DWORD g_Dword_01ad4b48;
 void* __fastcall Sub_00E87140(void* self, void* _edx, int flags) {
-    reinterpret_cast<_HE72A60*>(self)->Sub_00e6f3e0();
+    reinterpret_cast<_HE72A60*>(self)->Sub_013A3550();
     if (flags & 1) {
         (*reinterpret_cast<void(__thiscall***)(void*, void*)>(g_Dword_01ad4b48))[0x30 / 4](reinterpret_cast<void*>(g_Dword_01ad4b48), self);
     }
@@ -172,12 +171,11 @@ void* __fastcall Sub_00E87140(void* self, void* _edx, int flags) {
 // ----------------------------------------------------------------------------
 // Address: 0x00E87170 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_00e6f3e0();
-
-struct _HE72A60 { void Sub_00e6f3e0(); };
+extern int __cdecl Sub_00E86B00(...);
+struct _HE72A60 { void Sub_00E86B00(); };
 extern DWORD g_Dword_01ad4b48;
 void* __fastcall Sub_00E87170(void* self, void* _edx, int flags) {
-    reinterpret_cast<_HE72A60*>(self)->Sub_00e6f3e0();
+    reinterpret_cast<_HE72A60*>(self)->Sub_00E86B00();
     if (flags & 1) {
         (*reinterpret_cast<void(__thiscall***)(void*, void*)>(g_Dword_01ad4b48))[0x30 / 4](reinterpret_cast<void*>(g_Dword_01ad4b48), self);
     }
@@ -385,12 +383,11 @@ int __fastcall Sub_00E9C200(void* this_ptr, void* _edx) {
 // ----------------------------------------------------------------------------
 // Address: 0x00E9EB40 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_00e6f3e0();
-
-struct _HE72A60 { void Sub_00e6f3e0(); };
+extern int __cdecl Sub_00E9BDE0(...);
+struct _HE72A60 { void Sub_00E9BDE0(); };
 extern DWORD g_Dword_01ad4b48;
 void* __fastcall Sub_00E9EB40(void* self, void* _edx, int flags) {
-    reinterpret_cast<_HE72A60*>(self)->Sub_00e6f3e0();
+    reinterpret_cast<_HE72A60*>(self)->Sub_00E9BDE0();
     if (flags & 1) {
         (*reinterpret_cast<void(__thiscall***)(void*, void*)>(g_Dword_01ad4b48))[0x30 / 4](reinterpret_cast<void*>(g_Dword_01ad4b48), self);
     }

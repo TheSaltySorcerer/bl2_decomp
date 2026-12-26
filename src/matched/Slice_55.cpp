@@ -91,13 +91,12 @@ int __fastcall Sub_00E3D2C0(BYTE* self, void* _edx, void* a1) {
 // ----------------------------------------------------------------------------
 // Address: 0x00E3D380 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_004b6bc0();
-
-struct _H471DB0 { void Sub_004b6bc0(void*); };
-extern void __cdecl Sub_00471160(void*, void*);
+extern int __cdecl Sub_00D0BDA0(...);
+struct _H471DB0 { void Sub_00D0BDA0(void*); };
+extern int __cdecl Sub_00AAA4E0(...);
 void __fastcall Sub_00E3D380(void* self, void* _edx, void* a1) {
-    reinterpret_cast<_H471DB0*>(self)->Sub_004b6bc0(a1);
-    Sub_00471160(a1, reinterpret_cast<BYTE*>(self) + 0xa90);
+    reinterpret_cast<_H471DB0*>(self)->Sub_00D0BDA0(a1);
+    Sub_00AAA4E0(a1, reinterpret_cast<BYTE*>(self) + 0xa90);
 }
 
 // ----------------------------------------------------------------------------

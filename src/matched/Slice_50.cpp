@@ -124,7 +124,7 @@ int __cdecl Sub_00D886D0()
 struct Target_012C24D0 {
     void Method_012C24D0();
 };
-void __cdecl Sub_012C24D0(Target_012C24D0* p) {
+void __cdecl Sub_00D88170(Target_012C24D0* p) {
     if (p) p->Method_012C24D0();
 }
 
@@ -1056,10 +1056,10 @@ extern void*** g_GMalloc;
 
 struct Target_00B80AE0 {
     void* vtbl;
-    Target_00B80AE0* Sub_00B80AE0(char flags);
+    Target_00B80AE0* Init_004050f0(char flags);
 };
 
-Target_00B80AE0* Target_00B80AE0::Sub_00B80AE0(char flags) {
+Target_00B80AE0* Target_00B80AE0::Init_004050f0(char flags) {
     this->vtbl = &g_GMalloc;
     if (flags & 1) {
         if (!g_GMalloc) GMalloc_Init();

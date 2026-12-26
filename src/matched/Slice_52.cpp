@@ -192,7 +192,7 @@ int __fastcall Sub_00DCEBA0(void* this_ptr, void* _edx)
 struct Target_012C24D0 {
     void Method_012C24D0();
 };
-void __cdecl Sub_012C24D0(Target_012C24D0* p) {
+void __cdecl Sub_00DCDFD0(Target_012C24D0* p) {
     if (p) p->Method_012C24D0();
 }
 

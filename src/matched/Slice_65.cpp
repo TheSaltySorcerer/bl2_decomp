@@ -722,7 +722,7 @@ void __fastcall Sub_00FF4D30(BYTE* self, void* _edx, DWORD a1, DWORD a2) {
 struct Target_012C24D0 {
     void Method_012C24D0();
 };
-void __cdecl Sub_012C24D0(Target_012C24D0* p) {
+void __cdecl Sub_00FF1B60(Target_012C24D0* p) {
     if (p) p->Method_012C24D0();
 }
 

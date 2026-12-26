@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_35 (41 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_35 (37 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -347,88 +347,9 @@ UObject_00942060* __cdecl Sub_00AEE910(UObject_00942060* Src) {
 }
 
 // ----------------------------------------------------------------------------
-// Address: 0x00AEED00 | Size: 54 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-void* __cdecl GMalloc_Init();
-extern void*** g_GMalloc;
-extern void* g_Vtbl_00F895A0;
-
-struct Target_00F895A0 {
-    void* vtbl;
-    Target_00F895A0* Sub_00F895A0(char flags);
-};
-
-Target_00F895A0* Target_00F895A0::Sub_00F895A0(char flags) {
-    this->vtbl = &g_Vtbl_00F895A0;
-    if (flags & 1) {
-        if (!g_GMalloc) GMalloc_Init();
-        typedef void (__thiscall *tFree_00F895A0)(void*, void*);
-        ((tFree_00F895A0)(*g_GMalloc)[3])(g_GMalloc, this);
-    }
-    return this;
-}
-
-// ----------------------------------------------------------------------------
-// Address: 0x00AEED50 | Size: 54 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-void* __cdecl GMalloc_Init();
-extern void*** g_GMalloc;
-extern void* g_Vtbl_00F895A0;
-
-struct Target_00F895A0 {
-    void* vtbl;
-    Target_00F895A0* Sub_00F895A0(char flags);
-};
-
-Target_00F895A0* Target_00F895A0::Sub_00F895A0(char flags) {
-    this->vtbl = &g_Vtbl_00F895A0;
-    if (flags & 1) {
-        if (!g_GMalloc) GMalloc_Init();
-        typedef void (__thiscall *tFree_00F895A0)(void*, void*);
-        ((tFree_00F895A0)(*g_GMalloc)[3])(g_GMalloc, this);
-    }
-    return this;
-}
-
-// ----------------------------------------------------------------------------
 // Address: 0x00AEF100 | Size: 7 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct T_00AEF100 { int val; void Sub_00AEF100(); }; void T_00AEF100::Sub_00AEF100() { val = 26216036; }
-
-// ----------------------------------------------------------------------------
-// Address: 0x00AEF1B0 | Size: 54 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-void* __cdecl GMalloc_Init();
-extern void*** g_GMalloc;
-extern void* g_Vtbl_00F895A0;
-
-struct Target_00F895A0 {
-    void* vtbl;
-    Target_00F895A0* Sub_00F895A0(char flags);
-};
-
-Target_00F895A0* Target_00F895A0::Sub_00F895A0(char flags) {
-    this->vtbl = &g_Vtbl_00F895A0;
-    if (flags & 1) {
-        if (!g_GMalloc) GMalloc_Init();
-        typedef void (__thiscall *tFree_00F895A0)(void*, void*);
-        ((tFree_00F895A0)(*g_GMalloc)[3])(g_GMalloc, this);
-    }
-    return this;
-}
-
-// ----------------------------------------------------------------------------
-// Address: 0x00AF5E10 | Size: 27 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-extern int __cdecl Sub_00684180();
-extern int __cdecl Sub_006a2b70();
-
-struct _H6A3470 { void Sub_00684180(); int Sub_006a2b70(int); };
-int __fastcall Sub_00AF5E10(void* self, void* _edx, int a1) {
-    _H6A3470* s = reinterpret_cast<_H6A3470*>(self);
-    s->Sub_00684180();
-    return s->Sub_006a2b70(a1);
-}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00AF9F70 | Size: 112 bytes | Match: 100.0%

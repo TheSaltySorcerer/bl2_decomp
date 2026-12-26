@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_39 (28 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_39 (27 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -41,26 +41,6 @@ struct _T00FE22F0 { void __thiscall Sub_00BA0B30(int a); };
 struct _H00FE22F0 { void __thiscall Sub_00BA0B30(int a); };
 void __thiscall _H00FE22F0::Sub_00BA0B30(int a) {
     reinterpret_cast<_T00FE22F0*>(reinterpret_cast<BYTE*>(this) + 0xb8)->Sub_00BA0B30(a);
-}
-
-// ----------------------------------------------------------------------------
-// Address: 0x00BA1FE0 | Size: 77 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-extern void* __stdcall Sub_00675760(void* a1);
-extern void __cdecl Sub_00b83500(void* a1, void* a2);
-extern void __cdecl Sub_00661be0(void* a1, void* a2);
-extern void __cdecl Sub_00bcf240(void* a1, void* a2);
-
-int __fastcall Sub_00BA1FE0(void* _this, void* edx_unused, void* a1)
-{
-    void* ebx_result = Sub_00675760(a1);
-
-    Sub_00b83500(a1, reinterpret_cast<BYTE*>(_this) + 0x74);
-    Sub_00661be0(a1, reinterpret_cast<BYTE*>(_this) + 0x78);
-    Sub_00bcf240(a1, reinterpret_cast<BYTE*>(_this) + 0x12c);
-    Sub_00661be0(a1, reinterpret_cast<BYTE*>(_this) + 0x130);
-
-    return reinterpret_cast<int>(ebx_result);
 }
 
 // ----------------------------------------------------------------------------
@@ -185,11 +165,10 @@ struct _S { int __thiscall Sub_0062fa50(int); }; struct _Sub { int __thiscall Su
 // ----------------------------------------------------------------------------
 // Address: 0x00BA6EB0 | Size: 57 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_0055f870();
-
-struct _H567490 { void Sub_0055f870(); };
+extern int __cdecl Sub_00B9F660(...);
+struct _H567490 { void Sub_00B9F660(); };
 void* __fastcall Sub_00BA6EB0(void* self, void* _edx, int flags) {
-    reinterpret_cast<_H567490*>(self)->Sub_0055f870();
+    reinterpret_cast<_H567490*>(self)->Sub_00B9F660();
     if ((flags & 1) && self) {
         if (!g_GlobalObj_19f29a4) Init_004050f0();
         (*reinterpret_cast<void(__thiscall***)(void*, void*)>(g_GlobalObj_19f29a4))[3](g_GlobalObj_19f29a4, self);
@@ -200,11 +179,10 @@ void* __fastcall Sub_00BA6EB0(void* self, void* _edx, int flags) {
 // ----------------------------------------------------------------------------
 // Address: 0x00BA6EF0 | Size: 57 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_0055f870();
-
-struct _H567490 { void Sub_0055f870(); };
+extern int __cdecl Sub_00B9F710(...);
+struct _H567490 { void Sub_00B9F710(); };
 void* __fastcall Sub_00BA6EF0(void* self, void* _edx, int flags) {
-    reinterpret_cast<_H567490*>(self)->Sub_0055f870();
+    reinterpret_cast<_H567490*>(self)->Sub_00B9F710();
     if ((flags & 1) && self) {
         if (!g_GlobalObj_19f29a4) Init_004050f0();
         (*reinterpret_cast<void(__thiscall***)(void*, void*)>(g_GlobalObj_19f29a4))[3](g_GlobalObj_19f29a4, self);
@@ -215,11 +193,10 @@ void* __fastcall Sub_00BA6EF0(void* self, void* _edx, int flags) {
 // ----------------------------------------------------------------------------
 // Address: 0x00BA6F30 | Size: 57 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_0055f870();
-
-struct _H567490 { void Sub_0055f870(); };
+extern int __cdecl Sub_00B9F7C0(...);
+struct _H567490 { void Sub_00B9F7C0(); };
 void* __fastcall Sub_00BA6F30(void* self, void* _edx, int flags) {
-    reinterpret_cast<_H567490*>(self)->Sub_0055f870();
+    reinterpret_cast<_H567490*>(self)->Sub_00B9F7C0();
     if ((flags & 1) && self) {
         if (!g_GlobalObj_19f29a4) Init_004050f0();
         (*reinterpret_cast<void(__thiscall***)(void*, void*)>(g_GlobalObj_19f29a4))[3](g_GlobalObj_19f29a4, self);
@@ -230,11 +207,10 @@ void* __fastcall Sub_00BA6F30(void* self, void* _edx, int flags) {
 // ----------------------------------------------------------------------------
 // Address: 0x00BA6F70 | Size: 57 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_0055f870();
-
-struct _H567490 { void Sub_0055f870(); };
+extern int __cdecl Sub_00B9F870(...);
+struct _H567490 { void Sub_00B9F870(); };
 void* __fastcall Sub_00BA6F70(void* self, void* _edx, int flags) {
-    reinterpret_cast<_H567490*>(self)->Sub_0055f870();
+    reinterpret_cast<_H567490*>(self)->Sub_00B9F870();
     if ((flags & 1) && self) {
         if (!g_GlobalObj_19f29a4) Init_004050f0();
         (*reinterpret_cast<void(__thiscall***)(void*, void*)>(g_GlobalObj_19f29a4))[3](g_GlobalObj_19f29a4, self);
@@ -245,11 +221,10 @@ void* __fastcall Sub_00BA6F70(void* self, void* _edx, int flags) {
 // ----------------------------------------------------------------------------
 // Address: 0x00BA6FB0 | Size: 57 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_0055f870();
-
-struct _H567490 { void Sub_0055f870(); };
+extern int __cdecl Sub_00B9F920(...);
+struct _H567490 { void Sub_00B9F920(); };
 void* __fastcall Sub_00BA6FB0(void* self, void* _edx, int flags) {
-    reinterpret_cast<_H567490*>(self)->Sub_0055f870();
+    reinterpret_cast<_H567490*>(self)->Sub_00B9F920();
     if ((flags & 1) && self) {
         if (!g_GlobalObj_19f29a4) Init_004050f0();
         (*reinterpret_cast<void(__thiscall***)(void*, void*)>(g_GlobalObj_19f29a4))[3](g_GlobalObj_19f29a4, self);
@@ -260,11 +235,10 @@ void* __fastcall Sub_00BA6FB0(void* self, void* _edx, int flags) {
 // ----------------------------------------------------------------------------
 // Address: 0x00BA7030 | Size: 57 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_0055f870();
-
-struct _H567490 { void Sub_0055f870(); };
+extern int __cdecl Sub_00B9FA80(...);
+struct _H567490 { void Sub_00B9FA80(); };
 void* __fastcall Sub_00BA7030(void* self, void* _edx, int flags) {
-    reinterpret_cast<_H567490*>(self)->Sub_0055f870();
+    reinterpret_cast<_H567490*>(self)->Sub_00B9FA80();
     if ((flags & 1) && self) {
         if (!g_GlobalObj_19f29a4) Init_004050f0();
         (*reinterpret_cast<void(__thiscall***)(void*, void*)>(g_GlobalObj_19f29a4))[3](g_GlobalObj_19f29a4, self);
@@ -275,11 +249,10 @@ void* __fastcall Sub_00BA7030(void* self, void* _edx, int flags) {
 // ----------------------------------------------------------------------------
 // Address: 0x00BA7070 | Size: 57 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_0055f870();
-
-struct _H567490 { void Sub_0055f870(); };
+extern int __cdecl Sub_00B9FB30(...);
+struct _H567490 { void Sub_00B9FB30(); };
 void* __fastcall Sub_00BA7070(void* self, void* _edx, int flags) {
-    reinterpret_cast<_H567490*>(self)->Sub_0055f870();
+    reinterpret_cast<_H567490*>(self)->Sub_00B9FB30();
     if ((flags & 1) && self) {
         if (!g_GlobalObj_19f29a4) Init_004050f0();
         (*reinterpret_cast<void(__thiscall***)(void*, void*)>(g_GlobalObj_19f29a4))[3](g_GlobalObj_19f29a4, self);
@@ -290,11 +263,10 @@ void* __fastcall Sub_00BA7070(void* self, void* _edx, int flags) {
 // ----------------------------------------------------------------------------
 // Address: 0x00BA70B0 | Size: 57 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_0055f870();
-
-struct _H567490 { void Sub_0055f870(); };
+extern int __cdecl Sub_00B9FBE0(...);
+struct _H567490 { void Sub_00B9FBE0(); };
 void* __fastcall Sub_00BA70B0(void* self, void* _edx, int flags) {
-    reinterpret_cast<_H567490*>(self)->Sub_0055f870();
+    reinterpret_cast<_H567490*>(self)->Sub_00B9FBE0();
     if ((flags & 1) && self) {
         if (!g_GlobalObj_19f29a4) Init_004050f0();
         (*reinterpret_cast<void(__thiscall***)(void*, void*)>(g_GlobalObj_19f29a4))[3](g_GlobalObj_19f29a4, self);

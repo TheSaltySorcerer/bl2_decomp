@@ -275,7 +275,7 @@ int __cdecl Sub_01002960()
 struct Target_012C24D0 {
     void Method_012C24D0();
 };
-void __cdecl Sub_012C24D0(Target_012C24D0* p) {
+void __cdecl Sub_00FFFFE0(Target_012C24D0* p) {
     if (p) p->Method_012C24D0();
 }
 
@@ -511,7 +511,7 @@ int __cdecl Sub_01004360()
 struct Target_012C24D0 {
     void Method_012C24D0();
 };
-void __cdecl Sub_012C24D0(Target_012C24D0* p) {
+void __cdecl Sub_010032A0(Target_012C24D0* p) {
     if (p) p->Method_012C24D0();
 }
 

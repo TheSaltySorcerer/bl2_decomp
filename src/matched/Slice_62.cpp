@@ -908,7 +908,7 @@ void __thiscall ClsT::Sub_00F75C10(int a) {
 struct Target_012C24D0 {
     void Method_012C24D0();
 };
-void __cdecl Sub_012C24D0(Target_012C24D0* p) {
+void __cdecl Sub_00F74760(Target_012C24D0* p) {
     if (p) p->Method_012C24D0();
 }
 

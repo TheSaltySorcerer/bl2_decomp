@@ -810,10 +810,10 @@ extern void*** g_GMalloc;
 
 struct Target_00B80AE0 {
     void* vtbl;
-    Target_00B80AE0* Sub_00B80AE0(char flags);
+    Target_00B80AE0* Init_004050f0(char flags);
 };
 
-Target_00B80AE0* Target_00B80AE0::Sub_00B80AE0(char flags) {
+Target_00B80AE0* Target_00B80AE0::Init_004050f0(char flags) {
     this->vtbl = &g_GMalloc;
     if (flags & 1) {
         if (!g_GMalloc) GMalloc_Init();
@@ -860,10 +860,10 @@ extern void*** g_GMalloc;
 
 struct Target_00B80AE0 {
     void* vtbl;
-    Target_00B80AE0* Sub_00B80AE0(char flags);
+    Target_00B80AE0* Init_004050f0(char flags);
 };
 
-Target_00B80AE0* Target_00B80AE0::Sub_00B80AE0(char flags) {
+Target_00B80AE0* Target_00B80AE0::Init_004050f0(char flags) {
     this->vtbl = &g_GMalloc;
     if (flags & 1) {
         if (!g_GMalloc) GMalloc_Init();
@@ -905,10 +905,10 @@ extern void*** g_GMalloc;
 
 struct Target_00B80AE0 {
     void* vtbl;
-    Target_00B80AE0* Sub_00B80AE0(char flags);
+    Target_00B80AE0* Init_004050f0(char flags);
 };
 
-Target_00B80AE0* Target_00B80AE0::Sub_00B80AE0(char flags) {
+Target_00B80AE0* Target_00B80AE0::Init_004050f0(char flags) {
     this->vtbl = &g_GMalloc;
     if (flags & 1) {
         if (!g_GMalloc) GMalloc_Init();

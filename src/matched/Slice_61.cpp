@@ -1,17 +1,16 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_61 (112 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_61 (111 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
 // Address: 0x00F2FCF0 | Size: 33 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_00b83160();
-
-struct _H5E5030 { void Sub_00b83160(); };
-extern void __cdecl Sub_00b809c0(void*);
+extern int __cdecl Sub_00F2E960(...);
+struct _H5E5030 { void Sub_00F2E960(); };
+extern int __cdecl Sub_0067C810(...);
 void* __fastcall Sub_00F2FCF0(void* self, void* _edx, int flags) {
-    reinterpret_cast<_H5E5030*>(self)->Sub_00b83160();
+    reinterpret_cast<_H5E5030*>(self)->Sub_00F2E960();
     if (flags & 1) {
-        Sub_00b809c0(self);
+        Sub_0067C810(self);
     }
     return self;
 }
@@ -34,10 +33,10 @@ extern void*** g_GMalloc;
 
 struct Target_00B80AE0 {
     void* vtbl;
-    Target_00B80AE0* Sub_00B80AE0(char flags);
+    Target_00B80AE0* Init_004050f0(char flags);
 };
 
-Target_00B80AE0* Target_00B80AE0::Sub_00B80AE0(char flags) {
+Target_00B80AE0* Target_00B80AE0::Init_004050f0(char flags) {
     this->vtbl = &g_GMalloc;
     if (flags & 1) {
         if (!g_GMalloc) GMalloc_Init();
@@ -1599,22 +1598,6 @@ void __thiscall S::Target(int n) {
             Data = m->Realloc(old, n * 4, 8);
         }
     }
-}
-
-// ----------------------------------------------------------------------------
-// Address: 0x00F45F60 | Size: 63 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-extern DWORD g_Dword_01aadefc;
-extern DWORD __cdecl Sub_00ab7d60(DWORD);
-extern void __cdecl Sub_00a8cbb0();
-extern int __cdecl Sub_004b7500(DWORD, int, int, int);
-
-int __cdecl Sub_00F45F60(int a1, int a2, int a3) {
-    if (!g_Dword_01aadefc) {
-        g_Dword_01aadefc = Sub_00ab7d60(0x1653c58);
-        Sub_00a8cbb0();
-    }
-    return Sub_004b7500(g_Dword_01aadefc, a1, a2, a3);
 }
 
 // ----------------------------------------------------------------------------

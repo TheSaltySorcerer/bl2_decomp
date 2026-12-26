@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_33 (68 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_33 (67 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -773,28 +773,6 @@ void __cdecl Target(float* arr, unsigned int n, float f) {
 // Address: 0x00A8C660 | Size: 7 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct T_00A8C660 { int val; void Sub_00A8C660(); }; void T_00A8C660::Sub_00A8C660() { val = 26226384; }
-
-// ----------------------------------------------------------------------------
-// Address: 0x00A8C670 | Size: 54 bytes | Match: 100.0%
-// ----------------------------------------------------------------------------
-void* __cdecl GMalloc_Init();
-extern void*** g_GMalloc;
-extern void* g_Vtbl_00F895A0;
-
-struct Target_00F895A0 {
-    void* vtbl;
-    Target_00F895A0* Sub_00F895A0(char flags);
-};
-
-Target_00F895A0* Target_00F895A0::Sub_00F895A0(char flags) {
-    this->vtbl = &g_Vtbl_00F895A0;
-    if (flags & 1) {
-        if (!g_GMalloc) GMalloc_Init();
-        typedef void (__thiscall *tFree_00F895A0)(void*, void*);
-        ((tFree_00F895A0)(*g_GMalloc)[3])(g_GMalloc, this);
-    }
-    return this;
-}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00A8C990 | Size: 14 bytes | Match: 100.0%

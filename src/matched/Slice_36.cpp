@@ -231,10 +231,10 @@ extern void*** g_GMalloc;
 
 struct Target_00B1AB10 {
     void* vtbl;
-    Target_00B1AB10* Sub_00B1AB10(char flags);
+    Target_00B1AB10* Init_004050f0(char flags);
 };
 
-Target_00B1AB10* Target_00B1AB10::Sub_00B1AB10(char flags) {
+Target_00B1AB10* Target_00B1AB10::Init_004050f0(char flags) {
     this->vtbl = &g_GMalloc;
     if (flags & 1) {
         if (!g_GMalloc) GMalloc_Init();

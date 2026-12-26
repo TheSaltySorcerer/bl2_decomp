@@ -626,14 +626,13 @@ void __thiscall S::Target(int a) {
 // ----------------------------------------------------------------------------
 // Address: 0x012D74E0 | Size: 33 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_00b83160();
-
-struct _H5E5030 { void Sub_00b83160(); };
-extern void __cdecl Sub_00b809c0(void*);
+extern int __cdecl Sub_012D42B0(...);
+struct _H5E5030 { void Sub_012D42B0(); };
+extern int __cdecl Sub_0067C810(...);
 void* __fastcall Sub_012D74E0(void* self, void* _edx, int flags) {
-    reinterpret_cast<_H5E5030*>(self)->Sub_00b83160();
+    reinterpret_cast<_H5E5030*>(self)->Sub_012D42B0();
     if (flags & 1) {
-        Sub_00b809c0(self);
+        Sub_0067C810(self);
     }
     return self;
 }
@@ -745,14 +744,13 @@ void* __thiscall Sub_012D8350::f(unsigned char flags) {
 // ----------------------------------------------------------------------------
 // Address: 0x012D83F0 | Size: 33 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_00b83160();
-
-struct _H5E5030 { void Sub_00b83160(); };
-extern void __cdecl Sub_00b809c0(void*);
+extern int __cdecl Sub_012D6710(...);
+struct _H5E5030 { void Sub_012D6710(); };
+extern int __cdecl Sub_0067C810(...);
 void* __fastcall Sub_012D83F0(void* self, void* _edx, int flags) {
-    reinterpret_cast<_H5E5030*>(self)->Sub_00b83160();
+    reinterpret_cast<_H5E5030*>(self)->Sub_012D6710();
     if (flags & 1) {
-        Sub_00b809c0(self);
+        Sub_0067C810(self);
     }
     return self;
 }
@@ -760,14 +758,13 @@ void* __fastcall Sub_012D83F0(void* self, void* _edx, int flags) {
 // ----------------------------------------------------------------------------
 // Address: 0x012D8420 | Size: 33 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_00b83160();
-
-struct _H5E5030 { void Sub_00b83160(); };
-extern void __cdecl Sub_00b809c0(void*);
+extern int __cdecl Sub_012D6C30(...);
+struct _H5E5030 { void Sub_012D6C30(); };
+extern int __cdecl Sub_0067C810(...);
 void* __fastcall Sub_012D8420(void* self, void* _edx, int flags) {
-    reinterpret_cast<_H5E5030*>(self)->Sub_00b83160();
+    reinterpret_cast<_H5E5030*>(self)->Sub_012D6C30();
     if (flags & 1) {
-        Sub_00b809c0(self);
+        Sub_0067C810(self);
     }
     return self;
 }
@@ -803,14 +800,13 @@ void* __fastcall Sub_012D8790(void* self, void* _edx, int flags) {
 // ----------------------------------------------------------------------------
 // Address: 0x012D8820 | Size: 33 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_00b83160();
-
-struct _H5E5030 { void Sub_00b83160(); };
-extern void __cdecl Sub_00b809c0(void*);
+extern int __cdecl Sub_012D7770(...);
+struct _H5E5030 { void Sub_012D7770(); };
+extern int __cdecl Sub_0067C810(...);
 void* __fastcall Sub_012D8820(void* self, void* _edx, int flags) {
-    reinterpret_cast<_H5E5030*>(self)->Sub_00b83160();
+    reinterpret_cast<_H5E5030*>(self)->Sub_012D7770();
     if (flags & 1) {
-        Sub_00b809c0(self);
+        Sub_0067C810(self);
     }
     return self;
 }

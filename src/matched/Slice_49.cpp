@@ -1011,11 +1011,10 @@ void __thiscall _H00D79EA0::Sub_00D79EA0(int a) {
 // ----------------------------------------------------------------------------
 // Address: 0x00D79EB0 | Size: 19 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
-extern int __cdecl Sub_00db8ea0();
-
-struct _H488030 { int Sub_00db8ea0(int*); };
+extern int __cdecl Sub_011F63B0(...);
+struct _H488030 { int Sub_011F63B0(int*); };
 int __fastcall Sub_00D79EB0(void* self, void* _edx, int a1) {
-    return reinterpret_cast<_H488030*>(reinterpret_cast<BYTE*>(self) + 0x3c)->Sub_00db8ea0(&a1);
+    return reinterpret_cast<_H488030*>(reinterpret_cast<BYTE*>(self) + 0x3c)->Sub_011F63B0(&a1);
 }
 
 // ----------------------------------------------------------------------------
