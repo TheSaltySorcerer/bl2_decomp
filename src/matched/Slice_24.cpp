@@ -1,5 +1,47 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_24 (40 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_24 (49 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
+
+// ----------------------------------------------------------------------------
+// Address: 0x00824A10 | Size: 147 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00822620(...);
+
+static FORCEINLINE UINT appCountLeadingZeros_415540(UINT Value) {
+    if (Value == 0) {
+        return 32;
+    }
+    DWORD Log2;
+    _BitScanReverse(&Log2, Value);
+    return 31 - Log2;
+}
+
+static FORCEINLINE UINT appCeilLog2_415540(UINT Arg) {
+    INT Bitmask = ((INT)(appCountLeadingZeros_415540(Arg) << 26)) >> 31;
+    return (32 - appCountLeadingZeros_415540(Arg - 1)) & (~Bitmask);
+}
+
+static FORCEINLINE UINT appRoundUpToPowerOfTwo_415540(UINT Arg) {
+    return 1 << appCeilLog2_415540(Arg);
+}
+
+struct Target_415540 {
+    unsigned char pad[0x38];
+    INT HashSize;
+    void Sub_00822620();
+    UBOOL Sub_00824A10(INT NumHashedElements, UBOOL bAllowShrink);
+};
+
+UBOOL Target_415540::Sub_00824A10(INT NumHashedElements, UBOOL bAllowShrink) {
+    INT DesiredHashSize = ((UINT)NumHashedElements >= 4)
+        ? appRoundUpToPowerOfTwo_415540((UINT)NumHashedElements / 2 + 8)
+        : 1;
+    if (NumHashedElements > 0 && (!HashSize || HashSize < DesiredHashSize || (HashSize > DesiredHashSize && bAllowShrink))) {
+        HashSize = DesiredHashSize;
+        Sub_00822620();
+        return TRUE;
+    }
+    return FALSE;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00833440 | Size: 27 bytes | Match: 100.0%
@@ -514,6 +556,18 @@ void __fastcall Sub_0083E620(BYTE* self, void* _edx, DWORD a) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0083E980 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AB9E0(...);
+extern int __cdecl Sub_007AF9F0(...);
+struct _H10083E620 { void Sub_007AF9F0(float); };
+struct _H20083E620 { void Sub_004AB9E0(DWORD); };
+void __fastcall Sub_0083E980(BYTE* self, void* _edx, DWORD a) {
+    reinterpret_cast<_H10083E620*>(reinterpret_cast<BYTE*>(self) + 0x68)->Sub_007AF9F0(*reinterpret_cast<float*>(reinterpret_cast<BYTE*>(self) + 0x78));
+    reinterpret_cast<_H20083E620*>(self)->Sub_004AB9E0(a);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0083EAC0 | Size: 91 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern "C" void __cdecl appFailAssert(const char*, const char*, int, const wchar_t*);
@@ -766,6 +820,66 @@ void __thiscall S::Target(int a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00849970 | Size: 55 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_007AF9F0(...);
+extern int __cdecl Sub_00A34670(...);
+struct H {
+    void __thiscall Sub_00A34670(int a1, int one);
+    void __thiscall Sub_007AF9F0(float f);
+};
+struct S {
+    char pad[0x68];
+    H f68;
+    int f6c;
+    int f70, f74;
+    float f78;
+    void __thiscall Target(int a1);
+};
+void __thiscall S::Target(int a1) {
+    if (a1 >= 0 && a1 < f6c) {
+        f68.Sub_00A34670(a1, 1);
+        f68.Sub_007AF9F0(f78);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x008499B0 | Size: 55 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00843770(...);
+extern int __cdecl Sub_00FE00C0(...);
+struct H {
+    void __thiscall Sub_00FE00C0(int a1, int one);
+    void __thiscall Sub_00843770(float f);
+};
+struct S {
+    char pad[0x68];
+    H f68;
+    int f6c;
+    int f70, f74;
+    float f78;
+    void __thiscall Target(int a1);
+};
+void __thiscall S::Target(int a1) {
+    if (a1 >= 0 && a1 < f6c) {
+        f68.Sub_00FE00C0(a1, 1);
+        f68.Sub_00843770(f78);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00849B40 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AB9E0(...);
+extern int __cdecl Sub_00843770(...);
+struct _H10083E620 { void Sub_00843770(float); };
+struct _H20083E620 { void Sub_004AB9E0(DWORD); };
+void __fastcall Sub_00849B40(BYTE* self, void* _edx, DWORD a) {
+    reinterpret_cast<_H10083E620*>(reinterpret_cast<BYTE*>(self) + 0x68)->Sub_00843770(*reinterpret_cast<float*>(reinterpret_cast<BYTE*>(self) + 0x78));
+    reinterpret_cast<_H20083E620*>(self)->Sub_004AB9E0(a);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00849D20 | Size: 30 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00d75090();
@@ -774,6 +888,17 @@ struct _H849D20 { void Sub_00d75090(int, int); };
 void __fastcall Sub_00849D20(void* self, void* _edx, int idx) {
     if (idx >= 0 && idx < *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(self) + 0x6c)) {
         reinterpret_cast<_H849D20*>(reinterpret_cast<BYTE*>(self) + 0x68)->Sub_00d75090(idx, 1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00849ED0 | Size: 30 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_005BEE80(...);
+struct _H849D20 { void Sub_005BEE80(int, int); };
+void __fastcall Sub_00849ED0(void* self, void* _edx, int idx) {
+    if (idx >= 0 && idx < *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(self) + 0x6c)) {
+        reinterpret_cast<_H849D20*>(reinterpret_cast<BYTE*>(self) + 0x68)->Sub_005BEE80(idx, 1);
     }
 }
 
@@ -817,6 +942,17 @@ void __stdcall Sub_0084A3D0(int x) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0084BC60 | Size: 30 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00844170(...);
+struct _H849D20 { void Sub_00844170(int, int); };
+void __fastcall Sub_0084BC60(void* self, void* _edx, int idx) {
+    if (idx >= 0 && idx < *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(self) + 0x6c)) {
+        reinterpret_cast<_H849D20*>(reinterpret_cast<BYTE*>(self) + 0x68)->Sub_00844170(idx, 1);
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0084BD70 | Size: 46 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_007B0160();
@@ -836,6 +972,48 @@ struct Sub_0084BD70 {
 void __thiscall Sub_0084BD70::f(int a) {
     m2c.Sub_00F54FD0(a, 1);
     m2c.Sub_007B0160(m3c);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0084BDA0 | Size: 46 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_007AF9F0(...);
+extern int __cdecl Sub_00A34670(...);
+struct H_0084BD70 {
+    int a, b, c, d;
+    void __thiscall Sub_00A34670(int a, int b);
+    void __thiscall Sub_007AF9F0(float f);
+};
+struct Sub_0084BDA0 {
+    char pad[0x2c];
+    H_0084BD70 m2c;
+    float m3c;
+    void __thiscall f(int a);
+};
+void __thiscall Sub_0084BDA0::f(int a) {
+    m2c.Sub_00A34670(a, 1);
+    m2c.Sub_007AF9F0(m3c);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0084BF70 | Size: 46 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00843770(...);
+extern int __cdecl Sub_00FE00C0(...);
+struct H_0084BD70 {
+    int a, b, c, d;
+    void __thiscall Sub_00FE00C0(int a, int b);
+    void __thiscall Sub_00843770(float f);
+};
+struct Sub_0084BF70 {
+    char pad[0x2c];
+    H_0084BD70 m2c;
+    float m3c;
+    void __thiscall f(int a);
+};
+void __thiscall Sub_0084BF70::f(int a) {
+    m2c.Sub_00FE00C0(a, 1);
+    m2c.Sub_00843770(m3c);
 }
 
 // ----------------------------------------------------------------------------

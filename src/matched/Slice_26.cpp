@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_26 (56 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_26 (58 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -44,6 +44,48 @@ void __cdecl Sub_0088F760(BYTE* a1) {
         p[0xa8 / 4] = 0;
         p[0] = 0x170e000;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00890460 | Size: 147 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0088F4C0(...);
+
+static FORCEINLINE UINT appCountLeadingZeros_415540(UINT Value) {
+    if (Value == 0) {
+        return 32;
+    }
+    DWORD Log2;
+    _BitScanReverse(&Log2, Value);
+    return 31 - Log2;
+}
+
+static FORCEINLINE UINT appCeilLog2_415540(UINT Arg) {
+    INT Bitmask = ((INT)(appCountLeadingZeros_415540(Arg) << 26)) >> 31;
+    return (32 - appCountLeadingZeros_415540(Arg - 1)) & (~Bitmask);
+}
+
+static FORCEINLINE UINT appRoundUpToPowerOfTwo_415540(UINT Arg) {
+    return 1 << appCeilLog2_415540(Arg);
+}
+
+struct Target_415540 {
+    unsigned char pad[0x38];
+    INT HashSize;
+    void Sub_0088F4C0();
+    UBOOL Sub_00890460(INT NumHashedElements, UBOOL bAllowShrink);
+};
+
+UBOOL Target_415540::Sub_00890460(INT NumHashedElements, UBOOL bAllowShrink) {
+    INT DesiredHashSize = ((UINT)NumHashedElements >= 4)
+        ? appRoundUpToPowerOfTwo_415540((UINT)NumHashedElements / 2 + 8)
+        : 1;
+    if (NumHashedElements > 0 && (!HashSize || HashSize < DesiredHashSize || (HashSize > DesiredHashSize && bAllowShrink))) {
+        HashSize = DesiredHashSize;
+        Sub_0088F4C0();
+        return TRUE;
+    }
+    return FALSE;
 }
 
 // ----------------------------------------------------------------------------
@@ -806,6 +848,43 @@ int __cdecl fn_8b6080(Obj8B* a, void* b) {
     s->m50 = b;
     a->fn_8c0350(s);
     return 1;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x008B6DB0 | Size: 101 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FMalloc {
+    virtual void* __thiscall dtor(int) = 0;
+    virtual void* __thiscall Malloc(unsigned int, unsigned int) = 0;
+    virtual void* __thiscall Realloc(void*, unsigned int, unsigned int) = 0;
+    virtual void __thiscall Free(void*) = 0;
+};
+void __cdecl fn_4050f0();
+#define GMalloc (*(FMalloc**)0x019F29A4)
+
+struct Elem557 {
+    void __thiscall fn_54c2a0();
+};
+struct Cls557CC0 {
+    Elem557** Data;
+    void __thiscall fn_9ba8f0(int idx, int count);
+    void __thiscall Sub_008B6DB0(int idx, int count);
+};
+void __thiscall Cls557CC0::Sub_008B6DB0(int idx, int count) {
+    int end = idx + count;
+    for (int i = idx; i < end; i++) {
+        Elem557* p = Data[i];
+        if (p) {
+            p->fn_54c2a0();
+            FMalloc* m = GMalloc;
+            if (!m) {
+                fn_4050f0();
+                m = GMalloc;
+            }
+            m->Free(p);
+        }
+    }
+    fn_9ba8f0(idx, count);
 }
 
 // ----------------------------------------------------------------------------
