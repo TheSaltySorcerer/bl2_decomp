@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_34 (64 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_34 (66 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -165,6 +165,32 @@ struct Target_00AAA920 {
     void Sub_00AAA920(int a);
 };
 void Target_00AAA920::Sub_00AAA920(int a) { m.Call(a, 4); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AAA940 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Helper_00AA3D10 {
+    void* __thiscall Call(void* a1, int a2);
+};
+
+void* __fastcall Sub_00AAA940(void* this_ptr, void* _edx, void* a1)
+{
+    void* target_ecx = reinterpret_cast<void*>(reinterpret_cast<char*>(this_ptr) + 8);
+    return reinterpret_cast<Helper_00AA3D10*>(target_ecx)->Call(a1, 0x10);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AAA960 | Size: 21 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Helper_00AAA960 {
+    void* __thiscall Call(void* a1, int a2);
+};
+
+void* __fastcall Sub_00AAA960(void* this_ptr, void* _edx, void* a1)
+{
+    void* target_ecx = reinterpret_cast<void*>(reinterpret_cast<char*>(this_ptr) + 8);
+    return reinterpret_cast<Helper_00AAA960*>(target_ecx)->Call(a1, 0x14);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00AAAB20 | Size: 21 bytes | Match: 100.0%
