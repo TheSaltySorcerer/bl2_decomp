@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_30 (58 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_30 (60 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -630,6 +630,26 @@ int __fastcall Sub_009BCD80(void* this_ptr, void* _edx, unsigned char a1)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x009BCFC0 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_009bcf30(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* this_ptr, int size);
+}
+
+int __fastcall Sub_009BCFC0(void* this_ptr, void* _edx, unsigned char a1)
+{
+    Sub_009bcf30(this_ptr);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0x7c);
+    }
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x009BCFF0 | Size: 75 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct Sub { char pad[0xd4]; unsigned int fd4; };
@@ -699,6 +719,26 @@ extern int __cdecl Sub_009BE9F0(...);
 int __fastcall Sub_009BE9F0(void* self, void* _edx, void* obj) {
     int result = Sub_009BE9F0();
     return result;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x009BF2C0 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_009bf1f0(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* this_ptr, int size);
+}
+
+int __fastcall Sub_009BF2C0(void* this_ptr, void* _edx, unsigned char a1)
+{
+    Sub_009bf1f0(this_ptr);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0x7c);
+    }
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
