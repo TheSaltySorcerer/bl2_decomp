@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_12 (55 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_12 (61 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -456,6 +456,61 @@ int __fastcall Sub_0061C870(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0061E780 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_0061E780(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_8 = 0;
+    Sub_00407f10(a1, _edx, reinterpret_cast<const wchar_t*>(0x169B234));
+    return reinterpret_cast<int>(a1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0061E7B0 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_0061E7B0(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_8 = 0;
+    Sub_00407f10(a1, _edx, reinterpret_cast<const wchar_t*>(0x169B23C));
+    return reinterpret_cast<int>(a1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0061E7E0 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_0061E7E0(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_8 = 0;
+    Sub_00407f10(a1, _edx, reinterpret_cast<const wchar_t*>(0x169B244));
+    return reinterpret_cast<int>(a1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0061E870 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_0061E870(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_8 = 0;
+    Sub_00407f10(a1, _edx, reinterpret_cast<const wchar_t*>(0x169B268));
+    return reinterpret_cast<int>(a1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0061E8A0 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_0061E8A0(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_8 = 0;
+    Sub_00407f10(a1, _edx, reinterpret_cast<const wchar_t*>(0x169B270));
+    return reinterpret_cast<int>(a1);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0061F1E0 | Size: 36 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, void* arg);
@@ -490,6 +545,17 @@ extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* n
 int __fastcall Sub_0061F2D0(void* this_ptr, void* _edx, void* a1) {
     volatile int local_8 = 0;
     Sub_00407f10(a1, _edx, reinterpret_cast<const wchar_t*>(0x169B74C));
+    return reinterpret_cast<int>(a1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0061F450 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_0061F450(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_8 = 0;
+    Sub_00407f10(a1, _edx, reinterpret_cast<const wchar_t*>(0x169b800));
     return reinterpret_cast<int>(a1);
 }
 
