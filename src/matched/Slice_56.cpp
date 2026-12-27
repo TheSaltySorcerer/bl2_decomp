@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (92 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (94 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -126,6 +126,19 @@ UBOOL Target_415540::Sub_00E5B8B0(INT NumHashedElements, UBOOL bAllowShrink) {
         return TRUE;
     }
     return FALSE;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E5BFA0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00E59330(void* this_ptr);
+}
+
+void __cdecl Sub_00E5BFA0(void* a1) {
+    if (a1 != 0) {
+        Sub_00E59330(a1);
+    }
 }
 
 // ----------------------------------------------------------------------------
@@ -259,6 +272,19 @@ void __cdecl Sub_00E66170() {
     int ecx = *reinterpret_cast<int*>(0x001A82BA0);
 
     Sub_00453830(ecx, eax, esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E67BC0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00E65520(void* this_ptr);
+}
+
+void __cdecl Sub_00E67BC0(void* a1) {
+    if (a1 != 0) {
+        Sub_00E65520(a1);
+    }
 }
 
 // ----------------------------------------------------------------------------
