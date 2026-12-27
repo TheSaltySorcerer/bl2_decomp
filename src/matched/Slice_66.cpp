@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_66 (115 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_66 (119 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -248,6 +248,60 @@ extern "C" {
 void __cdecl Sub_00FFFEC0(void* a1) {
     if (a1 != 0) {
         Sub_00FF92D0(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00FFFF40 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00FF9A20(void* this_ptr);
+}
+
+void __cdecl Sub_00FFFF40(void* a1) {
+    if (a1 != 0) {
+        Sub_00FF9A20(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00FFFF60 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+typedef unsigned char BYTE;
+
+extern "C" {
+    void __fastcall Sub_00FF9ED0(void* this_ptr);
+}
+
+void __cdecl Sub_00FFFF60(void* a1) {
+    if (a1 != 0) {
+        Sub_00FF9ED0(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00FFFF80 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00FFA3E0(void* this_ptr);
+}
+
+void __cdecl Sub_00FFFF80(void* a1) {
+    if (a1 != 0) {
+        Sub_00FFA3E0(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00FFFFA0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00FFA890(void* this_ptr);
+}
+
+void __cdecl Sub_00FFFFA0(void* a1) {
+    if (a1 != 0) {
+        Sub_00FFA890(a1);
     }
 }
 
