@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_24 (60 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_24 (63 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -846,6 +846,30 @@ void __thiscall _H008408B0::Sub_008408b0(float* MinT, float* MaxT) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00840CE0 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_00840CE0(void* this_ptr, void* _edx, void* a1) {
+    void* esi = a1;
+    volatile int local_4 = 0;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x1705328));
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00840F50 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_00840F50(void* this_ptr, void* _edx, void* a1) {
+    void* esi = a1;
+    volatile int local_4 = 0;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x1705370));
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00841190 | Size: 36 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00407f10(...);
@@ -882,6 +906,18 @@ void __fastcall Sub_00841F40(void* this_ptr, void* _edx)
         Sub_007b00f0(reinterpret_cast<char*>(this_ptr) + 0x2c);
         Sub_007b00f0(reinterpret_cast<char*>(this_ptr) + 0x3c);
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x008482C0 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_008482C0(void* this_ptr, void* _edx, void* a1) {
+    void* esi = a1;
+    volatile int local_4 = 0;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x1705468));
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
