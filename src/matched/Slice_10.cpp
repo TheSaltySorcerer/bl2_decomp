@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_10 (79 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_10 (83 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -75,6 +75,32 @@ struct Sub_005E8A00 {
 int __thiscall Sub_005E8A00::f(int i) {
     if (m40[1] && !*(int*)0x019F2944) return m20[i];
     return m40[i];
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x005E8CB0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FBaseHelper_004ac0c0;
+
+void __cdecl Sub_005E8CB0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x1684038;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x005E8D20 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _H {
+    void __thiscall Sub_004ac0c0();
+};
+
+void __cdecl Sub_005E8D20(void* a1) {
+    if (a1) {
+        reinterpret_cast<_H*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)a1 = 0x16844f8;
+    }
 }
 
 // ----------------------------------------------------------------------------
@@ -355,6 +381,34 @@ struct s_5fcf30_1 {
 void __cdecl Sub_005FCF30(struct s_5fcf30_1* a1) {
     if (a1) {
         a1->Method_005f95e0();
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x005FCF80 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _H {
+    void __thiscall Sub_004ac0c0();
+};
+
+void __cdecl Sub_005FCF80(void* a1) {
+    if (a1) {
+        reinterpret_cast<_H*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)a1 = 0x16873e0;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x005FCFA0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _FBaseHelper_004ac0c0 {
+    void __thiscall Sub_004ac0c0();
+};
+
+void __cdecl Sub_005FCFA0(void* a1) {
+    if (a1) {
+        reinterpret_cast<_FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<volatile unsigned long*>(a1) = 0x1687540;
     }
 }
 
