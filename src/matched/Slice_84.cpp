@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_84 (59 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_84 (62 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -298,6 +298,16 @@ void __cdecl Sub_012BF3E0(void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x012BF400 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_012BF400(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x18cb190;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x012C0820 | Size: 9 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Tgt_014F64E0(int a1);
@@ -455,6 +465,16 @@ void __cdecl Sub_012C24D0(Target_012C24D0* p) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x012C2970 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_012C2970(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x18ccb90;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x012C2990 | Size: 89 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct Base_012C2990 {
@@ -486,6 +506,16 @@ int __fastcall Sub_012C2A80(void* this_ptr, void* _edx)
     }
 
     return esi != *reinterpret_cast<DWORD*>(0x01ad0a7c);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012C3630 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_012C3630(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x18ccd40;
+    }
 }
 
 // ----------------------------------------------------------------------------

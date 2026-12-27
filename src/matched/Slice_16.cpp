@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_16 (145 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_16 (147 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1438,6 +1438,22 @@ int __fastcall Sub_006B87F0(void* self, void* _edx, void* a1, int a2) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x006B88A0 | Size: 37 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004065C0(...);
+struct Helper_004065C0 { void __thiscall Sub_004065C0(const wchar_t* a); };
+struct Sub_006B88A0 {
+    char pad[0x7c];
+    int m7c;
+    int __thiscall f(Helper_004065C0* a, void* b);
+};
+int __thiscall Sub_006B88A0::f(Helper_004065C0* a, void* b) {
+    if (m7c) return 1;
+    a->Sub_004065C0(L"Error_CouldNotCreateActor_NoPhysicsAsset");
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x006B89B0 | Size: 50 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct Sub7C { int m0, m4; unsigned long long flags; };
@@ -1450,6 +1466,26 @@ struct Cls6B89B0 {
 int __thiscall Cls6B89B0::fn_6b89b0(MyStr* out, int unused) {
     if (m7c && (m7c->flags & 0x400ULL)) return 1;
     out->fn_4065c0((const wchar_t*)0x16b4ac8);
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006B89F0 | Size: 37 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004065C0(...);
+struct Helper_004065C0 {
+    void __thiscall Sub_004065C0(const wchar_t* a);
+};
+
+struct Sub_00EDB4C0 {
+    char pad[0x7C];
+    int m7C;
+    int __thiscall f(Helper_004065C0* a, void* b);
+};
+
+int __thiscall Sub_00EDB4C0::f(Helper_004065C0* a, void* b) {
+    if (m7C) return 1;
+    a->Sub_004065C0(L"Error_CouldNotCreateActor_NoLensFlare");
     return 0;
 }
 

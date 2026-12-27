@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_59 (67 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_59 (68 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -277,6 +277,22 @@ void __cdecl Sub_00EDABE0(wchar_t* s) {
             s[i] += 0x20;
         }
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00EDB4C0 | Size: 37 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004065C0(...);
+struct Helper_004065C0 { void __thiscall Sub_004065C0(const wchar_t* a); };
+struct Sub_00EDB4C0 {
+    char pad[0x7C];
+    int m7C;
+    int __thiscall f(Helper_004065C0* a, void* b);
+};
+int __thiscall Sub_00EDB4C0::f(Helper_004065C0* a, void* b) {
+    if (m7C) return 1;
+    a->Sub_004065C0(L"Error_CouldNotCreateActor_NoEvent");
+    return 0;
 }
 
 // ----------------------------------------------------------------------------
