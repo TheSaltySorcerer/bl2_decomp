@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_12 (126 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_12 (131 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1514,6 +1514,18 @@ int __fastcall Sub_00622CC0(void* this_ptr, void* _edx, void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00622D50 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_00622D50(void* this_ptr, void* _edx, void* a1) {
+    void* esi = a1;
+    volatile int local_4 = 0;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x169C280));
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00622D80 | Size: 36 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
@@ -1554,6 +1566,54 @@ DWORD* __stdcall Sub_00622DE0(DWORD a) {
         p[7] = 0;
     }
     return p;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00622E20 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_00622E20(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_4 = 0;
+    void* esi = a1;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x169C2F8));
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00622E80 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_00622E80(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_4 = 0;
+    void* esi = a1;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x169C340));
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00622F10 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_00622F10(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_4 = 0;
+    void* esi = a1;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x169C378));
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00623090 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_00623090(void* this_ptr, void* _edx, void* a1) {
+    void* esi = a1;
+    volatile int local_4 = 0;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x169C42C));
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
