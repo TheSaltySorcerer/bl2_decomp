@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_46 (54 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_46 (56 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -480,6 +480,30 @@ void __fastcall Sub_00D0EFD0(void* this_ptr, void* _edx)
 extern int __cdecl Sub_00486610(...);
 int __stdcall Sub_00D0F010(DWORD _a1) {
     return Sub_00486610(*reinterpret_cast<DWORD*>(0x19dff90), reinterpret_cast<void*>(0x1654960), reinterpret_cast<void*>(0x17808e8));
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D100C0 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg1);
+
+int __fastcall Sub_00D100C0(void* this_ptr, void* _edx, void* a1) {
+    void* esi = a1;
+    volatile int local_4 = 0;
+    Sub_00407f10(esi, _edx, L"FDebuggerState");
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D100F0 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg1);
+
+int __fastcall Sub_00D100F0(void* this_ptr, void* _edx, void* a1) {
+    void* esi = a1;
+    volatile int local_4 = 0;
+    Sub_00407f10(esi, _edx, L"DSBreakOnChange");
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
