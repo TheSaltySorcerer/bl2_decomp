@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_39 (36 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_39 (39 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -446,6 +446,36 @@ extern int __cdecl Sub_00bbb030(...);
 void __cdecl Sub_00BBC6E0(uint32_t a1, uint32_t a2) {
     Sub_005ff440(a1, a2);
     Sub_00bbb030(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC700 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_005ff440(...);
+extern int __cdecl Sub_00bbb0e0(...);
+void __cdecl Sub_00BBC700(uint32_t a1, uint32_t a2) {
+    Sub_005ff440(a1, a2);
+    Sub_00bbb0e0(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC720 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_005ff440(...);
+extern int __cdecl Sub_00bbb190(...);
+void __cdecl Sub_00BBC720(uint32_t a1, uint32_t a2) {
+    Sub_005ff440(a1, a2);
+    Sub_00bbb190(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC740 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00bbb240(...);
+extern int __cdecl Sub_00bbaed0(...);
+void __cdecl Sub_00BBC740(uint32_t a1, uint32_t a2) {
+    Sub_00bbb240(a1, a2);
+    Sub_00bbaed0(a1, a2);
 }
 
 // ----------------------------------------------------------------------------
