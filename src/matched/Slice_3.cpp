@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_3 (67 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_3 (68 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -299,6 +299,18 @@ struct Cls45AAD0 {
 void __thiscall Cls45AAD0::Sub_0045AAD0(Out45A* a) {
     a->v14(m4 * 72, m8 * 72);
     a->v14((m20 / 32) * 4, (m24 / 32) * 4);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0045AB30 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FBaseHelper_004ac0c0;
+
+void __cdecl Sub_0045AB30(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x1653c90;
+    }
 }
 
 // ----------------------------------------------------------------------------
