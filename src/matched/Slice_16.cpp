@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_16 (147 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_16 (151 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -586,6 +586,58 @@ int __stdcall Sub_006A9E10() { return 23418636; }
 struct T_006A9EB0 { int val; void Sub_006A9EB0(); }; void T_006A9EB0::Sub_006A9EB0() { val = 23798544; }
 
 // ----------------------------------------------------------------------------
+// Address: 0x006A9F60 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+typedef unsigned char uint8_t;
+
+extern "C" {
+    void __fastcall Sub_006A9F00(void* this_ptr, void* _edx);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_006A9F60(void* this_ptr, void* _edx, uint8_t a1)
+{
+    void* esi = this_ptr;
+
+    Sub_006A9F00(esi, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004AC1D0(esi, 0x48);
+    }
+
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006A9FF0 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+typedef unsigned char uint8_t;
+
+extern "C" {
+    void __fastcall Sub_006A9F90(void* this_ptr, void* _edx);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_006A9FF0(void* this_ptr, void* _edx, uint8_t a1)
+{
+    void* esi = this_ptr;
+
+    Sub_006A9F90(esi, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004AC1D0(esi, 100);
+    }
+
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x006AA0B0 | Size: 7 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct T_006AA0B0 { int val; void Sub_006AA0B0(); }; void T_006AA0B0::Sub_006AA0B0() { val = 23799692; }
@@ -664,6 +716,32 @@ int __cdecl Sub_006AA150()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006AA270 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+typedef unsigned char uint8_t;
+
+extern "C" {
+    void __fastcall Sub_006AA210(void* this_ptr, void* _edx);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_006AA270(void* this_ptr, void* _edx, uint8_t a1)
+{
+    void* esi = this_ptr;
+
+    Sub_006AA210(esi, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004AC1D0(esi, 0x40);
+    }
+
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
@@ -1711,6 +1789,30 @@ void __fastcall Sub_006BBAD0(BYTE* self, void* _edx, DWORD a1) {
     if (a1) {
         reinterpret_cast<_H*>(reinterpret_cast<BYTE*>(self) + 0x5c)->Sub_00db8ea0(&a1);
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006C0500 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+extern "C" {
+    void __fastcall Sub_006C03E0(void* this_ptr, void* _edx);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_006C0500(void* this_ptr, void* _edx, unsigned char a1)
+{
+    void* esi = this_ptr;
+
+    Sub_006C03E0(esi, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004AC1D0(esi, 0x7c);
+    }
+
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
