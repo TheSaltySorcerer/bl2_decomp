@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_1 (90 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_1 (91 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -509,6 +509,24 @@ void* __cdecl fn_403f20(void* out, int a, int b, int c, int d, int e) {
     typedef void (__thiscall *Fn6C)(Global6C*, void*, int, int, int, int, int);
     ((Fn6C)(*(void***)g)[0x6c / 4])(g, out, a, b, c, d, e);
     return out;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004041B0 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    extern void __fastcall Sub_00404140(void* this_ptr);
+extern int __cdecl Sub_004ac1d0(...);
+}
+
+int __fastcall Sub_004041B0(void* this_ptr, void* _edx, int a1)
+{
+    Sub_00404140(this_ptr);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0x50);
+    }
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
