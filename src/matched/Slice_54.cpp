@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_54 (86 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_54 (91 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -21,6 +21,30 @@ void __thiscall S::Target(int a, int b, int c) {
             Item* it = s->find(a);
             if (it->fc) it->do_it(b, c);
         }
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E116C0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FBaseHelper_004ac0c0;
+
+void __cdecl Sub_00E116C0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x17b2518;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E116E0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FBaseHelper_004ac0c0;
+
+void __cdecl Sub_00E116E0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x17b2660;
     }
 }
 
@@ -186,6 +210,30 @@ int __fastcall Sub_00E12520(void* this_ptr, void* _edx) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00E126D0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FBaseHelper_004ac0c0;
+
+void __cdecl Sub_00E126D0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x17b2940;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E126F0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FBaseHelper_004ac0c0;
+
+void __cdecl Sub_00E126F0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x17b2ae0;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00E12BE0 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -255,6 +303,18 @@ int __fastcall Sub_00E16CE0(void* this_ptr, void* _edx) {
     (void)_edx;
     DWORD value = *reinterpret_cast<DWORD*>(static_cast<BYTE*>(this_ptr) + 0x208);
     return static_cast<int>((value >> 2) & 1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E17200 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FBaseHelper_004ac0c0;
+
+void __cdecl Sub_00E17200(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x17b2d68;
+    }
 }
 
 // ----------------------------------------------------------------------------
