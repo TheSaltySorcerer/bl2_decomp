@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_65 (46 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_65 (50 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -356,6 +356,32 @@ extern "C" {
 void __cdecl Sub_00FEE520(void* a1) {
     if (a1 != 0) {
         Sub_00FE9000(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00FEE620 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00FE9500(void* this_ptr);
+}
+
+void __cdecl Sub_00FEE620(void* a1) {
+    if (a1 != 0) {
+        Sub_00FE9500(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00FEE7A0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00FEA040(void* this_ptr);
+}
+
+void __cdecl Sub_00FEE7A0(void* a1) {
+    if (a1 != 0) {
+        Sub_00FEA040(a1);
     }
 }
 
@@ -756,6 +782,32 @@ int __fastcall Sub_00FF34F0(void* this_ptr, void* _edx)
     }
 
     return esi != *reinterpret_cast<DWORD*>(0x1acc920);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00FF39A0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00FF1270(void* this_ptr);
+}
+
+void __cdecl Sub_00FF39A0(void* a1) {
+    if (a1 != 0) {
+        Sub_00FF1270(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00FF39C0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00FF1360(void* this_ptr);
+}
+
+void __cdecl Sub_00FF39C0(void* a1) {
+    if (a1 != 0) {
+        Sub_00FF1360(a1);
+    }
 }
 
 // ----------------------------------------------------------------------------
