@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_12 (100 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_12 (105 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1159,6 +1159,30 @@ int __fastcall Sub_00621BE0(void* this_ptr, void* _edx, void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00621C10 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_00621C10(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_4 = 0;
+    void* esi = a1;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x169BD84));
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00621C70 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_00621C70(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_4 = 0;
+    void* esi = a1;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x169BDA8));
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00621CA0 | Size: 49 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern void __cdecl Sub_0040bab0(void*, DWORD, float);
@@ -1212,6 +1236,30 @@ void* __thiscall Cls621D70::fn_621d70(void* out) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00621DD0 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_00621DD0(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_4 = 0;
+    void* esi = a1;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x169BE1C));
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00621E00 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_00621E00(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_4 = 0;
+    void* esi = a1;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x169BE3C));
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00621E30 | Size: 36 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
@@ -1220,6 +1268,18 @@ int __fastcall Sub_00621E30(void* this_ptr, void* _edx, void* a1) {
     volatile int local_4 = 0;
     void* esi = a1;
     Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x169be48));
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00621E90 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_00621E90(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_4 = 0;
+    void* esi = a1;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x169BE64));
     return reinterpret_cast<int>(esi);
 }
 
