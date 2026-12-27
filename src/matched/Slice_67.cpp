@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_67 (44 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_67 (47 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -343,6 +343,19 @@ int __fastcall Sub_01040250(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x010406E0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_0103CF80(void* this_ptr);
+}
+
+void __cdecl Sub_010406E0(void* a1) {
+    if (a1 != 0) {
+        Sub_0103CF80(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x01040700 | Size: 18 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct Target_012C24D0 {
@@ -387,6 +400,19 @@ void __cdecl Sub_01040750(BYTE* a1) {
         p[68 / 4] = 0x180d34c;
         p[432 / 4] = 0;
         p[436 / 4] = 0;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01040AA0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_0103E560(void* this_ptr);
+}
+
+void __cdecl Sub_01040AA0(void* a1) {
+    if (a1 != 0) {
+        Sub_0103E560(a1);
     }
 }
 
@@ -850,5 +876,18 @@ int __cdecl Sub_010470D0()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01047100 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_01044130(void* this_ptr);
+}
+
+void __cdecl Sub_01047100(void* a1) {
+    if (a1 != 0) {
+        Sub_01044130(a1);
+    }
 }
 
