@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_77 (66 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_77 (69 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -452,6 +452,19 @@ void __cdecl Sub_0120A710(void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0120A750 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_01209D90(void* this_ptr);
+}
+
+void __cdecl Sub_0120A750(void* a1) {
+    if (a1 != 0) {
+        Sub_01209D90(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0120BFA0 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_0120b1a0(...);
@@ -871,6 +884,32 @@ struct Derived_0123BA30 : public Base_0123BA30 {
     virtual void V1() {} virtual void V2() {}
 };
 void __cdecl Sub_0123BA30(void* p) { if (p) new (p) Derived_0123BA30(); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x0123BB30 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_0123B140(void* this_ptr);
+}
+
+void __cdecl Sub_0123BB30(void* a1) {
+    if (a1 != 0) {
+        Sub_0123B140(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0123C9F0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_0123C8D0(void* this_ptr);
+}
+
+void __cdecl Sub_0123C9F0(void* a1) {
+    if (a1 != 0) {
+        Sub_0123C8D0(a1);
+    }
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x0123D650 | Size: 35 bytes | Match: 100.0%
