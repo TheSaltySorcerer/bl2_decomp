@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_87 (281 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_87 (282 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -214,6 +214,19 @@ void* Target_014F92E0::Sub_014F92E0(UINT Flags) {
         Delete_014F92E0(this, 60);
     }
     return this;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x014F9920 | Size: 40 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_014F9920(void* this_ptr, void* _edx, void* a1)
+{
+    *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(this_ptr) + 0x0) = *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(a1) + 0x0);
+    *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(this_ptr) + 0x4) = *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(a1) + 0x4);
+    *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(this_ptr) + 0x8) = *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(a1) + 0x8);
+    *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(this_ptr) + 0xC) = *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(a1) + 0xC);
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(this_ptr) + 0x10) = *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(a1) + 0x10);
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
