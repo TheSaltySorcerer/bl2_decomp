@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_19 (132 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_19 (136 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -525,6 +525,32 @@ int __cdecl Sub_00735040()
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x007350D0 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char uint8_t;
+
+extern "C" {
+    void __fastcall Sub_00735070(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_007350D0(void* this_ptr, void* _edx, uint8_t a1)
+{
+    void* esi = this_ptr;
+
+    Sub_00735070(esi, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0x70);
+    }
+
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00735160 | Size: 35 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004ac1d0(...);
@@ -675,6 +701,32 @@ struct Sub_00736BF0 {
 void __thiscall Sub_00736BF0::f(int a) {
     Sub_00661be0(a, &m90);
     Sub_00736B70(a);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00736D90 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char uint8_t;
+
+extern "C" {
+    void __fastcall Sub_00736D30(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00736D90(void* this_ptr, void* _edx, uint8_t a1)
+{
+    void* esi = this_ptr;
+
+    Sub_00736D30(esi, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 100);
+    }
+
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
@@ -1037,6 +1089,32 @@ Target_010FC1F0* Target_010FC1F0::Sub_00743800(char flags) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00745340 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char uint8_t;
+
+extern "C" {
+    void __fastcall Sub_007452b0(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00745340(void* this_ptr, void* _edx, uint8_t a1)
+{
+    void* esi = this_ptr;
+
+    Sub_007452b0(esi, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0x68);
+    }
+
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00745400 | Size: 10 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 float __stdcall Sub_00745400(float a) { return a; }
@@ -1051,6 +1129,28 @@ int __fastcall Sub_00745410(void* this_ptr, void* _edx, void* a1) {
     volatile int local_4 = 0;
     Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x16D9410));
     return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00745440 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_00745370(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00745440(void* this_ptr, void* _edx, unsigned char a1)
+{
+    Sub_00745370(this_ptr, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0x4c);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------

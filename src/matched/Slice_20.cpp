@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_20 (298 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_20 (300 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -35,6 +35,28 @@ void __thiscall Sub_0075F730::f(int a, int i) {
         int* p = &m288.data[i];
         if (p) *p = a;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00762EF0 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_00762e30(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00762EF0(void* this_ptr, void* _edx, unsigned char a1)
+{
+    Sub_00762e30(this_ptr, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0x5c);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
@@ -87,6 +109,28 @@ void* __thiscall S::fn_00768970(int idx) {
     Chunk* a = Alloc;
     Chunk* p = (Chunk*)(((-(int)(a == 0)) & (unsigned int)Inline) | (unsigned int)a);
     return p[b].Data + r * 0x70;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00769190 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_007690d0(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00769190(void* this_ptr, void* _edx, unsigned char a1)
+{
+    Sub_007690d0(this_ptr, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0x54);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
