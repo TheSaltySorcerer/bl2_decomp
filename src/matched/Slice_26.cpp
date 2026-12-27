@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_26 (66 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_26 (68 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -541,6 +541,18 @@ void __thiscall Sub_0089D620::f(V_0089D620* a) {
 int __stdcall Sub_0089D8D0(int a0, int a1) { return 1; }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0089EC00 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FBaseHelper_004ac0c0;
+
+void __cdecl Sub_0089EC00(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x170eec0;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0089EDC0 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -604,6 +616,18 @@ int __fastcall Sub_0089F7C0(void* this_ptr, void* _edx)
     }
 
     return esi != *reinterpret_cast<DWORD*>(0x1a9426c);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x008A0420 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FBaseHelper_004ac0c0;
+
+void __cdecl Sub_008A0420(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x16b27a0;
+    }
 }
 
 // ----------------------------------------------------------------------------
