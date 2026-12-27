@@ -1,5 +1,5 @@
 {
-  "exported_functions": 14898,
+  "exported_functions": 14918,
   "unit_count": 93,
   "units": {
     "BLMain": 2,
@@ -77,13 +77,13 @@
     "Slice_74": 109,
     "Slice_75": 92,
     "Slice_76": 92,
-    "Slice_77": 85,
+    "Slice_77": 86,
     "Slice_78": 75,
     "Slice_79": 48,
     "Slice_8": 128,
     "Slice_80": 67,
     "Slice_81": 168,
-    "Slice_82": 140,
+    "Slice_82": 147,
     "Slice_83": 20,
     "Slice_84": 54,
     "Slice_85": 268,
@@ -94,6 +94,6 @@
     "Slice_91": 1,
     "Slice_92": 5222,
     "Slice_93": 16,
-    "WillowEngineCombatLogic": 65
+    "WillowEngineCombatLogic": 77
   }
 }
