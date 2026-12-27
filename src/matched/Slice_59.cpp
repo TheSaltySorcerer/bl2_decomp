@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_59 (52 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_59 (55 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -103,6 +103,18 @@ void __thiscall ClsT::Sub_00ED4CD0(int a) {
             }
         }
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00ED50F0 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const void* arg1);
+
+int __fastcall Sub_00ED50F0(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_4 = 0;
+    void* esi = a1;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const void*>(0x17C9018));
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
@@ -264,6 +276,30 @@ void __fastcall Sub_00EDC220(void* self, void* _edx, int idx) {
     if (idx >= 0 && idx < *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(self) + 0x6c)) {
         reinterpret_cast<_H849D20*>(reinterpret_cast<BYTE*>(self) + 0x68)->Sub_00F97860(idx, 1);
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00EDC240 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg1);
+
+int __fastcall Sub_00EDC240(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_4 = 0;
+    void* esi = a1;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x17C9968));
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00EDC320 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg1);
+
+int __fastcall Sub_00EDC320(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_4 = 0;
+    void* esi = a1;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x17C99B0));
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
