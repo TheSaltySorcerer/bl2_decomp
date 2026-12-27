@@ -1,5 +1,18 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_47 (83 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_47 (87 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D31800 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00D31270(void* this_ptr);
+}
+
+void __cdecl Sub_00D31800(void* a1) {
+    if (a1 != 0) {
+        Sub_00D31270(a1);
+    }
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00D31820 | Size: 44 bytes | Match: 100.0%
@@ -626,6 +639,32 @@ SetObj* __cdecl Sub_00D41CF0(SetObj* dst, SetObj* src) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00D421D0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00D41070(void* this_ptr);
+}
+
+void __cdecl Sub_00D421D0(void* a1) {
+    if (a1 != 0) {
+        Sub_00D41070(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D44000 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00D437E0(void* this_ptr);
+}
+
+void __cdecl Sub_00D44000(void* a1) {
+    if (a1 != 0) {
+        Sub_00D437E0(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00D45650 | Size: 12 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __cdecl Sub_00D45650() {
@@ -822,6 +861,19 @@ int __fastcall Sub_00D4F0C0(void* this_ptr, void* _edx)
     void** vtbl = *reinterpret_cast<void***>(this_ptr);
     reinterpret_cast<void(__thiscall*)(void*)>(vtbl[0x19c / 4])(this_ptr);
     return Sub_004B8BD0(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D4F300 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00D4EF10(void* this_ptr);
+}
+
+void __cdecl Sub_00D4F300(void* a1) {
+    if (a1 != 0) {
+        Sub_00D4EF10(a1);
+    }
 }
 
 // ----------------------------------------------------------------------------
