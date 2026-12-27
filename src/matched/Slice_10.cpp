@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_10 (77 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_10 (78 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -343,6 +343,19 @@ void* __fastcall Sub_005FC480(void* self, void* _edx, int flags) {
         (*reinterpret_cast<void(__thiscall***)(void*, void*)>(g_GlobalObj_19f29a4))[3](g_GlobalObj_19f29a4, self);
     }
     return self;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x005FCF30 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct s_5fcf30_1 {
+    void Method_005f95e0();
+};
+
+void __cdecl Sub_005FCF30(struct s_5fcf30_1* a1) {
+    if (a1) {
+        a1->Method_005f95e0();
+    }
 }
 
 // ----------------------------------------------------------------------------

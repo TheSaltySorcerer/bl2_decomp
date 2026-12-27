@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_15 (103 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_15 (105 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -593,6 +593,24 @@ FString __cdecl Target(int a2, int a3, int a4, int a5, int a6, int a7, int a8) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0068AA00 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00689f50(...);
+
+struct s_689f50 {
+    void Sub_00689f50();
+};
+
+void __cdecl Sub_0068AA00(int a1) {
+    if (a1 == 0) {
+        return;
+    }
+    s_689f50* p = reinterpret_cast<s_689f50*>(a1);
+    p->Sub_00689f50();
+    return;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0068E950 | Size: 53 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 void* __cdecl GMalloc_Init();
@@ -928,6 +946,19 @@ int __fastcall Sub_00696BA0(void* this_ptr, void* _edx)
     }
 
     return esi != *reinterpret_cast<DWORD*>(0x1A9B3F0);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006974A0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct s_6974a0_1 {
+    void Method_00693F00();
+};
+
+void __cdecl Sub_006974A0(struct s_6974a0_1* a1) {
+    if (a1) {
+        a1->Method_00693F00();
+    }
 }
 
 // ----------------------------------------------------------------------------
