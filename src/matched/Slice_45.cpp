@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_45 (53 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_45 (57 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -355,6 +355,32 @@ int __fastcall Sub_00CF0190(void* this_ptr, void* _edx)
 extern int __cdecl Sub_00cee690();
 
 struct _S { int __thiscall Sub_00cee690(int*, int); }; int __stdcall Sub_00cf0790(_S* s, int b, int c, int d) { return s->Sub_00cee690(&b, d); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00CF1A20 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00CEF1E0(void* this_ptr);
+}
+
+void __cdecl Sub_00CF1A20(void* a1) {
+    if (a1 != 0) {
+        Sub_00CEF1E0(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00CF1A70 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00CEF3F0(void* this_ptr);
+}
+
+void __cdecl Sub_00CF1A70(void* a1) {
+    if (a1 != 0) {
+        Sub_00CEF3F0(a1);
+    }
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00CF3B40 | Size: 147 bytes | Match: 100.0%
@@ -811,6 +837,32 @@ void __thiscall S::Target(Obj* o) {
     }
     if (o->f1c) {
         fn_cf4f70(o, &f1dc);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00CFC5F0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00CF9E70(void* this_ptr);
+}
+
+void __cdecl Sub_00CFC5F0(void* a1) {
+    if (a1 != 0) {
+        Sub_00CF9E70(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00CFCAC0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00CFA1B0(void* this_ptr);
+}
+
+void __cdecl Sub_00CFCAC0(void* a1) {
+    if (a1 != 0) {
+        Sub_00CFA1B0(a1);
     }
 }
 
