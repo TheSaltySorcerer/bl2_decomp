@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_92 (5210 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_92 (5222 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2633,6 +2633,171 @@ void __cdecl Sub_015D6C50() {
         *(DWORD*)0x1ac3c68 = 1;
     }
     *(DWORD*)0x1abebfc = 0x177ff24;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x015D6C90 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_015D6C90() {
+    if (*reinterpret_cast<DWORD*>(0x1AC3C68) == 0) {
+        DWORD* p = reinterpret_cast<DWORD*>(0x1ABEB80);
+        for (int i = 0; i < 255; ++i) {
+            *p++ = 0x1653DD8;
+        }
+        *reinterpret_cast<DWORD*>(0x1AC3C68) = 1;
+    }
+    *reinterpret_cast<DWORD*>(0x1ABEC00) = 0x177FF48;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x015D6CD0 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_015D6CD0() {
+    if (*reinterpret_cast<DWORD*>(0x1AC3C68) == 0) {
+        DWORD* edi = reinterpret_cast<DWORD*>(0x1ABEB80);
+        DWORD eax = 0x1653DD8;
+        int ecx = 0xFF;
+        while (ecx > 0) {
+            *edi = eax;
+            edi++;
+            ecx--;
+        }
+        *reinterpret_cast<DWORD*>(0x1AC3C68) = 1;
+    }
+    *reinterpret_cast<DWORD*>(0x1ABEC04) = 0x177FF6C;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x015D6D10 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_015D6D10() {
+    if (*(DWORD*)0x1AC3C68 == 0) {
+        DWORD* p = (DWORD*)0x1ABEB80;
+        int n = 255;
+        do { *p++ = 0x1653DD8; } while (--n);
+        *(DWORD*)0x1AC3C68 = 1;
+    }
+    *(DWORD*)0x1ABEC08 = 0x177FF8C;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x015D6D50 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_015D6D50() {
+    if (*(DWORD*)0x1ac3c68 == 0) {
+        DWORD* p = (DWORD*)0x1abeb80;
+        int n = 255;
+        do { *p++ = 0x1653dd8; } while (--n);
+        *(DWORD*)0x1ac3c68 = 1;
+    }
+    *(DWORD*)0x1abec0c = 0x177ffa0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x015D6D90 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_015D6D90() {
+    if (*reinterpret_cast<DWORD*>(0x1AC3C68) == 0) {
+        DWORD* p = reinterpret_cast<DWORD*>(0x1ABEB80);
+        for (int i = 0; i < 255; ++i) {
+            *p++ = 0x1653DD8;
+        }
+        *reinterpret_cast<DWORD*>(0x1AC3C68) = 1;
+    }
+    *reinterpret_cast<DWORD*>(0x1ABEC10) = 0x177FFBC;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x015D6DD0 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_015D6DD0() {
+    if (*(DWORD*)0x1ac3c68 == 0) {
+        DWORD* p = (DWORD*)0x1abeb80;
+        int n = 255;
+        do { *p++ = 0x1653dd8; } while (--n);
+        *(DWORD*)0x1ac3c68 = 1;
+    }
+    *(DWORD*)0x1abec14 = 0x177ffdc;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x015D6E10 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_015D6E10() {
+    if (*reinterpret_cast<DWORD*>(0x1AC3C68) == 0) {
+        DWORD* p = reinterpret_cast<DWORD*>(0x1ABEB80);
+        for (int i = 0; i < 255; ++i) {
+            *p++ = 0x1653DD8;
+        }
+        *reinterpret_cast<DWORD*>(0x1AC3C68) = 1;
+    }
+    *reinterpret_cast<DWORD*>(0x1ABEC18) = 0x177FFF8;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x015D6E50 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_015D6E50() {
+    if (*(DWORD*)0x1ac3c68 == 0) {
+        DWORD* p = (DWORD*)0x1abeb80;
+        int n = 255;
+        do { *p++ = 0x1653dd8; } while (--n);
+        *(DWORD*)0x1ac3c68 = 1;
+    }
+    *(DWORD*)0x1abec1c = 0x178000c;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x015D6E90 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_015D6E90() {
+    if (*(DWORD*)0x1ac3c68 == 0) {
+        DWORD* p = (DWORD*)0x1abeb80;
+        int n = 255;
+        do { *p++ = 0x1653dd8; } while (--n);
+        *(DWORD*)0x1ac3c68 = 1;
+    }
+    *(DWORD*)0x1abec20 = 0x1780030;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x015D6ED0 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_015D6ED0() {
+    if (*reinterpret_cast<DWORD*>(0x1AC3C68) == 0) {
+        DWORD* p = reinterpret_cast<DWORD*>(0x1ABEB80);
+        for (int i = 0; i < 255; ++i) {
+            *p++ = 0x1653DD8;
+        }
+        *reinterpret_cast<DWORD*>(0x1AC3C68) = 1;
+    }
+    *reinterpret_cast<DWORD*>(0x1ABEC24) = 0x1780058;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x015D6F10 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_015D6F10() {
+    if (*(DWORD*)0x1ac3c68 == 0) {
+        DWORD* p = (DWORD*)0x1abeb80;
+        int n = 255;
+        do { *p++ = 0x1653dd8; } while (--n);
+        *(DWORD*)0x1ac3c68 = 1;
+    }
+    *(DWORD*)0x1abec28 = 0x1780080;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x015D6F50 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_015D6F50() {
+    if (*(DWORD*)0x1ac3c68 == 0) {
+        DWORD* p = (DWORD*)0x1abeb80;
+        int n = 255;
+        do { *p++ = 0x1653dd8; } while (--n);
+        *(DWORD*)0x1ac3c68 = 1;
+    }
+    *(DWORD*)0x1abec2c = 0x17800ac;
 }
 
 // ----------------------------------------------------------------------------
