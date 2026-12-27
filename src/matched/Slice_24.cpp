@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_24 (49 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_24 (51 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -612,6 +612,17 @@ float __thiscall S83F550::fn_0083F550(int i) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0083F910 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, void* arg);
+
+int __fastcall Sub_0083F910(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_8 = 0;
+    Sub_00407f10(a1, _edx, reinterpret_cast<void*>(0x1705250));
+    return reinterpret_cast<int>(a1);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0083FB90 | Size: 175 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004867b0();
@@ -748,6 +759,17 @@ int __stdcall Sub_00841190(int a1) {
     volatile int f = 0;
     reinterpret_cast<_S00623E10*>(a1)->Sub_00407f10(reinterpret_cast<void*>(0x17053c0));
     return a1;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00841520 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, void* arg);
+
+int __fastcall Sub_00841520(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_8 = 0;
+    Sub_00407f10(a1, _edx, reinterpret_cast<void*>(0x1705418));
+    return reinterpret_cast<int>(a1);
 }
 
 // ----------------------------------------------------------------------------

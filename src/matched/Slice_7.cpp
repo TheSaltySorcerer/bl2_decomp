@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_7 (102 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_7 (105 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -402,6 +402,17 @@ struct Sub_00552A50 {
 __declspec(noinline) Sub_00552A50::Sub_00552A50(int a, int b) : f0(a), f4(b), f1B8_bits(0), f1C0(0) {}
 
 // ----------------------------------------------------------------------------
+// Address: 0x00552B10 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, void* arg);
+
+int __fastcall Sub_00552B10(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_8 = 0;
+    Sub_00407f10(a1, _edx, reinterpret_cast<void*>(0x1673BF0));
+    return reinterpret_cast<int>(a1);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00552BD0 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -438,6 +449,28 @@ int __thiscall Cls553C00::fn_553c00(int flag, int unused) {
     if (s && s->m6fc && (s->m6fc->b60 & 1)) return 1;
     if (flag && fn_553bc0(6)) return 1;
     return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00556AB0 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, void* arg);
+
+int __fastcall Sub_00556AB0(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_8 = 0;
+    Sub_00407f10(a1, _edx, reinterpret_cast<void*>(0x1673e0c));
+    return reinterpret_cast<int>(a1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00556B10 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_00556B10(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_8 = 0;
+    Sub_00407f10(a1, _edx, L"FVertexBuffer");
+    return reinterpret_cast<int>(a1);
 }
 
 // ----------------------------------------------------------------------------
