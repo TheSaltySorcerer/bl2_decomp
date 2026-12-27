@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_7 (101 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_7 (102 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -119,6 +119,18 @@ int __cdecl Sub_00550490()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x005504C0 | Size: 30 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00486610(...);
+int __cdecl Sub_005504C0() {
+    DWORD param1 = *reinterpret_cast<DWORD*>(0x19dff90);
+    const wchar_t* param2 = L"FNetworkNotify::NotifyAcceptedConnection";
+    const wchar_t* param3 = L"Pure virtual not implemented (%s)";
+    Sub_00486610(param1, param2, param3);
+    return 2;
 }
 
 // ----------------------------------------------------------------------------
