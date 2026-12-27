@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_32 (47 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_32 (48 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -455,6 +455,18 @@ void __thiscall SA22760::fn_00A22760(ArrA22760* a, int i, int val) {
             me8->fn_a623f0(a->Data[i], &m10->m40, val);
         }
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00A24780 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_00A24780(void* this_ptr, void* _edx, void* a1) {
+    void* esi = a1;
+    volatile int local_4 = 0;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x17365E0));
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
