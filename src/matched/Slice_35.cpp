@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_35 (39 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_35 (40 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -550,6 +550,19 @@ struct _H00B05B10 { void __thiscall Sub_00B05B10(int a); };
 void __thiscall _H00B05B10::Sub_00B05B10(int a) {
     BYTE* p = *reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(this) + 0x184);
     if (p) reinterpret_cast<_T00B05B10*>(p)->Sub_00b022d0(a);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00B10250 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00AC9010(void* this_ptr);
+}
+
+void __cdecl Sub_00B10250(void* a1) {
+    if (a1 != 0) {
+        Sub_00AC9010(a1);
+    }
 }
 
 // ----------------------------------------------------------------------------

@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_34 (79 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_34 (83 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -378,6 +378,32 @@ struct Target_00AAA920 {
 void Target_00AAA920::Sub_00AAAB40(int a) { m.Call(a, 4); }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00AABC40 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00850620(void* this_ptr);
+}
+
+void __cdecl Sub_00AABC40(void* a1) {
+    if (a1 != 0) {
+        Sub_00850620(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AABC60 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00AA7B50(void* this_ptr);
+}
+
+void __cdecl Sub_00AABC60(void* a1) {
+    if (a1 != 0) {
+        Sub_00AA7B50(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00AABF30 | Size: 68 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00aa7b50();
@@ -566,6 +592,19 @@ void __thiscall ClsT::Sub_00AB6A60(int a) {
                 Hash.Get()[i & (HashSize - 1)] = -1;
             }
         }
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AB7BB0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00AB6B30(void* this_ptr);
+}
+
+void __cdecl Sub_00AB7BB0(void* a1) {
+    if (a1 != 0) {
+        Sub_00AB6B30(a1);
     }
 }
 
@@ -1108,6 +1147,19 @@ void* __fastcall Sub_00ACB3B0(void* self, void* _edx, int flags) {
         (*reinterpret_cast<void(__thiscall***)(void*, void*)>(g_GlobalObj_19f29a4))[3](g_GlobalObj_19f29a4, self);
     }
     return self;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00ACC830 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00AC9D80(void* this_ptr);
+}
+
+void __cdecl Sub_00ACC830(void* a1) {
+    if (a1 != 0) {
+        Sub_00AC9D80(a1);
+    }
 }
 
 // ----------------------------------------------------------------------------
