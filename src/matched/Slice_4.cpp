@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_4 (69 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_4 (71 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -548,6 +548,19 @@ int __thiscall _H004A1A00::Sub_004A1A00(void* a1, void* a2) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x004A2850 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct s_4a2850_1 {
+    void Method_004A17A0();
+};
+
+void __cdecl Sub_004A2850(struct s_4a2850_1* a1) {
+    if (a1) {
+        a1->Method_004A17A0();
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x004A2AF0 | Size: 95 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004ad730(...);
@@ -617,6 +630,20 @@ void* __fastcall Sub_004ABA70(BYTE* self, void* _edx, DWORD a1) {
     *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x10) = 0;
     *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x14) = 0;
     return self;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004ABA90 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void* __fastcall Sub_004ABA90(void* this_ptr, void* _edx, unsigned int a1, unsigned int a2, unsigned int a3, unsigned int a4, unsigned int a5)
+{
+    unsigned char* base = static_cast<unsigned char*>(this_ptr);
+    *reinterpret_cast<unsigned int*>(base) = a1;
+    *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(base) + 4) = a2;
+    *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(base) + 8) = a3;
+    *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(base) + 12) = a4;
+    *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(base) + 16) = a5;
+    return this_ptr;
 }
 
 // ----------------------------------------------------------------------------
