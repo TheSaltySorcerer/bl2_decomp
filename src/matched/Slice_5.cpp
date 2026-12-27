@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_5 (133 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_5 (136 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1456,6 +1456,20 @@ void* __stdcall Sub_004D7590(BYTE* s, int a0, int a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x004D75C0 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00407f10(...);
+struct _S00A65E40 {
+    void __thiscall Sub_00407f10(const wchar_t*);
+};
+
+int __stdcall Sub_004D75C0(void* this_ptr, void* _edx) {
+    volatile int f = 0;
+    reinterpret_cast<_S00A65E40*>(this_ptr)->Sub_00407f10(reinterpret_cast<const wchar_t*>(0x1655b6c));
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x004D7680 | Size: 36 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00407f10();
@@ -1492,6 +1506,20 @@ void* __stdcall Sub_004D7C10(BYTE* s, int a0, int a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x004D7C40 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00407f10(...);
+struct _S004D7C40 {
+    void __thiscall Sub_00407f10(const wchar_t*);
+};
+
+int __stdcall Sub_004D7C40(void* this_ptr, void* _edx) {
+    volatile int f = 0;
+    reinterpret_cast<_S004D7C40*>(this_ptr)->Sub_00407f10(L"UBOOL");
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x004D7F50 | Size: 37 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern float __cdecl Sub_004d6970(float, int);
@@ -1511,6 +1539,20 @@ void* __stdcall Sub_004D7F80(BYTE* s, int a0, int a1) {
     volatile int f = 0;
     reinterpret_cast<_S004D7F80*>(s)->Sub_00407f10(reinterpret_cast<void*>(0x1668624));
     return s;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004D7FB0 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00407f10(...);
+struct _S00A65E40 {
+    void __thiscall Sub_00407f10(const wchar_t*);
+};
+
+int __stdcall Sub_004D7FB0(void* this_ptr, void* _edx) {
+    volatile int f = 0;
+    reinterpret_cast<_S00A65E40*>(this_ptr)->Sub_00407f10(L"FLOAT");
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
