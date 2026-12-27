@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_64 (104 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_64 (107 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -73,6 +73,19 @@ void __cdecl Sub_00FAB8A0(BYTE* a1) {
         p[0x3c / 4] = 0x17edc6c;
         p[0x40 / 4] = 0x17edc54;
         p[0x44 / 4] = 0x17edc48;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00FABB30 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00FA89F0(void* this_ptr);
+}
+
+void __cdecl Sub_00FABB30(void* a1) {
+    if (a1 != 0) {
+        Sub_00FA89F0(a1);
     }
 }
 
@@ -506,6 +519,19 @@ int __cdecl Sub_00FB3710()
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00FB8460 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00FB3760(void* this_ptr);
+}
+
+void __cdecl Sub_00FB8460(void* a1) {
+    if (a1 != 0) {
+        Sub_00FB3760(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00FBB840 | Size: 41 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct Sub_00FBB840_F {
@@ -553,6 +579,19 @@ extern "C" {
 void __cdecl Sub_00FBD0A0(void* a1) {
     if (a1 != 0) {
         Sub_00FB84B0(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00FBD0C0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00FB8810(void* this_ptr);
+}
+
+void __cdecl Sub_00FBD0C0(void* a1) {
+    if (a1 != 0) {
+        Sub_00FB8810(a1);
     }
 }
 

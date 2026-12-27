@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_65 (43 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_65 (46 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -311,6 +311,19 @@ int __fastcall Sub_00FEA040(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00FEE3F0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00FE88A0(void* this_ptr);
+}
+
+void __cdecl Sub_00FEE3F0(void* a1) {
+    if (a1 != 0) {
+        Sub_00FE88A0(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00FEE410 | Size: 34 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 inline void* operator new(unsigned int, void* p) { return p; }
@@ -319,6 +332,32 @@ struct Iface_012B4480 { virtual void V2() {} };
 struct Base_012B4480 : public SubBase_012B4480, public Iface_012B4480 { Base_012B4480(); };
 struct Derived_012B4480 : public Base_012B4480 { Derived_012B4480() {} virtual void V1() {} virtual void V2() {} };
 void __cdecl Sub_00FEE410(void* p) { if (p) new (p) Derived_012B4480(); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00FEE500 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00FE8FB0(void* this_ptr);
+}
+
+void __cdecl Sub_00FEE500(void* a1) {
+    if (a1 != 0) {
+        Sub_00FE8FB0(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00FEE520 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00FE9000(void* this_ptr);
+}
+
+void __cdecl Sub_00FEE520(void* a1) {
+    if (a1 != 0) {
+        Sub_00FE9000(a1);
+    }
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00FEE820 | Size: 68 bytes | Match: 100.0%
