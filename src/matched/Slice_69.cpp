@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_69 (59 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_69 (60 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -699,6 +699,23 @@ int __cdecl Sub_0107E9C0()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0107F400 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_0107a450(void* this_ptr);
+extern void __fastcall Sub_009c4ba0(void* this_ptr, void* a1);
+
+struct _H107F400 {
+    void Sub_0107a450();
+    void Sub_009c4ba0(void* a1);
+};
+
+void __fastcall Sub_0107F400(void* this_ptr, void* _edx, void* a1) {
+    _H107F400* s = reinterpret_cast<_H107F400*>(this_ptr);
+    s->Sub_0107a450();
+    s->Sub_009c4ba0(a1);
 }
 
 // ----------------------------------------------------------------------------
