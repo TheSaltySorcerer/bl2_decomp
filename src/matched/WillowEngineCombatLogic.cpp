@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for WillowEngineCombatLogic (61 functions)
+// Auto-exported verified 100% MSVC 2010 matches for WillowEngineCombatLogic (65 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -537,6 +537,20 @@ void __cdecl Sub_00611C50(void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00611C70 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FBaseHelper_004ac0c0_Sub_00611C70 {
+    void Sub_004ac0c0();
+};
+
+void __cdecl Sub_00611C70(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0_Sub_00611C70*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x168ef08;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00611C90 | Size: 27 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 void __cdecl Sub_00611C90(void* a1) {
@@ -603,6 +617,36 @@ void __cdecl Sub_00611D50(void* a1) {
     if (a1 != 0) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x168f9c0;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00611D70 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00611D70(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x168fb48;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00611DB0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00611DB0(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x168fe58;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00611DF0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00611DF0(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x1690168;
     }
 }
 

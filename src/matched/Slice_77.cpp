@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_77 (72 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_77 (85 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -28,6 +28,36 @@ void __cdecl Sub_01200E70(void* a1) {
     if (a1 != 0) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x18865e8;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01200E90 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_01200E90(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x1886730;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01200EB0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_01200EB0(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x1886878;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01200ED0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_01200ED0(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x18869c0;
     }
 }
 
@@ -79,6 +109,16 @@ void __cdecl Sub_01201350(void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x012013D0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_012013D0(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x1887fc0;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x01201480 | Size: 18 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern "C" {
@@ -101,6 +141,16 @@ extern "C" {
 void __cdecl Sub_012014D0(void* a1) {
     if (a1 != 0) {
         Sub_011FECA0(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012014F0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_012014F0(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x1889338;
     }
 }
 
@@ -404,6 +454,16 @@ int __fastcall Sub_01209D90(void* this_ptr, void* _edx) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0120A5B0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_0120A5B0(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x188b560;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0120A620 | Size: 18 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern "C" {
@@ -413,6 +473,16 @@ extern "C" {
 void __cdecl Sub_0120A620(void* a1) {
     if (a1 != 0) {
         Sub_0104AF90(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0120A640 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_0120A640(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x188b828;
     }
 }
 
@@ -491,6 +561,66 @@ extern "C" {
 void __cdecl Sub_0120A750(void* a1) {
     if (a1 != 0) {
         Sub_01209D90(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0120A7A0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_0120A7A0(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x188ff88;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0120A7C0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_0120A7C0(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x1890160;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0120A800 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_0120A800(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x1890510;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0120A820 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_0120A820(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x18906e8;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0120A840 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_0120A840(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x18908c0;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0120A880 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_0120A880(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x1890c70;
     }
 }
 

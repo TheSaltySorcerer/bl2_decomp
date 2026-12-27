@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_82 (136 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_82 (140 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1815,6 +1815,46 @@ int __fastcall Sub_0128A190(void* this_ptr, void* _edx) {
     *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(p) + 0x4) = 0;
     *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(p) + 0x10) = 0;
     return (int)this_ptr;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0128A410 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_0128A410(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x18bd3b8;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0128A480 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_0128A480(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x18bd500;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0128A4A0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_0128A4A0(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x18bd828;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0128A520 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_0128A520(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x18bd9a0;
+    }
 }
 
 // ----------------------------------------------------------------------------
