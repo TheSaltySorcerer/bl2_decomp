@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_25 (46 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_25 (48 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -31,6 +31,19 @@ struct _H849D20 { void Sub_0084F900(int, int); };
 void __fastcall Sub_00852600(void* self, void* _edx, int idx) {
     if (idx >= 0 && idx < *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(self) + 0x78)) {
         reinterpret_cast<_H849D20*>(reinterpret_cast<BYTE*>(self) + 0x74)->Sub_0084F900(idx, 1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00853140 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00850760(void* this_ptr);
+}
+
+void __cdecl Sub_00853140(void* a1) {
+    if (a1 != 0) {
+        Sub_00850760(a1);
     }
 }
 
@@ -385,6 +398,19 @@ struct Sub_0085D750_T {
 };
 void __thiscall Sub_0085D750_T::Sub_0085D750(int a, int b) {
     fn_85c450(f28)->v88(this, a, b);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00861460 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct s_861460_1 {
+    void Method_0085EDC0();
+};
+
+void __cdecl Sub_00861460(struct s_861460_1* a1) {
+    if (a1) {
+        a1->Method_0085EDC0();
+    }
 }
 
 // ----------------------------------------------------------------------------

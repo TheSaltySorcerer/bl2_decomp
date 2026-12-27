@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_19 (117 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_19 (120 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -925,6 +925,32 @@ UBOOL Target_415540::Sub_00749580(INT NumHashedElements, UBOOL bAllowShrink) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00749620 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct s_749620 {
+    void Method_00748590();
+};
+
+void __cdecl Sub_00749620(struct s_749620* a1) {
+    if (a1) {
+        a1->Method_00748590();
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00749640 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct s_749640_1 {
+    void Method_004AC0C0();
+};
+
+void __cdecl Sub_00749640(struct s_749640_1* a1) {
+    if (a1) {
+        a1->Method_004AC0C0();
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00749690 | Size: 92 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004ac0c0();
@@ -1169,6 +1195,19 @@ int __fastcall Sub_007506B0(void* this_ptr, void* _edx, void* a1) {
     volatile int local_4 = 0;
     Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x16DAB78));
     return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00750800 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Sub_00750600_Wrapper {
+    void __thiscall TargetMethod();
+};
+
+void __cdecl Sub_00750800(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<Sub_00750600_Wrapper*>(a1)->TargetMethod();
+    }
 }
 
 // ----------------------------------------------------------------------------
