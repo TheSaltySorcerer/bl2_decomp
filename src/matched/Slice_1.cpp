@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_1 (85 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_1 (86 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -904,6 +904,21 @@ void __thiscall TArrW::Empty(int Slack) {
             Data = m->Realloc(Old, Slack * 2, 8);
         }
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00408250 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00407f10(...);
+
+struct _Sub00407f10_Caller {
+    void __thiscall Sub_00407f10(void* arg);
+};
+
+int __fastcall Sub_00408250(void* this_ptr, void* _edx, void* a1) {
+    volatile int f = 0;
+    reinterpret_cast<_Sub00407f10_Caller*>(a1)->Sub_00407f10(reinterpret_cast<void*>(0x1653dd8));
+    return reinterpret_cast<int>(a1);
 }
 
 // ----------------------------------------------------------------------------
