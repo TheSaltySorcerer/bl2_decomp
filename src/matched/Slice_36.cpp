@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_36 (56 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_36 (61 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -174,6 +174,42 @@ void __cdecl Sub_00B1AEB0(void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00B1AED0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FBaseHelper_004ac0c0;
+
+void __cdecl Sub_00B1AED0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x1743698;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00B1AEF0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FBaseHelper_004ac0c0;
+
+void __cdecl Sub_00B1AEF0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x17437e0;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00B1AF10 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FBaseHelper_004ac0c0;
+
+void __cdecl Sub_00B1AF10(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x1743928;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00B1B230 | Size: 54 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct Inner_B1B { int f8, fC, f10, f14, f18, f1C; };
@@ -254,6 +290,18 @@ Target_00B1AB10* Target_00B1AB10::Init_004050f0(char flags) {
         ((tFree_00B1AB10)(*g_GMalloc)[3])(g_GMalloc, this);
     }
     return this;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00B1D7B0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FBaseHelper_004ac0c0;
+
+void __cdecl Sub_00B1D7B0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x1744078;
+    }
 }
 
 // ----------------------------------------------------------------------------
@@ -755,6 +803,18 @@ void __fastcall T_00B3B330::Sub_00B3B330(void* _edx, void* a1) {
     extern void __fastcall Sub_00b3af00(void* this_ptr, void* _edx, void* arg1);
     Sub_00b3af00(this, _edx, a1);
     *(DWORD*)((BYTE*)this + 0x28C) = 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00B40EA0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00B37250(void* this_ptr);
+
+void __cdecl Sub_00B40EA0(void* a1) {
+    if (a1 != 0) {
+        Sub_00B37250(a1);
+        *reinterpret_cast<unsigned long*>(a1) = 0x174C0E0;
+    }
 }
 
 // ----------------------------------------------------------------------------
