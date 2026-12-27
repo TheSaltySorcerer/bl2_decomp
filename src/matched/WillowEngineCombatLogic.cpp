@@ -1,5 +1,18 @@
-// Auto-exported verified 100% MSVC 2010 matches for WillowEngineCombatLogic (4 functions)
+// Auto-exported verified 100% MSVC 2010 matches for WillowEngineCombatLogic (5 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
+
+// ----------------------------------------------------------------------------
+// Address: 0x00603B90 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00603960(void* this_ptr);
+}
+
+void __cdecl Sub_00603B90(void* a1) {
+    if (a1 != 0) {
+        Sub_00603960(a1);
+    }
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00607170 | Size: 6 bytes | Match: 100.0%
