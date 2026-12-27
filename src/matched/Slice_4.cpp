@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_4 (68 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_4 (69 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -207,6 +207,27 @@ int __cdecl Sub_00481790(int, int, int, int, int); int __cdecl Sub_00481820(int 
 // Address: 0x00481C20 | Size: 22 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct _H { int m0, m4; int __thiscall Sub_00481c20(_H* p); }; int __thiscall _H::Sub_00481c20(_H* p) { int d = m0 - p->m0; if (d == 0) d = m4 - p->m4; return d; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00486410 | Size: 39 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00486390(...);
+
+struct Sub_00486410_Helper {
+    void Sub_00486390();
+};
+
+void __fastcall Sub_00486410(void* this_ptr, void* _edx) {
+    void* inner = *reinterpret_cast<void**>((BYTE*)this_ptr + 0x5F8);
+    if (inner) {
+        void** vtbl = *reinterpret_cast<void***>(inner);
+        typedef void(__thiscall* DestructorFunc)(void*, int);
+        DestructorFunc dtor = reinterpret_cast<DestructorFunc>(vtbl[0]);
+        dtor(inner, 1);
+    }
+    *reinterpret_cast<void**>((BYTE*)this_ptr + 0x5F8) = 0;
+    reinterpret_cast<Sub_00486410_Helper*>(this_ptr)->Sub_00486390();
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00486440 | Size: 111 bytes | Match: 100.0%
