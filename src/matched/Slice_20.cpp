@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_20 (296 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_20 (298 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -87,6 +87,30 @@ void* __thiscall S::fn_00768970(int idx) {
     Chunk* a = Alloc;
     Chunk* p = (Chunk*)(((-(int)(a == 0)) & (unsigned int)Inline) | (unsigned int)a);
     return p[b].Data + r * 0x70;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0076BC90 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FBaseHelper_004ac0c0;
+
+void __cdecl Sub_0076BC90(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x16dba90;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0076BCB0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FBaseHelper_004ac0c0;
+
+void __cdecl Sub_0076BCB0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x16dbbd8;
+    }
 }
 
 // ----------------------------------------------------------------------------
