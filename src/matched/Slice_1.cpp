@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_1 (86 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_1 (88 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -922,6 +922,17 @@ int __fastcall Sub_00408250(void* this_ptr, void* _edx, void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x004082B0 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, void* arg);
+
+int __fastcall Sub_004082B0(void* this_ptr, void* _edx, void* a1) {
+    volatile int f = 0;
+    Sub_00407f10(a1, _edx, reinterpret_cast<void*>(0x1654e54));
+    return reinterpret_cast<int>(a1);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00408590 | Size: 50 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 void __fastcall Sub_00408590(void* this_ptr, void* _edx)
@@ -941,6 +952,29 @@ void __fastcall Sub_00408590(void* this_ptr, void* _edx)
         reinterpret_cast<void(__thiscall*)(void*, void*)>(free_func)(global_obj, ptr);
         *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(obj) + 0x10) = nullptr;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00409650 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00407f10(...);
+
+struct _S409650 {
+    int __thiscall Sub_00409650(void* a1);
+};
+
+int __fastcall Sub_00409650(void* this_ptr, void* _edx) {
+    return reinterpret_cast<_S409650*>(this_ptr)->Sub_00409650(_edx);
+}
+
+struct _S407F10 {
+    void __thiscall Sub_00407f10(const wchar_t*);
+};
+
+int __thiscall _S409650::Sub_00409650(void* a1) {
+    volatile int f = 0;
+    reinterpret_cast<_S407F10*>(a1)->Sub_00407f10(L"FArchiveFileWriterDummy");
+    return (int)a1;
 }
 
 // ----------------------------------------------------------------------------

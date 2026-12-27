@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (96 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (100 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -997,6 +997,17 @@ void __thiscall S432130::fn_00432130(void* dst, int len) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x004321A0 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, void* arg);
+
+int __fastcall Sub_004321A0(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_8 = 0;
+    Sub_00407f10(a1, _edx, reinterpret_cast<void*>(0x1657408));
+    return reinterpret_cast<int>(a1);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x004321D0 | Size: 84 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 void __cdecl fn_489360(void* out, int a, double b, int c, int d, int e, int f, int g, int h, int i, int j, int k);
@@ -1007,6 +1018,17 @@ void* __cdecl fn_4321d0(void* out, int a, double b, int c, int d, int e, int f, 
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x004328C0 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, void* arg);
+
+int __fastcall Sub_004328C0(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_8 = 0;
+    Sub_00407f10(a1, _edx, reinterpret_cast<void*>(0x16574b8));
+    return reinterpret_cast<int>(a1);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x004328F0 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 void* __fastcall Sub_004328F0(BYTE* self, void* _edx, void* a1) {
@@ -1014,6 +1036,28 @@ void* __fastcall Sub_004328F0(BYTE* self, void* _edx, void* a1) {
     void* obj = *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(self) + 0x88);
     (*reinterpret_cast<void(__thiscall***)(void*, void*)>(obj))[0x24 / 4](obj, a1);
     return a1;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00433870 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, void* arg);
+
+int __fastcall Sub_00433870(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_8 = 0;
+    Sub_00407f10(a1, _edx, reinterpret_cast<void*>(0x1657544));
+    return reinterpret_cast<int>(a1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00433C70 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, void* arg);
+
+int __fastcall Sub_00433C70(void* this_ptr, void* _edx, void* a1) {
+    volatile int local_8 = 0;
+    Sub_00407f10(a1, _edx, reinterpret_cast<void*>(0x1657624));
+    return reinterpret_cast<int>(a1);
 }
 
 // ----------------------------------------------------------------------------
