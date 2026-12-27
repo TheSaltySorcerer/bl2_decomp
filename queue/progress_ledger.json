@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T18:15:05.064911+00:00",
-  "matched_count": 14690,
-  "high_water_count": 9596,
+  "updated_at": "2026-12-27T18:16:26.623982+00:00",
+  "matched_count": 14695,
+  "high_water_count": 9597,
   "latest_50_solved": [
     "0x01615D60",
     "0x016157C0",
@@ -55,7 +55,7 @@
     "0x015FFBF0"
   ],
   "tier_breakdown": {
-    "1": 8380,
+    "1": 8375,
     "2": 11915,
     "3": 26654,
     "4": 29349
