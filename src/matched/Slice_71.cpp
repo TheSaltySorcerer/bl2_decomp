@@ -1,5 +1,18 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_71 (68 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_71 (74 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
+
+// ----------------------------------------------------------------------------
+// Address: 0x010C0470 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_010BC4A0(void* this_ptr);
+}
+
+void __cdecl Sub_010C0470(void* a1) {
+    if (a1 != 0) {
+        Sub_010BC4A0(a1);
+    }
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x010C0490 | Size: 18 bytes | Match: 100.0%
@@ -39,6 +52,58 @@ int __fastcall Sub_010C2240(void* this_ptr, void* _edx) {
     (void)_edx;
     unsigned int value = *reinterpret_cast<unsigned int*>(static_cast<unsigned char*>(this_ptr) + 0xDC);
     return static_cast<int>(value * 4u + 0x130);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x010C6980 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_00FF89B0(void* this_ptr);
+}
+
+void __cdecl Sub_010C6980(void* a1) {
+    if (a1 != 0) {
+        Sub_00FF89B0(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x010C69A0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_010C3000(void* this_ptr);
+}
+
+void __cdecl Sub_010C69A0(void* a1) {
+    if (a1 != 0) {
+        Sub_010C3000(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x010C69E0 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_010C39C0(void* this_ptr);
+}
+
+void __cdecl Sub_010C69E0(void* a1) {
+    if (a1 != 0) {
+        Sub_010C39C0(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x010C6A00 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_010C3B00(void* this_ptr);
+}
+
+void __cdecl Sub_010C6A00(void* a1) {
+    if (a1 != 0) {
+        Sub_010C3B00(a1);
+    }
 }
 
 // ----------------------------------------------------------------------------
@@ -182,6 +247,19 @@ int __cdecl Sub_010CA620()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x010CA650 | Size: 18 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" {
+    void __fastcall Sub_010C82D0(void* this_ptr);
+}
+
+void __cdecl Sub_010CA650(void* a1) {
+    if (a1 != 0) {
+        Sub_010C82D0(a1);
+    }
 }
 
 // ----------------------------------------------------------------------------
