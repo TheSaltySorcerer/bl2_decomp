@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_19 (114 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_19 (116 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -858,6 +858,18 @@ Target_010FC1F0* Target_010FC1F0::Sub_00743800(char flags) {
 float __stdcall Sub_00745400(float a) { return a; }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00745410 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_00745410(void* this_ptr, void* _edx, void* a1) {
+    void* esi = a1;
+    volatile int local_4 = 0;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x16D9410));
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00749580 | Size: 147 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00748260(...);
@@ -1133,6 +1145,18 @@ struct Derived_0074F010 : public Base_0074F010 {
     virtual void V1() {} virtual void V2() {}
 };
 void __cdecl Sub_0074F010(void* p) { if (p) new (p) Derived_0074F010(); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x007506B0 | Size: 36 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
+
+int __fastcall Sub_007506B0(void* this_ptr, void* _edx, void* a1) {
+    void* esi = a1;
+    volatile int local_4 = 0;
+    Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x16DAB78));
+    return reinterpret_cast<int>(esi);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00751050 | Size: 39 bytes | Match: 100.0%

@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_39 (39 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_39 (63 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -476,6 +476,246 @@ extern int __cdecl Sub_00bbaed0(...);
 void __cdecl Sub_00BBC740(uint32_t a1, uint32_t a2) {
     Sub_00bbb240(a1, a2);
     Sub_00bbaed0(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC760 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00bbb240(...);
+extern int __cdecl Sub_00bbaf80(...);
+void __cdecl Sub_00BBC760(uint32_t a1, uint32_t a2) {
+    Sub_00bbb240(a1, a2);
+    Sub_00bbaf80(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC780 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00bbb240(...);
+extern int __cdecl Sub_00bbb030(...);
+void __cdecl Sub_00BBC780(uint32_t a1, uint32_t a2) {
+    Sub_00bbb240(a1, a2);
+    Sub_00bbb030(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC7A0 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00bbb240(...);
+extern int __cdecl Sub_00bbb0e0(...);
+void __cdecl Sub_00BBC7A0(uint32_t a1, uint32_t a2) {
+    Sub_00bbb240(a1, a2);
+    Sub_00bbb0e0(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC7C0 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00bbb240(...);
+extern int __cdecl Sub_00bbb190(...);
+void __cdecl Sub_00BBC7C0(uint32_t a1, uint32_t a2) {
+    Sub_00bbb240(a1, a2);
+    Sub_00bbb190(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC7E0 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00bbb3d0(...);
+extern int __cdecl Sub_00bbaed0(...);
+void __cdecl Sub_00BBC7E0(uint32_t a1, uint32_t a2) {
+    Sub_00bbb3d0(a1, a2);
+    Sub_00bbaed0(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC800 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00bbb3d0(...);
+extern int __cdecl Sub_00bbaf80(...);
+void __cdecl Sub_00BBC800(uint32_t a1, uint32_t a2) {
+    Sub_00bbb3d0(a1, a2);
+    Sub_00bbaf80(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC820 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00bbb3d0(...);
+extern int __cdecl Sub_00bbb030(...);
+void __cdecl Sub_00BBC820(uint32_t a1, uint32_t a2) {
+    Sub_00bbb3d0(a1, a2);
+    Sub_00bbb030(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC840 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00bbb3d0(...);
+extern int __cdecl Sub_00bbb0e0(...);
+void __cdecl Sub_00BBC840(uint32_t a1, uint32_t a2) {
+    Sub_00bbb3d0(a1, a2);
+    Sub_00bbb0e0(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC860 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00bbb3d0(...);
+extern int __cdecl Sub_00bbb190(...);
+void __cdecl Sub_00BBC860(uint32_t a1, uint32_t a2) {
+    Sub_00bbb3d0(a1, a2);
+    Sub_00bbb190(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC880 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_005ff560(...);
+extern int __cdecl Sub_00bbaed0(...);
+void __cdecl Sub_00BBC880(uint32_t a1, uint32_t a2) {
+    Sub_005ff560(a1, a2);
+    Sub_00bbaed0(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC8A0 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_005ff560(...);
+extern int __cdecl Sub_00bbaf80(...);
+void __cdecl Sub_00BBC8A0(uint32_t a1, uint32_t a2) {
+    Sub_005ff560(a1, a2);
+    Sub_00bbaf80(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC8C0 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_005ff560(...);
+extern int __cdecl Sub_00bbb030(...);
+void __cdecl Sub_00BBC8C0(uint32_t a1, uint32_t a2) {
+    Sub_005ff560(a1, a2);
+    Sub_00bbb030(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC8E0 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_005ff560(...);
+extern int __cdecl Sub_00bbb0e0(...);
+void __cdecl Sub_00BBC8E0(uint32_t a1, uint32_t a2) {
+    Sub_005ff560(a1, a2);
+    Sub_00bbb0e0(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC900 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_005ff560(...);
+extern int __cdecl Sub_00bbb190(...);
+void __cdecl Sub_00BBC900(uint32_t a1, uint32_t a2) {
+    Sub_005ff560(a1, a2);
+    Sub_00bbb190(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC920 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_005ff6f0(...);
+extern int __cdecl Sub_00bbaed0(...);
+void __cdecl Sub_00BBC920(uint32_t a1, uint32_t a2) {
+    Sub_005ff6f0(a1, a2);
+    Sub_00bbaed0(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC940 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_005ff6f0(...);
+extern int __cdecl Sub_00bbaf80(...);
+void __cdecl Sub_00BBC940(uint32_t a1, uint32_t a2) {
+    Sub_005ff6f0(a1, a2);
+    Sub_00bbaf80(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC960 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_005ff6f0(...);
+extern int __cdecl Sub_00bbb030(...);
+void __cdecl Sub_00BBC960(uint32_t a1, uint32_t a2) {
+    Sub_005ff6f0(a1, a2);
+    Sub_00bbb030(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC980 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_005ff6f0(...);
+extern int __cdecl Sub_00bbb0e0(...);
+void __cdecl Sub_00BBC980(uint32_t a1, uint32_t a2) {
+    Sub_005ff6f0(a1, a2);
+    Sub_00bbb0e0(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC9A0 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_005ff6f0(...);
+extern int __cdecl Sub_00bbb190(...);
+void __cdecl Sub_00BBC9A0(uint32_t a1, uint32_t a2) {
+    Sub_005ff6f0(a1, a2);
+    Sub_00bbb190(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC9C0 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00bbb560(...);
+extern int __cdecl Sub_00bbaed0(...);
+void __cdecl Sub_00BBC9C0(uint32_t a1, uint32_t a2) {
+    Sub_00bbb560(a1, a2);
+    Sub_00bbaed0(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBC9E0 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00bbb560(...);
+extern int __cdecl Sub_00bbaf80(...);
+void __cdecl Sub_00BBC9E0(uint32_t a1, uint32_t a2) {
+    Sub_00bbb560(a1, a2);
+    Sub_00bbaf80(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBCA00 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00bbb560(...);
+extern int __cdecl Sub_00bbb030(...);
+void __cdecl Sub_00BBCA00(uint32_t a1, uint32_t a2) {
+    Sub_00bbb560(a1, a2);
+    Sub_00bbb030(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBCA20 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00bbb560(...);
+extern int __cdecl Sub_00bbb0e0(...);
+void __cdecl Sub_00BBCA20(uint32_t a1, uint32_t a2) {
+    Sub_00bbb560(a1, a2);
+    Sub_00bbb0e0(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BBCA40 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00bbb560(...);
+extern int __cdecl Sub_00bbb190(...);
+void __cdecl Sub_00BBCA40(uint32_t a1, uint32_t a2) {
+    Sub_00bbb560(a1, a2);
+    Sub_00bbb190(a1, a2);
 }
 
 // ----------------------------------------------------------------------------
