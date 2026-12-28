@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (113 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (115 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -541,6 +541,32 @@ int __cdecl Sub_0042BD70()
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0042BE00 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char BYTE;
+
+extern "C" {
+    void __fastcall Sub_0042bda0(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_0042BE00(void* this_ptr, void* _edx, BYTE a1)
+{
+    void* esi = this_ptr;
+
+    Sub_0042bda0(esi, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 128);
+    }
+
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0042BE30 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004d4e50(...);
@@ -557,6 +583,38 @@ int __cdecl Sub_0042BE30()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0042BEC0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char BYTE;
+
+extern "C" {
+    void* __fastcall Sub_0042be60(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+struct Sub_0042BEC0_Helper
+{
+    static int __fastcall Implementation(void* this_ptr, void* _edx, BYTE a1)
+    {
+        void* esi = this_ptr;
+        Sub_0042be60(esi, _edx);
+        if ((a1 & 1) != 0)
+        {
+            Sub_004ac1d0(esi, 0x84);
+        }
+        return reinterpret_cast<int>(esi);
+    }
+};
+
+int __fastcall Sub_0042BEC0(void* this_ptr, void* _edx)
+{
+    BYTE a1 = *reinterpret_cast<BYTE*>(reinterpret_cast<char*>(&this_ptr) + 4);
+    return Sub_0042BEC0_Helper::Implementation(this_ptr, _edx, a1);
 }
 
 // ----------------------------------------------------------------------------
