@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_43 (118 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_43 (122 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -281,6 +281,28 @@ int __fastcall Sub_00C72FE0(void* this_ptr, void* _edx, int a1)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00C73250 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+extern "C" {
+    void __fastcall Sub_00C73010(void* this_ptr);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_00C73250(void* this_ptr, void* _edx, int a1)
+{
+    Sub_00C73010(this_ptr);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004AC1D0(this_ptr, 364);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00C73280 | Size: 27 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct FBaseHelper_004ac0c0;
@@ -290,6 +312,28 @@ void __cdecl Sub_00C73280(void* a1) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x1768f00;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C734E0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+extern "C" {
+    void __fastcall Sub_00C732A0(void* this_ptr);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_00C734E0(void* this_ptr, void* _edx, int a1)
+{
+    Sub_00C732A0(this_ptr);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004AC1D0(this_ptr, 0x170);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
@@ -1098,6 +1142,28 @@ void __thiscall ClsT::Sub_00C7DDC0(int a) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00C82070 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+extern "C" {
+    void __fastcall Sub_00C81DA0(void* this_ptr);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_00C82070(void* this_ptr, void* _edx, int a1)
+{
+    Sub_00C81DA0(this_ptr);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004AC1D0(this_ptr, 0x330);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00C820A0 | Size: 46 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern void __thiscall Sub_00645ed0(void*);
@@ -1597,6 +1663,28 @@ int __fastcall Sub_00CAB130(void* this_ptr, void* _edx)
     p[0x3C / 4] = 0x176ffe0;
     p[0x40 / 4] = 0x176ffd8;
     p[0x44 / 4] = 0x176ffb4;
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00CAB240 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_00cab1d0(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00CAB240(void* this_ptr, void* _edx, int a1)
+{
+    Sub_00cab1d0(this_ptr);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 400);
+    }
+
     return reinterpret_cast<int>(this_ptr);
 }
 
