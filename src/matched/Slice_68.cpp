@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_68 (130 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_68 (132 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1245,6 +1245,27 @@ int __fastcall Sub_01053B00(void* this_ptr, void* _edx) {
         return 1;
     }
     return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01053B40 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_01053aa0(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_01053B40(void* this_ptr, void* _edx, unsigned char a1)
+{
+    void* esi = this_ptr;
+    Sub_01053aa0(esi);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0x48);
+    }
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
@@ -2633,6 +2654,28 @@ struct Sub_0106C540 {
 void __thiscall Sub_0106C540::f(int a) {
     Sub_0106C4F0();
     if (a) m178.Sub_00DB8EA0(&a);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0106C790 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char BYTE;
+
+extern "C" {
+    void __fastcall Sub_0106c700(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_0106C790(void* this_ptr, void* _edx, BYTE a1)
+{
+    Sub_0106c700(this_ptr);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0x50);
+    }
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
