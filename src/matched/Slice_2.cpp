@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (111 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (112 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1723,6 +1723,16 @@ void __stdcall Sub_0044F6F0(BYTE* Stack, BYTE* Result) {
     DWORD v = 0;
     Sub_00583770(*reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(Stack) + 0x14), &v);
     *Result = (BYTE)(v & 1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0044F720 | Size: 44 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __stdcall Sub_00583770(DWORD, DWORD*);
+void __stdcall Sub_0044F720(BYTE* Stack, DWORD* Result) {
+    DWORD v = 0;
+    Sub_00583770(*reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(Stack) + 0x14), &v);
+    *Result = v & 1;
 }
 
 // ----------------------------------------------------------------------------
