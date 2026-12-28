@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_46 (72 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_46 (73 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -993,6 +993,28 @@ int __fastcall Sub_00D2E190(void* this_ptr, void* _edx)
 extern int __cdecl Sub_00d2ec40();
 
 struct _Sub { int __thiscall Sub_00d2ec40(int); }; struct _G { int pad[24]; _Sub* m60; }; int __cdecl Sub_00d2fd80(int a) { return (*(_G**)0x19e8048)->m60->Sub_00d2ec40(a); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D2FFE0 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char uint8_t;
+
+extern "C" {
+    void __fastcall Sub_00d2ff80(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00D2FFE0(void* this_ptr, void* _edx, uint8_t a1)
+{
+    Sub_00d2ff80(this_ptr);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0x44);
+    }
+    return reinterpret_cast<int>(this_ptr);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00D30230 | Size: 47 bytes | Match: 100.0%
