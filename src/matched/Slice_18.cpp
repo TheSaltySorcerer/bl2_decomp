@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_18 (139 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_18 (142 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -958,6 +958,30 @@ void __cdecl Sub_006F4090(struct s_6f4090* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x006F40B0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_006f3f00(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_006F40B0(void* this_ptr, void* _edx, int a1)
+{
+    void* esi = this_ptr;
+
+    Sub_006f3f00(esi);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0x21c);
+    }
+
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x006F40E0 | Size: 68 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00ac9010();
@@ -987,6 +1011,27 @@ void __cdecl Sub_006F69B0(struct s_6f69b0* a1) {
     if (a1) {
         a1->Method_006F41C0();
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006F69D0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_006f6400(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_006F69D0(void* this_ptr, void* _edx, int a1)
+{
+    void* esi = this_ptr;
+    Sub_006f6400(esi);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 1680);
+    }
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
@@ -1669,6 +1714,27 @@ void __thiscall S713B50::fn_00713B50(int Slack) {
         Max = Slack;
         fn_6fab90(0, Slack, 0xc);
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00714190 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_007140f0(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00714190(void* this_ptr, void* _edx, int a1)
+{
+    void* esi = this_ptr;
+    Sub_007140f0(esi);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 208);
+    }
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
