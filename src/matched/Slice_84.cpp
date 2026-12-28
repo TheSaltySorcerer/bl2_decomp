@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_84 (65 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_84 (67 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -382,6 +382,30 @@ int __fastcall Sub_012BF7F0(void* this_ptr, void* _edx, BYTE a1)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x012C0150 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_012c00f0(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_012C0150(void* this_ptr, void* _edx, unsigned char a1)
+{
+    void* esi = this_ptr;
+
+    Sub_012c00f0(esi, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0x8c);
+    }
+
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x012C0820 | Size: 9 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Tgt_014F64E0(int a1);
@@ -432,6 +456,33 @@ struct Derived_012C0870 : public Mid_012C0870 {
 };
 void __cdecl Sub_012C0870(void* p) {
     if (p) new (p) Derived_012C0870();
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012C1210 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char BYTE;
+typedef unsigned long DWORD;
+
+extern "C" {
+    void __fastcall Sub_012c1150(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_012C1210(void* this_ptr, void* _edx, BYTE a1)
+{
+    void* esi = this_ptr;
+
+    Sub_012c1150(esi, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 1572);
+    }
+
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
