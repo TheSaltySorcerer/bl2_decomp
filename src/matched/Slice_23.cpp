@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_23 (72 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_23 (74 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1240,6 +1240,48 @@ void __fastcall Sub_007D60F0(void* this_ptr, void* _edx, float a1) {
 // Address: 0x007D6110 | Size: 7 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct T_007D6110 { unsigned char pad[332]; float val; float Sub_007D6110(); }; float T_007D6110::Sub_007D6110() { return val; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x007D6B80 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_007D69c0(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_007D6B80(void* this_ptr, void* _edx, int a1)
+{
+    void* esi = this_ptr;
+    Sub_007D69c0(esi);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0x150);
+    }
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007D6C50 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_007d6bb0(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_007D6C50(void* this_ptr, void* _edx, int a1)
+{
+    void* esi = this_ptr;
+    Sub_007d6bb0(esi, _edx);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0x15C);
+    }
+    return reinterpret_cast<int>(esi);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x007DEA30 | Size: 38 bytes | Match: 100.0%
