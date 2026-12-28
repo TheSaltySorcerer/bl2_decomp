@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_50 (139 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_50 (143 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -817,6 +817,27 @@ void __cdecl Sub_00D91130(void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00D91240 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+extern "C" {
+    void __fastcall Sub_00D911E0(void* this_ptr, void* _edx);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_00D91240(void* this_ptr, void* _edx, int a1)
+{
+    void* esi = this_ptr;
+    Sub_00D911E0(esi, _edx);
+    if ((static_cast<unsigned char>(a1) & 1) != 0)
+    {
+        Sub_004AC1D0(esi, 0xCC);
+    }
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00D912D0 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004AC1D0(...);
@@ -849,6 +870,26 @@ void __cdecl Sub_00D97930(void* a1) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *(volatile DWORD*)a1 = 0x179ad60;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D979F0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+extern "C" {
+    void __fastcall Sub_00D97980(void* this_ptr, void* _edx);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_00D979F0(void* this_ptr, void* _edx, int a1)
+{
+    Sub_00D97980(this_ptr, _edx);
+    if ((static_cast<unsigned char>(a1) & 1) != 0)
+    {
+        Sub_004AC1D0(this_ptr, 0x330);
+    }
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
@@ -1022,6 +1063,27 @@ int __fastcall Sub_00D9A6E0(void* this_ptr, void* _edx)
     }
 
     return esi != *reinterpret_cast<DWORD*>(0x1ac4354);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D9B0F0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+extern "C" {
+    void __fastcall Sub_00D9B050(void* this_ptr, void* _edx);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_00D9B0F0(void* this_ptr, void* _edx, int a1)
+{
+    void* esi = this_ptr;
+    Sub_00D9B050(esi, _edx);
+    if ((static_cast<unsigned char>(a1) & 1) != 0)
+    {
+        Sub_004AC1D0(esi, 0x7CC);
+    }
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
@@ -1688,6 +1750,26 @@ int __cdecl Sub_00DA0F10() {
 // Address: 0x00DA6090 | Size: 7 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct T_00DA6090 { int val; void Sub_00DA6090(); }; void T_00DA6090::Sub_00DA6090() { val = 24765504; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00DA6140 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+extern "C" {
+    void __fastcall Sub_00DA60e0(void* this_ptr, void* _edx);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_00DA6140(void* this_ptr, void* _edx, int a1)
+{
+    Sub_00DA60e0(this_ptr, _edx);
+    if ((static_cast<unsigned int>(a1) & 1) != 0)
+    {
+        Sub_004AC1D0(this_ptr, 0x110);
+    }
+    return reinterpret_cast<int>(this_ptr);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00DA6610 | Size: 35 bytes | Match: 100.0%
