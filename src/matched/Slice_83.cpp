@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_83 (33 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_83 (34 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -258,6 +258,29 @@ struct Sub_012B2510 : public Base_012B2510, public Iface_012B2510 {
 };
 Sub_012B2510::~Sub_012B2510() {
     InnerDtor_012B2510();
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012B2570 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char BYTE;
+typedef unsigned long DWORD;
+
+extern "C" {
+    void __fastcall Sub_012b2510(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_012B2570(void* this_ptr, void* _edx, BYTE a1)
+{
+    Sub_012b2510(this_ptr, _edx);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0x58);
+    }
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
