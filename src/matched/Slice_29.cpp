@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_29 (79 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_29 (81 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -674,6 +674,26 @@ int __fastcall Sub_009867F0(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00986AA0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_00986a00(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00986AA0(void* this_ptr, void* _edx, int a1)
+{
+    Sub_00986a00(this_ptr, _edx);
+    if ((static_cast<unsigned char>(a1) & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 404);
+    }
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00986AD0 | Size: 110 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct Base_012B2460 {
@@ -985,6 +1005,28 @@ void __cdecl Sub_00990790(void* a1) {
     if (a1 != 0) {
         Sub_0098FA60(a1);
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00990AE0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_00990a80(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00990AE0(void* this_ptr, void* _edx, int a1)
+{
+    Sub_00990a80(this_ptr, _edx);
+    
+    if ((static_cast<unsigned char>(a1) & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0xE8);
+    }
+    
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
