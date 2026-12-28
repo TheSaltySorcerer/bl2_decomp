@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_15 (120 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_15 (121 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1055,6 +1055,26 @@ void __thiscall _H00693970::Sub_00693970(int Slack) {
 void __fastcall Sub_00693B80(BYTE* self, void* _edx, float* out) {
     out[0] = static_cast<float>(*reinterpret_cast<int*>(reinterpret_cast<BYTE*>(self) + 0xf0)) * *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(self) + 0xcc);
     out[1] = static_cast<float>(*reinterpret_cast<int*>(reinterpret_cast<BYTE*>(self) + 0xec)) * *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(self) + 0xd0);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00693C70 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_00693bf0(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00693C70(void* this_ptr, void* _edx, int a1)
+{
+    Sub_00693bf0(this_ptr);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0x100);
+    }
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
