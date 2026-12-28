@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_12 (176 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_12 (178 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2312,6 +2312,27 @@ int __thiscall Cls627060::fn_627060(void* a) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x006270A0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_00626fc0(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_006270A0(void* this_ptr, void* _edx, unsigned char a1)
+{
+    void* esi = this_ptr;
+    Sub_00626fc0(esi);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0xa0);
+    }
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x006272F0 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -2520,6 +2541,27 @@ int __fastcall Sub_0062A3A0(void* this_ptr, void* _edx)
     }
 
     return esi != *reinterpret_cast<DWORD*>(0x1a999c8);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0062A690 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_0062a560(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_0062A690(void* this_ptr, void* _edx, unsigned int a1)
+{
+    void* esi = this_ptr;
+    Sub_0062a560(esi);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0xD0);
+    }
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
