@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_75 (104 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_75 (106 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -555,6 +555,31 @@ int __fastcall Sub_011C3D10(void* this_ptr, void* _edx, DWORD a1)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x011C4200 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned long DWORD;
+typedef unsigned char BYTE;
+
+extern "C" {
+    void __fastcall Sub_011c4160(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_011C4200(void* this_ptr, void* _edx, DWORD a1)
+{
+    Sub_011c4160(this_ptr, _edx);
+
+    if ((static_cast<BYTE>(a1) & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0xd8);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x011C4310 | Size: 99 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_011c4230(...);
@@ -571,6 +596,31 @@ int __fastcall Sub_011C4310(void* this_ptr, void* _edx) {
     *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x1d4) = 0x187c030;
     *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x1d8) = 0x187c01c;
     return (int)this_ptr;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x011C44C0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned long DWORD;
+typedef unsigned char BYTE;
+
+extern "C" {
+    void __fastcall Sub_011c4410(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_011C44C0(void* this_ptr, void* _edx, DWORD a1)
+{
+    Sub_011c4410(this_ptr, _edx);
+
+    if ((static_cast<BYTE>(a1) & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0x23c);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
