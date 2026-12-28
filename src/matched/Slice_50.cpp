@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_50 (125 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_50 (127 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -274,6 +274,27 @@ void __cdecl Sub_00D8EFB0(void* a1) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *(volatile DWORD*)a1 = 0x17988a0;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D8F710 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_00d8f6b0(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00D8F710(void* this_ptr, void* _edx, unsigned char a1)
+{
+    void* esi = this_ptr;
+    Sub_00d8f6b0(esi);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0x70);
+    }
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
@@ -1432,6 +1453,27 @@ int __fastcall Sub_00DA6610(void* this_ptr, void* _edx, unsigned char a1)
 // Address: 0x00DA6640 | Size: 7 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct T_00DA6640 { int val; void Sub_00DA6640(); }; void T_00DA6640::Sub_00DA6640() { val = 24767920; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00DA7080 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_00da7020(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00DA7080(void* this_ptr, void* _edx, unsigned char a1)
+{
+    void* esi = this_ptr;
+    Sub_00da7020(esi);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0x3c);
+    }
+    return reinterpret_cast<int>(esi);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00DA70B0 | Size: 7 bytes | Match: 100.0%
