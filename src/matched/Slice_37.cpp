@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_37 (60 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_37 (62 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1009,6 +1009,27 @@ void __cdecl Sub_00B5E2F0(void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00B62840 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_00b62760(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00B62840(void* this_ptr, void* _edx, int a1)
+{
+    void* esi = this_ptr;
+    Sub_00b62760(esi);
+    if ((static_cast<unsigned char>(a1) & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0x84);
+    }
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00B62FE0 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004ac1d0(...);
@@ -1154,6 +1175,29 @@ void __cdecl Sub_00B69060(void* a1) {
         *(volatile DWORD*)((DWORD)a1 + 0x64) = 0x17509b0;
         *(volatile DWORD*)((DWORD)a1 + 0x68) = 0x175099c;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00B69150 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned long DWORD;
+
+extern "C" {
+    void __fastcall Sub_00b690c0(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00B69150(void* this_ptr, void* _edx, int a1)
+{
+    void* esi = this_ptr;
+    Sub_00b690c0(esi);
+    if ((static_cast<unsigned char>(a1) & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0xb4);
+    }
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
