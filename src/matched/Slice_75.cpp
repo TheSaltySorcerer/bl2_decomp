@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_75 (111 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_75 (116 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -743,6 +743,131 @@ int __fastcall Sub_011C4900(void* this_ptr, void* _edx, DWORD a1)
     if ((static_cast<BYTE>(a1) & 1) != 0)
     {
         Sub_004ac1d0(this_ptr, 0xa8);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x011C4B00 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned long DWORD;
+typedef unsigned char BYTE;
+
+extern "C" {
+    void __fastcall Sub_011c4a60(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_011C4B00(void* this_ptr, void* _edx, DWORD a1)
+{
+    Sub_011c4a60(this_ptr, _edx);
+
+    if ((static_cast<BYTE>(a1) & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 184);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x011C4B90 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned long DWORD;
+typedef unsigned char BYTE;
+
+extern "C" {
+    void __fastcall Sub_011c4b30(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_011C4B90(void* this_ptr, void* _edx, DWORD a1)
+{
+    Sub_011c4b30(this_ptr, _edx);
+
+    if ((static_cast<BYTE>(a1) & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 172);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x011C4CF0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned long DWORD;
+typedef unsigned char BYTE;
+
+extern "C" {
+    void __fastcall Sub_011c4c50(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_011C4CF0(void* this_ptr, void* _edx, DWORD a1)
+{
+    Sub_011c4c50(this_ptr, _edx);
+
+    if ((static_cast<BYTE>(a1) & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 188);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x011C4D80 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned long DWORD;
+typedef unsigned char BYTE;
+
+extern "C" {
+    void __fastcall Sub_011c4d20(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_011C4D80(void* this_ptr, void* _edx, DWORD a1)
+{
+    Sub_011c4d20(this_ptr, _edx);
+
+    if ((static_cast<BYTE>(a1) & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 168);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x011C4E10 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned long DWORD;
+typedef unsigned char BYTE;
+
+extern "C" {
+    void __fastcall Sub_011c4db0(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_011C4E10(void* this_ptr, void* _edx, DWORD a1)
+{
+    Sub_011c4db0(this_ptr, _edx);
+
+    if ((static_cast<BYTE>(a1) & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 180);
     }
 
     return reinterpret_cast<int>(this_ptr);
