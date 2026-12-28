@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_46 (76 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_46 (78 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -290,6 +290,26 @@ struct Helper_00401410 { void __thiscall Sub_00401410(void* p, int n); };
 void __cdecl Sub_00D0B4C0(Helper_00401410* a, int* b) {
     a->Sub_00401410(b, 4);
     a->Sub_00401410(b + 1, 4);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D0B930 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_00d0b8d0(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00D0B930(void* this_ptr, void* _edx, int a1)
+{
+    Sub_00d0b8d0(this_ptr);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0x278);
+    }
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
@@ -799,6 +819,29 @@ struct FString { int a, b, c; ~FString(); };
 FString __cdecl Sub_00489360(int a2, int a3, int a4, int a5, int a6);
 FString __cdecl Target(int a2, int a3, int a4, int a5, int a6) {
     return Sub_00489360(a2, a3, a4, a5, a6);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D12830 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+typedef int(__fastcall* tSub_00D127A0)(void* this_ptr, void* _edx);
+typedef void(__cdecl* tSub_004AC1D0)(void* ptr, int size);
+
+extern "C" {
+    int __fastcall Sub_00D127A0(void* this_ptr, void* _edx);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_00D12830(void* this_ptr, void* _edx, int a1)
+{
+    Sub_00D127A0(this_ptr, _edx);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004AC1D0(this_ptr, 0xA70);
+    }
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
