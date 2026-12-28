@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_77 (96 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_77 (98 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -666,6 +666,30 @@ int __fastcall Sub_0120A400(void* this_ptr, void* _edx, uint8_t a1)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0120A490 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_0120a430(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_0120A490(void* this_ptr, void* _edx, unsigned char a1)
+{
+    void* esi = this_ptr;
+
+    Sub_0120a430(esi, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0xa8);
+    }
+
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0120A5B0 | Size: 27 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 void __cdecl Sub_0120A5B0(void* a1) {
@@ -1300,6 +1324,32 @@ void __cdecl Sub_0123BB30(void* a1) {
     if (a1 != 0) {
         Sub_0123B140(a1);
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0123C9C0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char BYTE;
+
+extern "C" {
+    void __fastcall Sub_0123c960(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_0123C9C0(void* this_ptr, void* _edx, BYTE a1)
+{
+    void* esi = this_ptr;
+
+    Sub_0123c960(esi, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0xD4);
+    }
+
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------

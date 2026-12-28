@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_10 (90 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_10 (91 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1591,6 +1591,13 @@ void __thiscall _H00606410::Sub_00606410(_A60_00606410* a) {
 // Address: 0x00606590 | Size: 32 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct _Item { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual void v12(); virtual int v13(); virtual int v14(); }; struct _H { int pad[17]; unsigned char m44; int __thiscall Sub_00606590(_Item* it); }; int __thiscall _H::Sub_00606590(_Item* it) { if (m44 & 1) return it->v14(); return it->v13(); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x006065B0 | Size: 17 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Iface_006065B0 { virtual void V0() = 0; };
+struct Wrap_006065B0 { void Sub_006065B0(Iface_006065B0* p); };
+void Wrap_006065B0::Sub_006065B0(Iface_006065B0* p) { (*reinterpret_cast<void(__thiscall***)(void*)>(p))[0x64 / 4](p); }
 
 // ----------------------------------------------------------------------------
 // Address: 0x00606BE0 | Size: 107 bytes | Match: 100.0%
