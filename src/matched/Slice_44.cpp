@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_44 (96 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_44 (98 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -772,6 +772,28 @@ Target_010FC1F0* Target_010FC1F0::Sub_00CD6580(char flags) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00CD7760 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_00cd75f0(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00CD7760(void* this_ptr, void* _edx, int a1)
+{
+    Sub_00cd75f0(this_ptr);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0x10c);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00CD7980 | Size: 97 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __fastcall Sub_00CD7980(void* this_ptr, void* _edx)
@@ -917,6 +939,28 @@ int __fastcall Sub_00CDBA70(void* this_ptr, void* _edx)
     }
 
     return esi != *reinterpret_cast<DWORD*>(0x1abe2d8);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00CDCF10 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_00cdce70(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00CDCF10(void* this_ptr, void* _edx, int a1)
+{
+    Sub_00cdce70(this_ptr);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0xb0);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
