@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_10 (103 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_10 (109 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2010,9 +2010,24 @@ struct _H { void Sub_00607760(void* p); };
 void _H::Sub_00607760(void* p) { (*reinterpret_cast<void(__thiscall***)(void*)>(p))[0x80 / 4](p); }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00607780 | Size: 20 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _H { void Sub_00607780(void* p); };
+void _H::Sub_00607780(void* p) { (*reinterpret_cast<void(__thiscall***)(void*)>(p))[0x84 / 4](p); }
+
+// ----------------------------------------------------------------------------
 // Address: 0x00607920 | Size: 6 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __stdcall Sub_00607920() { return 23631720; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00607930 | Size: 20 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _H { void Sub_00607930(void* obj); };
+void _H::Sub_00607930(void* obj) {
+    void** vtbl = *reinterpret_cast<void***>(obj);
+    reinterpret_cast<void(__thiscall*)(void*)>(vtbl[0x130 / 4])(obj);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00607950 | Size: 107 bytes | Match: 100.0%
@@ -2115,6 +2130,39 @@ void __thiscall _H00607950::Sub_00607950(_A60_00607950* a) {
     int r1 = m1.Sub_0062fad0(a);
     int r2 = m2.Sub_0062fad0(a);
     a->v77(r1, r2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006079C0 | Size: 20 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _H { void Sub_006079C0(void* obj); };
+void _H::Sub_006079C0(void* obj) {
+    void** vtbl = *reinterpret_cast<void***>(obj);
+    reinterpret_cast<void(__thiscall*)(void*)>(vtbl[0x138 / 4])(obj);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006079E0 | Size: 20 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _H { void Sub_006079E0(void* p); };
+void _H::Sub_006079E0(void* p) { (*reinterpret_cast<void(__thiscall***)(void*)>(p))[0x13c / 4](p); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00607BC0 | Size: 20 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _H { void Sub_00607BC0(void* obj); };
+void _H::Sub_00607BC0(void* obj) {
+    void** vtbl = *reinterpret_cast<void***>(obj);
+    reinterpret_cast<void(__thiscall*)(void*)>(vtbl[0x14c / 4])(obj);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00607BE0 | Size: 20 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _H { void Sub_00607BE0(void* obj); };
+void _H::Sub_00607BE0(void* obj) {
+    void** vtbl = *reinterpret_cast<void***>(obj);
+    reinterpret_cast<void(__thiscall*)(void*)>(vtbl[0x150 / 4])(obj);
 }
 
 // ----------------------------------------------------------------------------
