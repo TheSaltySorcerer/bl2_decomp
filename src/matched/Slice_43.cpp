@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_43 (122 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_43 (124 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1689,6 +1689,30 @@ int __fastcall Sub_00CAB240(void* this_ptr, void* _edx, int a1)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00CAB580 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_00cab4c0(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00CAB580(void* this_ptr, void* _edx, int a1)
+{
+    void* esi = this_ptr;
+
+    Sub_00cab4c0(esi);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0x80);
+    }
+
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00CAB640 | Size: 35 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004ac1d0(...);
@@ -1715,6 +1739,28 @@ extern int __cdecl Sub_00c9b6a0();
 extern int __cdecl Sub_00ca72d0();
 
 struct _H { void __thiscall Sub_00ca72d0(int); int __thiscall Sub_00c9b6a0(int); int __thiscall Sub_00cabd30(int a); }; int __thiscall _H::Sub_00cabd30(int a) { Sub_00ca72d0(a); return Sub_00c9b6a0(a); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00CAC1E0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_00cac180(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00CAC1E0(void* this_ptr, void* _edx, int a1)
+{
+    Sub_00cac180(this_ptr);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0x250);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00CAC310 | Size: 36 bytes | Match: 100.0%
