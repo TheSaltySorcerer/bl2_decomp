@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T11:00:01.060051+00:00",
+  "updated_at": "2026-12-28T11:02:44.966686+00:00",
   "total_functions": 90995,
-  "matched_functions": 15460,
-  "unmatched_functions": 75535,
+  "matched_functions": 15463,
+  "unmatched_functions": 75532,
   "tier_counts": {
-    "1": 6548,
+    "1": 6544,
     "2": 12326,
-    "3": 26558,
-    "4": 30096
+    "3": 26557,
+    "4": 30098
   },
   "scope_breakdown": {
     "game_total": 90786,
-    "game_matched": 15456,
+    "game_matched": 15459,
     "third_party_total": 209,
     "third_party_matched": 4
   },
