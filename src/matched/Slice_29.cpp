@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_29 (83 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_29 (85 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -717,6 +717,28 @@ struct Sub_00986AD0 : public Base_012B2460, public I1_012B2460, public I2_012B24
 Sub_00986AD0::~Sub_00986AD0() { Inner(); }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00986C40 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_00986bd0(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00986C40(void* this_ptr, void* _edx, int a1)
+{
+    Sub_00986bd0(this_ptr, _edx);
+
+    if ((static_cast<unsigned char>(a1) & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0x1A8);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00986E20 | Size: 35 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004ac1d0(...);
@@ -1115,6 +1137,28 @@ void __cdecl Sub_00992810(void* a1) {
     if (a1 != 0) {
         Sub_00990BD0(a1);
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00992830 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_009926c0(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00992830(void* this_ptr, void* _edx, int a1)
+{
+    Sub_009926c0(this_ptr, _edx);
+
+    if ((static_cast<unsigned char>(a1) & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0x340);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
