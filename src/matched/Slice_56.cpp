@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (97 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (102 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -42,6 +42,28 @@ void __cdecl Sub_00E58600(void* a1) {
     if (a1 != 0) {
         Sub_00E567D0(a1);
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E58AD0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+extern "C" {
+    void __fastcall Sub_00E58960(void* this_ptr);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_00E58AD0(void* this_ptr, void* _edx, unsigned char a1)
+{
+    Sub_00E58960(this_ptr);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004AC1D0(this_ptr, 0xCC);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
@@ -284,11 +306,81 @@ void* __stdcall fn_00E5E4F0(void* out, FString* s) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00E5E660 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+typedef unsigned char uint8_t;
+
+extern "C" {
+    void __fastcall Sub_00E5E560(void* this_ptr, void* _edx);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_00E5E660(void* this_ptr, void* _edx, uint8_t a1)
+{
+    Sub_00E5E560(this_ptr, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004AC1D0(this_ptr, 0x90);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E657B0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+extern "C" {
+    void __fastcall Sub_00E655E0(void* this_ptr);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_00E657B0(void* this_ptr, void* _edx, unsigned char a1)
+{
+    Sub_00E655E0(this_ptr);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004AC1D0(this_ptr, 0xF8);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00E65A10 | Size: 12 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __fastcall Sub_00E65A10(void* this_ptr, void* _edx) {
     (void)_edx;
     return (*reinterpret_cast<DWORD*>(static_cast<unsigned char*>(this_ptr) + 0x1E8) != 0) ? 1 : 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E65AA0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+typedef unsigned char uint8_t;
+
+extern "C" {
+    void __fastcall Sub_00E65A30(void* this_ptr, void* _edx);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_00E65AA0(void* this_ptr, void* _edx, uint8_t a1)
+{
+    Sub_00E65A30(this_ptr, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004AC1D0(this_ptr, 0x1EC);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
@@ -318,6 +410,28 @@ void __cdecl Sub_00E66170() {
     int ecx = *reinterpret_cast<int*>(0x001A82BA0);
 
     Sub_00453830(ecx, eax, esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E67B90 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+extern "C" {
+    void __fastcall Sub_00E67A40(void* this_ptr);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_00E67B90(void* this_ptr, void* _edx, unsigned char a1)
+{
+    Sub_00E67A40(this_ptr);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004AC1D0(this_ptr, 224);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
