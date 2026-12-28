@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_83 (34 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_83 (36 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -126,6 +126,32 @@ void __cdecl Sub_012AE2F0(void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x012AF410 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char BYTE;
+
+extern "C" {
+    void __fastcall Sub_012af370(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_012AF410(void* this_ptr, void* _edx, BYTE a1)
+{
+    void* esi = this_ptr;
+
+    Sub_012af370(esi, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0x230);
+    }
+
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x012AF6F0 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_012aae00(...);
@@ -142,6 +168,32 @@ int __cdecl Sub_012AF6F0()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012AF930 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char BYTE;
+
+extern "C" {
+    void __fastcall Sub_012af810(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_012AF930(void* this_ptr, void* _edx, BYTE a1)
+{
+    void* esi = this_ptr;
+
+    Sub_012af810(esi, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0x94);
+    }
+
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
