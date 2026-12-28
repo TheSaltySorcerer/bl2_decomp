@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_77 (88 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_77 (92 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -190,6 +190,30 @@ int __cdecl Sub_012042F0()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012044C0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char uint8_t;
+
+extern "C" {
+    void __fastcall Sub_01204410(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_012044C0(void* this_ptr, void* _edx, uint8_t a1)
+{
+    Sub_01204410(this_ptr, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 424);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
@@ -410,6 +434,30 @@ struct Target_012075F0 {
 FStr_012075F0 Target_012075F0::Sub_012075F0() { return s; }
 
 // ----------------------------------------------------------------------------
+// Address: 0x01207B30 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char uint8_t;
+
+extern "C" {
+    void __fastcall Sub_01207620(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_01207B30(void* this_ptr, void* _edx, uint8_t a1)
+{
+    Sub_01207620(this_ptr, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 1664);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x01207BE0 | Size: 35 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004ac1d0(...);
@@ -428,6 +476,30 @@ int __fastcall Sub_01207BE0(void* this_ptr, void* _edx, BYTE a1)
     {
         Sub_004ac1d0(this_ptr, 0x7c);
     }
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01207D90 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char uint8_t;
+
+extern "C" {
+    void __fastcall Sub_01207C20(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_01207D90(void* this_ptr, void* _edx, uint8_t a1)
+{
+    Sub_01207C20(this_ptr, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 852);
+    }
+
     return reinterpret_cast<int>(this_ptr);
 }
 
@@ -473,6 +545,28 @@ int __fastcall Sub_01209D90(void* this_ptr, void* _edx) {
     *reinterpret_cast<unsigned int*>(reinterpret_cast<unsigned char*>(esi) + 0x9B8) = 0x0188f4a0;
     *reinterpret_cast<unsigned int*>(reinterpret_cast<unsigned char*>(esi) + 0x9BC) = 0x0188f490;
     return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0120A1C0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_0120a160(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_0120A1C0(void* this_ptr, void* _edx, unsigned char a1)
+{
+    Sub_0120a160(this_ptr, _edx);
+
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0xa8);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
