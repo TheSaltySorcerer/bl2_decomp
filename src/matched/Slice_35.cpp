@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_35 (56 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_35 (61 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -408,6 +408,98 @@ void __thiscall Sub_00AE4080::f(int a) {
 struct T_00AE82F0 { int val; void Sub_00AE82F0(); }; void T_00AE82F0::Sub_00AE82F0() { val = 26221744; }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00AE8C80 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char BYTE;
+typedef unsigned long DWORD;
+
+extern "C" {
+    void __fastcall Sub_00ae8c20(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00AE8C80(void* this_ptr, void* _edx, DWORD a1)
+{
+    Sub_00ae8c20(this_ptr, _edx);
+    if ((static_cast<BYTE>(a1) & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0xc4);
+    }
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AE8D10 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char BYTE;
+typedef unsigned long DWORD;
+
+extern "C" {
+    void __fastcall Sub_00ae8cb0(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00AE8D10(void* this_ptr, void* _edx, DWORD a1)
+{
+    Sub_00ae8cb0(this_ptr, _edx);
+    if ((static_cast<BYTE>(a1) & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0xa8);
+    }
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AE8DA0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char BYTE;
+typedef unsigned long DWORD;
+
+extern "C" {
+    void __fastcall Sub_00ae8d40(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00AE8DA0(void* this_ptr, void* _edx, DWORD a1)
+{
+    Sub_00ae8d40(this_ptr, _edx);
+    if ((static_cast<BYTE>(a1) & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0x9c);
+    }
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AE8E30 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char BYTE;
+typedef unsigned long DWORD;
+
+extern "C" {
+    void __fastcall Sub_00ae8dd0(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00AE8E30(void* this_ptr, void* _edx, DWORD a1)
+{
+    Sub_00ae8dd0(this_ptr, _edx);
+    if ((static_cast<BYTE>(a1) & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0xb0);
+    }
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00AE9360 | Size: 13 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct _H00AE9360 { int __thiscall Sub_00AE9360(); };
@@ -705,6 +797,29 @@ struct _H00B05B10 { void __thiscall Sub_00B05B10(int a); };
 void __thiscall _H00B05B10::Sub_00B05B10(int a) {
     BYTE* p = *reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(this) + 0x184);
     if (p) reinterpret_cast<_T00B05B10*>(p)->Sub_00b022d0(a);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00B0B810 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+typedef unsigned char BYTE;
+typedef unsigned long DWORD;
+
+extern "C" {
+    void __fastcall Sub_00b0b770(void* this_ptr, void* _edx);
+    void __cdecl Sub_004ac1d0(void* ptr, int size);
+}
+
+int __fastcall Sub_00B0B810(void* this_ptr, void* _edx, DWORD a1)
+{
+    Sub_00b0b770(this_ptr, _edx);
+    if ((static_cast<BYTE>(a1) & 1) != 0)
+    {
+        Sub_004ac1d0(this_ptr, 0xac);
+    }
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
