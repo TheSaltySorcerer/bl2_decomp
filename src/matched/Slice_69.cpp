@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_69 (141 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_69 (143 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1499,6 +1499,26 @@ int __fastcall Sub_01079EC0(void* this_ptr, void* _edx, uint8_t a1)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x01079F50 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+extern "C" {
+    void __fastcall Sub_01079EF0(void* this_ptr, void* _edx);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_01079F50(void* this_ptr, void* _edx, unsigned char a1)
+{
+    Sub_01079EF0(this_ptr, _edx);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004AC1D0(this_ptr, 0xB0);
+    }
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x01079FE0 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004ac1d0(...);
@@ -1598,6 +1618,26 @@ void __cdecl Sub_0107A0B0(void* a1) {
         reinterpret_cast<FBaseHelper_004ac0c0_Internal*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x181d7f8;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0107A2F0 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004AC1D0(...);
+
+extern "C" {
+    void __fastcall Sub_0107A0D0(void* this_ptr, void* _edx);
+    void __cdecl Sub_004AC1D0(void* ptr, int size);
+}
+
+int __fastcall Sub_0107A2F0(void* this_ptr, void* _edx, unsigned char a1)
+{
+    Sub_0107A0D0(this_ptr, _edx);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004AC1D0(this_ptr, 0x2A8);
+    }
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
