@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_25 (103 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_25 (110 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1562,6 +1562,66 @@ void __cdecl Sub_00874AD0() {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00874B10 | Size: 62 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern DWORD g_Dword_01a98a10;
+extern int __cdecl Sub_00604340(...);
+extern int __cdecl Sub_005e7660(...);
+extern int __cdecl Sub_004cc8b0(...);
+void __cdecl Sub_00874B10() {
+    if (!g_Dword_01a98a10) {
+        g_Dword_01a98a10 = (DWORD)Sub_00604340(L"Engine");
+        Sub_005e7660();
+    }
+    Sub_004cc8b0((void*)g_Dword_01a98a10, 0, L"EditorMaterials.MatineeGroups.MAT_Groups", 0, 0, 0, 1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00874B50 | Size: 62 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern DWORD g_Dword_01a98a10;
+extern int __cdecl Sub_00604340(...);
+extern int __cdecl Sub_005e7660(...);
+extern int __cdecl Sub_004cc8b0(...);
+void __cdecl Sub_00874B50() {
+    if (!g_Dword_01a98a10) {
+        g_Dword_01a98a10 = (DWORD)Sub_00604340(L"Engine");
+        Sub_005e7660();
+    }
+    Sub_004cc8b0(g_Dword_01a98a10, 0, L"EditorMaterials.MatineeGroups.MAT_Groups", 0, 0, 0, 1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00874B90 | Size: 62 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern DWORD g_Dword_01a98a10;
+extern int __cdecl Sub_00604340(...);
+extern int __cdecl Sub_005e7660(...);
+extern int __cdecl Sub_004cc8b0(...);
+void __cdecl Sub_00874B90() {
+    if (!g_Dword_01a98a10) {
+        g_Dword_01a98a10 = (DWORD)Sub_00604340(L"Engine");
+        Sub_005e7660();
+    }
+    Sub_004cc8b0((void*)g_Dword_01a98a10, 0, L"EditorMaterials.MatineeGroups.MAT_Groups", 0, 0, 0, 1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00874BD0 | Size: 62 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern DWORD g_Dword_01a98a10;
+extern int __cdecl Sub_00604340(...);
+extern int __cdecl Sub_005e7660(...);
+extern int __cdecl Sub_004cc8b0(...);
+void __cdecl Sub_00874BD0() {
+    if (!g_Dword_01a98a10) {
+        g_Dword_01a98a10 = (DWORD)Sub_00604340(L"Engine");
+        Sub_005e7660();
+    }
+    Sub_004cc8b0(g_Dword_01a98a10, 0, L"EditorMaterials.MatineeGroups.MAT_Groups", 0, 0, 0, 1);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00874C10 | Size: 62 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern DWORD g_Dword_01a98a10;
@@ -1589,6 +1649,53 @@ void __cdecl Sub_00874C50() {
         Sub_005e7660();
     }
     Sub_004cc8b0(g_Dword_01a98a10, 0, L"EditorMaterials.MatineeGroups.MAT_Groups", 0, 0, 0, 1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00874C90 | Size: 62 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern DWORD g_Dword_01a98a10;
+extern int __cdecl Sub_00604340(...);
+extern int __cdecl Sub_005e7660(...);
+extern int __cdecl Sub_004cc8b0(...);
+void __cdecl Sub_00874C90() {
+    if (!g_Dword_01a98a10) {
+        g_Dword_01a98a10 = (DWORD)Sub_00604340(L"Engine");
+        Sub_005e7660();
+    }
+    Sub_004cc8b0(g_Dword_01a98a10, 0, L"EditorMaterials.MatineeGroups.MAT_Groups", 0, 0, 0, 1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00874CD0 | Size: 62 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+typedef unsigned long DWORD;
+
+extern DWORD g_Dword_01a98a10;
+extern int __cdecl Sub_00604340(...);
+extern int __cdecl Sub_005e7660(...);
+extern int __cdecl Sub_004cc8b0(...);
+void __cdecl Sub_00874CD0() {
+    if (!g_Dword_01a98a10) {
+        g_Dword_01a98a10 = (DWORD)Sub_00604340(L"Engine");
+        Sub_005e7660();
+    }
+    Sub_004cc8b0((void*)g_Dword_01a98a10, 0, L"EditorMaterials.MatineeGroups.MAT_Groups", 0, 0, 0, 1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00874D10 | Size: 62 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern DWORD g_Dword_01a98a10;
+extern int __cdecl Sub_00604340(...);
+extern int __cdecl Sub_005e7660(...);
+extern int __cdecl Sub_004cc8b0(...);
+void __cdecl Sub_00874D10() {
+    if (!g_Dword_01a98a10) {
+        g_Dword_01a98a10 = (DWORD)Sub_00604340(L"Engine");
+        Sub_005e7660();
+    }
+    Sub_004cc8b0((void*)g_Dword_01a98a10, 0, L"EditorMaterials.MatineeGroups.MAT_Groups", 0, 0, 0, 1);
 }
 
 // ----------------------------------------------------------------------------

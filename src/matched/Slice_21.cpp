@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_21 (313 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_21 (318 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -5234,6 +5234,28 @@ void Target_00797020::Sub_00797020(FFrame_00797020& Stack, unsigned int* Result)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x007975D0 | Size: 58 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_01240C00 {
+    void* vtbl;
+    unsigned char pad1[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_01240C00 {
+    unsigned char pad[0x190];
+    void Sub_01240C00(FFrame_01240C00& Stack, unsigned int* Result);
+};
+
+void Target_01240C00::Sub_01240C00(FFrame_01240C00& Stack, unsigned int* Result) {
+    ++Stack.Code;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = (*reinterpret_cast<unsigned int(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x190))[0x78 / 4](reinterpret_cast<unsigned char*>(this) + 0x190);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00797710 | Size: 53 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct FFrame_00797710 { void* vtbl; unsigned char pad1[16]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
@@ -5241,6 +5263,58 @@ struct Target_00797710 { void Sub_00797710(FFrame_00797710& Stack, unsigned int*
 void Target_00797710::Sub_00797710(FFrame_00797710& Stack, unsigned int* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     *Result = (*reinterpret_cast<unsigned int(__thiscall***)(void*)>(this))[0x43c / 4](this);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007977D0 | Size: 58 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_007977D0 { void* vtbl; unsigned char pad1[16]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_007977D0 {
+    unsigned char pad[400];
+    void Sub_007977D0(FFrame_007977D0& Stack, unsigned int* Result);
+};
+void Target_007977D0::Sub_007977D0(FFrame_007977D0& Stack, unsigned int* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = (*reinterpret_cast<unsigned int(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x190))[0x58 / 4](reinterpret_cast<unsigned char*>(this) + 0x190);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00797810 | Size: 58 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00797810 { void* vtbl; unsigned char pad1[16]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_00797810 {
+    unsigned char pad[400];
+    void Sub_00797810(FFrame_00797810& Stack, unsigned int* Result);
+};
+void Target_00797810::Sub_00797810(FFrame_00797810& Stack, unsigned int* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = (*reinterpret_cast<unsigned int(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x190))[0x5c / 4](reinterpret_cast<unsigned char*>(this) + 0x190);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00797850 | Size: 58 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00797850 { void* vtbl; unsigned char pad1[16]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_00797850 {
+    unsigned char pad[400];
+    void Sub_00797850(FFrame_00797850& Stack, unsigned int* Result);
+};
+void Target_00797850::Sub_00797850(FFrame_00797850& Stack, unsigned int* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = (*reinterpret_cast<unsigned int(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x190))[0x60 / 4](reinterpret_cast<unsigned char*>(this) + 0x190);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00797890 | Size: 58 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00797890 { void* vtbl; unsigned char pad1[16]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_00797890 {
+    unsigned char pad[400];
+    void Sub_00797890(FFrame_00797890& Stack, unsigned int* Result);
+};
+void Target_00797890::Sub_00797890(FFrame_00797890& Stack, unsigned int* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = (*reinterpret_cast<unsigned int(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x190))[0x68 / 4](reinterpret_cast<unsigned char*>(this) + 0x190);
 }
 
 // ----------------------------------------------------------------------------

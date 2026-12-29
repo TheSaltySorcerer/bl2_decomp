@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_23 (82 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_23 (85 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1574,6 +1574,54 @@ struct Sub_0081E0D0 {
 };
 void __thiscall Sub_0081E0D0::f(int a, int b, int c, float d) {
     Sub_00486610(this, a, b, c, (double)d);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0081E530 | Size: 73 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+
+extern int __cdecl Sub_00545a50(...);
+struct _HS { void Sub_00583770(void*, void*); };
+void __stdcall Sub_0081E530(unsigned char* Stack, unsigned int* Result) {
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    unsigned int* p = reinterpret_cast<unsigned int*>(Sub_00545a50(*reinterpret_cast<unsigned int*>(0x1aaa844)));
+    *Result = p ? *reinterpret_cast<unsigned int*>(reinterpret_cast<unsigned char*>(p) + 0x718) : 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0081E580 | Size: 73 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+
+extern int __cdecl Sub_00545a50(...);
+struct _HS { void Sub_00583770(void*, void*); };
+void __stdcall Sub_0081E580(unsigned char* Stack, unsigned int* Result) {
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    unsigned int* p = reinterpret_cast<unsigned int*>(Sub_00545a50(*reinterpret_cast<unsigned int*>(0x1aaa844)));
+    *Result = p ? *reinterpret_cast<unsigned int*>(reinterpret_cast<unsigned char*>(p) + 0x6fc) : 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0081E620 | Size: 73 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+
+extern int __cdecl Sub_00545a50(...);
+struct _HS { void Sub_00583770(void*, void*); };
+void __stdcall Sub_0081E620(unsigned char* Stack, unsigned int* Result) {
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    unsigned int* p = reinterpret_cast<unsigned int*>(Sub_00545a50(*reinterpret_cast<unsigned int*>(0x1aaa844)));
+    *Result = p ? *reinterpret_cast<unsigned int*>(reinterpret_cast<unsigned char*>(p) + 0x738) : 0;
 }
 
 // ----------------------------------------------------------------------------
