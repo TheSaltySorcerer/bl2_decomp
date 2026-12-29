@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_34 (107 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_34 (109 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1614,6 +1614,21 @@ void __cdecl Sub_00ACC7D0(Target_00ACC7D0* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00ACC800 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00850620(void* ecx_ptr);
+
+void __cdecl Sub_00ACC800(void* a1) {
+    if (a1) {
+        Sub_00850620(a1);
+        *(volatile DWORD*)a1 = 0x0173dc18;
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x0173dbe4;
+        *(volatile DWORD*)((char*)a1 + 0x40) = 0x0173dbdc;
+        *(volatile DWORD*)((char*)a1 + 0x44) = 0x0173dbb8;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00ACC830 | Size: 18 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern "C" {
@@ -1646,6 +1661,21 @@ void __cdecl Sub_00ACC850(Target_00ACC850* a1) {
         a1->f_3c = 0x173e520;
         a1->f_40 = 0x173e518;
         a1->f_44 = 0x173e4f4;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00ACC8B0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00AC9010(void* ecx_ptr);
+
+void __cdecl Sub_00ACC8B0(void* a1) {
+    if (a1) {
+        Sub_00AC9010(a1);
+        *reinterpret_cast<unsigned int*>(a1) = 0x0173EE98;
+        *reinterpret_cast<unsigned int*>(reinterpret_cast<unsigned char*>(a1) + 0x3C) = 0x0173EE60;
+        *reinterpret_cast<unsigned int*>(reinterpret_cast<unsigned char*>(a1) + 0x40) = 0x0173EE58;
+        *reinterpret_cast<unsigned int*>(reinterpret_cast<unsigned char*>(a1) + 0x44) = 0x0173EE34;
     }
 }
 

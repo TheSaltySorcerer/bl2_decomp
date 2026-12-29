@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (108 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (109 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1422,6 +1422,24 @@ struct Sub_00E70840 {
 bool __thiscall Sub_00E70840::f(int a, int b, int c, int d) {
     if (b >= 1) (*(V_00E70840**)0x01A942B0)->v31(mC->m50->m58, a, 0);
     return true;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E71FC0 | Size: 76 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_e6e690(...);
+
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO00E71FC0 { void Sub_e6e690(unsigned long); };
+void __fastcall Sub_00E71FC0(unsigned char* self, void* _edx, unsigned char* Stack, void* Result) {
+    unsigned long v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO00E71FC0*>(self)->Sub_e6e690(v);
 }
 
 // ----------------------------------------------------------------------------
