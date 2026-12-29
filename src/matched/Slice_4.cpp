@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_4 (85 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_4 (86 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -158,6 +158,38 @@ void __cdecl fn_00480550(const wchar_t** p) {
 // Address: 0x00480840 | Size: 6 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __stdcall Sub_00480840() { return 27494024; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00480880 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00476670(...);
+extern int __cdecl Sub_00454120(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_00480880()
+{
+    if (*reinterpret_cast<int*>(0x01a82ba0) == 0)
+    {
+        int eax = Sub_004ad730(L"Core");
+        *reinterpret_cast<int*>(0x01a82ba0) = eax;
+        Sub_004abaf0();
+    }
+
+    int esi = *reinterpret_cast<int*>(0x01a82ba0);
+
+    if (*reinterpret_cast<int*>(0x019f7ec8) == 0)
+    {
+        int eax = Sub_00476670(L"Core");
+        *reinterpret_cast<int*>(0x019f7ec8) = eax;
+        Sub_00454120();
+    }
+
+    int eax = *reinterpret_cast<int*>(0x01a38684);
+    int ecx = *reinterpret_cast<int*>(0x019f7ec8);
+
+    Sub_00453830(ecx, eax, esi);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x004808E0 | Size: 6 bytes | Match: 100.0%
