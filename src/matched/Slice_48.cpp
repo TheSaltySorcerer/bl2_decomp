@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_48 (263 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_48 (264 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -3547,6 +3547,20 @@ struct _Target_00D5E3F0 {
 void _Target_00D5E3F0::Sub_00D5E3F0(_FFrame_00D5E3F0& Stack, void* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     *(INT*)Result = _Target_00D5E3F0::Impl_00D5E3F0();
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D5E420 | Size: 52 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+void __fastcall Sub_00D5E420(unsigned char* self, void* _edx, unsigned char* Stack, void* Result) {
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    unsigned char* obj = self + 0x3c;
+    *reinterpret_cast<unsigned int*>(Result) = (*reinterpret_cast<unsigned int (__thiscall***)(void*)>(obj))[0x18 / 4](obj);
 }
 
 // ----------------------------------------------------------------------------
