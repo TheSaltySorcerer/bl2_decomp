@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_80 (257 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_80 (258 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1354,6 +1354,21 @@ struct Target_01263CA0 {
 void Target_01263CA0::Sub_01263CA0(FFrame_01263CA0& Stack, unsigned int* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     *Result = (*reinterpret_cast<unsigned int(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0xa00))[8 / 4](reinterpret_cast<unsigned char*>(this) + 0xa00);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01263D90 | Size: 70 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_01263D90 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Pair8_01263D90 { unsigned int a; unsigned int b; };
+struct Target_01263D90 { void Sub_01263D90(FFrame_01263D90& Stack, unsigned int* Result); };
+void Target_01263D90::Sub_01263D90(FFrame_01263D90& Stack, unsigned int* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Pair8_01263D90 tmp;
+    Pair8_01263D90* r = reinterpret_cast<Pair8_01263D90*(__thiscall*)(void*, Pair8_01263D90*)>((*reinterpret_cast<void***>(this))[0x6fc / 4])(this, &tmp);
+    Result[0] = r->a;
+    Result[1] = r->b;
 }
 
 // ----------------------------------------------------------------------------
