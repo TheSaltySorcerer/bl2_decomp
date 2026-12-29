@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_24 (167 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_24 (168 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2152,6 +2152,25 @@ void __thiscall S::Target(int a) {
     f68.set(f9c);
     f78.set(fa0);
     base_fn(a);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0083E330 | Size: 90 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Src_0083E330 { int a; int b; };
+struct Elem_0083E330 { int a; int b; int pad; };
+struct Arr_0083E330 { Elem_0083E330* Data; int Num; };
+struct S_0083E330 {
+    unsigned char pre[0x88];
+    Arr_0083E330 arr;
+    void fn_0083E330(int i, Src_0083E330* src);
+};
+void S_0083E330::fn_0083E330(int i, Src_0083E330* src) {
+    Arr_0083E330* a = &arr;
+    if (i < 0 || (i >= a->Num && (i != 0 || a->Num != 0))) {
+        appFailAssert((const char*)0x16540b8, (const char*)0x16540e4, 0x25d, (const wchar_t*)0x1653dd8);
+    }
+    *(Src_0083E330*)&a->Data[i] = *src;
 }
 
 // ----------------------------------------------------------------------------

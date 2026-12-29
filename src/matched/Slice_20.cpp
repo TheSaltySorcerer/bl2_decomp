@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_20 (373 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_20 (375 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -4011,6 +4011,48 @@ void __fastcall Sub_0077A8B0(BYTE* self, void* _edx, BYTE* Stack, void* Result) 
         reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
     }
     reinterpret_cast<_HO*>(self)->Sub_007295E0(f);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0077A910 | Size: 115 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_702d70(...);
+
+struct Pair_0077A910 { int x; int y; };
+struct FFrame_0077A910 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_0077A910 {
+    unsigned int Sub_0077A910(FFrame_0077A910& Stack, void* Result);
+    unsigned int Sub_702d70(unsigned int a, int px, int py);
+};
+unsigned int Target_0077A910::Sub_0077A910(FFrame_0077A910& Stack, void* Result) {
+    unsigned int a = 0;
+    Stack.Step(Stack.Object, &a);
+    Pair_0077A910 p = {0, 0};
+    Stack.Step(Stack.Object, &p);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    return Sub_702d70(a, p.x, p.y);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0077A990 | Size: 115 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_70bc30(...);
+
+struct Pair_0077A990 { int x; int y; };
+struct FFrame_0077A990 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_0077A990 {
+    unsigned int Sub_0077A990(FFrame_0077A990& Stack, void* Result);
+    unsigned int Sub_70bc30(unsigned int a, int px, int py);
+};
+unsigned int Target_0077A990::Sub_0077A990(FFrame_0077A990& Stack, void* Result) {
+    unsigned int a = 0;
+    Stack.Step(Stack.Object, &a);
+    Pair_0077A990 p = {0, 0};
+    Stack.Step(Stack.Object, &p);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    return Sub_70bc30(a, p.x, p.y);
 }
 
 // ----------------------------------------------------------------------------

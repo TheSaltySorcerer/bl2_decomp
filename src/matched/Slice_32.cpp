@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_32 (129 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_32 (130 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1950,6 +1950,23 @@ struct _T00A2BC20 { void __thiscall Sub_00487840(int a); };
 struct _H00A2BC20 { void __thiscall Sub_00A2BC20(int a); };
 void __thiscall _H00A2BC20::Sub_00A2BC20(int a) {
     reinterpret_cast<_T00A2BC20*>(reinterpret_cast<BYTE*>(this) + 0x24)->Sub_00487840(a);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00A2BF10 | Size: 93 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Arr_00A2BF10 { int* Data; int Num; };
+struct S_00A2BF10 {
+    unsigned char pre[0x24];
+    Arr_00A2BF10 arr;
+    int fn_00A2BF10(int i);
+};
+int S_00A2BF10::fn_00A2BF10(int i) {
+    Arr_00A2BF10* a = &arr;
+    if (i < 0 || (i >= a->Num && (i != 0 || a->Num != 0))) {
+        appFailAssert((const char*)0x16540b8 /* str: "i>=0 && (i<ArrayNum||(i==0 && ArrayNum==0))" */, (const char*)0x16540e4 /* str: "f:\\bamboo-tamboti2-bl2-steam\\development\\src\\core\\inc\\Arra" */, 0x263, (const wchar_t*)0x1653dd8);
+    }
+    return a->Data[i];
 }
 
 // ----------------------------------------------------------------------------
