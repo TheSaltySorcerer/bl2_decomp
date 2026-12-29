@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_81 (266 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_81 (268 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1846,6 +1846,26 @@ struct Target_01274C60 { void Sub_01274C60(FFrame_01274C60& Stack, unsigned int*
 void Target_01274C60::Sub_01274C60(FFrame_01274C60& Stack, unsigned int* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     *Result = (*reinterpret_cast<unsigned int(__thiscall***)(void*)>(this))[0x70c / 4](this);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01275450 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_01275450 { void* vtbl; unsigned char pad1[16]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_01275450 { void Sub_01275450(FFrame_01275450& Stack, float* Result); };
+void Target_01275450::Sub_01275450(FFrame_01275450& Stack, float* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = (*reinterpret_cast<float(__thiscall***)(void*)>(this))[0x734 / 4](this);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01275490 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_01275490 { void* vtbl; unsigned char pad1[16]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_01275490 { void Sub_01275490(FFrame_01275490& Stack, float* Result); };
+void Target_01275490::Sub_01275490(FFrame_01275490& Stack, float* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = (*reinterpret_cast<float(__thiscall***)(void*)>(this))[0x738 / 4](this);
 }
 
 // ----------------------------------------------------------------------------
