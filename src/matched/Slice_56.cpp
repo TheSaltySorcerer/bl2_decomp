@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (130 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (131 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1765,6 +1765,23 @@ extern int __cdecl Sub_00486610();
 void __cdecl Sub_00E6E370(int a) {
     Sub_00486610(a, 0x017BF734);
     Sub_00486610(a, 0x017BF708, (*(unsigned int*)0x019C71EC) >> 10);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E6E640 | Size: 75 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Big { int data[16]; };
+struct UObj { virtual void f0(); virtual void f1(); virtual void f2(); virtual void f3(); virtual void f4(); virtual void f5(); virtual void f6(); virtual void f7(); virtual void f8(); virtual void f9(); virtual void f10(); virtual void f11(); virtual void f12(); virtual void f13(); virtual void f14(); virtual void f15(); virtual void f16(); virtual void f17(); virtual void f18(); virtual void f19(); virtual void f20(); virtual void f21(); virtual void f22(); virtual void f23(); virtual void f24(); virtual void f25(); virtual void f26(); virtual void f27(); virtual void f28(); virtual void f29(); virtual void f30(); virtual void f31(); virtual void Target(void* p); };
+struct T { char pad[0x34]; UObj* f34; };
+struct S { char pad[0x3c]; T* f3c; };
+void __fastcall Sub_00E6E640(void* this_ptr, void* _edx, void* a1) {
+    S* s = reinterpret_cast<S*>(this_ptr);
+    T* p = s->f3c;
+    if (p != 0) {
+        Big local = *reinterpret_cast<Big*>(a1);
+        _ReadWriteBarrier();
+        reinterpret_cast<UObj*>(p->f34)->Target(&local);
+    }
 }
 
 // ----------------------------------------------------------------------------
