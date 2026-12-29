@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_32 (91 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_32 (92 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1214,6 +1214,29 @@ int __fastcall Sub_00A2C160(void* this_ptr, void* _edx) {
     eax += eax;
     eax += eax;
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00A31480 | Size: 57 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct V_00A31480 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5(int, int);
+};
+
+struct Target_00A31480 {
+    DWORD pad;
+    DWORD f4;
+    DWORD f8;
+    void __thiscall Sub_00A31480(V_00A31480* a1);
+};
+
+void __thiscall Target_00A31480::Sub_00A31480(V_00A31480* a1) {
+    a1->v5(f4 * 0x1c, f8 * 0x1c);
 }
 
 // ----------------------------------------------------------------------------
