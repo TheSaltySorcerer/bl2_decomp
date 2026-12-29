@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_33 (90 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_33 (91 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -800,6 +800,25 @@ struct S {
 void* __thiscall S::Target(int i) {
     if (i < 0 || i >= count) {
         appFailAssert((const char*)0x1654124, (const char*)0x16540e4, 0x690, (const wchar_t*)0x1653dd8);
+    }
+    return data[i];
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00A61B10 | Size: 69 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" void __cdecl appFailAssert(const char*, const char*, int, const wchar_t*);
+
+struct TArray {
+    void** data;
+    int count;
+    int ArrayNum;
+    void* operator[](int i);
+};
+
+void* __thiscall TArray::operator[](int i) {
+    if (i < 0 || i >= count) {
+        appFailAssert("i>=0 && i<this->ArrayNum", "<sandbox>", 0x68a, "<sandbox>");
     }
     return data[i];
 }
