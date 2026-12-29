@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_5 (168 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_5 (169 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1080,6 +1080,28 @@ int __cdecl Sub_004CEF40(void* a1) {
 
     // Return the value in EAX
     return reinterpret_cast<int>(a1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004CEF90 | Size: 70 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int (__stdcall *g_SendInput_016177e8)(unsigned int, void*, unsigned int);
+class _INPUT { unsigned int f0, f1, f2, f3, f4, f5, f6; };
+void __cdecl Sub_004CEF90() {
+    _INPUT input;
+    __m128i zero = _mm_setzero_si128();
+    _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<char*>(&input) + 4), zero);
+    _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<char*>(&input) + 12), zero);
+    _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<char*>(&input) + 20), zero);
+    int* b = reinterpret_cast<int*>(&input);
+    b[0] = 0;
+    b[1] = 0;
+    b[2] = 0;
+    b[3] = 0;
+    b[4] = 1;
+    b[5] = 0;
+    b[6] = 0;
+    g_SendInput_016177e8(1, &input, 0x1c);
 }
 
 // ----------------------------------------------------------------------------
