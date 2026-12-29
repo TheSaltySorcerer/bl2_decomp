@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_81 (197 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_81 (199 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -4003,5 +4003,75 @@ void __fastcall Sub_0127AD20(void* this_ptr, void* _edx) {
         Stack->Step(Stack->Object, 0);
     }
     *(INT*)_edx = Target->Impl_012763E0();
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0127AD50 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_0127AD50 {
+    void* vtbl;
+    unsigned char pad[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_0127AD50 {
+    INT Impl_0127AD50();
+    void Sub_0127AD50(FFrame_0127AD50& Stack, void* Result);
+};
+
+void Target_0127AD50::Sub_0127AD50(FFrame_0127AD50& Stack, void* Result) {
+    ++Stack.Code;
+    if (*Stack.Code == 0x41) {
+        Stack.Step(Stack.Object, 0);
+    }
+    *(INT*)Result = Target_0127AD50::Impl_0127AD50();
+}
+
+void __fastcall Sub_0127AD50(void* this_ptr, void* _edx) {
+    FFrame_0127AD50* Stack = reinterpret_cast<FFrame_0127AD50*>(this_ptr);
+    Target_0127AD50* Target = reinterpret_cast<Target_0127AD50*>(Stack);
+    
+    ++Stack->Code;
+    if (*Stack->Code == 0x41) {
+        Stack->Step(Stack->Object, 0);
+    }
+    *(INT*)_edx = Target->Impl_0127AD50();
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0127AD80 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_0127AD50 {
+    void* vtbl;
+    unsigned char pad[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_0127AD50 {
+    INT Impl_0127AD50();
+    void Sub_0127AD50(FFrame_0127AD50& Stack, void* Result);
+};
+
+void Target_0127AD50::Sub_0127AD50(FFrame_0127AD50& Stack, void* Result) {
+    ++Stack.Code;
+    if (*Stack.Code == 0x41) {
+        Stack.Step(Stack.Object, 0);
+    }
+    *(INT*)Result = Target_0127AD50::Impl_0127AD50();
+}
+
+void __fastcall Sub_0127AD80(void* this_ptr, void* _edx) {
+    FFrame_0127AD50* Stack = reinterpret_cast<FFrame_0127AD50*>(this_ptr);
+    Target_0127AD50* Target = reinterpret_cast<Target_0127AD50*>(Stack);
+    
+    ++Stack->Code;
+    if (*Stack->Code == 0x41) {
+        Stack->Step(Stack->Object, 0);
+    }
+    *(INT*)_edx = Target->Impl_0127AD50();
 }
 
