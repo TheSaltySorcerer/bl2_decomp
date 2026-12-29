@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_1 (93 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_1 (94 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -472,6 +472,18 @@ extern DWORD g_Dword_01a942b0;
 void* __cdecl Sub_00403D70(void* a1, int a2, int a3, int a4, int a5) {
     volatile int f = 0;
     (*reinterpret_cast<void(__thiscall***)(void*, void*, int, int, int, int)>(g_Dword_01a942b0))[0x30 / 4](reinterpret_cast<void*>(g_Dword_01a942b0), a1, a2, a3, a4, a5);
+    return a1;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00403DF0 | Size: 52 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern unsigned int g_Dword_01a942b0;
+void* __cdecl Sub_00403DF0(void* a1, void* a2, void* a3, void* a4, void* a5) {
+    volatile int f = 0;
+    void* obj = reinterpret_cast<void*>(g_Dword_01a942b0);
+    void** vtbl = *reinterpret_cast<void***>(obj);
+    reinterpret_cast<void(__thiscall*)(void*, void*, void*, void*, void*, void*)>(vtbl[0x38 / 4])(obj, a1, a2, a3, a4, a5);
     return a1;
 }
 

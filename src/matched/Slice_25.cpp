@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_25 (90 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_25 (93 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -580,6 +580,36 @@ void __cdecl Sub_00853840(void* a1) {
         p[0x40 / 4] = 0x17058e0;
         p[0 / 4] = 0x1708778;
         p[0x3c / 4] = 0x1707e00;
+        p[0x40 / 4] = 0x1709920;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x008538C0 | Size: 55 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_008538C0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        volatile DWORD* p = reinterpret_cast<volatile DWORD*>(a1);
+        p[0x3c / 4] = 0x1707368;
+        p[0x40 / 4] = 0x17058e0;
+        p[0 / 4] = 0x1708b28;
+        p[0x3c / 4] = 0x1708ad8;
+        p[0x40 / 4] = 0x1709920;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00853900 | Size: 55 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00853900(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        volatile DWORD* p = reinterpret_cast<volatile DWORD*>(a1);
+        p[0x3c / 4] = 0x1707368;
+        p[0x40 / 4] = 0x17058e0;
+        p[0 / 4] = 0x1708cd8;
+        p[0x3c / 4] = 0x1708ad8;
         p[0x40 / 4] = 0x1709920;
     }
 }
@@ -1390,6 +1420,21 @@ void __cdecl Sub_00874A90() {
         Sub_005e7660();
     }
     Sub_004cc8b0(g_Dword_019f7ec0, 0, L"EditorMaterials.MatineeGroups.MAT_Groups", 0, 0, 0, 1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00874C10 | Size: 62 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern DWORD g_Dword_01a98a10;
+extern int __cdecl Sub_00604340(...);
+extern int __cdecl Sub_005e7660(...);
+extern int __cdecl Sub_004cc8b0(...);
+void __cdecl Sub_00874C10() {
+    if (!g_Dword_01a98a10) {
+        g_Dword_01a98a10 = (DWORD)Sub_00604340(L"Engine");
+        Sub_005e7660();
+    }
+    Sub_004cc8b0(g_Dword_01a98a10, 0, L"EditorMaterials.MatineeGroups.MAT_Groups", 0, 0, 0, 1);
 }
 
 // ----------------------------------------------------------------------------

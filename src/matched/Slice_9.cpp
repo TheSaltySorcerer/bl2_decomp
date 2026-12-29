@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_9 (115 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_9 (116 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -329,6 +329,27 @@ void __thiscall Cls5C1160::fn_5c1160(int a) {
         m228 = 0;
     }
     fn_645c20(a);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x005C3180 | Size: 75 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void* __fastcall Sub_005C3180(void* self, void* _edx, void* a1) {
+    BYTE* p = reinterpret_cast<BYTE*>(self);
+    *reinterpret_cast<volatile void**>(p) = a1;
+    *reinterpret_cast<volatile DWORD*>(reinterpret_cast<BYTE*>(p) + 4) = 0;
+    *reinterpret_cast<volatile DWORD*>(reinterpret_cast<BYTE*>(p) + 8) = 0;
+    *reinterpret_cast<volatile DWORD*>(reinterpret_cast<BYTE*>(p) + 0xc) = 0;
+    *reinterpret_cast<volatile DWORD*>(reinterpret_cast<BYTE*>(p) + 0x10) = 0;
+    *reinterpret_cast<volatile DWORD*>(reinterpret_cast<BYTE*>(p) + 0x14) = 0;
+    *reinterpret_cast<volatile DWORD*>(reinterpret_cast<BYTE*>(p) + 0x18) = 0;
+    *reinterpret_cast<volatile DWORD*>(reinterpret_cast<BYTE*>(p) + 0x1c) = 0;
+    BYTE* v1 = *reinterpret_cast<BYTE**>(p);
+    *reinterpret_cast<volatile DWORD*>(reinterpret_cast<BYTE*>(p) + 0x20) = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(v1) + 0x238);
+    *reinterpret_cast<volatile DWORD*>(reinterpret_cast<BYTE*>(p) + 0x24) = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(v1) + 0x23c);
+    *reinterpret_cast<volatile DWORD*>(reinterpret_cast<BYTE*>(p) + 0x28) = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(v1) + 0x230);
+    *reinterpret_cast<volatile DWORD*>(reinterpret_cast<BYTE*>(p) + 0x2c) = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(v1) + 0x234);
+    return self;
 }
 
 // ----------------------------------------------------------------------------
