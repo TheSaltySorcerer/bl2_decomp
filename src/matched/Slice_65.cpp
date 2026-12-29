@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_65 (92 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_65 (95 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -880,6 +880,42 @@ struct Iface_012B4480 { virtual void V2() {} };
 struct Base_012B4480 : public SubBase_012B4480, public Iface_012B4480 { Base_012B4480(); };
 struct Derived_012B4480 : public Base_012B4480 { Derived_012B4480() {} virtual void V1() {} virtual void V2() {} };
 void __cdecl Sub_00FEE410(void* p) { if (p) new (p) Derived_012B4480(); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00FEE470 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00FEE470(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x1671774;
+        *(volatile DWORD*)a1 = 0x17f4218;
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x17f420c;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00FEE4A0 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00FEE4A0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x1671774;
+        *(volatile DWORD*)a1 = 0x17f5950;
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x17f5944;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00FEE4D0 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00FEE4D0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x1671774;
+        *(volatile DWORD*)a1 = 0x17f5ad8;
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x17f5ac8;
+    }
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00FEE500 | Size: 18 bytes | Match: 100.0%
