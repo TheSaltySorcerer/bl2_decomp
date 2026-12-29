@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_77 (115 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_77 (117 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -300,6 +300,29 @@ void __cdecl Sub_012014F0(void* a1) {
     if (a1 != 0) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x1889338;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01201510 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_ac9010(...);
+
+struct Target_01201510 {
+    void Sub_ac9010();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_01201510(Target_01201510* a1) {
+    if (a1) {
+        a1->Sub_ac9010();
+        a1->vtbl = 0x18894e0;
+        a1->f_3c = 0x18894a8;
+        a1->f_40 = 0x18894a0;
+        a1->f_44 = 0x188947c;
     }
 }
 
@@ -984,6 +1007,29 @@ extern "C" {
 void __cdecl Sub_0120A750(void* a1) {
     if (a1 != 0) {
         Sub_01209D90(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0120A770 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_ac9010(...);
+
+struct Target_0120A770 {
+    void Sub_ac9010();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_0120A770(Target_0120A770* a1) {
+    if (a1) {
+        a1->Sub_ac9010();
+        a1->vtbl = 0x188fb40;
+        a1->f_3c = 0x188fb0c;
+        a1->f_40 = 0x188fb04;
+        a1->f_44 = 0x188fae0;
     }
 }
 

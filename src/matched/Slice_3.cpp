@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_3 (83 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_3 (84 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -467,6 +467,33 @@ int __cdecl fn_00463430(int i) {
 extern int __cdecl Sub_0045eb40();
 
 int __cdecl Sub_0045eb40(int, int, int); struct _H { int pad[13]; int m34; int __thiscall Sub_00465900(int a, int b); }; int __thiscall _H::Sub_00465900(int a, int b) { return Sub_0045eb40(m34, a, b); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x004659F0 | Size: 62 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00462040(...);
+extern int __cdecl Sub_004be740(...);
+extern int __cdecl Sub_00583770(...);
+
+struct _HS { void Sub_00583770(void* a, int b); };
+struct _H2 { void* Sub_00462040(int a); };
+struct _H3 { void Sub_004be740(int a, int b, int c); };
+
+struct Target_004659F0 {
+    char pad[0x34];
+    void* f34;
+    void __thiscall Sub_004659F0(void* a1, int a2);
+};
+
+void __thiscall Target_004659F0::Sub_004659F0(void* a1, int a2) {
+    unsigned char* Stack = reinterpret_cast<unsigned char*>(a1);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    _H3* r = reinterpret_cast<_H3*>(reinterpret_cast<_H2*>(f34)->Sub_00462040(0));
+    r->Sub_004be740(0x4000, 0, 0);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x004660D0 | Size: 86 bytes | Match: 100.0%
