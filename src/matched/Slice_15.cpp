@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_15 (155 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_15 (156 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -947,6 +947,30 @@ void* Target_00689780::Sub_00689780(unsigned char flags) {
         reinterpret_cast<Dispatcher_00689780*>(g_GlobalObj_19f29a4)->Delete(this);
     }
     return this;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00689E20 | Size: 86 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00686ae0(...);
+
+struct H00686ae0 { void __thiscall Sub_00686ae0(); };
+void* __fastcall Sub_00689E20(void* this_ptr, void* _edx, void* a1) {
+    char* s = reinterpret_cast<char*>(this_ptr);
+    char* p = reinterpret_cast<char*>(a1);
+    reinterpret_cast<H00686ae0*>(this_ptr)->Sub_00686ae0();
+    *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(s) + 0x60) = a1;
+    *reinterpret_cast<unsigned int*>(s) = 0x16ac410;
+    *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x44) = 0x16ac3f4;
+    *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x4c) = 0x16ac3f0;
+    *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x64) = 0;
+    _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<BYTE*>(s) + 0x68), _mm_loadl_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<BYTE*>(p) + 0x6c)));
+    __m128i v2 = _mm_loadl_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<BYTE*>(p) + 0x74));
+    p = *reinterpret_cast<char**>(reinterpret_cast<BYTE*>(s) + 0x60);
+    _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<BYTE*>(s) + 0x70), v2);
+    *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x78) = *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x60);
+    *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x7c) = *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x64);
+    return this_ptr;
 }
 
 // ----------------------------------------------------------------------------

@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_73 (98 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_73 (99 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -644,6 +644,27 @@ int __fastcall Sub_0115FD60(void* this_ptr, void* _edx) {
         eax = 1;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0115FDB0 | Size: 89 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004b73a0(...);
+
+extern unsigned int g_Dword_01aab5c0;
+extern unsigned int g_Dword_01aab5c4;
+struct H004b73a0 { void* __thiscall Sub_004b73a0(unsigned int, unsigned int, unsigned int, void*, unsigned int); };
+class Args5 { unsigned int a0, a1, a2, a3, a4; friend void __fastcall Sub_0115FDB0(void*, void*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int); };
+void __fastcall Sub_0115FDB0(void* this_ptr, void* _edx, unsigned int a1, unsigned int a2, unsigned int a3, unsigned int a4, unsigned int a5) {
+    void** vtbl = *reinterpret_cast<void***>(this_ptr);
+    Args5 args;
+    args.a0 = a1;
+    args.a1 = a2;
+    args.a2 = a3;
+    args.a3 = a4;
+    args.a4 = a5;
+    void* r = reinterpret_cast<H004b73a0*>(this_ptr)->Sub_004b73a0(g_Dword_01aab5c0, g_Dword_01aab5c4, 0, &args, 0);
+    reinterpret_cast<void(__thiscall*)(void*, void*)>(vtbl[0x10c / 4])(this_ptr, r);
 }
 
 // ----------------------------------------------------------------------------

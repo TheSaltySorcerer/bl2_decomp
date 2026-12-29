@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_21 (332 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_21 (333 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -5327,6 +5327,44 @@ void Target_01240C00::Sub_01240C00(FFrame_01240C00& Stack, unsigned int* Result)
     ++Stack.Code;
     if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
     *Result = (*reinterpret_cast<unsigned int(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x190))[0x78 / 4](reinterpret_cast<unsigned char*>(this) + 0x190);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00797670 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Vec3_00797670 { float x; float y; float z; Vec3_00797670() {} };
+struct FFrame_00797670 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Holder_00797670 {
+    virtual void d1();
+    virtual void d2();
+    virtual void d3();
+    virtual void d4();
+    virtual void d5();
+    virtual void d6();
+    virtual void d7();
+    virtual void d8();
+    virtual void d9();
+    virtual void d10();
+    virtual void d11();
+    virtual void d12();
+    virtual void d13();
+    virtual void d14();
+    virtual void d15();
+    virtual void d16();
+    virtual void d17();
+    virtual void d18();
+    virtual void d19();
+    virtual void d20();
+    virtual Vec3_00797670 Get();
+};
+struct Target_00797670 { unsigned char pad[0x190]; Holder_00797670 holder; void Sub_00797670(FFrame_00797670& Stack, Vec3_00797670* Result); };
+void Target_00797670::Sub_00797670(FFrame_00797670& Stack, Vec3_00797670* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Vec3_00797670& r = (Vec3_00797670&)holder.Get();
+    Result->x = r.x;
+    Result->y = r.y;
+    Result->z = r.z;
 }
 
 // ----------------------------------------------------------------------------
