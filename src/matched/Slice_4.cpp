@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_4 (81 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_4 (84 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -872,6 +872,38 @@ int __fastcall Sub_004ABF90(void* this_ptr, void* _edx) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x004ABFD0 | Size: 68 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00476da0(...);
+extern int __cdecl Sub_00477fa0(...);
+extern int __cdecl Sub_00480290(...);
+static DWORD g_CoreCache = 0;
+
+void __cdecl Sub_004ABFD0(DWORD a1, DWORD a2, DWORD a3, DWORD a4) {
+    if (g_CoreCache == 0) {
+        g_CoreCache = Sub_00476da0(L"Core");
+        Sub_00477fa0();
+    }
+    Sub_00480290(a1, a2, g_CoreCache, a3, a4);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004AC020 | Size: 68 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004764f0(...);
+extern int __cdecl Sub_00453ff0(...);
+extern int __cdecl Sub_00480290(...);
+static DWORD g_CoreCache = 0;
+
+void __cdecl Sub_004AC020(DWORD a1, DWORD a2, DWORD a3, DWORD a4) {
+    if (g_CoreCache == 0) {
+        g_CoreCache = Sub_004764f0(L"Core");
+        Sub_00453ff0();
+    }
+    Sub_00480290(a1, a2, g_CoreCache, a3, a4);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x004AC1D0 | Size: 59 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 void __cdecl GCreateMalloc();
@@ -1029,6 +1061,22 @@ void __fastcall Sub_004AD8B0(void* this_ptr, void* _edx)
         reinterpret_cast<void(__thiscall*)(void*, void*)>(func)(global_obj, ptr);
         *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(obj) + 0x80) = nullptr;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004AD8F0 | Size: 68 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00480290(...);
+static DWORD g_CoreCache = 0;
+
+void __cdecl Sub_004AD8F0(DWORD a1, DWORD a2, DWORD a3, DWORD a4) {
+    if (g_CoreCache == 0) {
+        g_CoreCache = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+    }
+    Sub_00480290(a1, a2, g_CoreCache, a3, a4);
 }
 
 // ----------------------------------------------------------------------------
