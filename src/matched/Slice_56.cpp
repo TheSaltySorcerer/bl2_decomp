@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (109 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (111 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -173,6 +173,21 @@ int __fastcall Sub_00E5BB40(void* this_ptr, void* _edx, uint8_t a1)
     }
 
     return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E5BDF0 | Size: 61 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00E5BDF0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        volatile DWORD* p = reinterpret_cast<volatile DWORD*>(a1);
+        p[0x7c / 4] = 0x174c894;
+        p[0x80 / 4] = 0x1683820;
+        p[0 / 4] = 0x17bb210;
+        p[0x7c / 4] = 0x17bb1f0;
+        p[0x80 / 4] = 0x17bb1dc;
+    }
 }
 
 // ----------------------------------------------------------------------------
@@ -1440,6 +1455,26 @@ void __fastcall Sub_00E71FC0(unsigned char* self, void* _edx, unsigned char* Sta
         reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
     }
     reinterpret_cast<_HO00E71FC0*>(self)->Sub_e6e690(v);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E72010 | Size: 59 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00e6e170(...);
+
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _H2 { void Sub_00e6e170(void* a); };
+void __fastcall Sub_00E72010(unsigned char* self, void* _edx, unsigned char* Stack, void* Result) {
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    void* g = *reinterpret_cast<void**>(0x1ac6438);
+    if (g) {
+        void* p = *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(self) + 0x3c);
+        if (p) reinterpret_cast<_H2*>(g)->Sub_00e6e170(p);
+    }
 }
 
 // ----------------------------------------------------------------------------

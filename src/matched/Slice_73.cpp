@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_73 (83 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_73 (85 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -788,6 +788,22 @@ int __cdecl Sub_01160160()
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x01160190 | Size: 71 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004b73a0(...);
+struct _H_01160190 { DWORD Sub_004b73a0(DWORD, DWORD, int, DWORD*, int); };
+extern DWORD g_Dword_1ad2394;
+extern DWORD g_Dword_1ad2398;
+void __fastcall Sub_01160190(BYTE* self, void* _edx, DWORD a1, DWORD a2) {
+    DWORD args[2];
+    args[0] = a1;
+    args[1] = a2;
+    void** vtbl = *reinterpret_cast<void***>(self);
+    DWORD r = reinterpret_cast<_H_01160190*>(self)->Sub_004b73a0(g_Dword_1ad2394, g_Dword_1ad2398, 0, args, 0);
+    reinterpret_cast<void(__thiscall*)(void*, DWORD)>(vtbl[0x10c / 4])(self, r);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x011601E0 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00fad100(...);
@@ -861,6 +877,22 @@ int __cdecl Sub_01160300()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x011604E0 | Size: 71 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004b73a0(...);
+struct _H_011604E0 { DWORD Sub_004b73a0(DWORD, DWORD, int, DWORD*, int); };
+extern DWORD g_Dword_1ad1740;
+extern DWORD g_Dword_1ad1744;
+void __fastcall Sub_011604E0(BYTE* self, void* _edx, DWORD a1, DWORD a2) {
+    DWORD args[2];
+    args[0] = a1;
+    args[1] = a2;
+    void** vtbl = *reinterpret_cast<void***>(self);
+    DWORD r = reinterpret_cast<_H_011604E0*>(self)->Sub_004b73a0(g_Dword_1ad1740, g_Dword_1ad1744, 0, args, 0);
+    reinterpret_cast<void(__thiscall*)(void*, DWORD)>(vtbl[0x10c / 4])(self, r);
 }
 
 // ----------------------------------------------------------------------------

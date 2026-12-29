@@ -1,5 +1,23 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_80 (214 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_80 (216 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
+
+// ----------------------------------------------------------------------------
+// Address: 0x0125FAD0 | Size: 78 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_1191ef0(...);
+
+struct FFrame_0125FAD0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_0125FAD0 {
+    void Sub_0125FAD0(FFrame_0125FAD0& Stack, unsigned int* Result);
+    unsigned int Sub_1191ef0(unsigned long v);
+};
+void Target_0125FAD0::Sub_0125FAD0(FFrame_0125FAD0& Stack, unsigned int* Result) {
+    unsigned char b = 0;
+    Stack.Step(Stack.Object, &b);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = Sub_1191ef0(*reinterpret_cast<unsigned long*>(&b));
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x0125FBE0 | Size: 75 bytes | Match: 100.0%
@@ -3415,6 +3433,24 @@ int __cdecl Sub_0126A2C0()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0126A2F0 | Size: 78 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_1064500(...);
+
+struct FFrame_0126A2F0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_0126A2F0 {
+    void Sub_0126A2F0(FFrame_0126A2F0& Stack, unsigned int* Result);
+    unsigned int Sub_1064500(unsigned long v);
+};
+void Target_0126A2F0::Sub_0126A2F0(FFrame_0126A2F0& Stack, unsigned int* Result) {
+    unsigned char b = 0;
+    Stack.Step(Stack.Object, &b);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = Sub_1064500(*reinterpret_cast<unsigned long*>(&b));
 }
 
 // ----------------------------------------------------------------------------
