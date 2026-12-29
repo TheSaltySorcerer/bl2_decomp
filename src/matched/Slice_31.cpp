@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_31 (240 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_31 (252 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -3252,6 +3252,30 @@ void Sub_009E32F0() {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x009E3350 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_1a82ba0;
+extern void* g_Dword_1aad828;
+extern void* g_Dword_1aad928;
+extern int __cdecl Sub_4ad730(...);
+extern int __cdecl Sub_4abaf0(...);
+extern int __cdecl Sub_9dc660(...);
+extern int __cdecl Sub_9e2350(...);
+extern int __cdecl Sub_453830(...);
+void Sub_009E3350() {
+    if (!g_Dword_1a82ba0) {
+        g_Dword_1a82ba0 = reinterpret_cast<void*>(Sub_4ad730(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_4abaf0();
+    }
+    void* core = g_Dword_1a82ba0;
+    if (!g_Dword_1aad828) {
+        g_Dword_1aad828 = reinterpret_cast<void*>(Sub_9dc660(reinterpret_cast<const wchar_t*>(0x1653c58)));
+        Sub_9e2350();
+    }
+    Sub_453830(g_Dword_1aad828, g_Dword_1aad928, core);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x009E33B0 | Size: 95 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern void* g_Dword_1a82ba0;
@@ -3417,6 +3441,270 @@ void Sub_009E35F0() {
         Sub_9e2350();
     }
     Sub_453830(g_Dword_1aad828, g_Dword_1aad944, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x009E3650 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_1a82ba0;
+extern void* g_Dword_1aad828;
+extern void* g_Dword_1aad950;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_009dc660(...);
+extern int __cdecl Sub_009e2350(...);
+extern int __cdecl Sub_00453830(...);
+void Sub_009E3650() {
+    if (!g_Dword_1a82ba0) {
+        g_Dword_1a82ba0 = reinterpret_cast<void*>(Sub_004ad730(L"Core"));
+        Sub_004abaf0();
+    }
+    void* core = g_Dword_1a82ba0;
+    if (!g_Dword_1aad828) {
+        g_Dword_1aad828 = reinterpret_cast<void*>(Sub_009dc660(L"Engine"));
+        Sub_009e2350();
+    }
+    Sub_00453830(g_Dword_1aad828, g_Dword_1aad950, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x009E36B0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_1a82ba0;
+extern void* g_Dword_1aad828;
+extern void* g_Dword_1aad954;
+extern int __cdecl Sub_4ad730(...);
+extern int __cdecl Sub_4abaf0(...);
+extern int __cdecl Sub_9dc660(...);
+extern int __cdecl Sub_9e2350(...);
+extern int __cdecl Sub_453830(...);
+void Sub_009E36B0() {
+    if (!g_Dword_1a82ba0) {
+        g_Dword_1a82ba0 = reinterpret_cast<void*>(Sub_4ad730(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_4abaf0();
+    }
+    void* core = g_Dword_1a82ba0;
+    if (!g_Dword_1aad828) {
+        g_Dword_1aad828 = reinterpret_cast<void*>(Sub_9dc660(reinterpret_cast<const wchar_t*>(0x1653c58)));
+        Sub_9e2350();
+    }
+    Sub_453830(g_Dword_1aad828, g_Dword_1aad954, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x009E3710 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_1a82ba0;
+extern void* g_Dword_1aad828;
+extern void* g_Dword_1aad95c;
+extern int __cdecl Sub_4ad730(...);
+extern int __cdecl Sub_4abaf0(...);
+extern int __cdecl Sub_9dc660(...);
+extern int __cdecl Sub_9e2350(...);
+extern int __cdecl Sub_453830(...);
+void Sub_009E3710() {
+    if (!g_Dword_1a82ba0) {
+        g_Dword_1a82ba0 = reinterpret_cast<void*>(Sub_4ad730(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_4abaf0();
+    }
+    void* core = g_Dword_1a82ba0;
+    if (!g_Dword_1aad828) {
+        g_Dword_1aad828 = reinterpret_cast<void*>(Sub_9dc660(reinterpret_cast<const wchar_t*>(0x1653c58)));
+        Sub_9e2350();
+    }
+    Sub_453830(g_Dword_1aad828, g_Dword_1aad95c, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x009E3770 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_1a82ba0;
+extern void* g_Dword_1aad828;
+extern void* g_Dword_1aad960;
+extern int __cdecl Sub_4ad730(...);
+extern int __cdecl Sub_4abaf0(...);
+extern int __cdecl Sub_9dc660(...);
+extern int __cdecl Sub_9e2350(...);
+extern int __cdecl Sub_453830(...);
+void Sub_009E3770() {
+    if (!g_Dword_1a82ba0) {
+        g_Dword_1a82ba0 = reinterpret_cast<void*>(Sub_4ad730(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_4abaf0();
+    }
+    void* core = g_Dword_1a82ba0;
+    if (!g_Dword_1aad828) {
+        g_Dword_1aad828 = reinterpret_cast<void*>(Sub_9dc660(reinterpret_cast<const wchar_t*>(0x1653c58)));
+        Sub_9e2350();
+    }
+    Sub_453830(g_Dword_1aad828, g_Dword_1aad960, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x009E37D0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_1a82ba0;
+extern void* g_Dword_1aad828;
+extern void* g_Dword_1aad964;
+extern int __cdecl Sub_4ad730(...);
+extern int __cdecl Sub_4abaf0(...);
+extern int __cdecl Sub_9dc660(...);
+extern int __cdecl Sub_9e2350(...);
+extern int __cdecl Sub_453830(...);
+void Sub_009E37D0() {
+    if (!g_Dword_1a82ba0) {
+        g_Dword_1a82ba0 = reinterpret_cast<void*>(Sub_4ad730(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_4abaf0();
+    }
+    void* core = g_Dword_1a82ba0;
+    if (!g_Dword_1aad828) {
+        g_Dword_1aad828 = reinterpret_cast<void*>(Sub_9dc660(reinterpret_cast<const wchar_t*>(0x1653c58)));
+        Sub_9e2350();
+    }
+    Sub_453830(g_Dword_1aad828, g_Dword_1aad964, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x009E3830 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_1a82ba0;
+extern void* g_Dword_1aad828;
+extern void* g_Dword_1aad968;
+extern int __cdecl Sub_4ad730(...);
+extern int __cdecl Sub_4abaf0(...);
+extern int __cdecl Sub_9dc660(...);
+extern int __cdecl Sub_9e2350(...);
+extern int __cdecl Sub_453830(...);
+void Sub_009E3830() {
+    if (!g_Dword_1a82ba0) {
+        g_Dword_1a82ba0 = reinterpret_cast<void*>(Sub_4ad730(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_4abaf0();
+    }
+    void* core = g_Dword_1a82ba0;
+    if (!g_Dword_1aad828) {
+        g_Dword_1aad828 = reinterpret_cast<void*>(Sub_9dc660(reinterpret_cast<const wchar_t*>(0x1653c58)));
+        Sub_9e2350();
+    }
+    Sub_453830(g_Dword_1aad828, g_Dword_1aad968, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x009E3890 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_1a82ba0;
+extern void* g_Dword_1aad828;
+extern void* g_Dword_1aad96c;
+extern int __cdecl Sub_4ad730(...);
+extern int __cdecl Sub_4abaf0(...);
+extern int __cdecl Sub_9dc660(...);
+extern int __cdecl Sub_9e2350(...);
+extern int __cdecl Sub_453830(...);
+void Sub_009E3890() {
+    if (!g_Dword_1a82ba0) {
+        g_Dword_1a82ba0 = reinterpret_cast<void*>(Sub_4ad730(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_4abaf0();
+    }
+    void* core = g_Dword_1a82ba0;
+    if (!g_Dword_1aad828) {
+        g_Dword_1aad828 = reinterpret_cast<void*>(Sub_9dc660(reinterpret_cast<const wchar_t*>(0x1653c58)));
+        Sub_9e2350();
+    }
+    Sub_453830(g_Dword_1aad828, g_Dword_1aad96c, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x009E38F0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_1a82ba0;
+extern void* g_Dword_1aad828;
+extern void* g_Dword_1aad970;
+extern int __cdecl Sub_4ad730(...);
+extern int __cdecl Sub_4abaf0(...);
+extern int __cdecl Sub_9dc660(...);
+extern int __cdecl Sub_9e2350(...);
+extern int __cdecl Sub_453830(...);
+void Sub_009E38F0() {
+    if (!g_Dword_1a82ba0) {
+        g_Dword_1a82ba0 = reinterpret_cast<void*>(Sub_4ad730(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_4abaf0();
+    }
+    void* core = g_Dword_1a82ba0;
+    if (!g_Dword_1aad828) {
+        g_Dword_1aad828 = reinterpret_cast<void*>(Sub_9dc660(reinterpret_cast<const wchar_t*>(0x1653c58)));
+        Sub_9e2350();
+    }
+    Sub_453830(g_Dword_1aad828, g_Dword_1aad970, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x009E3950 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_1a82ba0;
+extern void* g_Dword_1aad828;
+extern void* g_Dword_1aad974;
+extern int __cdecl Sub_4ad730(...);
+extern int __cdecl Sub_4abaf0(...);
+extern int __cdecl Sub_9dc660(...);
+extern int __cdecl Sub_9e2350(...);
+extern int __cdecl Sub_453830(...);
+void Sub_009E3950() {
+    if (!g_Dword_1a82ba0) {
+        g_Dword_1a82ba0 = reinterpret_cast<void*>(Sub_4ad730(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_4abaf0();
+    }
+    void* core = g_Dword_1a82ba0;
+    if (!g_Dword_1aad828) {
+        g_Dword_1aad828 = reinterpret_cast<void*>(Sub_9dc660(reinterpret_cast<const wchar_t*>(0x1653c58)));
+        Sub_9e2350();
+    }
+    Sub_453830(g_Dword_1aad828, g_Dword_1aad974, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x009E39B0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_1a82ba0;
+extern void* g_Dword_1aad828;
+extern void* g_Dword_1aad984;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_009dc660(...);
+extern int __cdecl Sub_009e2350(...);
+extern int __cdecl Sub_00453830(...);
+void Sub_009E39B0() {
+    if (!g_Dword_1a82ba0) {
+        g_Dword_1a82ba0 = reinterpret_cast<void*>(Sub_004ad730(L"Core"));
+        Sub_004abaf0();
+    }
+    void* core = g_Dword_1a82ba0;
+    if (!g_Dword_1aad828) {
+        g_Dword_1aad828 = reinterpret_cast<void*>(Sub_009dc660(L"Engine"));
+        Sub_009e2350();
+    }
+    Sub_00453830(g_Dword_1aad828, g_Dword_1aad984, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x009E3A10 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_1a82ba0;
+extern void* g_Dword_1aad828;
+extern void* g_Dword_1aad988;
+extern int __cdecl Sub_4ad730(...);
+extern int __cdecl Sub_4abaf0(...);
+extern int __cdecl Sub_9dc660(...);
+extern int __cdecl Sub_9e2350(...);
+extern int __cdecl Sub_453830(...);
+void Sub_009E3A10() {
+    if (!g_Dword_1a82ba0) {
+        g_Dword_1a82ba0 = reinterpret_cast<void*>(Sub_4ad730(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_4abaf0();
+    }
+    void* core = g_Dword_1a82ba0;
+    if (!g_Dword_1aad828) {
+        g_Dword_1aad828 = reinterpret_cast<void*>(Sub_9dc660(reinterpret_cast<const wchar_t*>(0x1653c58)));
+        Sub_9e2350();
+    }
+    Sub_453830(g_Dword_1aad828, g_Dword_1aad988, core);
 }
 
 // ----------------------------------------------------------------------------
