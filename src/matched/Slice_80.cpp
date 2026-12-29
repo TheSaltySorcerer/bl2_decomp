@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_80 (258 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_80 (259 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -51,6 +51,22 @@ void __fastcall Sub_0125FE00(void* self, void* _edx, unsigned char* Stack, unsig
         reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
     }
     *Result = Sub_01192010(*reinterpret_cast<unsigned long*>(&b));
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0125FE50 | Size: 96 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_0125FE50 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+extern int __cdecl Sub_01192020(...);
+struct Target_0125FE50 { void Sub_0125FE50(FFrame_0125FE50* Stack, void* Unused); };
+void Target_0125FE50::Sub_0125FE50(FFrame_0125FE50* Stack, void* Unused) {
+    unsigned char a = 0;
+    Stack->Step(Stack->Object, &a);
+    unsigned int b = 0;
+    Stack->Step(Stack->Object, &b);
+    Stack->Code++;
+    if (*Stack->Code == 0x41) Stack->Step(Stack->Object, 0);
+    Sub_01192020(*reinterpret_cast<unsigned int*>(&a), b);
 }
 
 // ----------------------------------------------------------------------------
