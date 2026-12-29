@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_20 (304 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_20 (310 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -809,6 +809,35 @@ void Target_00776C80::Sub_00776C80(FFrame_00776C80& Stack, void* Result) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00776CB0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_01290F80 {
+    void* vtbl;
+    unsigned char pad[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_01290F80 {
+    INT Impl_01290F80();
+    void Sub_01290F80(FFrame_01290F80& Stack, void* Result);
+};
+
+void Target_01290F80::Sub_01290F80(FFrame_01290F80& Stack, void* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *(INT*)Result = Impl_01290F80();
+}
+
+void __fastcall Sub_00776CB0(void* this_ptr, void* _edx) {
+    *(int*)((char*)this_ptr + 0x18) = *(int*)((char*)this_ptr + 0x18) + 1;
+    if (**(char**)((char*)this_ptr + 0x18) == 'A') {
+        reinterpret_cast<FFrame_01290F80*>(this_ptr)->Step(reinterpret_cast<void**>((char*)this_ptr + 0x14), 0);
+    }
+    reinterpret_cast<Target_01290F80*>(_edx)->Sub_01290F80(*reinterpret_cast<FFrame_01290F80*>(this_ptr), _edx);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00776F40 | Size: 84 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00583770();
@@ -843,6 +872,27 @@ int __cdecl Sub_00777080()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007771E0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_007771E0 {
+    void* vtbl;
+    unsigned char pad[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_007771E0 {
+    INT Impl_007771E0();
+    void Sub_007771E0(FFrame_007771E0& Stack, void* Result);
+};
+
+void Target_007771E0::Sub_007771E0(FFrame_007771E0& Stack, void* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *(INT*)Result = Impl_007771E0();
 }
 
 // ----------------------------------------------------------------------------
@@ -3670,6 +3720,27 @@ void __fastcall Sub_0077A590(BYTE* self, void* _edx, BYTE* Stack, DWORD* Result)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0077A700 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00776C80 {
+    void* vtbl;
+    unsigned char pad[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_00776C80 {
+    INT Impl_00776C80();
+    void Sub_00776C80(FFrame_00776C80& Stack, void* Result);
+};
+
+void Target_00776C80::Sub_00776C80(FFrame_00776C80& Stack, void* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *(INT*)Result = Impl_00776C80();
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0077A8B0 | Size: 84 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00583770(...);
@@ -4093,6 +4164,27 @@ int __cdecl Sub_0077BAB0()
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0077BB10 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00776C80 {
+    void* vtbl;
+    unsigned char pad[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_00776C80 {
+    INT Impl_00776C80();
+    void Sub_00776C80(FFrame_00776C80& Stack, void* Result);
+};
+
+void Target_00776C80::Sub_00776C80(FFrame_00776C80& Stack, void* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *(INT*)Result = Impl_00776C80();
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0077BBA0 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00569880(...);
@@ -4108,6 +4200,27 @@ int __cdecl Sub_0077BBA0()
         eax = *reinterpret_cast<int*>(0x1a94248);
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0077BC50 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00776C80 {
+    void* vtbl;
+    unsigned char pad[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_00776C80 {
+    INT Impl_00776C80();
+    void Sub_00776C80(FFrame_00776C80& Stack, void* Result);
+};
+
+void Target_00776C80::Sub_00776C80(FFrame_00776C80& Stack, void* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *(INT*)Result = Impl_00776C80();
 }
 
 // ----------------------------------------------------------------------------
@@ -5123,6 +5236,27 @@ void __fastcall Sub_00782FD0(BYTE* self, void* _edx, BYTE* Stack, void* Result) 
         reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
     }
     reinterpret_cast<_HO*>(self)->Sub_00940C40(f);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007851B0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00776C80 {
+    void* vtbl;
+    unsigned char pad[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_00776C80 {
+    INT Impl_00776C80();
+    void Sub_00776C80(FFrame_00776C80& Stack, void* Result);
+};
+
+void Target_00776C80::Sub_00776C80(FFrame_00776C80& Stack, void* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *(INT*)Result = Impl_00776C80();
 }
 
 // ----------------------------------------------------------------------------
