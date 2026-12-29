@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_23 (75 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_23 (78 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -846,6 +846,18 @@ int __fastcall Sub_007CA160(void* this_ptr, void* _edx, unsigned char a1)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x007CA190 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_007CA190(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x1707368;
+        *(volatile DWORD*)a1 = 0x16f8430;
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x16f83e0;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x007CA2F0 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_007c8230(...);
@@ -1021,6 +1033,18 @@ int __cdecl Sub_007CF4A0()
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x007CF720 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_007CF720(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x1707368;
+        *(volatile DWORD*)a1 = 0x16f86b8;
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x16f8668;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x007CF780 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_007cb620(...);
@@ -1037,6 +1061,18 @@ int __cdecl Sub_007CF780()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007CF7B0 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_007CF7B0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x1707368;
+        *(volatile DWORD*)a1 = 0x16f8a20;
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x16f89d0;
+    }
 }
 
 // ----------------------------------------------------------------------------
