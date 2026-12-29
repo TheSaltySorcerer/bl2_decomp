@@ -12,7 +12,7 @@
 
 | Rank | GitHub User | Verified 100% Matches | Share |
 |---:|---|---:|---:|
-| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 16,769 | 98.3% |
+| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 16,770 | 98.3% |
 | 2 | [@payton-dev](https://github.com/payton-dev) | 280 | 1.6% |
 | 3 | [@TheSaltySorcerer-Aiden](https://github.com/TheSaltySorcerer-Aiden) | 2 | 0.0% |
 
