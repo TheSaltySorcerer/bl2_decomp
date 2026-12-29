@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_7 (146 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_7 (149 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1612,6 +1612,29 @@ void __cdecl Sub_00573E70(uint32_t a1, uint32_t a2) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00573E90 | Size: 87 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0081ea40(...);
+extern int __cdecl Sub_00571b70(...);
+extern int __cdecl Sub_00571d90(...);
+void __cdecl Sub_00573E90(DWORD a1, DWORD a2) {
+    DWORD v1 = a2;
+    DWORD v2 = Sub_0081ea40(4, v1 + 0x80);
+    if (v2 != 0) {
+        *(DWORD*)v2 = 0;
+    }
+    DWORD v3 = a1;
+    if (v3 == 2) {
+        DWORD v4 = Sub_0081ea40(4, v1 + 0x80);
+        if (v4 != 0) {
+            *(DWORD*)v4 = 3;
+        }
+    }
+    Sub_00571b70(v3, v1);
+    Sub_00571d90(v3, v1);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00573EF0 | Size: 32 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00571c20(...);
@@ -1622,6 +1645,29 @@ void __cdecl Sub_00573EF0(uint32_t a1, uint32_t a2) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00573F10 | Size: 87 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0081ea40(...);
+extern int __cdecl Sub_00571c20(...);
+extern int __cdecl Sub_00571d90(...);
+void __cdecl Sub_00573F10(int a1, int a2) {
+    int v1 = a2;
+    int v2 = Sub_0081ea40(4, v1 + 0x80);
+    if (v2 != 0) {
+        *(int*)v2 = 0;
+    }
+    int v3 = a1;
+    if (v3 == 2) {
+        int v4 = Sub_0081ea40(4, v1 + 0x80);
+        if (v4 != 0) {
+            *(int*)v4 = 3;
+        }
+    }
+    Sub_00571c20(v3, v1);
+    Sub_00571d90(v3, v1);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00573F70 | Size: 32 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00571ce0(...);
@@ -1629,6 +1675,29 @@ extern int __cdecl Sub_00571d90(...);
 void __cdecl Sub_00573F70(uint32_t a1, uint32_t a2) {
     Sub_00571ce0(a1, a2);
     Sub_00571d90(a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00573F90 | Size: 87 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0081ea40(...);
+extern int __cdecl Sub_00571ce0(...);
+extern int __cdecl Sub_00571d90(...);
+void __cdecl Sub_00573F90(int a1, int a2) {
+    int v1 = a2;
+    int v2 = Sub_0081ea40(4, v1 + 0x80);
+    if (v2 != 0) {
+        *(int*)v2 = 0;
+    }
+    int v3 = a1;
+    if (v3 == 2) {
+        int v4 = Sub_0081ea40(4, v1 + 0x80);
+        if (v4 != 0) {
+            *(int*)v4 = 3;
+        }
+    }
+    Sub_00571ce0(v3, v1);
+    Sub_00571d90(v3, v1);
 }
 
 // ----------------------------------------------------------------------------
