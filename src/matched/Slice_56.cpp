@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (129 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (130 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1049,6 +1049,30 @@ int __thiscall S::Target(void* dst, int len) {
     memcpy(dst, buf + pos, len);
     pos += len;
     return len;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E6ADB0 | Size: 47 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct TArrayHelper {
+    int __thiscall Sub_00E6ADB0(int a1);
+};
+
+int __thiscall TArrayHelper::Sub_00E6ADB0(int a1) {
+    if (a1 < 0) {
+        return -1;
+    }
+
+    int* base = reinterpret_cast<int*>(this);
+    int capacity = base[3];
+    int current_offset = base[4];
+
+    if (current_offset + a1 > capacity) {
+        a1 = capacity - current_offset;
+    }
+
+    base[4] = current_offset + a1;
+    return a1;
 }
 
 // ----------------------------------------------------------------------------
