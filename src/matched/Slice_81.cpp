@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_81 (219 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_81 (221 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -131,6 +131,42 @@ void Target_0126D1E0::Sub_0126D1E0(FFrame_0126D1E0& Stack, void* Result) {
         Stack.Step(Stack.Object, 0);
     }
     *(INT*)Result = Target_0126D1E0::Impl_0126D1E0();
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0126D210 | Size: 73 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_1005cc0(...);
+
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO0126D210 { void Sub_1005cc0(unsigned long); };
+void __fastcall Sub_0126D210(unsigned char* self, void* _edx, unsigned char* Stack, void* Result) {
+    unsigned char b = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), &b);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO0126D210*>(self)->Sub_1005cc0(*reinterpret_cast<unsigned long*>(&b));
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0126D260 | Size: 73 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_fdb3d0(...);
+
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO0126D260 { void Sub_fdb3d0(unsigned long); };
+void __fastcall Sub_0126D260(unsigned char* self, void* _edx, unsigned char* Stack, void* Result) {
+    unsigned char b = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), &b);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO0126D260*>(self)->Sub_fdb3d0(*reinterpret_cast<unsigned long*>(&b));
 }
 
 // ----------------------------------------------------------------------------
