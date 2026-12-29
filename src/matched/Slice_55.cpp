@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_55 (49 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_55 (50 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -64,6 +64,21 @@ void __cdecl Sub_00E38ED0(DWORD a) { (*reinterpret_cast<_H00E38ED0**>(0x1ac5914)
 extern int __cdecl Tgt_014F64E0(int a1);
 int __cdecl Sub_00E38FD0(int a1) {
     return Tgt_014F64E0(a1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E3B730 | Size: 35 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_00E3B730(void* self, void* _edx, void* a1)
+{
+    BYTE* __restrict s = reinterpret_cast<BYTE*>(self);
+    BYTE* __restrict d = reinterpret_cast<BYTE*>(a1);
+    __m128i v0 = _mm_loadl_epi64(reinterpret_cast<const __m128i*>(reinterpret_cast<BYTE*>(s) + 4));
+    _mm_storel_epi64(reinterpret_cast<__m128i*>(d), v0);
+    __m128i v1 = _mm_loadl_epi64(reinterpret_cast<const __m128i*>(reinterpret_cast<BYTE*>(s) + 0xc));
+    DWORD v2 = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(s) + 0x14);
+    _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<BYTE*>(d) + 8), v1);
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(d) + 0x10) = v2;
 }
 
 // ----------------------------------------------------------------------------

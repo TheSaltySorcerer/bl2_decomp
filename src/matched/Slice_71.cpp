@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_71 (95 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_71 (97 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1144,6 +1144,20 @@ int __fastcall Sub_010F8500(void* this_ptr, void* _edx, void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x010F8B90 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _H {
+    void* vt;
+};
+float __fastcall Sub_010F8B90(void* this_ptr, void* _edx) {
+    typedef unsigned int (__thiscall *Fn48)(void*, int);
+    unsigned int v = ((Fn48)(*(void***)g_GlobalObj_19f29a4)[0x48 / 4])(g_GlobalObj_19f29a4, 0xB);
+    float f = (float)v;
+    float c = 0.0009765625f;
+    return (f * c) * c;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x010F8BD0 | Size: 36 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern void __fastcall Sub_00407f10(void* this_ptr, void* _edx, const wchar_t* arg);
@@ -1201,6 +1215,25 @@ int __fastcall Sub_010F9710(void* this_ptr, void* _edx, void* a1) {
     volatile int local_4 = 0;
     Sub_00407f10(esi, _edx, reinterpret_cast<const void*>(0x1832bd0));
     return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x010F98B0 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern DWORD g_GlobalObj_16548b8;
+
+struct _H {
+    void* vt;
+};
+float __fastcall Sub_010F98B0(void* this_ptr, void* _edx) {
+    typedef unsigned int (__thiscall *Fn48)(void*, int);
+    unsigned int v = ((Fn48)(*(void***)g_GlobalObj_19f29a4)[0x48 / 4])(g_GlobalObj_19f29a4, 0xF);
+    float f = (float)v;
+    float c = 0.0009765625f;
+    if (v < 0) {
+        f = f + (float)g_GlobalObj_16548b8;
+    }
+    return c * f * c;
 }
 
 // ----------------------------------------------------------------------------
