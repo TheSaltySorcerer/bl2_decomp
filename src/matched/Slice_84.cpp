@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_84 (88 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_84 (95 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1420,6 +1420,216 @@ void Target_012DACB0::Sub_012DACB0(int arg) {
         field = p;
     }
     reinterpret_cast<ObjCall_012DACB0*>(field)->Sub_d83f30(arg, 0, -1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012DAD10 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_d83f30(...);
+
+extern int __cdecl Sub_c34ba0(...);
+struct ObjCall_012DAD10 { void Sub_d83f30(int a, int b, int c); };
+struct Target_012DAD10 {
+    char pad0[0x2c];
+    void* field;
+    char padMid[0x64 - 0x2c - 4];
+    unsigned int field60;
+    void Sub_012DAD10(int arg);
+};
+void Target_012DAD10::Sub_012DAD10(int arg) {
+    field60 |= 0x800;
+    if (reinterpret_cast<unsigned int>(field) == 0x19dc61c) {
+        unsigned char* p = reinterpret_cast<unsigned char*>(Sub_c34ba0(0x1c));
+        if (p) {
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x14) = 0xf;
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x10) = 0;
+            *(p + 0) = 0;
+        } else {
+            p = 0;
+        }
+        field = p;
+    }
+    reinterpret_cast<ObjCall_012DAD10*>(field)->Sub_d83f30(arg, 0, -1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012DAD70 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_d83f30(...);
+
+extern int __cdecl Sub_c34ba0(...);
+struct ObjCall_012DAD70 { void Sub_d83f30(int a, int b, int c); };
+struct Target_012DAD70 {
+    char pad0[0x38];
+    void* field;
+    char padMid[0x64 - 0x38 - 4];
+    unsigned int field60;
+    void Sub_012DAD70(int arg);
+};
+void Target_012DAD70::Sub_012DAD70(int arg) {
+    field60 |= 0x1000;
+    if (reinterpret_cast<unsigned int>(field) == 0x19dc61c) {
+        unsigned char* p = reinterpret_cast<unsigned char*>(Sub_c34ba0(0x1c));
+        if (p) {
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x14) = 0xf;
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x10) = 0;
+            *(p + 0) = 0;
+        } else {
+            p = 0;
+        }
+        field = p;
+    }
+    reinterpret_cast<ObjCall_012DAD70*>(field)->Sub_d83f30(arg, 0, -1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012DADD0 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_d83f30(...);
+
+extern int __cdecl Sub_c34ba0(...);
+struct ObjCall_012DADD0 { void Sub_d83f30(int a, int b, int c); };
+struct Target_012DADD0 {
+    char pad0[0x3c];
+    void* field;
+    char padMid[0x64 - 0x3c - 4];
+    unsigned int field60;
+    void Sub_012DADD0(int arg);
+};
+void Target_012DADD0::Sub_012DADD0(int arg) {
+    field60 |= 0x2000;
+    if (reinterpret_cast<unsigned int>(field) == 0x19dc61c) {
+        unsigned char* p = reinterpret_cast<unsigned char*>(Sub_c34ba0(0x1c));
+        if (p) {
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x14) = 0xf;
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x10) = 0;
+            *(p + 0) = 0;
+        } else {
+            p = 0;
+        }
+        field = p;
+    }
+    reinterpret_cast<ObjCall_012DADD0*>(field)->Sub_d83f30(arg, 0, -1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012DAE90 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_d83f30(...);
+
+extern int __cdecl Sub_c34ba0(...);
+struct ObjCall_012DAE90 { void Sub_d83f30(int a, int b, int c); };
+struct Target_012DAE90 {
+    char pad0[0x44];
+    void* field;
+    char padMid[0x64 - 0x44 - 4];
+    unsigned int field60;
+    void Sub_012DAE90(int arg);
+};
+void Target_012DAE90::Sub_012DAE90(int arg) {
+    field60 |= 0x8000;
+    if (reinterpret_cast<unsigned int>(field) == 0x19dc61c) {
+        unsigned char* p = reinterpret_cast<unsigned char*>(Sub_c34ba0(0x1c));
+        if (p) {
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x14) = 0xf;
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x10) = 0;
+            *(p + 0) = 0;
+        } else {
+            p = 0;
+        }
+        field = p;
+    }
+    reinterpret_cast<ObjCall_012DAE90*>(field)->Sub_d83f30(arg, 0, -1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012DAEF0 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_d83f30(...);
+
+extern int __cdecl Sub_c34ba0(...);
+struct ObjCall_012DAEF0 { void Sub_d83f30(int a, int b, int c); };
+struct Target_012DAEF0 {
+    char pad0[0x48];
+    void* field;
+    char padMid[0x64 - 0x48 - 4];
+    unsigned int field60;
+    void Sub_012DAEF0(int arg);
+};
+void Target_012DAEF0::Sub_012DAEF0(int arg) {
+    field60 |= 0x10000;
+    if (reinterpret_cast<unsigned int>(field) == 0x19dc61c) {
+        unsigned char* p = reinterpret_cast<unsigned char*>(Sub_c34ba0(0x1c));
+        if (p) {
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x14) = 0xf;
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x10) = 0;
+            *(p + 0) = 0;
+        } else {
+            p = 0;
+        }
+        field = p;
+    }
+    reinterpret_cast<ObjCall_012DAEF0*>(field)->Sub_d83f30(arg, 0, -1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012DAF50 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_d83f30(...);
+
+extern int __cdecl Sub_c34ba0(...);
+struct ObjCall_012DAF50 { void Sub_d83f30(int a, int b, int c); };
+struct Target_012DAF50 {
+    char pad0[0x4c];
+    void* field;
+    char padMid[0x64 - 0x4c - 4];
+    unsigned int field60;
+    void Sub_012DAF50(int arg);
+};
+void Target_012DAF50::Sub_012DAF50(int arg) {
+    field60 |= 0x20000;
+    if (reinterpret_cast<unsigned int>(field) == 0x19dc61c) {
+        unsigned char* p = reinterpret_cast<unsigned char*>(Sub_c34ba0(0x1c));
+        if (p) {
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x14) = 0xf;
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x10) = 0;
+            *(p + 0) = 0;
+        } else {
+            p = 0;
+        }
+        field = p;
+    }
+    reinterpret_cast<ObjCall_012DAF50*>(field)->Sub_d83f30(arg, 0, -1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012DAFB0 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_d83f30(...);
+
+extern int __cdecl Sub_c34ba0(...);
+struct ObjCall_012DAFB0 { void Sub_d83f30(int a, int b, int c); };
+struct Target_012DAFB0 {
+    char pad0[0x50];
+    void* field;
+    char padMid[0x64 - 0x50 - 4];
+    unsigned int field60;
+    void Sub_012DAFB0(int arg);
+};
+void Target_012DAFB0::Sub_012DAFB0(int arg) {
+    field60 |= 0x40000;
+    if (reinterpret_cast<unsigned int>(field) == 0x19dc61c) {
+        unsigned char* p = reinterpret_cast<unsigned char*>(Sub_c34ba0(0x1c));
+        if (p) {
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x14) = 0xf;
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x10) = 0;
+            *(p + 0) = 0;
+        } else {
+            p = 0;
+        }
+        field = p;
+    }
+    reinterpret_cast<ObjCall_012DAFB0*>(field)->Sub_d83f30(arg, 0, -1);
 }
 
 // ----------------------------------------------------------------------------

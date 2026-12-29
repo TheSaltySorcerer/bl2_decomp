@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_54 (112 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_54 (113 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1025,6 +1025,30 @@ int __cdecl Sub_00E1D7B0() {
         *(DWORD*)((char*)obj + 8) = 0;
         *(DWORD*)((char*)obj + 4) = 0x19dc61c;
         *(DWORD*)((char*)obj + 0xc) = 0;
+        return (int)obj;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E1D880 | Size: 84 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __cdecl Sub_00E1D880() {
+    void** vtbl = *(void***)0x19f29a4;
+    if (!vtbl) {
+        Init_004050f0();
+        vtbl = *(void***)0x19f29a4;
+    }
+    void* obj = (*reinterpret_cast<void*(__thiscall***)(void*, unsigned int, unsigned int)>(vtbl))[1](vtbl, 0x20, 8);
+    if (obj) {
+        *(DWORD*)obj = 0x17b482c;
+        *(DWORD*)((char*)obj + 0x18) = 0;
+        *(DWORD*)((char*)obj + 0x14) = 0;
+        *(DWORD*)((char*)obj + 4) = 0x19dc61c;
+        *(DWORD*)((char*)obj + 8) = 0x19dc61c;
+        *(DWORD*)((char*)obj + 0xc) = 0x19dc61c;
+        *(DWORD*)((char*)obj + 0x10) = 0x19dc61c;
+        *(DWORD*)((char*)obj + 0x1c) = 0;
         return (int)obj;
     }
     return 0;
