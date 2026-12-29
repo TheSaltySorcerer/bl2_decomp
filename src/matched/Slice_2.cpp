@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (115 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (124 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1823,6 +1823,105 @@ void __stdcall Sub_0044F8B0(BYTE* Stack, DWORD* Result) {
 // Address: 0x0044FF30 | Size: 6 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __stdcall Sub_0044FF30() { return 27230596; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00452250 | Size: 42 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00452250 { unsigned char pad[24]; unsigned char* Code; };
+extern void (__thiscall *GNatives_00452250[256])(void*, FFrame_00452250&, void*);
+struct Target_00452250 { void Sub_00452250(FFrame_00452250& Stack, void* Result); };
+void Target_00452250::Sub_00452250(FFrame_00452250& Stack, void* Result) {
+    unsigned char B = *Stack.Code++;
+    GNatives_00452250[B](this, Stack, Result);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004522B0 | Size: 42 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00452520 { unsigned char pad[24]; unsigned char* Code; };
+extern void (__thiscall *GNatives_00452520[256])(void*, FFrame_00452520&, void*);
+struct Target_00452520 { void Sub_00452520(FFrame_00452520& Stack, void* Result); };
+void Target_00452520::Sub_00452520(FFrame_00452520& Stack, void* Result) {
+    unsigned char B = *Stack.Code++;
+    GNatives_00452520[B](this, Stack, Result);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00452340 | Size: 42 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00452520 { unsigned char pad[24]; unsigned char* Code; };
+extern void (__thiscall *GNatives_00452520[256])(void*, FFrame_00452520&, void*);
+struct Target_00452520 { void Sub_00452520(FFrame_00452520& Stack, void* Result); };
+void Target_00452520::Sub_00452520(FFrame_00452520& Stack, void* Result) {
+    unsigned char B = *Stack.Code++;
+    GNatives_00452520[B](this, Stack, Result);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00452370 | Size: 42 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00452520 { unsigned char pad[24]; unsigned char* Code; };
+extern void (__thiscall *GNatives_00452520[256])(void*, FFrame_00452520&, void*);
+struct Target_00452520 { void Sub_00452520(FFrame_00452520& Stack, void* Result); };
+void Target_00452520::Sub_00452520(FFrame_00452520& Stack, void* Result) {
+    unsigned char B = *Stack.Code++;
+    GNatives_00452520[B](this, Stack, Result);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004523A0 | Size: 42 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00452520 { unsigned char pad[24]; unsigned char* Code; };
+extern void (__thiscall *GNatives_00452520[256])(void*, FFrame_00452520&, void*);
+struct Target_00452520 { void Sub_00452520(FFrame_00452520& Stack, void* Result); };
+void Target_00452520::Sub_00452520(FFrame_00452520& Stack, void* Result) {
+    unsigned char B = *Stack.Code++;
+    GNatives_00452520[B](this, Stack, Result);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004523D0 | Size: 42 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00452520 { unsigned char pad[24]; unsigned char* Code; };
+extern void (__thiscall *GNatives_00452520[256])(void*, FFrame_00452520&, void*);
+struct Target_00452520 { void Sub_00452520(FFrame_00452520& Stack, void* Result); };
+void Target_00452520::Sub_00452520(FFrame_00452520& Stack, void* Result) {
+    unsigned char B = *Stack.Code++;
+    GNatives_00452520[B](this, Stack, Result);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00452400 | Size: 42 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00452520 { unsigned char pad[24]; unsigned char* Code; };
+extern void (__thiscall *GNatives_00452520[256])(void*, FFrame_00452520&, void*);
+struct Target_00452520 { void Sub_00452520(FFrame_00452520& Stack, void* Result); };
+void Target_00452520::Sub_00452520(FFrame_00452520& Stack, void* Result) {
+    unsigned char B = *Stack.Code++;
+    GNatives_00452520[B](this, Stack, Result);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00452430 | Size: 42 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00452430 { unsigned char pad[24]; unsigned char* Code; };
+extern void (__thiscall *GNatives_00452430[256])(void*, FFrame_00452430&, void*);
+struct Target_00452430 { void Sub_00452430(FFrame_00452430& Stack, void* Result); };
+void Target_00452430::Sub_00452430(FFrame_00452430& Stack, void* Result) {
+    unsigned char B = *Stack.Code++;
+    GNatives_00452430[B](this, Stack, Result);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00452460 | Size: 42 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00452520 { unsigned char pad[24]; unsigned char* Code; };
+extern void (__thiscall *GNatives_00452520[256])(void*, FFrame_00452520&, void*);
+struct Target_00452520 { void Sub_00452520(FFrame_00452520& Stack, void* Result); };
+void Target_00452520::Sub_00452520(FFrame_00452520& Stack, void* Result) {
+    unsigned char B = *Stack.Code++;
+    GNatives_00452520[B](this, Stack, Result);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00452520 | Size: 42 bytes | Match: 100.0%
