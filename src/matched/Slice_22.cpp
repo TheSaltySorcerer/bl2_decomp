@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_22 (733 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_22 (735 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -13219,6 +13219,32 @@ int __cdecl Sub_004867b0(int, int, int, int);
 struct Elem_007AC080 { char pad[0x28]; unsigned char field; char pad2[3]; };
 struct Target_007AC080 { unsigned char pad[8]; Elem_007AC080* Data; int Num; unsigned char Sub_007AC080(int i); };
 unsigned char Target_007AC080::Sub_007AC080(int i) {
+    if (i < 0 || (i >= Num && (i != 0 || Num != 0))) {
+        Sub_004867b0(0x16540b8, 0x16540e4, 0x25d, 0x1653dd8);
+    }
+    return Data[i].field;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007ACB70 | Size: 74 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __cdecl Sub_004867b0(int, int, int, int);
+struct Elem_007ACB70 { float f; char pad[76]; };
+struct Target_007ACB70 { unsigned char pad[8]; Elem_007ACB70* Data; int Num; float Sub_007ACB70(int i); };
+float Target_007ACB70::Sub_007ACB70(int i) {
+    if (i < 0 || (i >= Num && (i != 0 || Num != 0))) {
+        Sub_004867b0(0x16540b8, 0x16540e4, 0x25d, 0x1653dd8);
+    }
+    return Data[i].f;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007ACD70 | Size: 75 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __cdecl Sub_004867b0(int, int, int, int);
+struct Elem_007ACD70 { char pad[0x4c]; unsigned char field; char pad2[3]; };
+struct Target_007ACD70 { unsigned char pad[8]; Elem_007ACD70* Data; int Num; unsigned char Sub_007ACD70(int i); };
+unsigned char Target_007ACD70::Sub_007ACD70(int i) {
     if (i < 0 || (i >= Num && (i != 0 || Num != 0))) {
         Sub_004867b0(0x16540b8, 0x16540e4, 0x25d, 0x1653dd8);
     }
