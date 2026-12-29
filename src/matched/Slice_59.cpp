@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_59 (84 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_59 (86 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -227,6 +227,32 @@ int __stdcall Sub_00ED89A0(void* a1) {
 #pragma intrinsic(wcslen)
 size_t __cdecl Sub_00ED9A60(const wchar_t* s) {
     return wcslen(s);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00ED9B80 | Size: 58 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00ED9B80 { void* vtbl; unsigned char pad1[16]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_00ED9B80 {
+    unsigned char pad[396];
+    void Sub_00ED9B80(FFrame_00ED9B80& Stack, float* Result);
+};
+void Target_00ED9B80::Sub_00ED9B80(FFrame_00ED9B80& Stack, float* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = (*reinterpret_cast<float(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x18c))[8 / 4](reinterpret_cast<unsigned char*>(this) + 0x18c);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00ED9CA0 | Size: 58 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00ED9CA0 { void* vtbl; unsigned char pad1[16]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_00ED9CA0 {
+    unsigned char pad[448];
+    void Sub_00ED9CA0(FFrame_00ED9CA0& Stack, float* Result);
+};
+void Target_00ED9CA0::Sub_00ED9CA0(FFrame_00ED9CA0& Stack, float* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = (*reinterpret_cast<float(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x1c0))[8 / 4](reinterpret_cast<unsigned char*>(this) + 0x1c0);
 }
 
 // ----------------------------------------------------------------------------
