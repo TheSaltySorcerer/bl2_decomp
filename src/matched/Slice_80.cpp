@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_80 (162 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_80 (174 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -656,6 +656,24 @@ void __fastcall Sub_01261FE0(unsigned char* self, void* _edx, unsigned char* Sta
         reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
     }
     reinterpret_cast<_HO01261FE0*>(self)->Sub_1176450(v);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012620F0 | Size: 76 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_116dd40(...);
+
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO012620F0 { void Sub_116dd40(unsigned long); };
+void __fastcall Sub_012620F0(unsigned char* self, void* _edx, unsigned char* Stack, void* Result) {
+    unsigned long v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO012620F0*>(self)->Sub_116dd40(v);
 }
 
 // ----------------------------------------------------------------------------
@@ -1825,6 +1843,24 @@ int __cdecl Sub_01267DF0()
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x01267F40 | Size: 76 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_fe8260(...);
+
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO01267F40 { void Sub_fe8260(unsigned long); };
+void __fastcall Sub_01267F40(unsigned char* self, void* _edx, unsigned char* Stack, void* Result) {
+    unsigned long v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO01267F40*>(self)->Sub_fe8260(v);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x01267F90 | Size: 48 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct FFrame_01265950 {
@@ -1846,6 +1882,42 @@ void Target_01265950::Sub_01265950(FFrame_01265950& Stack, void* Result) {
         Stack.Step(Stack.Object, 0);
     }
     *(INT*)Result = Target_01265950::Impl_01265950();
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01267FC0 | Size: 76 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_fe5380(...);
+
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO01267FC0 { void Sub_fe5380(unsigned long); };
+void __fastcall Sub_01267FC0(unsigned char* self, void* _edx, unsigned char* Stack, void* Result) {
+    unsigned long v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO01267FC0*>(self)->Sub_fe5380(v);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01268010 | Size: 76 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_fe53a0(...);
+
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO01268010 { void Sub_fe53a0(unsigned long); };
+void __fastcall Sub_01268010(unsigned char* self, void* _edx, unsigned char* Stack, void* Result) {
+    unsigned long v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO01268010*>(self)->Sub_fe53a0(v);
 }
 
 // ----------------------------------------------------------------------------
@@ -2150,6 +2222,24 @@ int __cdecl Sub_01268CB0()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01268CE0 | Size: 76 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_10298f0(...);
+
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO01268CE0 { void Sub_10298f0(unsigned long); };
+void __fastcall Sub_01268CE0(unsigned char* self, void* _edx, unsigned char* Stack, void* Result) {
+    unsigned long v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO01268CE0*>(self)->Sub_10298f0(v);
 }
 
 // ----------------------------------------------------------------------------
@@ -2484,6 +2574,78 @@ void Target_01269470::Sub_01269470(FFrame_01269470& Stack, void* Result) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x012694A0 | Size: 76 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_106c540(...);
+
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO012694A0 { void Sub_106c540(unsigned long); };
+void __fastcall Sub_012694A0(unsigned char* self, void* _edx, unsigned char* Stack, void* Result) {
+    unsigned long v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO012694A0*>(self)->Sub_106c540(v);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012694F0 | Size: 76 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_106c570(...);
+
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO012694F0 { void Sub_106c570(unsigned long); };
+void __fastcall Sub_012694F0(unsigned char* self, void* _edx, unsigned char* Stack, void* Result) {
+    unsigned long v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO012694F0*>(self)->Sub_106c570(v);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01269540 | Size: 76 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_10614f0(...);
+
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO01269540 { void Sub_10614f0(unsigned long); };
+void __fastcall Sub_01269540(unsigned char* self, void* _edx, unsigned char* Stack, void* Result) {
+    unsigned long v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO01269540*>(self)->Sub_10614f0(v);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01269590 | Size: 76 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_1066f70(...);
+
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO01269590 { void Sub_1066f70(unsigned long); };
+void __fastcall Sub_01269590(unsigned char* self, void* _edx, unsigned char* Stack, void* Result) {
+    unsigned long v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO01269590*>(self)->Sub_1066f70(v);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x012695E0 | Size: 48 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct FFrame_012695E0 {
@@ -2508,6 +2670,24 @@ void Target_012695E0::Sub_012695E0(FFrame_012695E0& Stack, void* Result) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x01269610 | Size: 76 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_1089be0(...);
+
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO01269610 { void Sub_1089be0(unsigned long); };
+void __fastcall Sub_01269610(unsigned char* self, void* _edx, unsigned char* Stack, void* Result) {
+    unsigned long v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO01269610*>(self)->Sub_1089be0(v);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x012697A0 | Size: 48 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct FFrame_012697A0 {
@@ -2529,6 +2709,24 @@ void Target_012697A0::Sub_012697A0(FFrame_012697A0& Stack, void* Result) {
         Stack.Step(Stack.Object, 0);
     }
     *(INT*)Result = Target_012697A0::Impl_012697A0();
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012697D0 | Size: 76 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_1067120(...);
+
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO012697D0 { void Sub_1067120(unsigned long); };
+void __fastcall Sub_012697D0(unsigned char* self, void* _edx, unsigned char* Stack, void* Result) {
+    unsigned long v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO012697D0*>(self)->Sub_1067120(v);
 }
 
 // ----------------------------------------------------------------------------
@@ -2810,6 +3008,24 @@ int __cdecl Sub_01269E10()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01269E40 | Size: 76 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_f76950(...);
+
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct _HO01269E40 { void Sub_f76950(unsigned long); };
+void __fastcall Sub_01269E40(unsigned char* self, void* _edx, unsigned char* Stack, void* Result) {
+    unsigned long v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
+    }
+    reinterpret_cast<_HO01269E40*>(self)->Sub_f76950(v);
 }
 
 // ----------------------------------------------------------------------------
