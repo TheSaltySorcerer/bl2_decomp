@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_82 (213 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_82 (214 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2935,6 +2935,22 @@ void __cdecl Sub_0128B560(void* a1) {
 // Address: 0x0128B580 | Size: 6 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __stdcall Sub_0128B580() { return 19432672; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x0128B610 | Size: 84 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+struct Target { unsigned char pad[0xb4]; unsigned int field; };
+void __fastcall Sub_0128B610(Target* self, void* _edx, unsigned char* Stack, unsigned int* Result) {
+    unsigned int v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    *Result = (self->field == v);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x0128BAC0 | Size: 27 bytes | Match: 100.0%
