@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_5 (161 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_5 (162 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -161,6 +161,22 @@ Cls4BAA40* __thiscall Cls4BAA40::fn_4baa40(unsigned char flags) {
 // ----------------------------------------------------------------------------
 void __cdecl Sub_004BB270(DWORD* a) {
     if (a) *a = 0x1664430;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004BD0E0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004764f0(...);
+extern int __cdecl Sub_00453ff0(...);
+extern int __cdecl Sub_004bba30(...);
+void __cdecl Sub_004BD0E0(unsigned int a1, unsigned int a2, unsigned int a3, unsigned int a4, unsigned int a5, unsigned int a6) {
+    if (*(unsigned int*)0x19F7EC0 == 0) {
+        *(unsigned int*)0x19F7EC0 = Sub_004764f0(reinterpret_cast<const wchar_t*>(0x1653C4C));
+        Sub_00453ff0();
+    }
+    unsigned int v0 = *(unsigned int*)0x19DFF90;
+    unsigned int v1 = *(unsigned int*)0x19F7EC0;
+    Sub_004bba30(v1, a2, a3, a4, a5, a6, 0, v0, 0, 0, 0);
 }
 
 // ----------------------------------------------------------------------------
