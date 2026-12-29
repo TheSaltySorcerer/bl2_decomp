@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_65 (105 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_65 (106 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1794,6 +1794,23 @@ void __fastcall Sub_00FF4D80(BYTE* self, void* _edx, DWORD a1, DWORD a2) {
     BYTE* obj = self - 0x3b4;
     void** vtbl = *reinterpret_cast<void***>(obj);
     DWORD r = reinterpret_cast<_H_00FF4D80*>(obj)->Sub_004b73a0(g_Dword_01ad1308, g_Dword_01ad130c, 0, args, 0);
+    reinterpret_cast<void(__thiscall*)(void*, DWORD)>(vtbl[0x10c / 4])(obj, r);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00FF4E30 | Size: 80 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004b73a0(...);
+struct _H_00FF4E30 { DWORD Sub_004b73a0(DWORD, DWORD, int, DWORD*, int); };
+extern DWORD g_Dword_01ad0dbc;
+extern DWORD g_Dword_01ad0dc0;
+void __fastcall Sub_00FF4E30(BYTE* self, void* _edx, DWORD a1, DWORD a2) {
+    DWORD args[2];
+    args[0] = a1;
+    args[1] = a2;
+    BYTE* obj = self - 0x3b4;
+    void** vtbl = *reinterpret_cast<void***>(obj);
+    DWORD r = reinterpret_cast<_H_00FF4E30*>(obj)->Sub_004b73a0(g_Dword_01ad0dbc, g_Dword_01ad0dc0, 0, args, 0);
     reinterpret_cast<void(__thiscall*)(void*, DWORD)>(vtbl[0x10c / 4])(obj, r);
 }
 
