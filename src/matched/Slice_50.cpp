@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_50 (147 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_50 (148 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2067,6 +2067,16 @@ struct Sub_00DA8890 {
 };
 void __thiscall Sub_00DA8890::f(int a) {
     if (!m48->v95()) m48->v86(a);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00DA88C0 | Size: 45 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct C_00DA88C0 { unsigned char pad[0x48]; void* field; int Sub_00DA88C0(unsigned int a0); };
+int C_00DA88C0::Sub_00DA88C0(unsigned int a0) {
+    if (!reinterpret_cast<int(__thiscall*)(void*)>(reinterpret_cast<void***>(*reinterpret_cast<void***>(field))[0x17c / 4])(field))
+        return reinterpret_cast<int(__thiscall*)(void*, unsigned int)>(reinterpret_cast<void***>(*reinterpret_cast<void***>(field))[0x160 / 4])(field, a0);
+    return 0;
 }
 
 // ----------------------------------------------------------------------------
