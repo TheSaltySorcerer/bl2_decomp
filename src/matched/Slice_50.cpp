@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_50 (182 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_50 (183 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1061,6 +1061,11 @@ void __cdecl Sub_00D97F00(void* a1) {
         *reinterpret_cast<unsigned long*>(a1) = 0x179c030;
     }
 }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D98190 | Size: 119 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Target_00D98190 { int f0; int f1; int f2; int f3; int f4; int f5; int f6; int f7; int f8; int f9; int f10; int f11; int f12; int f13; int f14; int f15; int f16; int f17; int f18; int f19; int f20; volatile unsigned int flag : 5; int g0; int g1; int g2; int g3; int g4; int g5; int g6; int g7; int g8; int g9; int g10; int g11; int g12; Target_00D98190(); }; Target_00D98190::Target_00D98190() { f0 = 0; f1 = 0; f2 = 0; f3 = 0; f4 = 0; f5 = 0; f6 = 0; f7 = 0; f8 = 0; f9 = 0; f10 = 0; f11 = 0; f12 = 0; f13 = 0; f14 = 0; f15 = 0; f16 = 0; f17 = 0; f18 = 0; f19 = 0; f20 = 0; flag = 0; g0 = 0; g1 = 0; g2 = 0; g3 = 0; g4 = 0; g5 = 0; g6 = 0; g7 = 0; g8 = 0; g9 = 0; g10 = 0; g11 = 0; g12 = 0; }
 
 // ----------------------------------------------------------------------------
 // Address: 0x00D9A5E0 | Size: 95 bytes | Match: 100.0%
