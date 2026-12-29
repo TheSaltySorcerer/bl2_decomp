@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_82 (327 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_82 (328 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2124,6 +2124,27 @@ void Target_0127FED0::Sub_0127FED0(FFrame_0127FED0* Stack, void* Unused) {
     Stack->Code++;
     if (*Stack->Code == 0x41) Stack->Step(Stack->Object, 0);
     Sub_10b5e40(a, b);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01280080 | Size: 113 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_10b7d20(...);
+
+struct FFrame_01280080 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_01280080 {
+    unsigned int Sub_01280080(FFrame_01280080& Stack, void* Result);
+    unsigned int Sub_10b7d20(unsigned int a, unsigned int b);
+};
+unsigned int Target_01280080::Sub_01280080(FFrame_01280080& Stack, void* Result) {
+    unsigned int a = 0;
+    Stack.Step(Stack.Object, &a);
+    unsigned int b = 0;
+    Stack.Step(Stack.Object, &b);
+    b = (b != 0);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    return Sub_10b7d20(a, b);
 }
 
 // ----------------------------------------------------------------------------
