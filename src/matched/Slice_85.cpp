@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (274 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (275 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2404,6 +2404,11 @@ int __fastcall Sub_014A0A70(void* this_ptr, void* _edx) {
     *(DWORD*)((BYTE*)this_ptr + 0x50) = 0;
     return 0;
 }
+
+// ----------------------------------------------------------------------------
+// Address: 0x014AD000 | Size: 94 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Target_014AD000 { int f0; int f1; int f2; int f3; int f4; int f5; int f6; int f7; int f8; int f9; int f10; int f11; int f12; int f13; int f14; int f15; int f16; int f17; int f18; int f19; int f20; int f21; int f22; int f23; int f24; int f25; int f26; int f27; int f28; int f29; Target_014AD000(); }; Target_014AD000::Target_014AD000() { f0 = 0; f1 = 0; f2 = 0; f3 = 0; f4 = 0; f5 = 0; f6 = 0; f7 = 0; f8 = 0; f9 = 0; f10 = 0; f11 = 0; f12 = 0; f13 = 0; f14 = 0; f15 = 0; f16 = 0; f17 = 0; f18 = 0; f19 = 0; f20 = 0; f21 = 0; f22 = 0; f23 = 0; f24 = 0; f25 = 0; f26 = 0; f27 = 0; f28 = 0; f29 = 0; }
 
 // ----------------------------------------------------------------------------
 // Address: 0x014B7F40 | Size: 72 bytes | Match: 100.0%
