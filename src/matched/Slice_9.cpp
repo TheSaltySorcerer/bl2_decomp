@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_9 (116 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_9 (120 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2170,6 +2170,70 @@ void __cdecl Sub_005E51B0()
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x005E5210 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_006d7f30(...);
+extern int __cdecl Sub_006a6a90(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_005E5210()
+{
+    if (*reinterpret_cast<int*>(0x01a82ba0) == 0)
+    {
+        int eax = Sub_004ad730(L"Core");
+        *reinterpret_cast<int*>(0x01a82ba0) = eax;
+        Sub_004abaf0();
+    }
+
+    int esi = *reinterpret_cast<int*>(0x01a82ba0);
+
+    if (*reinterpret_cast<int*>(0x01a9fdd4) == 0)
+    {
+        int eax = Sub_006d7f30(L"Engine");
+        *reinterpret_cast<int*>(0x01a9fdd4) = eax;
+        Sub_006a6a90();
+    }
+
+    int eax = *reinterpret_cast<int*>(0x01a989e0);
+    int ecx = *reinterpret_cast<int*>(0x01a9fdd4);
+
+    Sub_00453830(ecx, eax, esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x005E5380 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00637810(...);
+extern int __cdecl Sub_0064cde0(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_005E5380()
+{
+    if (*reinterpret_cast<int*>(0x01a82ba0) == 0)
+    {
+        int eax = Sub_004ad730(L"Core");
+        *reinterpret_cast<int*>(0x01a82ba0) = eax;
+        Sub_004abaf0();
+    }
+
+    int esi = *reinterpret_cast<int*>(0x01a82ba0);
+
+    if (*reinterpret_cast<int*>(0x01a99a00) == 0)
+    {
+        int eax = Sub_00637810(L"Engine");
+        *reinterpret_cast<int*>(0x01a99a00) = eax;
+        Sub_0064cde0();
+    }
+
+    int eax = *reinterpret_cast<int*>(0x01a989e4);
+    int ecx = *reinterpret_cast<int*>(0x01a99a00);
+
+    Sub_00453830(ecx, eax, esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x005E53E0 | Size: 78 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct V5E53E0 {
@@ -2194,5 +2258,69 @@ struct Obj5E53E0 {
 };
 int __cdecl fn_005E53E0(int, Obj5E53E0* s) {
     return (s->vac() || s->v4c()) && !s->v50() && !s->va0();
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x005E5BC0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00647ea0(...);
+extern int __cdecl Sub_006377b0(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_005E5BC0()
+{
+    if (*reinterpret_cast<int*>(0x01a82ba0) == 0)
+    {
+        int eax = Sub_004ad730(L"Core");
+        *reinterpret_cast<int*>(0x01a82ba0) = eax;
+        Sub_004abaf0();
+    }
+
+    int esi = *reinterpret_cast<int*>(0x01a82ba0);
+
+    if (*reinterpret_cast<int*>(0x01a999f8) == 0)
+    {
+        int eax = Sub_00647ea0(L"Engine");
+        *reinterpret_cast<int*>(0x01a999f8) = eax;
+        Sub_006377b0();
+    }
+
+    int eax = *reinterpret_cast<int*>(0x01a989ec);
+    int ecx = *reinterpret_cast<int*>(0x01a999f8);
+
+    Sub_00453830(ecx, eax, esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x005E5C20 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_006b7630(...);
+extern int __cdecl Sub_006a8360(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_005E5C20()
+{
+    if (*reinterpret_cast<int*>(0x01a82ba0) == 0)
+    {
+        int eax = Sub_004ad730(L"Core");
+        *reinterpret_cast<int*>(0x01a82ba0) = eax;
+        Sub_004abaf0();
+    }
+
+    int esi = *reinterpret_cast<int*>(0x01a82ba0);
+
+    if (*reinterpret_cast<int*>(0x01a9ff70) == 0)
+    {
+        int eax = Sub_006b7630(L"Engine");
+        *reinterpret_cast<int*>(0x01a9ff70) = eax;
+        Sub_006a8360();
+    }
+
+    int eax = *reinterpret_cast<int*>(0x01a989f0);
+    int ecx = *reinterpret_cast<int*>(0x01a9ff70);
+
+    Sub_00453830(ecx, eax, esi);
 }
 
