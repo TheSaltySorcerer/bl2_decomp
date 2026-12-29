@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (273 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (274 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -53,6 +53,36 @@ int __fastcall Sub_012E72A0(void* this_ptr, void* _edx)
         result = 0;
     }
     return result;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012EC060 | Size: 71 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+typedef unsigned long DWORD;
+int __fastcall Sub_012EC060(unsigned char* self, void* _edx) {
+    *(volatile DWORD*)(self + 0x00) = 0;
+    *(volatile DWORD*)(self + 0x04) = 0;
+    *(volatile DWORD*)(self + 0x08) = 0;
+    *(volatile DWORD*)(self + 0x0c) = 0;
+    *(volatile DWORD*)(self + 0x10) = 0;
+    *(volatile DWORD*)(self + 0x14) = 0;
+    *(volatile DWORD*)(self + 0x18) = 0;
+    *(volatile DWORD*)(self + 0x1c) = 0;
+    *(volatile DWORD*)(self + 0x20) = 0;
+    *(volatile DWORD*)(self + 0x24) = 0;
+    *(volatile DWORD*)(self + 0x28) = 0;
+    *(volatile DWORD*)(self + 0x2c) = 0;
+    *(volatile DWORD*)(self + 0x30) = 0;
+    *(volatile DWORD*)(self + 0x34) = 0;
+    *(volatile DWORD*)(self + 0x38) = 0;
+    *(volatile DWORD*)(self + 0x48) = 0;
+    *(volatile unsigned char*)(self + 0x4c) = 0;
+    *(volatile DWORD*)(self + 0x3c) = 0;
+    *(volatile DWORD*)(self + 0x40) = 0;
+    *(volatile DWORD*)(self + 0x44) = 0;
+    *(volatile unsigned char*)(self + 0x40) = 0x0f;
+    *(volatile unsigned char*)(self + 0x4d) = 0;
+    return reinterpret_cast<int>(self);
 }
 
 // ----------------------------------------------------------------------------

@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_11 (212 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_11 (213 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -3326,6 +3326,18 @@ void __fastcall Sub_00610B80(BYTE* self, void* _edx, DWORD a, DWORD b) {
     if (*reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x4c) == a) *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x4c) = b;
     if (*reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x68) == a) *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x68) = b;
     if (*reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x84) == a) *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x84) = b;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00610DA0 | Size: 51 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+typedef unsigned long DWORD;
+struct C { unsigned char pad0[0x44]; DWORD f44; unsigned char pad1[0x18]; DWORD f60; unsigned char pad2[0x18]; DWORD f7c; unsigned char pad3[0x18]; DWORD f98; };
+void __fastcall Sub_00610DA0(C* self, void* _edx, DWORD a1, DWORD a2) {
+    if (self->f60 == a1) self->f60 = a2;
+    if (self->f44 == a1) self->f44 = a2;
+    if (self->f7c == a1) self->f7c = a2;
+    if (self->f98 == a1) self->f98 = a2;
 }
 
 // ----------------------------------------------------------------------------
