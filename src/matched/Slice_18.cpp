@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_18 (160 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_18 (161 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1433,6 +1433,32 @@ void __thiscall Cls702060::fn_702060(int target) {
         if (e->m10 == target) e->m10 = 0;
         e->f20 = 0.0f;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00708070 | Size: 89 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00db0cf0(...);
+
+extern int __cdecl Sub_004064b0(...);
+extern int __cdecl Sub_014b65c6(...);
+struct Element_00708070 { int x[3]; };
+struct Target_00708070 {
+    Element_00708070* Data;
+    int Num;
+    int Max;
+    int Sub_00708070(int Count);
+    void Sub_00db0cf0(int OldNum, int NewMax, int elem);
+};
+int Target_00708070::Sub_00708070(int Count) {
+    int OldNum = Num;
+    Num += Count;
+    if (Num > Max) {
+        Max = Sub_004064b0(Num, Max, 12);
+        Sub_00db0cf0(OldNum, Max, 12);
+    }
+    Sub_014b65c6(&Data[OldNum], 0, Count * 12);
+    return OldNum;
 }
 
 // ----------------------------------------------------------------------------

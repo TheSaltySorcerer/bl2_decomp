@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_82 (228 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_82 (232 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -47,6 +47,25 @@ void __fastcall Sub_0127B2D0(void* this_ptr, void* _edx) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0127B300 | Size: 87 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_10d0e20(...);
+
+struct FFrame_0127B300 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_0127B300 {
+    void Sub_0127B300(FFrame_0127B300& Stack, unsigned int* Result);
+    void Sub_10d0e20(unsigned int v);
+};
+void Target_0127B300::Sub_0127B300(FFrame_0127B300& Stack, unsigned int* Result) {
+    unsigned int v = 0;
+    Stack.Step(Stack.Object, &v);
+    v = (v != 0);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Sub_10d0e20(v);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0127B360 | Size: 48 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct FFrame_0127B360 {
@@ -79,6 +98,25 @@ void __fastcall Sub_0127B360(void* this_ptr, void* _edx) {
         Stack->Step(Stack->Object, 0);
     }
     *(INT*)_edx = Target->Impl_0127B360();
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0127B390 | Size: 87 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_10d0e40(...);
+
+struct FFrame_0127B390 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_0127B390 {
+    void Sub_0127B390(FFrame_0127B390& Stack, unsigned int* Result);
+    void Sub_10d0e40(unsigned int v);
+};
+void Target_0127B390::Sub_0127B390(FFrame_0127B390& Stack, unsigned int* Result) {
+    unsigned int v = 0;
+    Stack.Step(Stack.Object, &v);
+    v = (v != 0);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Sub_10d0e40(v);
 }
 
 // ----------------------------------------------------------------------------
@@ -3161,6 +3199,36 @@ void __cdecl Sub_0128BAE0(void* a1) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x18be7e8;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0128C0F0 | Size: 93 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_0128C0F0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+extern unsigned int g_Dword_1ad0bdc;
+struct Target_0128C0F0 { void Sub_0128C0F0(FFrame_0128C0F0& Stack, void* Result); };
+void Target_0128C0F0::Sub_0128C0F0(FFrame_0128C0F0& Stack, void* Result) {
+    unsigned int v = 0;
+    Stack.Step(Stack.Object, &v);
+    v = (v != 0);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    g_Dword_1ad0bdc = v;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0128C300 | Size: 93 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_0128C300 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+extern unsigned int g_Dword_1ad0bf0;
+struct Target_0128C300 { void Sub_0128C300(FFrame_0128C300& Stack, void* Result); };
+void Target_0128C300::Sub_0128C300(FFrame_0128C300& Stack, void* Result) {
+    unsigned int v = 0;
+    Stack.Step(Stack.Object, &v);
+    v = (v != 0);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    g_Dword_1ad0bf0 = v;
 }
 
 // ----------------------------------------------------------------------------
