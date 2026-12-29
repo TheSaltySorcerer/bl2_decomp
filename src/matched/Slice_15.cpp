@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_15 (151 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_15 (152 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2517,6 +2517,28 @@ void __cdecl Sub_006A6BB0()
     }
     int ecx = *reinterpret_cast<int*>(0x1a9fecc);
     Sub_00453830(eax, ecx, esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006A6C70 | Size: 91 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_01a82ba0;
+extern void* g_Dword_01a9ff0c;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00453830(...);
+void Sub_006A6C70() {
+    if (!g_Dword_01a82ba0) {
+        g_Dword_01a82ba0 = reinterpret_cast<void*>(Sub_004ad730(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_004abaf0();
+    }
+    void* a = g_Dword_01a82ba0;
+    if (!g_Dword_01a82ba0) {
+        g_Dword_01a82ba0 = reinterpret_cast<void*>(Sub_004ad730(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_004abaf0();
+    }
+    void* b = g_Dword_01a82ba0;
+    Sub_00453830(b, g_Dword_01a9ff0c, a);
 }
 
 // ----------------------------------------------------------------------------

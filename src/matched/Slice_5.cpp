@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_5 (165 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_5 (166 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -860,6 +860,28 @@ int __fastcall Sub_004CF0B0(void* this_ptr, void* _edx)
 extern int __cdecl Sub_014b65c0();
 
 int __cdecl Sub_014b65c0(int, int, int); struct _H { int pad[17]; int m44; int __thiscall Sub_004cf4a0(int a, int b, int c, int d, int e); }; int __thiscall _H::Sub_004cf4a0(int a, int b, int c, int d, int e) { return Sub_014b65c0(a, b, m44); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x004CF680 | Size: 91 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_19f7e90;
+extern void* g_Dword_1a82d90;
+extern int __cdecl Sub_476aa0(...);
+extern int __cdecl Sub_4539d0(...);
+extern int __cdecl Sub_453830(...);
+void Sub_004CF680() {
+    if (!g_Dword_19f7e90) {
+        g_Dword_19f7e90 = reinterpret_cast<void*>(Sub_476aa0(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_4539d0();
+    }
+    void* a = g_Dword_19f7e90;
+    if (!g_Dword_19f7e90) {
+        g_Dword_19f7e90 = reinterpret_cast<void*>(Sub_476aa0(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_4539d0();
+    }
+    void* b = g_Dword_19f7e90;
+    Sub_453830(b, g_Dword_1a82d90, a);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x004CF730 | Size: 46 bytes | Match: 100.0%

@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_51 (133 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_51 (134 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -208,6 +208,31 @@ void __stdcall Sub_00DAC200(int a1, BYTE* a2) {
 // ----------------------------------------------------------------------------
 void __stdcall Sub_00DAC210(int a1, BYTE* a2) {
     *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(a2) + 0x50) = *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(a2) + 0x58);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00DAC470 | Size: 91 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_01a82ba0;
+extern void* g_Dword_01ac50bc;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_00DAC470()
+{
+    if (!g_Dword_01a82ba0)
+    {
+        g_Dword_01a82ba0 = reinterpret_cast<void*>(Sub_004ad730(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_004abaf0();
+    }
+    void* a = g_Dword_01a82ba0;
+    if (!g_Dword_01a82ba0)
+    {
+        g_Dword_01a82ba0 = reinterpret_cast<void*>(Sub_004ad730(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_004abaf0();
+    }
+    void* b = g_Dword_01a82ba0;
+    Sub_00453830(b, g_Dword_01ac50bc, a);
 }
 
 // ----------------------------------------------------------------------------

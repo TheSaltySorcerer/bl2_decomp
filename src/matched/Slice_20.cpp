@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_20 (353 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_20 (355 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -3933,6 +3933,56 @@ void __fastcall Sub_0077A8B0(BYTE* self, void* _edx, BYTE* Stack, void* Result) 
         reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
     }
     reinterpret_cast<_HO*>(self)->Sub_007295E0(f);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0077AD90 | Size: 94 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_0124AAB0 {
+    unsigned char pad[0x14];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Context, void* Result);
+};
+
+struct S8_0124AAB0 { int a, b; };
+
+struct Target_0124AAB0 {
+    int Inner(S8_0124AAB0 s);
+    void Sub_0124AAB0(FFrame_0124AAB0& Stack, void* Result);
+};
+
+void Target_0124AAB0::Sub_0124AAB0(FFrame_0124AAB0& Stack, void* Result) {
+    S8_0124AAB0 Val = {0, 0};
+    Stack.Step(Stack.Object, &Val);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    *(int*)Result = Inner(Val);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0077ADF0 | Size: 94 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_0124AAB0 {
+    unsigned char pad[0x14];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Context, void* Result);
+};
+
+struct S8_0124AAB0 { int a, b; };
+
+struct Target_0124AAB0 {
+    int Inner(S8_0124AAB0 s);
+    void Sub_0124AAB0(FFrame_0124AAB0& Stack, void* Result);
+};
+
+void Target_0124AAB0::Sub_0124AAB0(FFrame_0124AAB0& Stack, void* Result) {
+    S8_0124AAB0 Val = {0, 0};
+    Stack.Step(Stack.Object, &Val);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    *(int*)Result = Inner(Val);
 }
 
 // ----------------------------------------------------------------------------
