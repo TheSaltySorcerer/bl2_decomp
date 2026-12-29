@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_15 (154 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_15 (155 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1002,6 +1002,16 @@ void* __cdecl fn_68a800(void* out, int a, int b, int c, int d, int e, int f, uns
     volatile int z = 0;
     fn_489360(out, a, b, c, d, e, f, (int)g);
     return out;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0068A840 | Size: 75 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __cdecl Fn_00489360(int, int, int, int, int, int, int, int, int, int, int, int);
+int __cdecl Sub_0068A840(int a1, int a2, int a3, int a4, int a5, int a6, int a7, int a8, int a9, int a10, int a11, int a12) {
+    volatile int f = 0;
+    Fn_00489360(a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12);
+    return a1;
 }
 
 // ----------------------------------------------------------------------------

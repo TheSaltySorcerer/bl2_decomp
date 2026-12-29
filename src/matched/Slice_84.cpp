@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_84 (87 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_84 (88 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1390,6 +1390,36 @@ void Target_012DAB40::Sub_012DAB40(int arg) {
         field = p;
     }
     reinterpret_cast<ObjCall_012DAB40*>(field)->Sub_d83f30(arg, 0, -1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012DACB0 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_d83f30(...);
+
+extern int __cdecl Sub_c34ba0(...);
+struct ObjCall_012DACB0 { void Sub_d83f30(int a, int b, int c); };
+struct Target_012DACB0 {
+    char pad0[0x28];
+    void* field;
+    char padMid[0x64 - 0x28 - 4];
+    unsigned int field60;
+    void Sub_012DACB0(int arg);
+};
+void Target_012DACB0::Sub_012DACB0(int arg) {
+    field60 |= 0x400;
+    if (reinterpret_cast<unsigned int>(field) == 0x19dc61c) {
+        unsigned char* p = reinterpret_cast<unsigned char*>(Sub_c34ba0(0x1c));
+        if (p) {
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x14) = 0xf;
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x10) = 0;
+            *(p + 0) = 0;
+        } else {
+            p = 0;
+        }
+        field = p;
+    }
+    reinterpret_cast<ObjCall_012DACB0*>(field)->Sub_d83f30(arg, 0, -1);
 }
 
 // ----------------------------------------------------------------------------

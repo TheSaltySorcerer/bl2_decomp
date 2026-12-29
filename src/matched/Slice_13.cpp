@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_13 (211 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_13 (212 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1252,6 +1252,22 @@ struct _S { int pad[3]; float mc; }; void __stdcall Sub_00634550(_S* s, float* o
 // Address: 0x006345A0 | Size: 6 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __stdcall Sub_006345A0() { return 27892308; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x006345B0 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00401410(...);
+
+struct VObj_006345B0 { virtual void f0(); virtual void f1(); virtual void f2(); virtual void f3(); virtual void f4(); virtual void f5(); virtual void f6(); virtual void f7(); virtual void* Target(void* p); };
+struct H00401410 { void __thiscall Sub_00401410(void* p, int n); };
+void __fastcall Sub_006345B0(void* this_ptr, void* _edx, void* a1) {
+    char* p = reinterpret_cast<char*>(this_ptr) + 0x10;
+    void* obj = reinterpret_cast<VObj_006345B0*>(a1)->Target(reinterpret_cast<char*>(this_ptr) + 8);
+    reinterpret_cast<H00401410*>(obj)->Sub_00401410(p, 4);
+    reinterpret_cast<H00401410*>(obj)->Sub_00401410(p + 4, 4);
+    reinterpret_cast<H00401410*>(obj)->Sub_00401410(p + 8, 4);
+    reinterpret_cast<H00401410*>(obj)->Sub_00401410(p + 0xc, 4);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00634700 | Size: 6 bytes | Match: 100.0%

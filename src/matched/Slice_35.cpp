@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_35 (99 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_35 (100 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -817,6 +817,24 @@ int __thiscall _H00AE9360::Sub_00AE9360() {
         eax = 1;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AE9370 | Size: 83 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Mid48 { union { __m128 v[3]; int i[12]; }; };
+struct Big64 { union { __m128 v[4]; int i[16]; }; };
+struct VObj { virtual void f0(); virtual void f1(); virtual void f2(); virtual void f3(); virtual void f4(); virtual void f5(); virtual void f6(); virtual void f7(); virtual void f8(); virtual void Target(void* out); };
+struct Outer { char pad[0x60]; VObj* f60; };
+extern void __cdecl Fn_00abd3d0(void*, void*);
+void* __fastcall Sub_00AE9370(void* this_ptr, void* _edx, void* dest) {
+    Outer* s = reinterpret_cast<Outer*>(this_ptr);
+    Mid48 mid;
+    s->f60->Target(&mid);
+    Big64 result;
+    Fn_00abd3d0(&result, &mid);
+    *reinterpret_cast<Big64*>(dest) = result;
+    return dest;
 }
 
 // ----------------------------------------------------------------------------
