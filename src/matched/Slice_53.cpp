@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_53 (84 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_53 (86 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -424,6 +424,18 @@ void __cdecl Sub_00DF3AB0(void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00DF3AD0 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00DF3AD0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x1671774;
+        *(volatile DWORD*)a1 = 0x17adda8;
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x17add9c;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00DF3B00 | Size: 41 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct FBaseHelper_004ac0c0 {
@@ -809,6 +821,18 @@ void __cdecl Sub_00DFAF00(void* a1) {
     if (a1) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x17afb20;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00DFAF20 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00DFAF20(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x17a04d0;
+        *(volatile DWORD*)a1 = 0x17afd20;
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x17afd04;
     }
 }
 

@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_62 (104 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_62 (107 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -749,6 +749,42 @@ void __cdecl Sub_00F61240(void* a1) {
     if (a1) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x17e1190;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F61260 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00F61260(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x1872314;
+        *(volatile DWORD*)a1 = 0x17e12e0;
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x17e12d4;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F61290 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00F61290(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x1872314;
+        *(volatile DWORD*)a1 = 0x17e1440;
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x17e1438;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F612C0 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00F612C0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x1872314;
+        *(volatile DWORD*)a1 = 0x17e15a0;
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x17e1598;
     }
 }
 
