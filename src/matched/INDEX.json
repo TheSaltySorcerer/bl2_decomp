@@ -1,10 +1,10 @@
 {
-  "exported_functions": 20341,
+  "exported_functions": 20343,
   "unit_count": 93,
   "units": {
     "BLMain": 2,
     "Slice_1": 100,
-    "Slice_10": 124,
+    "Slice_10": 125,
     "Slice_11": 215,
     "Slice_12": 320,
     "Slice_13": 211,
@@ -26,7 +26,7 @@
     "Slice_28": 75,
     "Slice_29": 128,
     "Slice_3": 90,
-    "Slice_30": 119,
+    "Slice_30": 120,
     "Slice_31": 319,
     "Slice_32": 128,
     "Slice_33": 124,
