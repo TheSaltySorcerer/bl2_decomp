@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_35 (97 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_35 (98 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -598,6 +598,38 @@ void __thiscall Sub_00AE4080::f(int a) {
 // Address: 0x00AE82F0 | Size: 7 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct T_00AE82F0 { int val; void Sub_00AE82F0(); }; void T_00AE82F0::Sub_00AE82F0() { val = 26221744; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AE8300 | Size: 93 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_00AE8300(void* this_ptr, void* _edx)
+{
+    __m128 zero = _mm_setzero_ps();
+    unsigned char* base = reinterpret_cast<unsigned char*>(this_ptr);
+
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(base) + 0x8) = 0;
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(base) + 0xC) = 0;
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(base) + 0x10) = 0;
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(base) + 0x14) = 0;
+
+    _mm_store_ss(reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0x20), zero);
+    _mm_store_ss(reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0x1C), zero);
+    _mm_store_ss(reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0x18), zero);
+    _mm_store_ss(reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0x2C), zero);
+    _mm_store_ss(reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0x28), zero);
+    _mm_store_ss(reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0x24), zero);
+    _mm_store_ss(reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0x30), zero);
+    _mm_store_ss(reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0x34), zero);
+    _mm_store_ss(reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0x38), zero);
+    _mm_store_ss(reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0x3C), zero);
+    _mm_store_ss(reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0x40), zero);
+    _mm_store_ss(reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0x44), zero);
+    _mm_store_ss(reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0x48), zero);
+    _mm_store_ss(reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0x4C), zero);
+    _mm_store_ss(reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0x50), zero);
+
+    return 0;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00AE8C80 | Size: 38 bytes | Match: 100.0%
