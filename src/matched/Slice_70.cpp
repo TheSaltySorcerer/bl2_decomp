@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_70 (145 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_70 (148 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1982,6 +1982,30 @@ extern int __cdecl Sub_00966eb0();
 struct _S { int __thiscall Sub_00966eb0(void*); }; struct _H { int pad[36]; int m90; int __thiscall Sub_010acd80(_S* s); }; int __thiscall _H::Sub_010acd80(_S* s) { return s->Sub_00966eb0(&m90); }
 
 // ----------------------------------------------------------------------------
+// Address: 0x010AE100 | Size: 47 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_010AE100(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x98) = 0x17a04d0;
+        *(volatile DWORD*)a1 = 0x180ac98;
+        *(volatile DWORD*)((char*)a1 + 0x98) = 0x180ac7c;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x010AE130 | Size: 47 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_010AE130(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x98) = 0x17a04d0;
+        *(volatile DWORD*)a1 = 0x180ae08;
+        *(volatile DWORD*)((char*)a1 + 0x98) = 0x180adec;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x010AE160 | Size: 27 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 void __cdecl Sub_010AE160(void* a1) {
@@ -2001,6 +2025,18 @@ extern "C" {
 void __cdecl Sub_010AE180(void* a1) {
     if (a1 != 0) {
         Sub_010AB090(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x010AE1A0 | Size: 47 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_010AE1A0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x98) = 0x17a04d0;
+        *(volatile DWORD*)a1 = 0x1824fc8;
+        *(volatile DWORD*)((char*)a1 + 0x98) = 0x1824fb0;
     }
 }
 
