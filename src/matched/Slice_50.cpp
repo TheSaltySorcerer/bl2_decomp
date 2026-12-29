@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_50 (183 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_50 (185 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2024,6 +2024,25 @@ unsigned int* Target_00DA35D0::Sub_00DA35D0(FFrame& Stack, unsigned int* Result)
 struct T_00DA6090 { int val; void Sub_00DA6090(); }; void T_00DA6090::Sub_00DA6090() { val = 24765504; }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00DA60A0 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Dispatcher_00DA60A0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00DA60A0 { void* vtbl; void* Sub_00DA60A0(unsigned char flags); };
+void* Target_00DA60A0::Sub_00DA60A0(unsigned char flags) {
+    vtbl = reinterpret_cast<void*>(0x179e440);
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00DA60A0*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00DA6140 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004AC1D0(...);
@@ -2108,6 +2127,25 @@ int __fastcall Sub_00DA6610(void* this_ptr, void* _edx, unsigned char a1)
 // Address: 0x00DA6640 | Size: 7 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct T_00DA6640 { int val; void Sub_00DA6640(); }; void T_00DA6640::Sub_00DA6640() { val = 24767920; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00DA6650 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Dispatcher_00DA6650 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00DA6650 { void* vtbl; void* Sub_00DA6650(unsigned char flags); };
+void* Target_00DA6650::Sub_00DA6650(unsigned char flags) {
+    vtbl = reinterpret_cast<void*>(0x179edb0);
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00DA6650*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00DA7080 | Size: 35 bytes | Match: 100.0%

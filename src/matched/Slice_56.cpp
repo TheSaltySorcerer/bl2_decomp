@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (125 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (128 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -844,6 +844,25 @@ void __cdecl Sub_00E69740(unsigned int a1, unsigned int a2, unsigned int a3, uns
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00E697A0 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Dispatcher_00E697A0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00E697A0 { void* vtbl; void* Sub_00E697A0(unsigned char flags); };
+void* Target_00E697A0::Sub_00E697A0(unsigned char flags) {
+    vtbl = reinterpret_cast<void*>(0x17ab284);
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00E697A0*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00E69840 | Size: 48 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct FFrame_00E69840 {
@@ -895,6 +914,25 @@ struct Target_00E69E00 {
 void Target_00E69E00::Sub_00E69E00(FFrame& Stack, void* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     (*reinterpret_cast<void(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x3c))[0x1c / 4](reinterpret_cast<unsigned char*>(this) + 0x3c);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E6A700 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Dispatcher_00E6A700 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00E6A700 { void* vtbl; void* Sub_00E6A700(unsigned char flags); };
+void* Target_00E6A700::Sub_00E6A700(unsigned char flags) {
+    vtbl = reinterpret_cast<void*>(0x17bece4);
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00E6A700*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
 }
 
 // ----------------------------------------------------------------------------
@@ -1635,6 +1673,25 @@ struct Sub_00E6D9E0 {
 void* __thiscall Sub_00E6D9E0::f(unsigned char flags) {
     vtbl = 0x017BED44;
     if (flags & 1) (*(V_00E6D9E0**)0x01AD4B48)->v12(this);
+    return this;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E6DCB0 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Dispatcher_00E6DCB0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00E6DCB0 { void* vtbl; void* Sub_00E6DCB0(unsigned char flags); };
+void* Target_00E6DCB0::Sub_00E6DCB0(unsigned char flags) {
+    vtbl = reinterpret_cast<void*>(0x17bed60);
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00E6DCB0*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
     return this;
 }
 

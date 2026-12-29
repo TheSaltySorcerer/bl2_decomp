@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_35 (94 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_35 (96 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -968,6 +968,44 @@ UObject_00942060* __cdecl Sub_00AEE910(UObject_00942060* Src) {
         if (!TargetCls || Src->IsA(TargetCls)) return Src;
     }
     return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AEED00 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Dispatcher_00AEED00 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00AEED00 { void* vtbl; void* Sub_00AEED00(unsigned char flags); };
+void* Target_00AEED00::Sub_00AEED00(unsigned char flags) {
+    vtbl = reinterpret_cast<void*>(0x1901cb0);
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00AEED00*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AEED50 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Dispatcher_00AEED50 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00AEED50 { void* vtbl; void* Sub_00AEED50(unsigned char flags); };
+void* Target_00AEED50::Sub_00AEED50(unsigned char flags) {
+    vtbl = reinterpret_cast<void*>(0x190226c);
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00AEED50*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
 }
 
 // ----------------------------------------------------------------------------

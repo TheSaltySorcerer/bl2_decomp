@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_26 (158 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_26 (160 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2744,6 +2744,25 @@ void __cdecl fn_008C03D0(Node8C03D0* n, Node8C03D0** head) {
 struct T_008C0460 { unsigned char pad[96]; int val; void Sub_008C0460(); }; void T_008C0460::Sub_008C0460() { val = 0; }
 
 // ----------------------------------------------------------------------------
+// Address: 0x008C0920 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Dispatcher_008C0920 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_008C0920 { void* vtbl; void* Sub_008C0920(unsigned char flags); };
+void* Target_008C0920::Sub_008C0920(unsigned char flags) {
+    vtbl = reinterpret_cast<void*>(0x1712e18);
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_008C0920*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x008C0960 | Size: 7 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct T_008C0960 { int val; void Sub_008C0960(); }; void T_008C0960::Sub_008C0960() { val = 24194616; }
@@ -2752,6 +2771,25 @@ struct T_008C0960 { int val; void Sub_008C0960(); }; void T_008C0960::Sub_008C09
 // Address: 0x008C09B0 | Size: 5 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __stdcall Sub_008C09B0(int a0, int a1, int a2, int a3, int a4, int a5) { return 0; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x008C09C0 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Dispatcher_008C09C0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_008C09C0 { void* vtbl; void* Sub_008C09C0(unsigned char flags); };
+void* Target_008C09C0::Sub_008C09C0(unsigned char flags) {
+    vtbl = reinterpret_cast<void*>(0x1712e38);
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_008C09C0*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x008C0A00 | Size: 80 bytes | Match: 100.0%

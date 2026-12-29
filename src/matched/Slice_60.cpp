@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_60 (70 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_60 (72 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -440,9 +440,47 @@ void __cdecl Sub_00F253C0(void* a1) {
 struct T_00F257B0 { int val; void Sub_00F257B0(); }; void T_00F257B0::Sub_00F257B0() { val = 24994128; }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00F257C0 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Dispatcher_00F257C0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00F257C0 { void* vtbl; void* Sub_00F257C0(unsigned char flags); };
+void* Target_00F257C0::Sub_00F257C0(unsigned char flags) {
+    this->vtbl = reinterpret_cast<void*>(0x17d6150);
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00F257C0*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00F25870 | Size: 7 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct T_00F25870 { int val; void Sub_00F25870(); }; void T_00F25870::Sub_00F25870() { val = 24994208; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F25880 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Dispatcher_00F25880 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00F25880 { void* vtbl; void* Sub_00F25880(unsigned char flags); };
+void* Target_00F25880::Sub_00F25880(unsigned char flags) {
+    vtbl = reinterpret_cast<void*>(0x17d61a0);
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00F25880*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00F25AF0 | Size: 95 bytes | Match: 100.0%

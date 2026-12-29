@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_46 (103 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_46 (106 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -257,6 +257,25 @@ void Target_00D0AC30::Set_00D0AC30(int v) { val = v; }
 struct _P { int a, b; }; struct _H { int m0, m4, m8; int __thiscall Sub_00d0ac40(_P* p); }; int __thiscall _H::Sub_00d0ac40(_P* p) { m4 = p->a; m8 = p->b; return 1; }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00D0ACC0 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Dispatcher_00D0ACC0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00D0ACC0 { void* vtbl; void* Sub_00D0ACC0(unsigned char flags); };
+void* Target_00D0ACC0::Sub_00D0ACC0(unsigned char flags) {
+    vtbl = reinterpret_cast<void*>(0x177fc40);
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00D0ACC0*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00D0B020 | Size: 27 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct FBaseHelper_004ac0c0;
@@ -391,6 +410,25 @@ int __fastcall Sub_00D0BCD0(void* this_ptr, void* _edx)
 extern int __cdecl Sub_004b6bc0();
 
 struct _Item { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual int v7(void*); }; struct _H { int pad[15]; int m3c; void __thiscall Sub_004b6bc0(_Item*); int __thiscall Sub_00d0bda0(_Item* it); }; int __thiscall _H::Sub_00d0bda0(_Item* it) { Sub_004b6bc0(it); return it->v7(&m3c); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D0C1C0 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Dispatcher_00D0C1C0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00D0C1C0 { void* vtbl; void* Sub_00D0C1C0(unsigned char flags); };
+void* Target_00D0C1C0::Sub_00D0C1C0(unsigned char flags) {
+    vtbl = reinterpret_cast<void*>(0x177fa8c);
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00D0C1C0*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00D0C240 | Size: 95 bytes | Match: 100.0%
@@ -833,6 +871,25 @@ int __fastcall Sub_00D11320(void* this_ptr, void* _edx, void* a1) {
     volatile int local_4 = 0;
     Sub_00407f10(esi, _edx, L"DSIdleState");
     return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D11350 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Dispatcher_00D11350 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00D11350 { void* vtbl; void* Sub_00D11350(unsigned char flags); };
+void* Target_00D11350::Sub_00D11350(unsigned char flags) {
+    vtbl = reinterpret_cast<void*>(0x177faa8);
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00D11350*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
 }
 
 // ----------------------------------------------------------------------------

@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_47 (173 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_47 (174 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1987,6 +1987,25 @@ int __stdcall Sub_00D50150(int a0, int a1, int a2) { return 0; }
 // Address: 0x00D506C0 | Size: 7 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct T_00D506C0 { int val; void Sub_00D506C0(); }; void T_00D506C0::Sub_00D506C0() { val = 24708560; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D506D0 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Dispatcher_0017905d0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00D506D0 { void* vtbl; void* Sub_00D506D0(unsigned char flags); };
+void* Target_00D506D0::Sub_00D506D0(unsigned char flags) {
+    vtbl = reinterpret_cast<void*>(0x17905d0);
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_0017905d0*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00D50710 | Size: 94 bytes | Match: 100.0%
