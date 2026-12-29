@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_14 (121 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_14 (122 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -938,6 +938,22 @@ void* Target_0065F3B0::Sub_0065F3B0(unsigned char flags) {
         reinterpret_cast<Dispatcher_0065F3B0*>(g_GlobalObj_19f29a4)->Delete(this);
     }
     return this;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0065FA00 | Size: 62 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00645390(...);
+extern int __cdecl Sub_0065f7b0(...);
+
+struct _H1 { int __thiscall Sub_0065f7b0(void* a1, void* a2, void* a3, void* a4, void* a5); };
+struct _H2 { void __thiscall Sub_00645390(void* a); };
+int __fastcall Sub_0065FA00(void* this_ptr, void* _edx, void* a1, void* a2, void* a3, void* a4, void* a5) {
+    int v1 = reinterpret_cast<_H1*>(this_ptr)->Sub_0065f7b0(a1, a2, a3, a4, a5);
+    if (v1 != 0) {
+        reinterpret_cast<_H2*>(this_ptr)->Sub_00645390(*reinterpret_cast<void**>(reinterpret_cast<char*>(this_ptr) + 0x90));
+    }
+    return v1;
 }
 
 // ----------------------------------------------------------------------------
