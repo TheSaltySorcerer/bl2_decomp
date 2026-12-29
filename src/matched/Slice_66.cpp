@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_66 (183 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_66 (187 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -758,6 +758,18 @@ void __cdecl Sub_00FFFE10(void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00FFFE30 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00FFFE30(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x1671774;
+        *(volatile DWORD*)a1 = 0x17fee18;
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x17fee0c;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00FFFEA0 | Size: 27 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct FBaseHelper_004ac0c0;
@@ -779,6 +791,30 @@ extern "C" {
 void __cdecl Sub_00FFFEC0(void* a1) {
     if (a1 != 0) {
         Sub_00FF92D0(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00FFFEE0 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00FFFEE0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x17a04d0;
+        *(volatile DWORD*)a1 = 0x17ffc48;
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x17ffc2c;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00FFFF10 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00FFFF10(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x17a04d0;
+        *(volatile DWORD*)a1 = 0x17fff28;
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x17fff0c;
     }
 }
 
@@ -3438,6 +3474,18 @@ void __cdecl Sub_01010BC0(void* a1) {
     if (a1 != 0) {
         reinterpret_cast<FBaseHelper_004ac0c0_Internal*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x1808fd0;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01010BE0 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_01010BE0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x166bf28;
+        *(volatile DWORD*)a1 = 0x18091a0;
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x180916c;
     }
 }
 
