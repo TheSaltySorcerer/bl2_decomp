@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_48 (223 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_48 (225 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -4154,6 +4154,48 @@ void __fastcall Sub_00D6C880(void* self, void* _edx, FFrame_00D6C880* Stack, DWO
         return;
     }
     *Result = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x94);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D6C8C0 | Size: 63 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00D6C8C0 {
+    void* vtbl;
+    unsigned char pad[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+void __fastcall Sub_00D6C8C0(void* self, void* _edx, FFrame_00D6C8C0* Stack, DWORD* Result) {
+    Stack->Code++;
+    if (*Stack->Code == 0x41) {
+        Stack->Step(Stack->Object, 0);
+        *Result = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0xbc);
+        return;
+    }
+    *Result = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0xbc);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D6C900 | Size: 63 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00D6C900 {
+    void* vtbl;
+    unsigned char pad[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+void __fastcall Sub_00D6C900(void* self, void* _edx, FFrame_00D6C900* Stack, DWORD* Result) {
+    Stack->Code++;
+    if (*Stack->Code == 0x41) {
+        Stack->Step(Stack->Object, 0);
+        *Result = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0xc8);
+        return;
+    }
+    *Result = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0xc8);
 }
 
 // ----------------------------------------------------------------------------
