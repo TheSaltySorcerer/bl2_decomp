@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_42 (159 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_42 (163 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -583,6 +583,54 @@ int __fastcall Sub_00C49A30(void* this_ptr, void* _edx) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00C4A1C0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_c41930(...);
+
+struct Dispatcher_00C4A1C0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00C4A1C0 {
+    void Sub_c41930();
+    void* Sub_00C4A1C0(unsigned char flags);
+};
+void* Target_00C4A1C0::Sub_00C4A1C0(unsigned char flags) {
+    Sub_c41930();
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00C4A1C0*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C4CC10 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_c45f40(...);
+
+struct Dispatcher_00C4CC10 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00C4CC10 {
+    void Sub_c45f40();
+    void* Sub_00C4CC10(unsigned char flags);
+};
+void* Target_00C4CC10::Sub_00C4CC10(unsigned char flags) {
+    Sub_c45f40();
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00C4CC10*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00C4CC50 | Size: 59 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00c45f40();
@@ -784,6 +832,30 @@ Target_010FC1F0* Target_010FC1F0::Sub_00C4FD20(char flags) {
         if (!g_GMalloc) GMalloc_Init();
         typedef void (__thiscall *tFree_010FC1F0)(void*, void*);
         ((tFree_010FC1F0)(*g_GMalloc)[3])(g_GMalloc, this);
+    }
+    return this;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C50B80 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_c1ada0(...);
+
+struct Dispatcher_00C50B80 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00C50B80 {
+    void Sub_c1ada0();
+    void* Sub_00C50B80(unsigned char flags);
+};
+void* Target_00C50B80::Sub_00C50B80(unsigned char flags) {
+    Sub_c1ada0();
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00C50B80*>(g_GlobalObj_19f29a4)->Delete(this);
     }
     return this;
 }
@@ -1520,6 +1592,30 @@ void Sub_00C5E170() {
         Sub_c00e20();
     }
     Sub_453830(g_Dword_1abd680, g_Dword_1abdd78, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C5F2D0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_c2bcb0(...);
+
+struct Dispatcher_00C5F2D0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00C5F2D0 {
+    void Sub_c2bcb0();
+    void* Sub_00C5F2D0(unsigned char flags);
+};
+void* Target_00C5F2D0::Sub_00C5F2D0(unsigned char flags) {
+    Sub_c2bcb0();
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00C5F2D0*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
 }
 
 // ----------------------------------------------------------------------------
