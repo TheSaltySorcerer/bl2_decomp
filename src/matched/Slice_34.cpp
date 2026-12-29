@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_34 (98 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_34 (104 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -540,6 +540,75 @@ extern "C" {
 void __cdecl Sub_00AABC60(void* a1) {
     if (a1 != 0) {
         Sub_00AA7B50(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AABC80 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_aa7b50(...);
+
+struct Target_00AABC80 {
+    void Sub_aa7b50();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_00AABC80(Target_00AABC80* a1) {
+    if (a1) {
+        a1->Sub_aa7b50();
+        a1->vtbl = 0x173a5e0;
+        a1->f_3c = 0x173a5a8;
+        a1->f_40 = 0x173a5a0;
+        a1->f_44 = 0x173a57c;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AABCB0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_aa7b50(...);
+
+struct Target_00AABCB0 {
+    void Sub_aa7b50();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_00AABCB0(Target_00AABCB0* a1) {
+    if (a1) {
+        a1->Sub_aa7b50();
+        a1->vtbl = 0x173aa80;
+        a1->f_3c = 0x173aa48;
+        a1->f_40 = 0x173aa40;
+        a1->f_44 = 0x173aa1c;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AABCE0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_aa7b50(...);
+
+struct Target_00AABCE0 {
+    void Sub_aa7b50();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_00AABCE0(Target_00AABCE0* a1) {
+    if (a1) {
+        a1->Sub_aa7b50();
+        a1->vtbl = 0x173af20;
+        a1->f_3c = 0x173aeec;
+        a1->f_40 = 0x173aee4;
+        a1->f_44 = 0x173aec0;
     }
 }
 
@@ -1487,6 +1556,52 @@ int __fastcall Sub_00ACC6E0(void* this_ptr, void* _edx, DWORD a1)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00ACC7A0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_850620(...);
+
+struct Target_00ACC7A0 {
+    void Sub_850620();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_00ACC7A0(Target_00ACC7A0* a1) {
+    if (a1) {
+        a1->Sub_850620();
+        a1->vtbl = 0x173d2d8;
+        a1->f_3c = 0x173d2a4;
+        a1->f_40 = 0x173d29c;
+        a1->f_44 = 0x173d278;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00ACC7D0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_850620(...);
+
+struct Target_00ACC7D0 {
+    void Sub_850620();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_00ACC7D0(Target_00ACC7D0* a1) {
+    if (a1) {
+        a1->Sub_850620();
+        a1->vtbl = 0x173d778;
+        a1->f_3c = 0x173d744;
+        a1->f_40 = 0x173d73c;
+        a1->f_44 = 0x173d718;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00ACC830 | Size: 18 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern "C" {
@@ -1496,6 +1611,29 @@ extern "C" {
 void __cdecl Sub_00ACC830(void* a1) {
     if (a1 != 0) {
         Sub_00AC9D80(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00ACC850 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_ac9010(...);
+
+struct Target_00ACC850 {
+    void Sub_ac9010();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_00ACC850(Target_00ACC850* a1) {
+    if (a1) {
+        a1->Sub_ac9010();
+        a1->vtbl = 0x173e558;
+        a1->f_3c = 0x173e520;
+        a1->f_40 = 0x173e518;
+        a1->f_44 = 0x173e4f4;
     }
 }
 
