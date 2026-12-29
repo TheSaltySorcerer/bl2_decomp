@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_22 (647 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_22 (648 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -11554,6 +11554,26 @@ void __cdecl Sub_007AA3A0() {
     int ecx = *reinterpret_cast<int*>(0x1a82ba0);
 
     Sub_00453830(ecx, eax, esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007AA400 | Size: 61 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+typedef unsigned long DWORD;
+struct C {
+    DWORD* data;
+    int count;
+    int Find(DWORD* key, int* out);
+};
+int C::Find(DWORD* key, int* out) {
+    DWORD* end = data + count;
+    for (DWORD* p = data; p < end; ++p) {
+        if (*p == *key) {
+            *out = (int)(p - data);
+            return 1;
+        }
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------

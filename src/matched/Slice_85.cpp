@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (272 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (273 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2062,6 +2062,28 @@ void __fastcall Sub_01419C40(void* this_ptr, void* _edx) {
 // Address: 0x0141B8E0 | Size: 6 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __stdcall Sub_0141B8E0() { return 1652404175; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x01420D50 | Size: 52 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct S {
+    int f0, f4, f8, fc, f10;
+    volatile unsigned char f14, f15;
+    int f18;
+    volatile unsigned char f1c, f1d;
+    int f20;
+    volatile unsigned char f24, f25;
+    int f28;
+    volatile unsigned char f2c, f2d;
+};
+int __fastcall Sub_01420D50(S* this_ptr, void* _edx) {
+    this_ptr->f0 = 0; this_ptr->f4 = 0; this_ptr->f8 = 0; this_ptr->fc = 0; this_ptr->f10 = 0;
+    this_ptr->f14 = 0; this_ptr->f15 = 0; this_ptr->f18 = 0;
+    this_ptr->f1c = 0; this_ptr->f1d = 0; this_ptr->f20 = 0;
+    this_ptr->f24 = 0; this_ptr->f25 = 0; this_ptr->f28 = 0;
+    this_ptr->f2c = 0; this_ptr->f2d = 0;
+    return reinterpret_cast<int>(this_ptr);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x014238C0 | Size: 9 bytes | Match: 100.0%

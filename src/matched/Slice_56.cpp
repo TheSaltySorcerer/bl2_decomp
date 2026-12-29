@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (105 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (108 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -800,6 +800,25 @@ int __cdecl Sub_00E698B0()
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00E69E00 | Size: 47 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame {
+    void* vtbl;
+    unsigned char pad1[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+struct Target_00E69E00 {
+    unsigned char pad[0x3c];
+    void Sub_00E69E00(FFrame& Stack, void* Result);
+};
+void Target_00E69E00::Sub_00E69E00(FFrame& Stack, void* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    (*reinterpret_cast<void(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x3c))[0x1c / 4](reinterpret_cast<unsigned char*>(this) + 0x3c);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00E6A760 | Size: 53 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 void* __cdecl GMalloc_Init();
@@ -1231,6 +1250,38 @@ int __stdcall Sub_00E6D0D0() { return 24901036; }
 // Address: 0x00E6D0E0 | Size: 6 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __stdcall Sub_00E6D0E0() { return 24901112; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E6D1F0 | Size: 63 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame {
+    void* vtbl;
+    unsigned char pad1[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+extern unsigned int g_Dword_01aaa844;
+void __stdcall Sub_00E6D1F0(FFrame& Stack, unsigned int* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = g_Dword_01aaa844 ? *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(g_Dword_01aaa844) + 0x498) : 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E6D290 | Size: 63 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame {
+    void* vtbl;
+    unsigned char pad1[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+extern unsigned int g_Dword_01ac6438;
+void __stdcall Sub_00E6D290(FFrame& Stack, unsigned int* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = g_Dword_01ac6438 ? *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(g_Dword_01ac6438) + 0x2a4) : 0;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00E6D900 | Size: 27 bytes | Match: 100.0%
