@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_22 (649 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_22 (654 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -4181,6 +4181,26 @@ void Target_00798DD0::Sub_00798DD0(FFrame_00798DD0& Stack, void* Result) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0079FB60 | Size: 71 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_8c1400(...);
+
+struct Base {};
+struct FVec3 : Base { float X, Y, Z; };
+struct FFrame { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_0079FB60 {
+    FVec3* Sub_0079FB60(FFrame& Stack, FVec3* Result);
+    FVec3* Sub_8c1400(FVec3* tmp);
+};
+FVec3* Target_0079FB60::Sub_0079FB60(FFrame& Stack, FVec3* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    FVec3 tmp;
+    FVec3* r = Sub_8c1400(&tmp);
+    Result->X = r->X; Result->Y = r->Y; Result->Z = r->Z;
+    return r;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x007A0570 | Size: 84 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00583770(...);
@@ -4216,6 +4236,26 @@ struct Target_007A05D0 {
 void Target_007A05D0::Sub_007A05D0(FFrame_007A05D0& Stack, void* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     *(INT*)Result = Target_007A05D0::Impl_007A05D0();
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007A0600 | Size: 71 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_8c81e0(...);
+
+struct Base {};
+struct FVec3 : Base { float X, Y, Z; };
+struct FFrame { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_007A0600 {
+    FVec3* Sub_007A0600(FFrame& Stack, FVec3* Result);
+    FVec3* Sub_8c81e0(FVec3* tmp);
+};
+FVec3* Target_007A0600::Sub_007A0600(FFrame& Stack, FVec3* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    FVec3 tmp;
+    FVec3* r = Sub_8c81e0(&tmp);
+    Result->X = r->X; Result->Y = r->Y; Result->Z = r->Z;
+    return r;
 }
 
 // ----------------------------------------------------------------------------
@@ -11547,6 +11587,66 @@ struct Obj_7A8 {
 __declspec(noinline) void __thiscall Obj_7A8::Sub_007A8500(Vec3_7A8* a, Vec3_7A8* b) {
     a->x = v.x; a->y = v.y; a->z = v.z;
     b->x = v.x; b->y = v.y; b->z = v.z;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007A98C0 | Size: 71 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_ae93d0(...);
+
+struct Base {};
+struct FVec3 : Base { float X, Y, Z; };
+struct FFrame { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_007A98C0 {
+    FVec3* Sub_007A98C0(FFrame& Stack, FVec3* Result);
+    FVec3* Sub_ae93d0(FVec3* tmp);
+};
+FVec3* Target_007A98C0::Sub_007A98C0(FFrame& Stack, FVec3* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    FVec3 tmp;
+    FVec3* r = Sub_ae93d0(&tmp);
+    Result->X = r->X; Result->Y = r->Y; Result->Z = r->Z;
+    return r;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007A9910 | Size: 71 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_ae9450(...);
+
+struct Base {};
+struct FVec3 : Base { float X, Y, Z; };
+struct FFrame { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_007A9910 {
+    FVec3* Sub_007A9910(FFrame& Stack, FVec3* Result);
+    FVec3* Sub_ae9450(FVec3* tmp);
+};
+FVec3* Target_007A9910::Sub_007A9910(FFrame& Stack, FVec3* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    FVec3 tmp;
+    FVec3* r = Sub_ae9450(&tmp);
+    Result->X = r->X; Result->Y = r->Y; Result->Z = r->Z;
+    return r;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007A9B60 | Size: 71 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_ae4390(...);
+
+struct Base {};
+struct FVec3 : Base { float X, Y, Z; };
+struct FFrame { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_007A9B60 {
+    FVec3* Sub_007A9B60(FFrame& Stack, FVec3* Result);
+    FVec3* Sub_ae4390(FVec3* tmp);
+};
+FVec3* Target_007A9B60::Sub_007A9B60(FFrame& Stack, FVec3* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    FVec3 tmp;
+    FVec3* r = Sub_ae4390(&tmp);
+    Result->X = r->X; Result->Y = r->Y; Result->Z = r->Z;
+    return r;
 }
 
 // ----------------------------------------------------------------------------

@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_29 (101 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_29 (102 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -154,6 +154,26 @@ void __cdecl Sub_00970510() {
 extern int __cdecl Sub_0096fa30();
 
 int __cdecl Sub_0096fa30(int); struct _H { int pad[61]; int mf4; void __thiscall Sub_00970790(int a); }; void __thiscall _H::Sub_00970790(int a) { int r = Sub_0096fa30(a); if (r) mf4 = r; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00972A90 | Size: 71 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_972910(...);
+
+struct Base {};
+struct FVec3 : Base { float X, Y, Z; };
+struct FFrame { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_00972A90 {
+    FVec3* Sub_00972A90(FFrame& Stack, FVec3* Result);
+    FVec3* Sub_972910(FVec3* tmp);
+};
+FVec3* Target_00972A90::Sub_00972A90(FFrame& Stack, FVec3* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    FVec3 tmp;
+    FVec3* r = Sub_972910(&tmp);
+    Result->X = r->X; Result->Y = r->Y; Result->Z = r->Z;
+    return r;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00972E80 | Size: 57 bytes | Match: 100.0%

@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_47 (122 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_47 (124 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1437,6 +1437,46 @@ struct Target_00D50830 {
 void Target_00D50830::Sub_00D50830(FFrame_00D50830& Stack, void* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     (*reinterpret_cast<void(__thiscall***)(void*)>(this))[0x190 / 4](this);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D510D0 | Size: 71 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_dd88e0(...);
+
+struct Base {};
+struct FVec3 : Base { float X, Y, Z; };
+struct FFrame { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_00D510D0 {
+    FVec3* Sub_00D510D0(FFrame& Stack, FVec3* Result);
+    FVec3* Sub_dd88e0(FVec3* tmp);
+};
+FVec3* Target_00D510D0::Sub_00D510D0(FFrame& Stack, FVec3* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    FVec3 tmp;
+    FVec3* r = Sub_dd88e0(&tmp);
+    Result->X = r->X; Result->Y = r->Y; Result->Z = r->Z;
+    return r;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D51120 | Size: 71 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00dd8900(...);
+
+struct Base {};
+struct FVec3 : Base { float X, Y, Z; };
+struct FFrame { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_00D51120 {
+    FVec3* Sub_00D51120(FFrame& Stack, FVec3* Result);
+    FVec3* Sub_00dd8900(FVec3* tmp);
+};
+FVec3* Target_00D51120::Sub_00D51120(FFrame& Stack, FVec3* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    FVec3 tmp;
+    FVec3* r = Sub_00dd8900(&tmp);
+    Result->X = r->X; Result->Y = r->Y; Result->Z = r->Z;
+    return r;
 }
 
 // ----------------------------------------------------------------------------
