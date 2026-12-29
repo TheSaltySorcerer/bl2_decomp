@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (285 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (286 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1802,6 +1802,32 @@ int __fastcall Sub_013B49D0(void* this_ptr, void* _edx)
         return 1;
     }
     return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x013BE820 | Size: 59 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_013bb810(...);
+
+struct H13bb810 { void __thiscall Sub_013bb810(int); };
+struct V12_013bd350 { int a, b, c; V12_013bd350(const V12_013bd350&); };
+struct VTbl_013BE820 {
+    virtual void f00(); virtual void f01(); virtual void f02(); virtual void f03();
+    virtual void f04(); virtual void f05(); virtual void f06(); virtual void f07();
+    virtual void f08(); virtual void f09(); virtual void f0a(); virtual void f0b();
+    virtual void Target(V12_013bd350 v);
+};
+struct P_013BE820 { char pad0[4]; int f4; char pad1[5]; unsigned char fd; };
+struct S_013BE820 { char pad[0xac]; P_013BE820* p; };
+void __fastcall Sub_013BE820(void* this_ptr, void* _edx) {
+    S_013BE820* s = reinterpret_cast<S_013BE820*>(this_ptr);
+    P_013BE820* p = s->p;
+    if (p != 0) {
+        if (p->fd != 0) {
+            reinterpret_cast<H13bb810*>(p)->Sub_013bb810(p->f4 - 1);
+        }
+        reinterpret_cast<VTbl_013BE820*>(this_ptr)->Target(*reinterpret_cast<V12_013bd350*>(s->p));
+    }
 }
 
 // ----------------------------------------------------------------------------
