@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_22 (603 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_22 (605 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -284,6 +284,27 @@ int __cdecl Sub_00799DD0()
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00799F20 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00798DD0 {
+    void* vtbl;
+    unsigned char pad[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_00798DD0 {
+    INT Impl_00798DD0();
+    void Sub_00798DD0(FFrame_00798DD0& Stack, void* Result);
+};
+
+void Target_00798DD0::Sub_00798DD0(FFrame_00798DD0& Stack, void* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *(INT*)Result = Target_00798DD0::Impl_00798DD0();
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00799F80 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_0064a890(...);
@@ -338,6 +359,27 @@ int __cdecl Sub_00799FE0()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0079A080 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00798DD0 {
+    void* vtbl;
+    unsigned char pad[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_00798DD0 {
+    INT Impl_00798DD0();
+    void Sub_00798DD0(FFrame_00798DD0& Stack, void* Result);
+};
+
+void Target_00798DD0::Sub_00798DD0(FFrame_00798DD0& Stack, void* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *(INT*)Result = Target_00798DD0::Impl_00798DD0();
 }
 
 // ----------------------------------------------------------------------------
