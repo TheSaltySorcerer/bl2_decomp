@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_33 (91 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_33 (94 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -229,6 +229,60 @@ extern "C" {
 void __cdecl Sub_00A3C8C0(void* a1) {
     if (a1 != 0) {
         Sub_00A383E0(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00A3C8E0 | Size: 58 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_a383e0(...);
+
+struct _HX_00A3C8E0 { void Sub_a383e0(); };
+void __cdecl Sub_00A3C8E0(void* a1) {
+    if (a1) {
+        reinterpret_cast<_HX_00A3C8E0*>(a1)->Sub_a383e0();
+        volatile DWORD* p = reinterpret_cast<volatile DWORD*>(a1);
+        p[0 / 4] = 0x1736ef8;
+        p[0x3c / 4] = 0x1736ec0;
+        p[0x40 / 4] = 0x1736eb8;
+        p[0x44 / 4] = 0x1736e94;
+        p[0x188 / 4] = 0x1736e80;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00A3C920 | Size: 58 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_a383e0(...);
+
+struct _HX_00A3C920 { void Sub_a383e0(); };
+void __cdecl Sub_00A3C920(void* a1) {
+    if (a1) {
+        reinterpret_cast<_HX_00A3C920*>(a1)->Sub_a383e0();
+        volatile DWORD* p = reinterpret_cast<volatile DWORD*>(a1);
+        p[0 / 4] = 0x17373b8;
+        p[0x3c / 4] = 0x1737380;
+        p[0x40 / 4] = 0x1737378;
+        p[0x44 / 4] = 0x1737354;
+        p[0x188 / 4] = 0x1737340;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00A3C960 | Size: 58 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_a383e0(...);
+
+struct _HX_00A3C960 { void Sub_a383e0(); };
+void __cdecl Sub_00A3C960(void* a1) {
+    if (a1) {
+        reinterpret_cast<_HX_00A3C960*>(a1)->Sub_a383e0();
+        volatile DWORD* p = reinterpret_cast<volatile DWORD*>(a1);
+        p[0 / 4] = 0x1737878;
+        p[0x3c / 4] = 0x1737840;
+        p[0x40 / 4] = 0x1737838;
+        p[0x44 / 4] = 0x1737814;
+        p[0x188 / 4] = 0x1737800;
     }
 }
 

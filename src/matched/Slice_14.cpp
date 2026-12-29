@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_14 (106 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_14 (108 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -398,6 +398,38 @@ int __cdecl Sub_00654C70()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00654CA0 | Size: 69 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Ref { int pad; int ref; };
+struct T { void* vtbl; int f4; Ref* a; Ref* b; unsigned char f10; };
+T* __fastcall Sub_00654CA0(T* self, void* _edx, Ref* p1, Ref* p2, unsigned char f) {
+    self->f4 = 0;
+    self->vtbl = reinterpret_cast<void*>(0x169e7c0);
+    self->a = p1;
+    if (p1) p1->ref++;
+    self->b = p2;
+    if (p2) p2->ref++;
+    self->f10 = f;
+    return self;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00654CF0 | Size: 69 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Ref { int pad; int ref; };
+struct T { void* vtbl; int f4; Ref* a; Ref* b; unsigned long f10; };
+T* __fastcall Sub_00654CF0(T* self, void* _edx, Ref* p1, Ref* p2, unsigned long f) {
+    self->f4 = 0;
+    self->vtbl = reinterpret_cast<void*>(0x169e844);
+    self->a = p1;
+    if (p1) p1->ref++;
+    self->b = p2;
+    if (p2) p2->ref++;
+    self->f10 = f;
+    return self;
 }
 
 // ----------------------------------------------------------------------------

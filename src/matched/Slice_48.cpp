@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_48 (232 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_48 (234 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2421,6 +2421,27 @@ void Target_00D59290::Sub_00D59290(FFrame_00D59290& Stack, void* Result) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00D592D0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00D592D0 {
+    void* vtbl;
+    unsigned char pad1[16];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_00D592D0 {
+    unsigned char pad[392];
+    void Sub_00D592D0(FFrame_00D592D0& Stack, void* Result);
+};
+
+void Target_00D592D0::Sub_00D592D0(FFrame_00D592D0& Stack, void* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    (*reinterpret_cast<void(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x188))[0x1c / 4](reinterpret_cast<unsigned char*>(this) + 0x188);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00D59310 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00df4dc0(...);
@@ -3347,6 +3368,23 @@ struct T_00D61670 { int val; void Sub_00D61670(); }; void T_00D61670::Sub_00D616
 // Address: 0x00D61810 | Size: 35 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct _H { int pad[15]; int m3c, m40, m44; int __thiscall Sub_00d61810(int a); }; int __thiscall _H::Sub_00d61810(int a) { if (!a) return m3c; if (a == 1) return m44; return 0; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D61B30 | Size: 57 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004f3de0(...);
+
+struct Helper { void Sub_004f3de0(void* a, int b); };
+struct T { unsigned char pad[0x3c]; void* f3c; void* f40; };
+int __fastcall Sub_00D61B30(T* self, void* _edx, void* a1, void* a2, void* a3) {
+    void** vtbl = *reinterpret_cast<void***>(self);
+    void* r = reinterpret_cast<void*(__thiscall*)(T*, void*, void*, void*)>(vtbl[0x160 / 4])(self, self->f3c, self->f40, a2);
+    if (r) {
+        reinterpret_cast<Helper*>(r)->Sub_004f3de0(a3, 0);
+        return 1;
+    }
+    return 0;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00D61BB0 | Size: 65 bytes | Match: 100.0%

@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_78 (121 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_78 (125 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2151,6 +2151,67 @@ void __fastcall Sub_0124C1D0(unsigned char* self, void* _edx, unsigned char* Sta
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0124C550 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame {
+    void* vtbl;
+    unsigned char pad1[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+struct Target_0124C550 {
+    unsigned char pad[0x724];
+    void Sub_0124C550(FFrame& Stack, void* Result);
+};
+void Target_0124C550::Sub_0124C550(FFrame& Stack, void* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    (*reinterpret_cast<void(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x724))[8 / 4](reinterpret_cast<unsigned char*>(this) + 0x724);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0124C590 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_0124C590 {
+    void* vtbl;
+    unsigned char pad1[16];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_0124C590 {
+    unsigned char pad[1828];
+    void Sub_0124C590(FFrame_0124C590& Stack, void* Result);
+};
+
+void Target_0124C590::Sub_0124C590(FFrame_0124C590& Stack, void* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    (*reinterpret_cast<void(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x724))[0xc / 4](reinterpret_cast<unsigned char*>(this) + 0x724);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0124C5D0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_0124C5D0 {
+    void* vtbl;
+    unsigned char pad1[16];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_0124C5D0 {
+    unsigned char pad[1828];
+    void Sub_0124C5D0(FFrame_0124C5D0& Stack, void* Result);
+};
+
+void Target_0124C5D0::Sub_0124C5D0(FFrame_0124C5D0& Stack, void* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    (*reinterpret_cast<void(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x724))[0x10 / 4](reinterpret_cast<unsigned char*>(this) + 0x724);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0124C6D0 | Size: 48 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct FFrame_0124C6D0 {
@@ -2248,6 +2309,27 @@ struct Target_0124E040 {
 void Target_0124E040::Sub_0124E040(FFrame_0124E040& Stack, void* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     (*reinterpret_cast<void(__thiscall***)(void*)>(this))[0x688 / 4](this);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0124E9F0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_0124E9F0 {
+    void* vtbl;
+    unsigned char pad1[16];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_0124E9F0 {
+    unsigned char pad[1808];
+    void Sub_0124E9F0(FFrame_0124E9F0& Stack, void* Result);
+};
+
+void Target_0124E9F0::Sub_0124E9F0(FFrame_0124E9F0& Stack, void* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    (*reinterpret_cast<void(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x710))[0x1c / 4](reinterpret_cast<unsigned char*>(this) + 0x710);
 }
 
 // ----------------------------------------------------------------------------
