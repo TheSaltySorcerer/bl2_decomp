@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_47 (175 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_47 (176 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -744,6 +744,32 @@ void __cdecl Sub_00D33A20(void* a1) {
     if (a1) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x17854d0;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D33AC0 | Size: 75 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00d32d20(...);
+extern int __cdecl Sub_00ee7d50(...);
+
+extern int __cdecl Sub_00ee32f0(...);
+struct _H1 { void __thiscall Sub_00d32d20(); };
+struct _H2 { void __thiscall Sub_00ee7d50(void* a); };
+struct T { int a, b; };
+struct S { char pad[0x64]; unsigned int f64; char pad2[0x1d4 - 0x68]; int f1d4; T t; };
+void __fastcall Sub_00D33AC0(void* this_ptr, void* _edx) {
+    S* s = reinterpret_cast<S*>(this_ptr);
+    s->f1d4 = 0;
+    T t; t.a = 0; t.b = 0;
+    s->t = t;
+    if ((s->f64 & 0x200) != 0) {
+        int p = Sub_00ee32f0();
+        if (p) {
+            reinterpret_cast<_H1*>(this_ptr)->Sub_00d32d20();
+            reinterpret_cast<_H2*>(p)->Sub_00ee7d50(this_ptr);
+            s->f64 &= ~0x200u;
+        }
     }
 }
 
