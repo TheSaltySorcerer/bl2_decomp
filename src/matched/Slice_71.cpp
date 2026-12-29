@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_71 (97 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_71 (98 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1328,6 +1328,27 @@ int __fastcall Sub_010FAEB0(void* this_ptr, void* _edx, void* a1) {
     volatile int local_4 = 0;
     Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x1832EC0));
     return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x010FB100 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern DWORD g_GlobalObj_16548b8;
+extern DWORD g_GlobalObj_1665808;
+
+struct _H {
+    void* vt;
+};
+
+float __fastcall Sub_010FB100(void* this_ptr, void* _edx) {
+    typedef unsigned int (__thiscall *Fn48)(void*, int);
+    unsigned int v = ((Fn48)(*(void***)g_GlobalObj_19f29a4)[0x48 / 4])(g_GlobalObj_19f29a4, 0x2d);
+    float f = (float)v;
+    float c = 0.0009765625f;
+    if (v < 0) {
+        f = f + (float)g_GlobalObj_16548b8;
+    }
+    return c * f * c;
 }
 
 // ----------------------------------------------------------------------------
