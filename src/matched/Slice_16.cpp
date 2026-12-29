@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_16 (211 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_16 (212 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2093,6 +2093,25 @@ int __thiscall Sub_00EDB4C0::f(Helper_004065C0* a, void* b) {
     if (m7C) return 1;
     a->Sub_004065C0(L"Error_CouldNotCreateActor_NoLensFlare");
     return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006B8A20 | Size: 47 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004065c0(...);
+
+extern wchar_t wstr_016b4b68[];
+struct H4065c0 { void __thiscall Sub_004065c0(const wchar_t*); };
+struct S { char pad[0x7c]; int f7c; unsigned char f80; };
+int __fastcall Sub_006B8A20(void* this_ptr, void* _edx, void* a1, int a2) {
+    S* s = reinterpret_cast<S*>(this_ptr);
+    int result = 0;
+    if ((s->f7c == 0 && (s->f80 & 1) == 0) || a2 != 0) {
+        reinterpret_cast<H4065c0*>(a1)->Sub_004065c0(wstr_016b4b68);
+    } else {
+        result = 1;
+    }
+    return result;
 }
 
 // ----------------------------------------------------------------------------

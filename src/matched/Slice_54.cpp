@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_54 (111 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_54 (112 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -203,6 +203,20 @@ void __thiscall S::Target(unsigned char* a1, unsigned char* a2) {
 // Address: 0x00E11AB0 | Size: 32 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct _H { int pad[130]; unsigned int m208; void __thiscall Sub_00e11ab0(int* p1, unsigned int* p2); }; void __thiscall _H::Sub_00e11ab0(int* p1, unsigned int* p2) { *p1 = 1; *p2 = (m208 >> 1) & 1; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E11AD0 | Size: 40 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern __m128 xmm_01654b7c;
+struct S { char pad[0x208]; unsigned int flags; };
+void __fastcall Sub_00E11AD0(void* this_ptr, void* _edx, float a) {
+    S* s = reinterpret_cast<S*>(this_ptr);
+    unsigned int v = s->flags;
+    __m128 va = _mm_load_ss(&a);
+    if ((v & 4) == 0 && !_mm_comilt_ss(va, xmm_01654b7c)) {
+        s->flags = v & ~2u;
+    }
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00E11B00 | Size: 23 bytes | Match: 100.0%

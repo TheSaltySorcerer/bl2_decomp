@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_52 (163 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_52 (165 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1652,6 +1652,28 @@ void Sub_00DD7370() {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00DD7510 | Size: 46 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0067fa50(...);
+extern int __cdecl Sub_006b9930(...);
+extern int __cdecl Sub_013ddb00(...);
+
+struct H67 { void* __thiscall Sub_0067fa50(); };
+struct H13 { void* __thiscall Sub_013ddb00(); };
+struct H6b { int __thiscall Sub_006b9930(); };
+int __fastcall Sub_00DD7510(void* this_ptr, void* _edx) {
+    void* o = reinterpret_cast<H67*>(this_ptr)->Sub_0067fa50();
+    if (o) {
+        void* obj = reinterpret_cast<H13*>(o)->Sub_013ddb00();
+        if (obj) {
+            void** vtbl = *reinterpret_cast<void***>(obj);
+            reinterpret_cast<void (__thiscall *)(void*, void*, unsigned int)>(vtbl[0x170 / 4])(obj, this_ptr, 0);
+        }
+    }
+    return reinterpret_cast<H6b*>(this_ptr)->Sub_006b9930();
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00DD75F0 | Size: 95 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern void* g_Dword_1a82ba0;
@@ -2336,6 +2358,22 @@ void __cdecl Sub_00DD9090(void* a1) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x17ab680;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00DD9E30 | Size: 46 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00dd6b10(...);
+
+struct H6b { void __thiscall Sub_00dd6b10(); };
+struct S { char pad[0x6c]; void* f6c; void* f70; void* f74; void* f78; };
+void __fastcall Sub_00DD9E30(void* this_ptr, void* _edx) {
+    S* s = reinterpret_cast<S*>(this_ptr);
+    if (s->f74 && s->f78) {
+        void** vtbl = *reinterpret_cast<void***>(s->f78);
+        reinterpret_cast<void (__thiscall *)(void*, void*, void*, unsigned int)>(vtbl[0x1fc / 4])(s->f78, s->f6c, s->f70, 0);
+    }
+    reinterpret_cast<H6b*>(this_ptr)->Sub_00dd6b10();
 }
 
 // ----------------------------------------------------------------------------
