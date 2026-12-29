@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_49 (104 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_49 (108 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -890,6 +890,81 @@ void __cdecl Sub_00D71820(void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00D71AC0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_1a82ba0;
+extern void* g_Dword_1ac4270;
+extern void* g_Dword_1ac4274;
+extern int __cdecl Sub_4ad730(...);
+extern int __cdecl Sub_4abaf0(...);
+extern int __cdecl Sub_d6e400(...);
+extern int __cdecl Sub_d61930(...);
+extern int __cdecl Sub_453830(...);
+void Sub_00D71AC0() {
+    if (!g_Dword_1a82ba0) {
+        g_Dword_1a82ba0 = reinterpret_cast<void*>(Sub_4ad730(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_4abaf0();
+    }
+    void* core = g_Dword_1a82ba0;
+    if (!g_Dword_1ac4270) {
+        g_Dword_1ac4270 = reinterpret_cast<void*>(Sub_d6e400(reinterpret_cast<const wchar_t*>(0x16ffb0c)));
+        Sub_d61930();
+    }
+    Sub_453830(g_Dword_1ac4270, g_Dword_1ac4274, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D71B20 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_1a82ba0;
+extern void* g_Dword_1ac4270;
+extern void* g_Dword_1ac4278;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00d6e400(...);
+extern int __cdecl Sub_00d61930(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_00D71B20()
+{
+    if (!g_Dword_1a82ba0)
+    {
+        g_Dword_1a82ba0 = reinterpret_cast<void*>(Sub_004ad730(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_004abaf0();
+    }
+    void* core = g_Dword_1a82ba0;
+    if (!g_Dword_1ac4270)
+    {
+        g_Dword_1ac4270 = reinterpret_cast<void*>(Sub_00d6e400(reinterpret_cast<const wchar_t*>(0x16ffb0c)));
+        Sub_00d61930();
+    }
+    Sub_00453830(g_Dword_1ac4270, g_Dword_1ac4278, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D71B80 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_1a82ba0;
+extern void* g_Dword_1ac4270;
+extern void* g_Dword_1ac427c;
+extern int __cdecl Sub_4ad730(...);
+extern int __cdecl Sub_4abaf0(...);
+extern int __cdecl Sub_d6e400(...);
+extern int __cdecl Sub_d61930(...);
+extern int __cdecl Sub_453830(...);
+void Sub_00D71B80() {
+    if (!g_Dword_1a82ba0) {
+        g_Dword_1a82ba0 = reinterpret_cast<void*>(Sub_4ad730(reinterpret_cast<const wchar_t*>(0x1653c4c)));
+        Sub_4abaf0();
+    }
+    void* core = g_Dword_1a82ba0;
+    if (!g_Dword_1ac4270) {
+        g_Dword_1ac4270 = reinterpret_cast<void*>(Sub_d6e400(reinterpret_cast<const wchar_t*>(0x16ffb0c)));
+        Sub_d61930();
+    }
+    Sub_453830(g_Dword_1ac4270, g_Dword_1ac427c, core);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00D71BE0 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -909,6 +984,31 @@ int __fastcall Sub_00D71BE0(void* this_ptr, void* _edx)
     }
 
     return esi != *reinterpret_cast<DWORD*>(0x1ac4270);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D71C20 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ad730(...);
+
+extern void* g_Dword_1a82ba0;
+extern void* g_Dword_1ac4270;
+extern void* g_Dword_1ac4280;
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00d61930(...);
+extern int __cdecl Sub_00d6e400(...);
+extern int __cdecl Sub_00453830(...);
+void Sub_00D71C20() {
+    if (!g_Dword_1a82ba0) {
+        g_Dword_1a82ba0 = reinterpret_cast<void*>(Sub_004ad730(L"Core"));
+        Sub_004abaf0();
+    }
+    void* core = g_Dword_1a82ba0;
+    if (!g_Dword_1ac4270) {
+        g_Dword_1ac4270 = reinterpret_cast<void*>(Sub_00d6e400(L"GearboxFramework"));
+        Sub_00d61930();
+    }
+    Sub_00453830(g_Dword_1ac4270, g_Dword_1ac4280, core);
 }
 
 // ----------------------------------------------------------------------------
