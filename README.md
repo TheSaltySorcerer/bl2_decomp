@@ -14,6 +14,7 @@
 |---:|---|---:|---:|
 | 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 16,719 | 100.0% |
 | 2 | [@TheSaltySorcerer-Aiden](https://github.com/TheSaltySorcerer-Aiden) | 2 | 0.0% |
+| 3 | [@payton-dev](https://github.com/payton-dev) | 1 | 0.0% |
 
 [Full Searchable Leaderboard](https://thesaltysorcerer.github.io/bl2_decomp/leaderboard.html) | [Full Progress Dashboard](docs/PROGRESS.md)
 
