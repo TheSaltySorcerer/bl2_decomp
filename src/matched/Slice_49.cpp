@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_49 (103 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_49 (104 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -990,6 +990,29 @@ struct _Hd739 {
 int __thiscall _Hd739::Sub_00d73990(int idx) {
     if (idx >= 0 && idx < Arr.Num) return Arr(idx).m4;
     return -1;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D75050 | Size: 61 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_00D75050(void* this_ptr, void* _edx)
+{
+    void* esi = this_ptr;
+    if (*reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x14) >= 0x10)
+    {
+        void* gMalloc = *reinterpret_cast<void**>(0x19f29a4);
+        void* edi = *reinterpret_cast<void**>(esi);
+        if (gMalloc == nullptr)
+        {
+            Init_004050f0();
+            gMalloc = *reinterpret_cast<void**>(0x19f29a4);
+        }
+        void** vtbl = *reinterpret_cast<void***>(gMalloc);
+        reinterpret_cast<void(__thiscall*)(void*, void*)>(vtbl[0xc / 4])(gMalloc, edi);
+    }
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x14) = 0xf;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(esi) + 0x10) = 0;
+    *reinterpret_cast<BYTE*>(esi) = 0;
 }
 
 // ----------------------------------------------------------------------------

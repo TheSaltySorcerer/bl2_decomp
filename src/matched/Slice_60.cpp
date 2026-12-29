@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_60 (63 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_60 (64 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -113,6 +113,32 @@ void __cdecl Sub_00F02370()
 // Address: 0x00F02B20 | Size: 22 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 void __cdecl Sub_00f02b20(unsigned char b) { if (*(int*)0x1aca1c4) *(unsigned char*)0x1aca1a6 = b; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F0B1C0 | Size: 62 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_00F0B1C0(void* this_ptr, void* _edx)
+{
+    void** esi = reinterpret_cast<void**>(this_ptr);
+    void* edi = esi[0];
+
+    if (edi != nullptr)
+    {
+        void** gMalloc = *reinterpret_cast<void***>(0x19f29a4);
+        if (gMalloc == nullptr)
+        {
+            Init_004050f0();
+            gMalloc = *reinterpret_cast<void***>(0x19f29a4);
+        }
+
+        void** vtbl = *reinterpret_cast<void***>(gMalloc);
+        reinterpret_cast<void(__thiscall*)(void*, void*)>(vtbl[0xc / 4])(gMalloc, edi);
+    }
+
+    esi[0] = nullptr;
+    esi[1] = nullptr;
+    esi[2] = nullptr;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00F19C80 | Size: 52 bytes | Match: 100.0%
