@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (132 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (133 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1245,6 +1245,25 @@ Pair435* __thiscall Cls435720::Sub_00435720(int a) {
 // Address: 0x004364E0 | Size: 23 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct _Item { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual int v7(void*); }; struct _H { int pad[10]; int m28; int __thiscall Sub_004364e0(_Item* it); }; int __thiscall _H::Sub_004364e0(_Item* it) { return it->v7(&m28); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x004365C0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00436500(...);
+
+struct Dispatcher_004365C0 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void Delete(void* p); };
+struct Target_004365C0 {
+    void Sub_00436500();
+    void* Sub_004365C0(unsigned char flags);
+};
+void* Target_004365C0::Sub_004365C0(unsigned char flags) {
+    Sub_00436500();
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_004365C0*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x0043A470 | Size: 29 bytes | Match: 100.0%
