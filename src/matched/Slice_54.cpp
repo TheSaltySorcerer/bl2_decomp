@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_54 (97 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_54 (99 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -439,6 +439,19 @@ void __cdecl Sub_00E187D0(void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00E18980 | Size: 57 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00E18980(void* a1) {
+    if (a1 != nullptr) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned int*>(a1) = 0x17b39b8;
+        *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(a1) + 0x94) = 0;
+        *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(a1) + 0x98) = 0;
+        *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(a1) + 0x9c) = 0;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00E19230 | Size: 77 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004b73a0();
@@ -562,6 +575,23 @@ int __fastcall Sub_00E19710(void* this_ptr, void* _edx, uint8_t a1)
     }
 
     return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E19740 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00E19740(uint32_t a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        volatile DWORD* p = reinterpret_cast<volatile DWORD*>(a1);
+        p[0 / 4] = 0x17b3e00;
+        p[76 / 4] = 0;
+        p[80 / 4] = 0;
+        p[84 / 4] = 0;
+        p[88 / 4] = 0;
+        p[92 / 4] = 0;
+        p[96 / 4] = 0;
+    }
 }
 
 // ----------------------------------------------------------------------------
