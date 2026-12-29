@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_33 (123 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_33 (124 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1217,6 +1217,30 @@ int __stdcall Sub_00A65E40(int a1) {
     volatile int f = 0;
     reinterpret_cast<_S00A65E40*>(a1)->Sub_00407f10(reinterpret_cast<const wchar_t*>(0x1738d88));
     return a1;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00A6A540 | Size: 107 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00a61610(...);
+extern int __cdecl Sub_00a61b60(...);
+
+struct _A { void __thiscall Sub_00a61b60(void* src); };
+struct _B { void __thiscall Sub_00a61610(void* src); };
+struct Block { unsigned int data[0x20]; };
+void* __fastcall Sub_00A6A540(void* this_ptr, void* _edx, void* a1) {
+    unsigned char* src = reinterpret_cast<unsigned char*>(a1);
+    unsigned char* dst = reinterpret_cast<unsigned char*>(this_ptr);
+    *reinterpret_cast<unsigned int*>(dst) = *reinterpret_cast<unsigned int*>(src);
+    unsigned char* srcBase = src + 0x10;
+    unsigned char* dstBase = dst + 0x10;
+    reinterpret_cast<_A*>(dstBase)->Sub_00a61b60(srcBase);
+    *reinterpret_cast<unsigned int*>(dstBase) = 0x16d8898;
+    *reinterpret_cast<Block*>(reinterpret_cast<BYTE*>(dstBase) + 0x1c4) = *reinterpret_cast<Block*>(reinterpret_cast<BYTE*>(srcBase) + 0x1c4);
+    reinterpret_cast<_B*>(reinterpret_cast<BYTE*>(dstBase) + 0x250)->Sub_00a61610(srcBase + 0x250);
+    *reinterpret_cast<unsigned int*>(dstBase) = 0x1673bb4;
+    *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(dstBase) + 0x250) = 0x1673b90;
+    return this_ptr;
 }
 
 // ----------------------------------------------------------------------------
