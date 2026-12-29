@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_5 (144 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_5 (151 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1187,6 +1187,97 @@ void __cdecl Sub_004D32E0(void* a1) {
         *(volatile unsigned int*)((BYTE*)a1 + 0x5c) = 0;
         *(volatile unsigned int*)((BYTE*)a1 + 0x70) = 0;
         *(volatile unsigned int*)a1 = 0x1666f18;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004D3340 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_004D3340(void* a1) {
+    if (a1 != nullptr) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile unsigned int*)((BYTE*)a1 + 0x40) = 1;
+        *(volatile unsigned int*)((BYTE*)a1 + 0x5c) = 0;
+        *(volatile unsigned int*)((BYTE*)a1 + 0x70) = 0;
+        *(volatile unsigned int*)a1 = 0x1656810;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004D3370 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_004D3370(void* a1) {
+    if (a1 != nullptr) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile unsigned int*)((BYTE*)a1 + 0x40) = 1;
+        *(volatile unsigned int*)((BYTE*)a1 + 0x5c) = 0;
+        *(volatile unsigned int*)((BYTE*)a1 + 0x70) = 0;
+        *(volatile unsigned int*)a1 = 0x16569f8;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004D33A0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_004D33A0(void* a1) {
+    if (a1 != nullptr) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile unsigned int*)((BYTE*)a1 + 0x40) = 1;
+        *(volatile unsigned int*)((BYTE*)a1 + 0x5c) = 0;
+        *(volatile unsigned int*)((BYTE*)a1 + 0x70) = 0;
+        *(volatile unsigned int*)a1 = 0x1667100;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004D33D0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_004D33D0(void* a1) {
+    if (a1 != nullptr) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile unsigned int*)((BYTE*)a1 + 0x40) = 1;
+        *(volatile unsigned int*)((BYTE*)a1 + 0x5c) = 0;
+        *(volatile unsigned int*)((BYTE*)a1 + 0x70) = 0;
+        *(volatile unsigned int*)a1 = 0x16672e8;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004D3400 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_004D3400(void* a1) {
+    if (a1 != nullptr) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile unsigned int*)((BYTE*)a1 + 0x40) = 1;
+        *(volatile unsigned int*)((BYTE*)a1 + 0x5c) = 0;
+        *(volatile unsigned int*)((BYTE*)a1 + 0x70) = 0;
+        *(volatile unsigned int*)a1 = 0x16674d0;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004D3430 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_004D3430(void* a1) {
+    if (a1 != nullptr) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile unsigned int*)((BYTE*)a1 + 0x40) = 1;
+        *(volatile unsigned int*)((BYTE*)a1 + 0x5c) = 0;
+        *(volatile unsigned int*)((BYTE*)a1 + 0x70) = 0;
+        *(volatile unsigned int*)a1 = 0x16676b8;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004D3460 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_004D3460(void* a1) {
+    if (a1 != nullptr) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile unsigned int*)((BYTE*)a1 + 0x40) = 1;
+        *(volatile unsigned int*)((BYTE*)a1 + 0x5c) = 0;
+        *(volatile unsigned int*)((BYTE*)a1 + 0x70) = 0;
+        *(volatile unsigned int*)a1 = 0x16678a0;
     }
 }
 
