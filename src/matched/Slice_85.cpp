@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (286 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (287 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -177,6 +177,37 @@ void __fastcall Sub_012F0B10(void* this_ptr, void* _edx) {
         Sub_0130dbc0(p);
     }
     *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(this_ptr) + 0x8) = 2;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012F9DE0 | Size: 94 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_012ece30(...);
+extern int __cdecl Sub_012f9b70(...);
+extern int __cdecl Sub_012f9cb0(...);
+extern int __cdecl Sub_012f9d40(...);
+
+extern unsigned int g_Dword_019d374c;
+extern void __cdecl Fn_0132b240(unsigned int, void*);
+struct H12f9cb0 { void __thiscall Sub_012f9cb0(unsigned int); };
+struct H12ece30 { void __thiscall Sub_012ece30(); };
+struct H12f9b70 { void __thiscall Sub_012f9b70(); };
+struct H12f9d40 { void __thiscall Sub_012f9d40(void* p); };
+void __fastcall Sub_012F9DE0(void* this_ptr, void* _edx) {
+    char* s = reinterpret_cast<char*>(this_ptr);
+    reinterpret_cast<H12f9cb0*>(this_ptr)->Sub_012f9cb0(0);
+    void* pv = *reinterpret_cast<void**>(s);
+    if (pv != 0) {
+        *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(s) + 4) = pv;
+        Fn_0132b240(g_Dword_019d374c, pv);
+        *reinterpret_cast<void**>(s) = 0;
+        *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(s) + 4) = 0;
+        *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(s) + 8) = 0;
+    }
+    reinterpret_cast<H12ece30*>(reinterpret_cast<BYTE*>(s) + 0xc)->Sub_012ece30();
+    reinterpret_cast<H12f9b70*>(reinterpret_cast<BYTE*>(s) + 0x2c)->Sub_012f9b70();
+    reinterpret_cast<H12f9d40*>(this_ptr)->Sub_012f9d40(s + 0x64);
+    reinterpret_cast<H12f9d40*>(this_ptr)->Sub_012f9d40(s + 0x70);
 }
 
 // ----------------------------------------------------------------------------

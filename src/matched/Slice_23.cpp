@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_23 (90 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_23 (91 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -70,6 +70,35 @@ void Target_7B44C0::Sub_007B44C0(FFrame_7B44C0& Stack, void* Result) {
         Stack.Step(Stack.Object, 0);
     }
     *(INT*)Result = SubObj.Call2(&A, &B, C);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007B4B60 | Size: 96 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00407e70(...);
+
+struct H00407e70 { void __thiscall Sub_00407e70(int arg); };
+struct S {
+    int f0, f4, f8, fc, f10, f14, f18, f1c, f20;
+    char f24[0xc];
+    int f30, f34, f38;
+};
+int __fastcall Sub_007B4B60(void* this_ptr, void* _edx, int a1, int a2, int a3, int a4, int a5, int a6, int a7, int a8, int a9, int a10, int a11, int a12, int a13) {
+    S* s = reinterpret_cast<S*>(this_ptr);
+    s->f0 = a1;
+    s->f4 = a2;
+    s->f8 = a3;
+    s->fc = a4;
+    s->f10 = a5;
+    s->f14 = a6;
+    s->f18 = a7;
+    s->f1c = a8;
+    s->f20 = a9;
+    reinterpret_cast<H00407e70*>(s->f24)->Sub_00407e70(a10);
+    s->f30 = a11;
+    s->f34 = a12;
+    s->f38 = a13;
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------

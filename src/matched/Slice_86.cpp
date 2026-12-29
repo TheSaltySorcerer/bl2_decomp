@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_86 (242 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_86 (243 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2893,6 +2893,33 @@ S* __thiscall S::Target(S* a1) {
         f14.Sub_014F5430(&a1->f14);
     }
     return this;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x014F5630 | Size: 92 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_014edf90(...);
+extern int __cdecl Sub_014ee610(...);
+extern int __cdecl Sub_014ee680(...);
+extern int __cdecl Sub_014efbc0(...);
+extern int __cdecl Sub_014f5140(...);
+
+struct H014edf90 { void __thiscall Sub_014edf90(void* other); };
+struct H014efbc0 { void __thiscall Sub_014efbc0(unsigned int, unsigned int, unsigned int); };
+struct H14ee { H14ee* __thiscall Sub_014ee610(); void* __thiscall Sub_014ee680(); };
+struct H14f5140 { void* __thiscall Sub_014f5140(void*, void*, void*, void*); };
+void __fastcall Sub_014F5630(void* this_ptr, void* _edx, void* a1) {
+    char* s = reinterpret_cast<char*>(this_ptr);
+    char* other = reinterpret_cast<char*>(a1);
+    reinterpret_cast<H014edf90*>(this_ptr)->Sub_014edf90(a1);
+    reinterpret_cast<H014efbc0*>(a1)->Sub_014efbc0(0x1903a00, 0, 0);
+    int temp = *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(s) + 8);
+    int* pfc = reinterpret_cast<int*>(reinterpret_cast<BYTE*>(s) + 0xc);
+    float* pf10 = reinterpret_cast<float*>(reinterpret_cast<BYTE*>(s) + 0x10);
+    reinterpret_cast<H14f5140*>(reinterpret_cast<BYTE*>(s) + 0x14)->Sub_014f5140(
+        reinterpret_cast<H14ee*>(other)->Sub_014ee610()->Sub_014ee610()->Sub_014ee680(),
+        &temp, pfc, pf10);
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(s) + 8) = temp;
 }
 
 // ----------------------------------------------------------------------------

@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_81 (353 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_81 (363 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -96,6 +96,26 @@ void Target_0126CBF0::Sub_0126CBF0(FFrame_0126CBF0& Stack, unsigned int* Result)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0126CC30 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Vec3_0126CC30 { float x; float y; float z; Vec3_0126CC30() {} };
+struct FFrame_0126CC30 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Holder_0126CC30 {
+    virtual void d1();
+    virtual void d2();
+    virtual Vec3_0126CC30 Get();
+};
+struct Target_0126CC30 { unsigned char pad[0x1068]; Holder_0126CC30 holder; void Sub_0126CC30(FFrame_0126CC30& Stack, Vec3_0126CC30* Result); };
+void Target_0126CC30::Sub_0126CC30(FFrame_0126CC30& Stack, Vec3_0126CC30* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Vec3_0126CC30& r = (Vec3_0126CC30&)holder.Get();
+    Result->x = r.x;
+    Result->y = r.y;
+    Result->z = r.z;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0126CC90 | Size: 58 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct FFrame_0126CC90 { void* vtbl; unsigned char pad1[16]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
@@ -106,6 +126,28 @@ struct Target_0126CC90 {
 void Target_0126CC90::Sub_0126CC90(FFrame_0126CC90& Stack, float* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     *Result = (*reinterpret_cast<float(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x1068))[0xc / 4](reinterpret_cast<unsigned char*>(this) + 0x1068);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0126CCD0 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Vec3_0126CCD0 { float x; float y; float z; Vec3_0126CCD0() {} };
+struct FFrame_0126CCD0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Holder_0126CCD0 {
+    virtual void d1();
+    virtual void d2();
+    virtual void d3();
+    virtual void d4();
+    virtual Vec3_0126CCD0 Get();
+};
+struct Target_0126CCD0 { unsigned char pad[0x1068]; Holder_0126CCD0 holder; void Sub_0126CCD0(FFrame_0126CCD0& Stack, Vec3_0126CCD0* Result); };
+void Target_0126CCD0::Sub_0126CCD0(FFrame_0126CCD0& Stack, Vec3_0126CCD0* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Vec3_0126CCD0& r = (Vec3_0126CCD0&)holder.Get();
+    Result->x = r.x;
+    Result->y = r.y;
+    Result->z = r.z;
 }
 
 // ----------------------------------------------------------------------------
@@ -126,6 +168,27 @@ struct Target_0126CE40 {
 void Target_0126CE40::Sub_0126CE40(FFrame_0126CE40& Stack, void* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     (*reinterpret_cast<void(__thiscall***)(void*)>(this))[0x7f4 / 4](this);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0126CE70 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Vec3_0126CE70 { float x; float y; float z; Vec3_0126CE70() {} };
+struct FFrame_0126CE70 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Holder_0126CE70 {
+    virtual void d1();
+    virtual void d2();
+    virtual void d3();
+    virtual Vec3_0126CE70 Get();
+};
+struct Target_0126CE70 { unsigned char pad[0x1064]; Holder_0126CE70 holder; void Sub_0126CE70(FFrame_0126CE70& Stack, Vec3_0126CE70* Result); };
+void Target_0126CE70::Sub_0126CE70(FFrame_0126CE70& Stack, Vec3_0126CE70* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Vec3_0126CE70& r = (Vec3_0126CE70&)holder.Get();
+    Result->x = r.x;
+    Result->y = r.y;
+    Result->z = r.z;
 }
 
 // ----------------------------------------------------------------------------
@@ -609,6 +672,69 @@ void Target_0126D1E0::Sub_0126D1E0(FFrame_0126D1E0& Stack, void* Result) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0126E4B0 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Vec3_0126E4B0 { float x; float y; float z; Vec3_0126E4B0() {} };
+struct FFrame_0126E4B0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Holder_0126E4B0 {
+    virtual void d1();
+    virtual void d2();
+    virtual Vec3_0126E4B0 Get();
+};
+struct Target_0126E4B0 { unsigned char pad[0x1cc]; Holder_0126E4B0 holder; void Sub_0126E4B0(FFrame_0126E4B0& Stack, Vec3_0126E4B0* Result); };
+void Target_0126E4B0::Sub_0126E4B0(FFrame_0126E4B0& Stack, Vec3_0126E4B0* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Vec3_0126E4B0& r = (Vec3_0126E4B0&)holder.Get();
+    Result->x = r.x;
+    Result->y = r.y;
+    Result->z = r.z;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0126E510 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Vec3_0126E510 { float x; float y; float z; Vec3_0126E510() {} };
+struct FFrame_0126E510 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Holder_0126E510 {
+    virtual void d1();
+    virtual void d2();
+    virtual void d3();
+    virtual void d4();
+    virtual Vec3_0126E510 Get();
+};
+struct Target_0126E510 { unsigned char pad[0x1cc]; Holder_0126E510 holder; void Sub_0126E510(FFrame_0126E510& Stack, Vec3_0126E510* Result); };
+void Target_0126E510::Sub_0126E510(FFrame_0126E510& Stack, Vec3_0126E510* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Vec3_0126E510& r = (Vec3_0126E510&)holder.Get();
+    Result->x = r.x;
+    Result->y = r.y;
+    Result->z = r.z;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0126E570 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Vec3_0126E570 { float x; float y; float z; Vec3_0126E570() {} };
+struct FFrame_0126E570 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Holder_0126E570 {
+    virtual void d1();
+    virtual void d2();
+    virtual void d3();
+    virtual Vec3_0126E570 Get();
+};
+struct Target_0126E570 { unsigned char pad[0x1c8]; Holder_0126E570 holder; void Sub_0126E570(FFrame_0126E570& Stack, Vec3_0126E570* Result); };
+void Target_0126E570::Sub_0126E570(FFrame_0126E570& Stack, Vec3_0126E570* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Vec3_0126E570& r = (Vec3_0126E570&)holder.Get();
+    Result->x = r.x;
+    Result->y = r.y;
+    Result->z = r.z;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0126E9D0 | Size: 58 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct FFrame_0126E9D0 { void* vtbl; unsigned char pad1[16]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
@@ -851,6 +977,81 @@ void Target_0126F090::Sub_0126F090(FFrame_0126F090& Stack, unsigned int* Result)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0126F190 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Vec3_0126F190 { float x; float y; float z; Vec3_0126F190() {} };
+struct FFrame_0126F190 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Holder_0126F190 {
+    virtual void d1();
+    virtual void d2();
+    virtual void d3();
+    virtual void d4();
+    virtual void d5();
+    virtual void d6();
+    virtual void d7();
+    virtual void d8();
+    virtual void d9();
+    virtual void d10();
+    virtual void d11();
+    virtual void d12();
+    virtual void d13();
+    virtual void d14();
+    virtual void d15();
+    virtual void d16();
+    virtual void d17();
+    virtual void d18();
+    virtual void d19();
+    virtual Vec3_0126F190 Get();
+};
+struct Target_0126F190 { unsigned char pad[0x204]; Holder_0126F190 holder; void Sub_0126F190(FFrame_0126F190& Stack, Vec3_0126F190* Result); };
+void Target_0126F190::Sub_0126F190(FFrame_0126F190& Stack, Vec3_0126F190* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Vec3_0126F190& r = (Vec3_0126F190&)holder.Get();
+    Result->x = r.x;
+    Result->y = r.y;
+    Result->z = r.z;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0126F1F0 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Vec3_0126F1F0 { float x; float y; float z; Vec3_0126F1F0() {} };
+struct FFrame_0126F1F0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Holder_0126F1F0 {
+    virtual void d1();
+    virtual void d2();
+    virtual void d3();
+    virtual void d4();
+    virtual void d5();
+    virtual void d6();
+    virtual void d7();
+    virtual void d8();
+    virtual void d9();
+    virtual void d10();
+    virtual void d11();
+    virtual void d12();
+    virtual void d13();
+    virtual void d14();
+    virtual void d15();
+    virtual void d16();
+    virtual void d17();
+    virtual void d18();
+    virtual void d19();
+    virtual void d20();
+    virtual Vec3_0126F1F0 Get();
+};
+struct Target_0126F1F0 { unsigned char pad[0x204]; Holder_0126F1F0 holder; void Sub_0126F1F0(FFrame_0126F1F0& Stack, Vec3_0126F1F0* Result); };
+void Target_0126F1F0::Sub_0126F1F0(FFrame_0126F1F0& Stack, Vec3_0126F1F0* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Vec3_0126F1F0& r = (Vec3_0126F1F0&)holder.Get();
+    Result->x = r.x;
+    Result->y = r.y;
+    Result->z = r.z;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0126F250 | Size: 58 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct FFrame_0126F250 { void* vtbl; unsigned char pad1[16]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
@@ -926,6 +1127,51 @@ struct Target_0126F400 {
 void Target_0126F400::Sub_0126F400(FFrame_0126F400& Stack, unsigned int* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     *Result = (*reinterpret_cast<unsigned int(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x204))[0x68 / 4](reinterpret_cast<unsigned char*>(this) + 0x204);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0126F440 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Vec3_0126F440 { float x; float y; float z; Vec3_0126F440() {} };
+struct FFrame_0126F440 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Holder_0126F440 {
+    virtual void d1();
+    virtual void d2();
+    virtual void d3();
+    virtual void d4();
+    virtual void d5();
+    virtual void d6();
+    virtual void d7();
+    virtual void d8();
+    virtual void d9();
+    virtual void d10();
+    virtual void d11();
+    virtual void d12();
+    virtual void d13();
+    virtual void d14();
+    virtual void d15();
+    virtual void d16();
+    virtual void d17();
+    virtual void d18();
+    virtual void d19();
+    virtual void d20();
+    virtual void d21();
+    virtual void d22();
+    virtual void d23();
+    virtual void d24();
+    virtual void d25();
+    virtual void d26();
+    virtual void d27();
+    virtual Vec3_0126F440 Get();
+};
+struct Target_0126F440 { unsigned char pad[0x204]; Holder_0126F440 holder; void Sub_0126F440(FFrame_0126F440& Stack, Vec3_0126F440* Result); };
+void Target_0126F440::Sub_0126F440(FFrame_0126F440& Stack, Vec3_0126F440* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Vec3_0126F440& r = (Vec3_0126F440&)holder.Get();
+    Result->x = r.x;
+    Result->y = r.y;
+    Result->z = r.z;
 }
 
 // ----------------------------------------------------------------------------
@@ -1026,6 +1272,29 @@ struct Target_01270090 {
 void Target_01270090::Sub_01270090(FFrame_01270090& Stack, unsigned char* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     *Result = (*reinterpret_cast<unsigned char(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x200))[0x10 / 4](reinterpret_cast<unsigned char*>(this) + 0x200);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012700D0 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Vec3_012700D0 { float x; float y; float z; Vec3_012700D0() {} };
+struct FFrame_012700D0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Holder_012700D0 {
+    virtual void d1();
+    virtual void d2();
+    virtual void d3();
+    virtual void d4();
+    virtual void d5();
+    virtual Vec3_012700D0 Get();
+};
+struct Target_012700D0 { unsigned char pad[0x200]; Holder_012700D0 holder; void Sub_012700D0(FFrame_012700D0& Stack, Vec3_012700D0* Result); };
+void Target_012700D0::Sub_012700D0(FFrame_012700D0& Stack, Vec3_012700D0* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Vec3_012700D0& r = (Vec3_012700D0&)holder.Get();
+    Result->x = r.x;
+    Result->y = r.y;
+    Result->z = r.z;
 }
 
 // ----------------------------------------------------------------------------
