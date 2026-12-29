@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_78 (125 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_78 (127 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -246,6 +246,16 @@ int __cdecl Sub_01241050()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012422D0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_012422D0 { void* vtbl; unsigned char pad1[16]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_012422D0 { void Sub_012422D0(FFrame_012422D0& Stack, unsigned char* Result); };
+void Target_012422D0::Sub_012422D0(FFrame_012422D0& Stack, unsigned char* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = (*reinterpret_cast<unsigned char(__thiscall***)(void*)>(this))[0x150 / 4](this);
 }
 
 // ----------------------------------------------------------------------------
@@ -770,6 +780,16 @@ void Target_01243D90::Sub_01243D90(FFrame_01243D90& Stack, void* Result) {
         Stack.Step(Stack.Object, 0);
     }
     *(INT*)Result = Target_01243D90::Impl_01243D90();
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012445B0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_012445B0 { void* vtbl; unsigned char pad1[16]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_012445B0 { void Sub_012445B0(FFrame_012445B0& Stack, unsigned int* Result); };
+void Target_012445B0::Sub_012445B0(FFrame_012445B0& Stack, unsigned int* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = (*reinterpret_cast<unsigned int(__thiscall***)(void*)>(this))[0x4bc / 4](this);
 }
 
 // ----------------------------------------------------------------------------
