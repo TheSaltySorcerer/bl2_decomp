@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (279 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (280 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2497,6 +2497,35 @@ int __fastcall Sub_014A0A70(void* this_ptr, void* _edx) {
     *(DWORD*)((BYTE*)this_ptr + 0x44) = 0;
     *(DWORD*)((BYTE*)this_ptr + 0x50) = 0;
     return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x014A7510 | Size: 102 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern float g_Float_018fc758;
+extern float g_Float_018fc754;
+void __fastcall Sub_014A7510(void* this_ptr, void* _edx) {
+    char* base = reinterpret_cast<char*>(this_ptr);
+    float f_val1 = g_Float_018fc758;
+    *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0xe0) = f_val1;
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(base) + 0x30) = 0;
+    *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0xe4) = f_val1;
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(base) + 0x40) = 0;
+    float f_val2 = g_Float_018fc754;
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(base) + 0x50) = 0;
+    *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0xe8) = f_val2;
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(base) + 0x60) = 0;
+    *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(base) + 0xec) = f_val2;
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(base) + 0x74) = 0;
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(base) + 0x7c) = 0;
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(base) + 0x104) = 0;
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(base) + 0x154) = 0;
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(base) + 0x164) = 0;
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(base) + 0x174) = 0;
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(base) + 0x184) = 0;
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(base) + 0xd8) = 0;
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(base) + 0xdc) = 0;
+    *reinterpret_cast<unsigned char*>(reinterpret_cast<BYTE*>(base) + 8) = 0;
 }
 
 // ----------------------------------------------------------------------------
