@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_9 (114 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_9 (115 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1440,6 +1440,25 @@ struct _H005E37E0 { void __thiscall Sub_005E37E0(int a); };
 void __thiscall _H005E37E0::Sub_005E37E0(int a) {
     BYTE* p = *reinterpret_cast<BYTE**>(reinterpret_cast<BYTE*>(this) + 0x300);
     if (p) reinterpret_cast<_T005E37E0*>(p)->Sub_0064eea0(a);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x005E3A40 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_005E3A40(void* this_ptr, void* _edx, void* a1)
+{
+    unsigned char* p_this = reinterpret_cast<unsigned char*>(this_ptr);
+    unsigned int val_8 = *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p_this) + 8);
+    unsigned int val_4 = *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p_this) + 4);
+    
+    unsigned int calc_edx = (val_8 + (val_8 * 4)) << 4;
+    unsigned int calc_eax = (val_4 + (val_4 * 4)) << 4;
+    
+    void** vtbl = *reinterpret_cast<void***>(a1);
+    void* method = vtbl[5];
+    
+    typedef void (__thiscall* FnType)(void*, unsigned int, unsigned int);
+    reinterpret_cast<FnType>(method)(a1, calc_eax, calc_edx);
 }
 
 // ----------------------------------------------------------------------------

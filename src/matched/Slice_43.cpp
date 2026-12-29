@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_43 (128 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_43 (131 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -383,6 +383,29 @@ extern "C" {
 void __cdecl Sub_00C74170(void* a1) {
     if (a1 != 0) {
         Sub_00C71370(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C74190 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_c71370(...);
+
+struct Target_00C74190 {
+    void Sub_c71370();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_00C74190(Target_00C74190* a1) {
+    if (a1) {
+        a1->Sub_c71370();
+        a1->vtbl = 0x1769840;
+        a1->f_3c = 0x1769808;
+        a1->f_40 = 0x1769800;
+        a1->f_44 = 0x17697dc;
     }
 }
 
@@ -1893,6 +1916,52 @@ void __cdecl Sub_00CADD70(void* a1) {
     if (a1) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x1770610;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00CAF6A0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_5f9340(...);
+
+struct Target_00CAF6A0 {
+    void Sub_5f9340();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_00CAF6A0(Target_00CAF6A0* a1) {
+    if (a1) {
+        a1->Sub_5f9340();
+        a1->vtbl = 0x1770828;
+        a1->f_3c = 0x17707f4;
+        a1->f_40 = 0x17707ec;
+        a1->f_44 = 0x17707c8;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00CAF6D0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_aa7b50(...);
+
+struct Target_00CAF6D0 {
+    void Sub_aa7b50();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_00CAF6D0(Target_00CAF6D0* a1) {
+    if (a1) {
+        a1->Sub_aa7b50();
+        a1->vtbl = 0x1770ce0;
+        a1->f_3c = 0x1770ca8;
+        a1->f_40 = 0x1770ca0;
+        a1->f_44 = 0x1770c7c;
     }
 }
 

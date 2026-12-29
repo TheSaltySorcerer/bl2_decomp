@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_45 (107 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_45 (109 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -796,6 +796,29 @@ void __cdecl Sub_00CF1A20(void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00CF1A40 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_cef1e0(...);
+
+struct Target_00CF1A40 {
+    void Sub_cef1e0();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_00CF1A40(Target_00CF1A40* a1) {
+    if (a1) {
+        a1->Sub_cef1e0();
+        a1->vtbl = 0x1779f08;
+        a1->f_3c = 0x1779ed0;
+        a1->f_40 = 0x1779ec8;
+        a1->f_44 = 0x1779ea4;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00CF1A70 | Size: 18 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern "C" {
@@ -1529,6 +1552,29 @@ int __fastcall Sub_00CFC610(void* this_ptr, void* _edx, int a1)
         Sub_004ac1d0(this_ptr, 0x488);
     }
     return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00CFC640 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_ac9010(...);
+
+struct Target_00CFC640 {
+    void Sub_ac9010();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_00CFC640(Target_00CFC640* a1) {
+    if (a1) {
+        a1->Sub_ac9010();
+        a1->vtbl = 0x177db78;
+        a1->f_3c = 0x177db44;
+        a1->f_40 = 0x177db3c;
+        a1->f_44 = 0x177db18;
+    }
 }
 
 // ----------------------------------------------------------------------------
