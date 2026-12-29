@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_22 (704 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_22 (706 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -12562,6 +12562,42 @@ void __cdecl Sub_007AA8C0(void* a1) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x16f6568;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007AA8E0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_cfb720(...);
+
+struct FFrame_007AA8E0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_007AA8E0 {
+    void Sub_007AA8E0(FFrame_007AA8E0& Stack, void* Result);
+    void Sub_cfb720(unsigned long* args);
+};
+void Target_007AA8E0::Sub_007AA8E0(FFrame_007AA8E0& Stack, void* Result) {
+    unsigned long args[2] = {0, 0};
+    Stack.Step(Stack.Object, args);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Sub_cfb720(args);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007AA940 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_cfb790(...);
+
+struct FFrame_007AA940 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_007AA940 {
+    void Sub_007AA940(FFrame_007AA940& Stack, void* Result);
+    void Sub_cfb790(unsigned long* args);
+};
+void Target_007AA940::Sub_007AA940(FFrame_007AA940& Stack, void* Result) {
+    unsigned long args[2] = {0, 0};
+    Stack.Step(Stack.Object, args);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Sub_cfb790(args);
 }
 
 // ----------------------------------------------------------------------------
