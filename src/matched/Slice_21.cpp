@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_21 (331 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_21 (332 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -5830,6 +5830,27 @@ struct Target_00798DD0 {
 void Target_00798DD0::Sub_00798DD0(FFrame_00798DD0& Stack, void* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     *(INT*)Result = Target_00798DD0::Impl_00798DD0();
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00798E00 | Size: 69 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+extern int __cdecl Sub_00956370(...);
+
+struct _HS { void __thiscall Sub_00583770(void* a, void* b); };
+class V { int a, b, c; public: };
+struct _H { V* __thiscall Sub_00956370(V* out); };
+void __fastcall Sub_00798E00(unsigned char* self, void* _edx, unsigned char* Stack, V* Result) {
+    V tmp;
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    V* v = reinterpret_cast<_H*>(self)->Sub_00956370(&tmp);
+    __m128i x = _mm_loadl_epi64(reinterpret_cast<const __m128i*>(v));
+    _mm_storel_epi64(reinterpret_cast<__m128i*>(Result), x);
+    *reinterpret_cast<int*>(reinterpret_cast<char*>(Result) + 8) = *reinterpret_cast<int*>(reinterpret_cast<char*>(v) + 8);
 }
 
 // ----------------------------------------------------------------------------

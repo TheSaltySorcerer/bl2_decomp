@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_79 (196 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_79 (200 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2007,6 +2007,37 @@ void Target_01257510::Sub_01257510(FFrame_01257510& Stack, unsigned int* Result)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x01257670 | Size: 75 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_01257670 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Pair8_01257670 { unsigned int a; unsigned int b; };
+struct Obj_01257670 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual Pair8_01257670* Method(Pair8_01257670* out);
+};
+struct Target_01257670 {
+    char pad[0x1b8];
+    Obj_01257670 sub;
+    void Sub_01257670(FFrame_01257670& Stack, unsigned int* Result);
+};
+void Target_01257670::Sub_01257670(FFrame_01257670& Stack, unsigned int* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Pair8_01257670 tmp;
+    Pair8_01257670* r = sub.Method(&tmp);
+    Result[0] = r->a;
+    Result[1] = r->b;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x012576F0 | Size: 64 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct FFrame_012576F0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
@@ -2122,6 +2153,33 @@ struct Target_01257B90 {
 void Target_01257B90::Sub_01257B90(FFrame_01257B90& Stack, void* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     (*reinterpret_cast<void(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x1d4))[0x18 / 4](reinterpret_cast<unsigned char*>(this) + 0x1d4);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01257BD0 | Size: 75 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_01257BD0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Pair8_01257BD0 { unsigned int a; unsigned int b; };
+struct Obj_01257BD0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual Pair8_01257BD0* Method(Pair8_01257BD0* out);
+};
+struct Target_01257BD0 {
+    char pad[0x1d4];
+    Obj_01257BD0 sub;
+    void Sub_01257BD0(FFrame_01257BD0& Stack, unsigned int* Result);
+};
+void Target_01257BD0::Sub_01257BD0(FFrame_01257BD0& Stack, unsigned int* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Pair8_01257BD0 tmp;
+    Pair8_01257BD0* r = sub.Method(&tmp);
+    Result[0] = r->a;
+    Result[1] = r->b;
 }
 
 // ----------------------------------------------------------------------------
@@ -2796,6 +2854,33 @@ void Target_01257D20::Sub_01257D20(FFrame_01257D20& Stack, void* Result) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0125C520 | Size: 75 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_0125C520 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Pair8_0125C520 { unsigned int a; unsigned int b; };
+struct Obj_0125C520 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual Pair8_0125C520* Method(Pair8_0125C520* out);
+};
+struct Target_0125C520 {
+    char pad[0x194];
+    Obj_0125C520 sub;
+    void Sub_0125C520(FFrame_0125C520& Stack, unsigned int* Result);
+};
+void Target_0125C520::Sub_0125C520(FFrame_0125C520& Stack, unsigned int* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Pair8_0125C520 tmp;
+    Pair8_0125C520* r = sub.Method(&tmp);
+    Result[0] = r->a;
+    Result[1] = r->b;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0125C570 | Size: 53 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct FFrame_0125C570 {
@@ -3071,6 +3156,33 @@ struct Target_0125CD30 {
 void Target_0125CD30::Sub_0125CD30(FFrame_0125CD30& Stack, unsigned int* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     *Result = (*reinterpret_cast<unsigned int(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x1f0))[0xc / 4](reinterpret_cast<unsigned char*>(this) + 0x1f0);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0125CDD0 | Size: 75 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_0125CDD0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Pair8_0125CDD0 { unsigned int a; unsigned int b; };
+struct Obj_0125CDD0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual Pair8_0125CDD0* Method(Pair8_0125CDD0* out);
+};
+struct Target_0125CDD0 {
+    char pad[0x1f0];
+    Obj_0125CDD0 sub;
+    void Sub_0125CDD0(FFrame_0125CDD0& Stack, unsigned int* Result);
+};
+void Target_0125CDD0::Sub_0125CDD0(FFrame_0125CDD0& Stack, unsigned int* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Pair8_0125CDD0 tmp;
+    Pair8_0125CDD0* r = sub.Method(&tmp);
+    Result[0] = r->a;
+    Result[1] = r->b;
 }
 
 // ----------------------------------------------------------------------------

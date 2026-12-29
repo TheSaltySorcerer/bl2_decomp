@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (281 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (283 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -472,6 +472,23 @@ int __fastcall Sub_01328FF0(void* this_ptr, void* _edx) {
     *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this_ptr) + 0x8) = 0;
     *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this_ptr) + 0xc) = 0;
     return (int)this_ptr;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x013290B0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_013290B0(void* this_ptr, void* _edx) {
+    int r = 0;
+    int* ptr = reinterpret_cast<int*>(this_ptr);
+    int* start = reinterpret_cast<int*>(ptr[1]);  // ptr + 4
+    int* end = reinterpret_cast<int*>(ptr[2]);    // ptr + 8
+    
+    while (start != end) {
+        r += start[1];  // start + 4
+        start = reinterpret_cast<int*>(reinterpret_cast<BYTE*>(start) + 8);
+    }
+    
+    return r;
 }
 
 // ----------------------------------------------------------------------------
@@ -2294,6 +2311,26 @@ int __fastcall Sub_01424830(void* this_ptr, void* _edx)
 // Address: 0x0142C2B0 | Size: 4 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct T_0142C2B0 { unsigned char pad[104]; float val; float Sub_0142C2B0(); }; float T_0142C2B0::Sub_0142C2B0() { return val; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x01436820 | Size: 33 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Node {
+    char pad[4];
+    Node* next;
+    char pad2[0x18];
+    unsigned short flags;
+};
+struct List {
+    char pad[0x30];
+    Node head;
+};
+void __fastcall Sub_01436820(void* this_ptr, void* _edx) {
+    List* l = reinterpret_cast<List*>(this_ptr);
+    for (Node* p = l->head.next; p != &l->head; p = p->next) {
+        p->flags &= 0x7fff;
+    }
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x0143CD10 | Size: 9 bytes | Match: 100.0%
