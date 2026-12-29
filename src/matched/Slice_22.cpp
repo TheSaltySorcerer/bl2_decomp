@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_22 (739 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_22 (740 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -3989,6 +3989,31 @@ struct Target_0079E620 {
 void Target_0079E620::Sub_0079E620(FFrame_0079E620& Stack, unsigned int* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     *Result = (*reinterpret_cast<unsigned int(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x1c8))[0x14 / 4](reinterpret_cast<unsigned char*>(this) + 0x1c8);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0079E780 | Size: 75 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_0079E780 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Pair8_0079E780 { unsigned int a; unsigned int b; };
+struct Obj_0079E780 {
+    virtual void v0(); virtual void v1(); virtual void v2();
+    virtual void v3(); virtual void v4(); virtual void v5();
+    virtual void v6(); virtual void v7(); virtual void v8();
+    virtual Pair8_0079E780* Method(Pair8_0079E780* out);
+};
+struct Target_0079E780 {
+    char pad[0x1c8];
+    Obj_0079E780 sub;
+    void Sub_0079E780(FFrame_0079E780& Stack, unsigned int* Result);
+};
+void Target_0079E780::Sub_0079E780(FFrame_0079E780& Stack, unsigned int* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Pair8_0079E780 tmp;
+    Pair8_0079E780* r = sub.Method(&tmp);
+    Result[0] = r->a;
+    Result[1] = r->b;
 }
 
 // ----------------------------------------------------------------------------

@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_79 (194 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_79 (196 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1179,6 +1179,26 @@ void Target_01254EA0::Sub_01254EA0(FFrame_01254EA0& Stack, unsigned int* Result)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x01254F70 | Size: 102 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_fa6900(...);
+
+struct FFrame_01254F70 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_01254F70 {
+    void Sub_01254F70(FFrame_01254F70* Stack, void* Unused);
+    void Sub_fa6900(unsigned int a, unsigned int b);
+};
+void Target_01254F70::Sub_01254F70(FFrame_01254F70* Stack, void* Unused) {
+    unsigned int a = 0;
+    Stack->Step(Stack->Object, &a);
+    unsigned int b = 0;
+    Stack->Step(Stack->Object, &b);
+    Stack->Code++;
+    if (*Stack->Code == 0x41) Stack->Step(Stack->Object, 0);
+    Sub_fa6900(a, b);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x01255100 | Size: 76 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_fb2580(...);
@@ -1488,6 +1508,26 @@ void __fastcall Sub_01255940(unsigned char* self, void* _edx, unsigned char* Sta
         reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
     }
     reinterpret_cast<_HO01255940*>(self)->Sub_fb28e0(v);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01255A80 | Size: 102 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_fb06e0(...);
+
+struct FFrame_01255A80 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_01255A80 {
+    void Sub_01255A80(FFrame_01255A80* Stack, void* Unused);
+    void Sub_fb06e0(unsigned int a, unsigned int b);
+};
+void Target_01255A80::Sub_01255A80(FFrame_01255A80* Stack, void* Unused) {
+    unsigned int a = 0;
+    Stack->Step(Stack->Object, &a);
+    unsigned int b = 0;
+    Stack->Step(Stack->Object, &b);
+    Stack->Code++;
+    if (*Stack->Code == 0x41) Stack->Step(Stack->Object, 0);
+    Sub_fb06e0(a, b);
 }
 
 // ----------------------------------------------------------------------------

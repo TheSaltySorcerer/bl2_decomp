@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_82 (324 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_82 (326 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2082,6 +2082,46 @@ void __fastcall Sub_0127FE50(unsigned char* self, void* _edx, unsigned char* Sta
         reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
     }
     reinterpret_cast<_HO0127FE50*>(self)->Sub_10b0f10(v);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0127FED0 | Size: 102 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_10b5e40(...);
+
+struct FFrame_0127FED0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_0127FED0 {
+    void Sub_0127FED0(FFrame_0127FED0* Stack, void* Unused);
+    void Sub_10b5e40(unsigned int a, unsigned int b);
+};
+void Target_0127FED0::Sub_0127FED0(FFrame_0127FED0* Stack, void* Unused) {
+    unsigned int a = 0;
+    Stack->Step(Stack->Object, &a);
+    unsigned int b = 0;
+    Stack->Step(Stack->Object, &b);
+    Stack->Code++;
+    if (*Stack->Code == 0x41) Stack->Step(Stack->Object, 0);
+    Sub_10b5e40(a, b);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01280100 | Size: 102 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_10aef80(...);
+
+struct FFrame_01280100 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_01280100 {
+    void Sub_01280100(FFrame_01280100* Stack, void* Unused);
+    void Sub_10aef80(unsigned int a, unsigned int b);
+};
+void Target_01280100::Sub_01280100(FFrame_01280100* Stack, void* Unused) {
+    unsigned int a = 0;
+    Stack->Step(Stack->Object, &a);
+    unsigned int b = 0;
+    Stack->Step(Stack->Object, &b);
+    Stack->Code++;
+    if (*Stack->Code == 0x41) Stack->Step(Stack->Object, 0);
+    Sub_10aef80(a, b);
 }
 
 // ----------------------------------------------------------------------------
