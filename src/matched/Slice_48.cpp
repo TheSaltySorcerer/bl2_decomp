@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_48 (253 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_48 (255 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -379,6 +379,24 @@ void __fastcall Sub_00D54990(unsigned char* self, void* _edx, unsigned char* Sta
         reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
     }
     reinterpret_cast<_HO00D54990*>(self)->Sub_da8890(v);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D549E0 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_da88c0(...);
+
+struct FFrame_00D549E0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_00D549E0 {
+    void Sub_00D549E0(FFrame_00D549E0& Stack, unsigned int* Result);
+    unsigned int Sub_da88c0(unsigned long v);
+};
+void Target_00D549E0::Sub_00D549E0(FFrame_00D549E0& Stack, unsigned int* Result) {
+    unsigned long v = 0;
+    Stack.Step(Stack.Object, &v);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = Sub_da88c0(v);
 }
 
 // ----------------------------------------------------------------------------
@@ -2707,6 +2725,24 @@ void __thiscall _H00782F40::Sub_00D59F20(_FF65_00782F40& Stack, int* Result) {
     Stack.Code++;
     if (*Stack.Code == 0x41) Stack.Sub_00583770(Stack.Obj, 0);
     *Result = Sub_00DE7870(a, b, c);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D59FB0 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_deb8b0(...);
+
+struct FFrame_00D59FB0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_00D59FB0 {
+    void Sub_00D59FB0(FFrame_00D59FB0& Stack, unsigned int* Result);
+    unsigned int Sub_deb8b0(unsigned long v);
+};
+void Target_00D59FB0::Sub_00D59FB0(FFrame_00D59FB0& Stack, unsigned int* Result) {
+    unsigned long v = 0;
+    Stack.Step(Stack.Object, &v);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = Sub_deb8b0(v);
 }
 
 // ----------------------------------------------------------------------------

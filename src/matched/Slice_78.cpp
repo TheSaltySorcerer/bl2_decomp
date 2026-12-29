@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_78 (155 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_78 (157 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -770,6 +770,24 @@ void __fastcall Sub_01244160(unsigned char* self, void* _edx, unsigned char* Sta
         reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
     }
     reinterpret_cast<_HO01244160*>(self)->Sub_11f9b40(v);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01244210 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_11ebbc0(...);
+
+struct FFrame_01244210 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_01244210 {
+    void Sub_01244210(FFrame_01244210& Stack, unsigned int* Result);
+    unsigned int Sub_11ebbc0(unsigned long v);
+};
+void Target_01244210::Sub_01244210(FFrame_01244210& Stack, unsigned int* Result) {
+    unsigned long v = 0;
+    Stack.Step(Stack.Object, &v);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = Sub_11ebbc0(v);
 }
 
 // ----------------------------------------------------------------------------
@@ -1787,6 +1805,24 @@ int __cdecl Sub_012497A0()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012497D0 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_f3db60(...);
+
+struct FFrame_012497D0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_012497D0 {
+    void Sub_012497D0(FFrame_012497D0& Stack, unsigned int* Result);
+    unsigned int Sub_f3db60(unsigned long v);
+};
+void Target_012497D0::Sub_012497D0(FFrame_012497D0& Stack, unsigned int* Result) {
+    unsigned long v = 0;
+    Stack.Step(Stack.Object, &v);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = Sub_f3db60(v);
 }
 
 // ----------------------------------------------------------------------------
