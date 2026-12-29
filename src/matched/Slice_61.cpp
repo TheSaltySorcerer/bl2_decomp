@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_61 (163 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_61 (165 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1494,6 +1494,25 @@ UObject_00942060* __cdecl Sub_00F40BD0(UObject_00942060* Src) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00F40E30 | Size: 52 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00dad5a0(...);
+extern int __cdecl Sub_00da8650(...);
+int __fastcall Sub_00F40E30(void* this_ptr, void* _edx)
+{
+    DWORD eax = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this_ptr) + 0x34);
+    DWORD esi = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(eax) + 0x48);
+    
+    if (*reinterpret_cast<DWORD*>(0x01ac4fbc) == 0) {
+        int res = Sub_00dad5a0(L"GearboxFramework");
+        *reinterpret_cast<DWORD*>(0x01ac4fbc) = res;
+        Sub_00da8650();
+    }
+    
+    return esi != *reinterpret_cast<DWORD*>(0x01ac4fbc);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00F41590 | Size: 64 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct Inner { char pad[0x58]; int f58; };
@@ -1700,6 +1719,25 @@ int __fastcall Sub_00F44200(void* this_ptr, void* _edx)
     *reinterpret_cast<float*>(0x1acc3dc) = 0.0f;
 
     return 8;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F44A40 | Size: 52 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00dda1d0(...);
+extern int __cdecl Sub_00dd72b0(...);
+int __fastcall Sub_00F44A40(void* this_ptr, void* _edx)
+{
+    DWORD eax = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this_ptr) + 0x34);
+    DWORD esi = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(eax) + 0x48);
+    
+    if (*reinterpret_cast<DWORD*>(0x01AC52A0) == 0) {
+        int res = Sub_00dda1d0(L"GearboxFramework");
+        *reinterpret_cast<DWORD*>(0x01AC52A0) = res;
+        Sub_00dd72b0();
+    }
+    
+    return esi != *reinterpret_cast<DWORD*>(0x01AC52A0);
 }
 
 // ----------------------------------------------------------------------------

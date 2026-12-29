@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_68 (163 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_68 (165 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1722,6 +1722,30 @@ int __fastcall Sub_01054170(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x01054210 | Size: 52 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+typedef unsigned long DWORD;
+typedef unsigned char BYTE;
+extern int __cdecl Sub_00d963b0(...);
+extern int __cdecl Sub_00d9fbf0(...);
+extern int __cdecl Sub_007b2f70(...);
+extern int __cdecl Sub_007a7f50(...);
+int __fastcall Sub_01054210(void* this_ptr, void* _edx)
+{
+    DWORD* ptr = reinterpret_cast<DWORD*>(this_ptr);
+    DWORD eax = ptr[0x34 / 4];
+    DWORD esi = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(eax) + 0x48);
+
+    if (*reinterpret_cast<DWORD*>(0x1ac42fc) == 0) {
+        int res = Sub_00d963b0(reinterpret_cast<const wchar_t*>(0x16ffb0c));
+        *reinterpret_cast<DWORD*>(0x1ac42fc) = res;
+        Sub_00d9fbf0();
+    }
+
+    return esi != *reinterpret_cast<DWORD*>(0x1ac42fc);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x01054370 | Size: 6 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __stdcall Sub_01054370() { return 1; }
@@ -2097,6 +2121,21 @@ int __fastcall Sub_01059150(void* this_ptr, void* _edx)
     }
 
     return esi != g_1a97f64;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01059420 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Node { unsigned char pad[0x48]; Node* next; };
+struct Entry { Node* node; unsigned char pad[0x14]; };
+struct C { unsigned char pad[0x50]; Entry entries[6]; int Find(Node* node); };
+int C::Find(Node* node) {
+    for (int i = 0; i < 6; ++i) {
+        for (Node* n = node; n; n = n->next) {
+            if (n == entries[i].node) return i;
+        }
+    }
+    return -1;
 }
 
 // ----------------------------------------------------------------------------
