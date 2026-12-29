@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (124 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (127 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1921,6 +1921,39 @@ struct Target_00452520 { void Sub_00452520(FFrame_00452520& Stack, void* Result)
 void Target_00452520::Sub_00452520(FFrame_00452520& Stack, void* Result) {
     unsigned char B = *Stack.Code++;
     GNatives_00452520[B](this, Stack, Result);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00452490 | Size: 42 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00452520 { unsigned char pad[24]; unsigned char* Code; };
+extern void (__thiscall *GNatives_00452520[256])(void*, FFrame_00452520&, void*);
+struct Target_00452520 { void Sub_00452520(FFrame_00452520& Stack, void* Result); };
+void Target_00452520::Sub_00452520(FFrame_00452520& Stack, void* Result) {
+    unsigned char B = *Stack.Code++;
+    GNatives_00452520[B](this, Stack, Result);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004524C0 | Size: 42 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00452430 { unsigned char pad[24]; unsigned char* Code; };
+extern void (__thiscall *GNatives_00452430[256])(void*, FFrame_00452430&, void*);
+struct Target_00452430 { void Sub_00452430(FFrame_00452430& Stack, void* Result); };
+void Target_00452430::Sub_00452430(FFrame_00452430& Stack, void* Result) {
+    unsigned char B = *Stack.Code++;
+    GNatives_00452430[B](this, Stack, Result);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004524F0 | Size: 42 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00452430 { unsigned char pad[24]; unsigned char* Code; };
+extern void (__thiscall *GNatives_00452430[256])(void*, FFrame_00452430&, void*);
+struct Target_00452430 { void Sub_00452430(FFrame_00452430& Stack, void* Result); };
+void Target_00452430::Sub_00452430(FFrame_00452430& Stack, void* Result) {
+    unsigned char B = *Stack.Code++;
+    GNatives_00452430[B](this, Stack, Result);
 }
 
 // ----------------------------------------------------------------------------
