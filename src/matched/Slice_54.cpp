@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_54 (99 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_54 (100 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1227,6 +1227,22 @@ extern int __cdecl Sub_00E29A90(...);
 struct _H { void Sub_00E29A90(int, int); };
 void __cdecl Sub_00E2C360(BYTE* a1, int a2, int a3) {
     reinterpret_cast<_H*>(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(a1) + 0xc))->Sub_00E29A90(a2, a3);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E2C3B0 | Size: 45 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Sub_00E2C3B0_A { int pad[3]; int* f0c; };
+struct Sub_00E2C3B0_B {
+    virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3();
+    virtual void v4(); virtual void v5(); virtual void v6();
+    virtual void v7(int* p);
+};
+void __cdecl fn_e29620(void* b, int* p, int c);
+void __cdecl Sub_00E2C3B0(Sub_00E2C3B0_A* a, Sub_00E2C3B0_B* b, int c) {
+    int* p = a->f0c;
+    fn_e29620(b, p, c);
+    b->v7(p + 1);
 }
 
 // ----------------------------------------------------------------------------
