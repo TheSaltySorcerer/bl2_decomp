@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_25 (77 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_25 (78 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1419,5 +1419,23 @@ int __thiscall Sub_00880430::f(int a) {
 extern int __cdecl Sub_00435400(...);
 int __fastcall Sub_00883C70(void* self, void* _edx, void* a1) {
     return Sub_00435400(a1, reinterpret_cast<BYTE*>(self) + 4);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00883C90 | Size: 61 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00eb5510(...);
+int __fastcall Sub_00883C90(void* this_ptr, void* _edx, void* a1)
+{
+    volatile int local_8 = 0;
+    unsigned char val = *reinterpret_cast<unsigned char*>(reinterpret_cast<char*>(this_ptr) + 0x74);
+    int idx = static_cast<int>(val);
+    int* array_base = reinterpret_cast<int*>(0x19C23E8);
+    int v3 = array_base[(idx + idx * 4) * 2];
+    int val68 = *reinterpret_cast<int*>(reinterpret_cast<char*>(this_ptr) + 0x68);
+    int val64 = *reinterpret_cast<int*>(reinterpret_cast<char*>(this_ptr) + 0x64);
+
+    Sub_00eb5510(a1, L"Lightmap: %dx%d [%s]", val64, val68, v3);
+    return reinterpret_cast<int>(a1);
 }
 
