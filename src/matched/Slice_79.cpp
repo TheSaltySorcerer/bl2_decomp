@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_79 (100 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_79 (102 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -257,6 +257,16 @@ struct Target_01250B00 { void Sub_01250B00(FFrame_01250B00& Stack, unsigned int*
 void Target_01250B00::Sub_01250B00(FFrame_01250B00& Stack, unsigned int* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     *Result = (*reinterpret_cast<unsigned int(__thiscall***)(void*)>(this))[0x760 / 4](this);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01250B40 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_01250B40 { void* vtbl; unsigned char pad1[16]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_01250B40 { void Sub_01250B40(FFrame_01250B40& Stack, float* Result); };
+void Target_01250B40::Sub_01250B40(FFrame_01250B40& Stack, float* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = (*reinterpret_cast<float(__thiscall***)(void*)>(this))[0x764 / 4](this);
 }
 
 // ----------------------------------------------------------------------------
@@ -1289,6 +1299,16 @@ void Target_01254540::Sub_01254540(FFrame_01254540& Stack, void* Result) {
         Stack.Step(Stack.Object, 0);
     }
     *(INT*)Result = Target_01254540::Impl_01254540();
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012589B0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_012589B0 { void* vtbl; unsigned char pad1[16]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_012589B0 { void Sub_012589B0(FFrame_012589B0& Stack, float* Result); };
+void Target_012589B0::Sub_012589B0(FFrame_012589B0& Stack, float* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = (*reinterpret_cast<float(__thiscall***)(void*)>(this))[0x468 / 4](this);
 }
 
 // ----------------------------------------------------------------------------
