@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_77 (102 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_77 (104 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1575,6 +1575,30 @@ int __cdecl Sub_0123FA80()
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0123FB40 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_0123FB40 {
+    void* vtbl;
+    unsigned char pad[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_0123FB40 {
+    INT Impl_0123FB40();
+    void Sub_0123FB40(FFrame_0123FB40& Stack, void* Result);
+};
+
+void Target_0123FB40::Sub_0123FB40(FFrame_0123FB40& Stack, void* Result) {
+    ++Stack.Code;
+    if (*Stack.Code == 0x41) {
+        Stack.Step(Stack.Object, 0);
+    }
+    *(INT*)Result = Target_0123FB40::Impl_0123FB40();
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x012401D0 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_01059fb0(...);
@@ -1591,6 +1615,32 @@ int __cdecl Sub_012401D0()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01240570 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __stdcall Sub_00583770(DWORD, void*);
+extern int __cdecl Sub_01091100(...);
+struct FFrame_01240570 {
+    void* vtbl;
+    unsigned char pad[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_01240570 {
+    void* Impl_01240570();
+    void Sub_01240570(FFrame_01240570& Stack, void* Result);
+};
+
+void Target_01240570::Sub_01240570(FFrame_01240570& Stack, void* Result) {
+    ++Stack.Code;
+    if (*Stack.Code == 0x41) {
+        Stack.Step(Stack.Object, 0);
+    }
+    *(void**)Result = Target_01240570::Impl_01240570();
 }
 
 // ----------------------------------------------------------------------------
