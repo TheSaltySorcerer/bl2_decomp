@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (280 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (281 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -380,6 +380,44 @@ int __fastcall Sub_01314170(void* this_ptr, void* _edx) {
     *(BYTE*)((BYTE*)this_ptr + 0x8) = 0;
     *(DWORD*)((BYTE*)this_ptr + 0x4) = 0;
     return (int)(DWORD)this_ptr;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x013183E0 | Size: 98 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_013183E0(void* this_ptr, void* _edx) {
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x7c) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x00) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x04) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x08) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x0c) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x10) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x14) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x18) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x1c) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x20) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x24) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x28) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x2c) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x30) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x34) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x38) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x3c) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x40) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x44) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x48) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x4c) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x50) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x54) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x58) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x5c) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x60) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x64) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x68) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x6c) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x70) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x74) = 0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x78) = 0;
 }
 
 // ----------------------------------------------------------------------------

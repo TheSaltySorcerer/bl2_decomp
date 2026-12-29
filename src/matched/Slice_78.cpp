@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_78 (200 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_78 (201 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -3089,6 +3089,26 @@ void Target_0124E400::Sub_0124E400(FFrame_0124E400& Stack, unsigned int* Result)
     Pair8_0124E400* r = reinterpret_cast<Pair8_0124E400*(__thiscall*)(void*, Pair8_0124E400*)>((*reinterpret_cast<void***>(this))[0x6ac / 4])(this, &tmp);
     Result[0] = r->a;
     Result[1] = r->b;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0124E520 | Size: 99 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_01150A60(...);
+
+struct FFrame_0124E520 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_0124E520 {
+    void Sub_0124E520(FFrame_0124E520* Stack, void* Unused);
+    void Sub_01150A60(unsigned int a, unsigned int b);
+};
+void Target_0124E520::Sub_0124E520(FFrame_0124E520* Stack, void* Unused) {
+    unsigned int a = 0;
+    Stack->Step(Stack->Object, &a);
+    unsigned char b = 0;
+    Stack->Step(Stack->Object, &b);
+    Stack->Code++;
+    if (*Stack->Code == 0x41) Stack->Step(Stack->Object, 0);
+    Sub_01150A60(a, *reinterpret_cast<unsigned int*>(&b));
 }
 
 // ----------------------------------------------------------------------------

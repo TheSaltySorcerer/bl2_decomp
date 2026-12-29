@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_44 (130 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_44 (131 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -937,6 +937,35 @@ void __thiscall S::fn_00CD0970(int key, int val) {
             return;
         }
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00CD1300 | Size: 103 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _El { int m0, m4, m8; };
+struct _Arr { _El* Data; int Num; int Max; };
+struct _H {
+    char pad[0x3c];
+    _Arr Arr;
+    int __thiscall Sub_00CD1300(int a);
+};
+int __thiscall _H::Sub_00CD1300(int a) {
+    _El* e;
+    for (int i = 0; i < Arr.Num; ++i) {
+        if (i < 0) goto fail;
+        {
+            int n = *(volatile int*)&Arr.Num;
+            if (i >= n && (i != 0 || n != 0)) {
+            fail:
+                Sub_004867b0((const char*)0x16540b8, (const char*)0x16540e4, 0x25d, (const wchar_t*)0x1653dd8);
+            }
+        }
+        e = &Arr.Data[i];
+        if (e->m0 == a) goto found;
+    }
+    e = 0;
+found:
+    return e != 0;
 }
 
 // ----------------------------------------------------------------------------

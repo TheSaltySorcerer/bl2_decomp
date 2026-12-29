@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_84 (74 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_84 (76 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1183,6 +1183,66 @@ void Target_012D9E30::Sub_012D9E30(int arg) {
         field4 = p;
     }
     reinterpret_cast<ObjCall_012D9E30*>(field4)->Sub_d83f30(arg, 0, -1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012D9F20 | Size: 78 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_d83f30(...);
+
+extern int __cdecl Sub_c34ba0(...);
+struct ObjCall_012D9F20 { void Sub_d83f30(int a, int b, int c); };
+struct Target_012D9F20 {
+    char pad0[0x10];
+    void* field;
+    char padMid[0x60 - 0x10 - 4];
+    unsigned int field60;
+    void Sub_012D9F20(int arg);
+};
+void Target_012D9F20::Sub_012D9F20(int arg) {
+    field60 |= 8;
+    if (reinterpret_cast<unsigned int>(field) == 0x19dc61c) {
+        unsigned char* p = reinterpret_cast<unsigned char*>(Sub_c34ba0(0x1c));
+        if (p) {
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x14) = 0xf;
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x10) = 0;
+            *p = 0;
+        } else {
+            p = 0;
+        }
+        field = p;
+    }
+    reinterpret_cast<ObjCall_012D9F20*>(field)->Sub_d83f30(arg, 0, -1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012D9FC0 | Size: 78 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_d83f30(...);
+
+extern int __cdecl Sub_c34ba0(...);
+struct ObjCall_012D9FC0 { void Sub_d83f30(int a, int b, int c); };
+struct Target_012D9FC0 {
+    char pad0[0x18];
+    void* field;
+    char padMid[0x60 - 0x18 - 4];
+    unsigned int field60;
+    void Sub_012D9FC0(int arg);
+};
+void Target_012D9FC0::Sub_012D9FC0(int arg) {
+    field60 |= 0x20;
+    if (reinterpret_cast<unsigned int>(field) == 0x19dc61c) {
+        unsigned char* p = reinterpret_cast<unsigned char*>(Sub_c34ba0(0x1c));
+        if (p) {
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x14) = 0xf;
+            *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(p) + 0x10) = 0;
+            *p = 0;
+        } else {
+            p = 0;
+        }
+        field = p;
+    }
+    reinterpret_cast<ObjCall_012D9FC0*>(field)->Sub_d83f30(arg, 0, -1);
 }
 
 // ----------------------------------------------------------------------------
