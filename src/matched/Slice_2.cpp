@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (142 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (144 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1982,6 +1982,36 @@ void Target_004505B0::Sub_004505B0(FFrame* Stack, unsigned int* Result) {
     Stack->Code++;
     if (*Stack->Code == 0x41) Stack->Step(Stack->Object, 0);
     *Result = a > b;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00450690 | Size: 99 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00450690 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_00450690 { void Sub_00450690(FFrame_00450690* Stack, unsigned int* Result); };
+void Target_00450690::Sub_00450690(FFrame_00450690* Stack, unsigned int* Result) {
+    int a = 0;
+    Stack->Step(Stack->Object, &a);
+    int b = 0;
+    Stack->Step(Stack->Object, &b);
+    Stack->Code++;
+    if (*Stack->Code == 0x41) Stack->Step(Stack->Object, 0);
+    *Result = a >= b;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00450770 | Size: 99 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00450770 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_00450770 { void Sub_00450770(FFrame_00450770* Stack, unsigned int* Result); };
+void Target_00450770::Sub_00450770(FFrame_00450770* Stack, unsigned int* Result) {
+    unsigned int a = 0;
+    Stack->Step(Stack->Object, &a);
+    unsigned int b = 0;
+    Stack->Step(Stack->Object, &b);
+    Stack->Code++;
+    if (*Stack->Code == 0x41) Stack->Step(Stack->Object, 0);
+    *Result = a != b;
 }
 
 // ----------------------------------------------------------------------------
