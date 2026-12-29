@@ -1,5 +1,25 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_58 (58 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_58 (59 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
+
+// ----------------------------------------------------------------------------
+// Address: 0x00EABFA0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00EABFA0 {
+    void* vtbl;
+    unsigned char pad1[16];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_00EABFA0 {
+    void Sub_00EABFA0(FFrame_00EABFA0& Stack, void* Result);
+};
+
+void Target_00EABFA0::Sub_00EABFA0(FFrame_00EABFA0& Stack, void* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    (*reinterpret_cast<void(__thiscall***)(void*)>(this))[0x378 / 4](this);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00EAC050 | Size: 6 bytes | Match: 100.0%

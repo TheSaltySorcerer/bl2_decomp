@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_47 (120 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_47 (122 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1420,6 +1420,26 @@ void Target_00D507A0::Sub_00D507A0(FFrame_00D507A0& Stack, void* Result) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00D50830 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00D50830 {
+    void* vtbl;
+    unsigned char pad1[16];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_00D50830 {
+    void Sub_00D50830(FFrame_00D50830& Stack, void* Result);
+};
+
+void Target_00D50830::Sub_00D50830(FFrame_00D50830& Stack, void* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    (*reinterpret_cast<void(__thiscall***)(void*)>(this))[0x190 / 4](this);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00D51170 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00ddb140(...);
@@ -1436,6 +1456,26 @@ int __cdecl Sub_00D51170()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D517E0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00D517E0 {
+    void* vtbl;
+    unsigned char pad1[16];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_00D517E0 {
+    void Sub_00D517E0(FFrame_00D517E0& Stack, void* Result);
+};
+
+void Target_00D517E0::Sub_00D517E0(FFrame_00D517E0& Stack, void* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    (*reinterpret_cast<void(__thiscall***)(void*)>(this))[0x624 / 4](this);
 }
 
 // ----------------------------------------------------------------------------
