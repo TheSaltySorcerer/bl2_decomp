@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_57 (58 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_57 (59 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -16,6 +16,38 @@ void __fastcall Sub_00E788E0(BYTE* self, void* _edx, BYTE* Stack, void* Result) 
         reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
     }
     reinterpret_cast<_HO*>(self)->Sub_00E74310(f);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E79070 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00D507A0 {
+    void* vtbl;
+    unsigned char pad[0x10];
+    void* Object;
+    unsigned char* Code;
+    void Step(void* Obj, void* Result);
+};
+
+struct Target_00D507A0 {
+    INT Impl_00D507A0();
+    void Sub_00D507A0(FFrame_00D507A0& Stack, void* Result);
+};
+
+void Target_00D507A0::Sub_00D507A0(FFrame_00D507A0& Stack, void* Result) {
+    if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
+    *(INT*)Result = Target_00D507A0::Impl_00D507A0();
+}
+
+void __fastcall Sub_00E79070(void* this_ptr, void* _edx) {
+    *(int*)((BYTE*)this_ptr + 0x18) = *(int*)((BYTE*)this_ptr + 0x18) + 1;
+    if (**(char**)((BYTE*)this_ptr + 0x18) == 'A') {
+        reinterpret_cast<FFrame_00D507A0*>(this_ptr)->Step(*reinterpret_cast<void**>((BYTE*)this_ptr + 0x14), 0);
+    }
+    extern void __stdcall Sub_00583770(DWORD, void*);
+    extern void* __stdcall Sub_00e743e0();
+    void* result = Sub_00e743e0();
+    *reinterpret_cast<void**>(_edx) = result;
 }
 
 // ----------------------------------------------------------------------------
