@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_77 (108 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_77 (111 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -178,6 +178,30 @@ void __cdecl Sub_012013F0(void* a1) {
         *(volatile DWORD*)((char*)a1 + 0x48) = 0x166bf28;
         *(volatile DWORD*)a1 = 0x1888138;
         *(volatile DWORD*)((char*)a1 + 0x48) = 0x1888104;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01201420 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_01201420(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x166bf28;
+        *(volatile DWORD*)a1 = 0x1888320;
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x18882e8;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01201450 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_01201450(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x166bf28;
+        *(volatile DWORD*)a1 = 0x1888508;
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x18884d0;
     }
 }
 
@@ -823,6 +847,18 @@ void __cdecl Sub_0120A640(void* a1) {
     if (a1 != 0) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x188b828;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0120A660 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_0120A660(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x17a04d0;
+        *(volatile DWORD*)a1 = 0x188b988;
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x188b96c;
     }
 }
 
