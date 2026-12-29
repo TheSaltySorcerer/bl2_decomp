@@ -1,5 +1,23 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_83 (49 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_83 (51 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
+
+// ----------------------------------------------------------------------------
+// Address: 0x01296000 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_1292730(...);
+
+struct FFrame_01296000 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_01296000 {
+    void Sub_01296000(FFrame_01296000& Stack, unsigned int* Result);
+    unsigned int Sub_1292730(unsigned long v);
+};
+void Target_01296000::Sub_01296000(FFrame_01296000& Stack, unsigned int* Result) {
+    unsigned long v = 0;
+    Stack.Step(Stack.Object, &v);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = Sub_1292730(v);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x01297E80 | Size: 38 bytes | Match: 100.0%
@@ -18,6 +36,24 @@ int __cdecl Sub_01297E80()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0129ACC0 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_1292460(...);
+
+struct FFrame_0129ACC0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_0129ACC0 {
+    void Sub_0129ACC0(FFrame_0129ACC0& Stack, unsigned int* Result);
+    unsigned int Sub_1292460(unsigned long v);
+};
+void Target_0129ACC0::Sub_0129ACC0(FFrame_0129ACC0& Stack, unsigned int* Result) {
+    unsigned long v = 0;
+    Stack.Step(Stack.Object, &v);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = Sub_1292460(v);
 }
 
 // ----------------------------------------------------------------------------
