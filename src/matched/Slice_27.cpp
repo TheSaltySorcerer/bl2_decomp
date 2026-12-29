@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_27 (62 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_27 (63 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -181,6 +181,27 @@ DWORD __thiscall _H008c84c0::Sub_008c84c0(DWORD a0) {
     volatile int f = 0;
     Sub_0040cbb0(a0, "FNavMeshOneWayBackRefEdge (not valid for");
     return a0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x008CD300 | Size: 38 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004ac1d0(...);
+
+extern "C" {
+    void __fastcall Sub_008cd270(void* this_ptr);
+    void __cdecl Sub_004ac1d0(void* this_ptr, int size);
+}
+
+int __fastcall Sub_008CD300(void* this_ptr, void* _edx, unsigned char a1)
+{
+    void* esi = this_ptr;
+    Sub_008cd270(esi);
+    if ((a1 & 1) != 0)
+    {
+        Sub_004ac1d0(esi, 0x1c0);
+    }
+    return reinterpret_cast<int>(esi);
 }
 
 // ----------------------------------------------------------------------------
