@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_41 (141 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_41 (142 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -13,6 +13,38 @@ V_00C030C0* __cdecl Sub_00C030C0(V_00C030C0* a) {
         }
     }
     return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C03500 | Size: 116 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Target_00C03500 {
+    void* vtbl;
+    int f4;
+    int f8;
+    int fc;
+    unsigned int b0 : 1;
+    unsigned int b1 : 1;
+    unsigned int b2 : 1;
+    unsigned int b3 : 1;
+    float f14;
+    int f18;
+    int f1c;
+    Target_00C03500(Target_00C03500& o);
+};
+Target_00C03500::Target_00C03500(Target_00C03500& o) {
+    vtbl = reinterpret_cast<void*>(0x16a9390);
+    f4 = o.f4;
+    f8 = o.f8;
+    fc = o.fc;
+    b0 = o.b0;
+    b1 = o.b1;
+    b2 = o.b2;
+    b3 = o.b3;
+    f14 = o.f14;
+    vtbl = reinterpret_cast<void*>(0x16a9390);
+    f18 = o.f18;
+    f1c = o.f1c;
 }
 
 // ----------------------------------------------------------------------------

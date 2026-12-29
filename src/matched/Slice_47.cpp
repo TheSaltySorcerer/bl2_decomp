@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_47 (174 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_47 (175 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1541,6 +1541,22 @@ struct Target_00D45FD0 {
 int Target_00D45FD0::Sub_00D45FD0(void* self) {
     Field_0x4C = (int)self;
     return (int)self;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D46060 | Size: 60 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_01ac4080;
+struct FFrame { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Obj_00D46060 { virtual void Method(int v); };
+struct Target_00D46060 { void Sub_00D46060(FFrame& Stack, void* Result); };
+void Target_00D46060::Sub_00D46060(FFrame& Stack, void* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    if (g_Dword_01ac4080) {
+        reinterpret_cast<Obj_00D46060*>(g_Dword_01ac4080)->Method(1);
+        g_Dword_01ac4080 = 0;
+    }
 }
 
 // ----------------------------------------------------------------------------
