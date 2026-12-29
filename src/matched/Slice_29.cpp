@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_29 (90 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_29 (92 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -238,6 +238,18 @@ void __cdecl Sub_009761D0(void* a1) {
     if (a1) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x1671b30;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x009763D0 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_009763D0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x1653f48;
+        *(volatile DWORD*)a1 = 0x1671e10;
+        *(volatile DWORD*)((char*)a1 + 0x3c) = 0x1671e0c;
     }
 }
 
@@ -598,6 +610,18 @@ int __fastcall Sub_0097F8C0(void* this_ptr, void* _edx, unsigned char a1)
 // Address: 0x009804B0 | Size: 4 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct T_009804B0 { unsigned char pad[84]; float val; float Sub_009804B0(); }; float T_009804B0::Sub_009804B0() { return val; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00980AB0 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00980AB0(void* a1) {
+    if (a1) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x166bf28;
+        *(volatile DWORD*)a1 = 0x1719800;
+        *(volatile DWORD*)((char*)a1 + 0x48) = 0x17197cc;
+    }
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00980C20 | Size: 38 bytes | Match: 100.0%
