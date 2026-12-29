@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_21 (333 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_21 (335 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -4835,6 +4835,29 @@ void __fastcall Sub_007937E0(BYTE* self, void* _edx, BYTE* Stack, void* Result) 
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00793AC0 | Size: 83 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00793AC0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_00793AC0 {
+    virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7(); virtual void d8(); virtual void d9(); virtual void d10(); virtual void d11(); virtual void d12(); virtual void d13(); virtual void d14(); virtual void d15(); virtual void d16();
+    virtual void d17(); virtual void d18(); virtual void d19(); virtual void d20(); virtual void d21(); virtual void d22(); virtual void d23(); virtual void d24(); virtual void d25(); virtual void d26(); virtual void d27(); virtual void d28(); virtual void d29(); virtual void d30(); virtual void d31(); virtual void d32();
+    virtual void d33(); virtual void d34(); virtual void d35(); virtual void d36(); virtual void d37(); virtual void d38(); virtual void d39(); virtual void d40(); virtual void d41(); virtual void d42(); virtual void d43(); virtual void d44(); virtual void d45(); virtual void d46(); virtual void d47(); virtual void d48();
+    virtual void d49(); virtual void d50(); virtual void d51(); virtual void d52(); virtual void d53(); virtual void d54(); virtual void d55(); virtual void d56(); virtual void d57(); virtual void d58(); virtual void d59(); virtual void d60(); virtual void d61(); virtual void d62(); virtual void d63(); virtual void d64();
+    virtual void d65(); virtual void d66(); virtual void d67(); virtual void d68(); virtual void d69(); virtual void d70(); virtual void d71(); virtual void d72(); virtual void d73(); virtual void d74(); virtual void d75(); virtual void d76(); virtual void d77(); virtual void d78(); virtual void d79(); virtual void d80();
+    virtual void d81(); virtual void d82(); virtual void d83();
+
+    virtual unsigned int vf(bool v);
+    void Sub_00793AC0(FFrame_00793AC0& Stack, unsigned int* Result);
+};
+void Target_00793AC0::Sub_00793AC0(FFrame_00793AC0& Stack, unsigned int* Result) {
+    bool v = false;
+    Stack.Step(Stack.Object, &v);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = vf(v);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00793B20 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00cf2fb0(...);
@@ -5305,6 +5328,27 @@ struct Target_00797020 { void Sub_00797020(FFrame_00797020& Stack, unsigned int*
 void Target_00797020::Sub_00797020(FFrame_00797020& Stack, unsigned int* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     *Result = (*reinterpret_cast<unsigned int(__thiscall***)(void*)>(this))[0x5dc / 4](this);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007974A0 | Size: 86 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_007974A0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Holder_007974A0 {
+    virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7(); virtual void d8(); virtual void d9(); virtual void d10(); virtual void d11(); virtual void d12(); virtual void d13(); virtual void d14(); virtual void d15(); virtual void d16();
+    virtual void vf(unsigned int p);
+};
+struct Target_007974A0 {
+    unsigned char pad[0x190];
+    Holder_007974A0 holder;
+    void Sub_007974A0(FFrame_007974A0& Stack, void* Result);
+};
+void Target_007974A0::Sub_007974A0(FFrame_007974A0& Stack, void* Result) {
+    unsigned int v = 0;
+    Stack.Step(Stack.Object, &v);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    holder.vf(v);
 }
 
 // ----------------------------------------------------------------------------
