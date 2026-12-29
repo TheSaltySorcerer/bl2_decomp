@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_46 (99 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_46 (103 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1037,6 +1037,30 @@ int __fastcall Sub_00D12830(void* this_ptr, void* _edx, int a1)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00D147E0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_d14700(...);
+
+struct Dispatcher_00D147E0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00D147E0 {
+    void Sub_d14700();
+    void* Sub_00D147E0(unsigned char flags);
+};
+void* Target_00D147E0::Sub_00D147E0(unsigned char flags) {
+    Sub_d14700();
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00D147E0*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00D14DA0 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004AC1D0(...);
@@ -1054,6 +1078,54 @@ int __fastcall Sub_00D14DA0(void* this_ptr, void* _edx, int a1)
         Sub_004AC1D0(this_ptr, 0xA74);
     }
     return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D15660 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_d10390(...);
+
+struct Dispatcher_00D15660 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00D15660 {
+    void Sub_d10390();
+    void* Sub_00D15660(unsigned char flags);
+};
+void* Target_00D15660::Sub_00D15660(unsigned char flags) {
+    Sub_d10390();
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00D15660*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D156A0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_d10430(...);
+
+struct Dispatcher_00D156A0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00D156A0 {
+    void Sub_d10430();
+    void* Sub_00D156A0(unsigned char flags);
+};
+void* Target_00D156A0::Sub_00D156A0(unsigned char flags) {
+    Sub_d10430();
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00D156A0*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
 }
 
 // ----------------------------------------------------------------------------
@@ -1310,6 +1382,30 @@ void __cdecl Sub_00D26F00(void* a1) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x17828e0;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D29470 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_d27730(...);
+
+struct Dispatcher_00D29470 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00D29470 {
+    void Sub_d27730();
+    void* Sub_00D29470(unsigned char flags);
+};
+void* Target_00D29470::Sub_00D29470(unsigned char flags) {
+    Sub_d27730();
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00D29470*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
 }
 
 // ----------------------------------------------------------------------------

@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_40 (93 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_40 (94 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -72,6 +72,30 @@ void __fastcall Sub_00BC9BF0(void* this_ptr, void* _edx)
     reinterpret_cast<_H1*>(reinterpret_cast<DWORD*>(this_ptr) + 0x2C4 / 4)->Sub_00BC9B90(0);
     reinterpret_cast<_H2*>(reinterpret_cast<DWORD*>(this_ptr) + 0x18 / 4)->Sub_00B96BC0(0);
     *reinterpret_cast<int*>(0x1AAF968) = 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BC9DF0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_bc9c20(...);
+
+struct Dispatcher_00BC9DF0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00BC9DF0 {
+    void Sub_bc9c20();
+    void* Sub_00BC9DF0(unsigned char flags);
+};
+void* Target_00BC9DF0::Sub_00BC9DF0(unsigned char flags) {
+    Sub_bc9c20();
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00BC9DF0*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
 }
 
 // ----------------------------------------------------------------------------

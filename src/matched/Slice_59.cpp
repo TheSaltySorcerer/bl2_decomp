@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_59 (107 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_59 (110 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -127,6 +127,30 @@ int __fastcall Sub_00ED5120(void* this_ptr, void* _edx, void* a1) {
     void* esi = a1;
     Sub_00407f10(esi, _edx, reinterpret_cast<const wchar_t*>(0x165EA98));
     return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00ED7BB0 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_ed7940(...);
+
+struct Dispatcher_00ED7BB0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00ED7BB0 {
+    void Sub_ed7940();
+    void* Sub_00ED7BB0(unsigned char flags);
+};
+void* Target_00ED7BB0::Sub_00ED7BB0(unsigned char flags) {
+    Sub_ed7940();
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00ED7BB0*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
 }
 
 // ----------------------------------------------------------------------------
@@ -1804,6 +1828,30 @@ void __thiscall Sub_00EED4C0_T::Sub_00EED4C0(int a, int b) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00EEDE40 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_65fcf0(...);
+
+struct Dispatcher_00EEDE40 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00EEDE40 {
+    void Sub_65fcf0();
+    void* Sub_00EEDE40(unsigned char flags);
+};
+void* Target_00EEDE40::Sub_00EEDE40(unsigned char flags) {
+    Sub_65fcf0();
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00EEDE40*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00EEF240 | Size: 21 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 DWORD __stdcall Sub_00eef240(DWORD a0) {
@@ -1842,6 +1890,30 @@ int __fastcall Sub_00EEF490(void* this_ptr, void* _edx) {
     void* Q = *reinterpret_cast<void**>(P);
     DWORD fn = *reinterpret_cast<DWORD*>((char*)Q + 0xa8);
     return reinterpret_cast<int(__thiscall*)(void*, void*)>(fn)(Q, P);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00EF0370 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_eec090(...);
+
+struct Dispatcher_00EF0370 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00EF0370 {
+    void Sub_eec090();
+    void* Sub_00EF0370(unsigned char flags);
+};
+void* Target_00EF0370::Sub_00EF0370(unsigned char flags) {
+    Sub_eec090();
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00EF0370*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
 }
 
 // ----------------------------------------------------------------------------
