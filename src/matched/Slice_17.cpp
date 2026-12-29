@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_17 (206 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_17 (219 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2080,6 +2080,29 @@ void __cdecl Sub_006D64C0(s_6d64c0* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x006D64E0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_6ca950(...);
+
+struct Target_006D64E0 {
+    void Sub_6ca950();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_006D64E0(Target_006D64E0* a1) {
+    if (a1) {
+        a1->Sub_6ca950();
+        a1->vtbl = 0x16c0fd8;
+        a1->f_3c = 0x16c0fa4;
+        a1->f_40 = 0x16c0f9c;
+        a1->f_44 = 0x16c0f78;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x006D6510 | Size: 18 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct s_6d6510 {
@@ -2298,6 +2321,52 @@ void __cdecl Sub_006D67A0(BYTE* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x006D67F0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_ac9010(...);
+
+struct Target_006D67F0 {
+    void Sub_ac9010();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_006D67F0(Target_006D67F0* a1) {
+    if (a1) {
+        a1->Sub_ac9010();
+        a1->vtbl = 0x16c3008;
+        a1->f_3c = 0x16c2fd4;
+        a1->f_40 = 0x16c2fcc;
+        a1->f_44 = 0x16c2fa8;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006D6820 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_ac9010(...);
+
+struct Target_006D6820 {
+    void Sub_ac9010();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_006D6820(Target_006D6820* a1) {
+    if (a1) {
+        a1->Sub_ac9010();
+        a1->vtbl = 0x16c34a8;
+        a1->f_3c = 0x16c3470;
+        a1->f_40 = 0x16c3468;
+        a1->f_44 = 0x16c3444;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x006D6850 | Size: 18 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct s_6d6850 {
@@ -2373,6 +2442,236 @@ int __fastcall Sub_006D7790(void* this_ptr, void* _edx, int a1)
         Sub_004ac1d0(esi, 0x708);
     }
     return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006D77E0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_6cc8c0(...);
+
+struct Target_006D77E0 {
+    void Sub_6cc8c0();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_006D77E0(Target_006D77E0* a1) {
+    if (a1) {
+        a1->Sub_6cc8c0();
+        a1->vtbl = 0x16c3df8;
+        a1->f_3c = 0x16c3dc4;
+        a1->f_40 = 0x16c3dbc;
+        a1->f_44 = 0x16c3d98;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006D7810 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_6cc8c0(...);
+
+struct Target_006D7810 {
+    void Sub_6cc8c0();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_006D7810(Target_006D7810* a1) {
+    if (a1) {
+        a1->Sub_6cc8c0();
+        a1->vtbl = 0x16c42a8;
+        a1->f_3c = 0x16c4274;
+        a1->f_40 = 0x16c426c;
+        a1->f_44 = 0x16c4248;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006D7840 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_6cc8c0(...);
+
+struct Target_006D7840 {
+    void Sub_6cc8c0();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_006D7840(Target_006D7840* a1) {
+    if (a1) {
+        a1->Sub_6cc8c0();
+        a1->vtbl = 0x16c4758;
+        a1->f_3c = 0x16c4724;
+        a1->f_40 = 0x16c471c;
+        a1->f_44 = 0x16c46f8;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006D7870 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_6cc8c0(...);
+
+struct Target_006D7870 {
+    void Sub_6cc8c0();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_006D7870(Target_006D7870* a1) {
+    if (a1) {
+        a1->Sub_6cc8c0();
+        a1->vtbl = 0x16c4c08;
+        a1->f_3c = 0x16c4bd4;
+        a1->f_40 = 0x16c4bcc;
+        a1->f_44 = 0x16c4ba8;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006D78A0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_6cc8c0(...);
+
+struct Target_006D78A0 {
+    void Sub_6cc8c0();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_006D78A0(Target_006D78A0* a1) {
+    if (a1) {
+        a1->Sub_6cc8c0();
+        a1->vtbl = 0x16c50b8;
+        a1->f_3c = 0x16c5084;
+        a1->f_40 = 0x16c507c;
+        a1->f_44 = 0x16c5058;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006D78D0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_6cc8c0(...);
+
+struct Target_006D78D0 {
+    void Sub_6cc8c0();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_006D78D0(Target_006D78D0* a1) {
+    if (a1) {
+        a1->Sub_6cc8c0();
+        a1->vtbl = 0x16c5568;
+        a1->f_3c = 0x16c5534;
+        a1->f_40 = 0x16c552c;
+        a1->f_44 = 0x16c5508;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006D7900 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_6cc8c0(...);
+
+struct Target_006D7900 {
+    void Sub_6cc8c0();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_006D7900(Target_006D7900* a1) {
+    if (a1) {
+        a1->Sub_6cc8c0();
+        a1->vtbl = 0x16c5a18;
+        a1->f_3c = 0x16c59e4;
+        a1->f_40 = 0x16c59dc;
+        a1->f_44 = 0x16c59b8;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006D7930 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_6cc8c0(...);
+
+struct Target_006D7930 {
+    void Sub_6cc8c0();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_006D7930(Target_006D7930* a1) {
+    if (a1) {
+        a1->Sub_6cc8c0();
+        a1->vtbl = 0x16c5ec8;
+        a1->f_3c = 0x16c5e94;
+        a1->f_40 = 0x16c5e8c;
+        a1->f_44 = 0x16c5e68;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006D7990 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_6cc8c0(...);
+
+struct Target_006D7990 {
+    void Sub_6cc8c0();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_006D7990(Target_006D7990* a1) {
+    if (a1) {
+        a1->Sub_6cc8c0();
+        a1->vtbl = 0x16c6828;
+        a1->f_3c = 0x16c67f4;
+        a1->f_40 = 0x16c67ec;
+        a1->f_44 = 0x16c67c8;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006D79C0 | Size: 48 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_6cc8c0(...);
+
+struct Target_006D79C0 {
+    void Sub_6cc8c0();
+    unsigned int vtbl;
+    unsigned char pad[0x38];
+    unsigned int f_3c;
+    unsigned int f_40;
+    unsigned int f_44;
+};
+void __cdecl Sub_006D79C0(Target_006D79C0* a1) {
+    if (a1) {
+        a1->Sub_6cc8c0();
+        a1->vtbl = 0x16c6cd8;
+        a1->f_3c = 0x16c6ca4;
+        a1->f_40 = 0x16c6c9c;
+        a1->f_44 = 0x16c6c78;
+    }
 }
 
 // ----------------------------------------------------------------------------
