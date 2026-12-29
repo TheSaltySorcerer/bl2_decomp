@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_13 (205 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_13 (207 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -47,6 +47,30 @@ void Sub_0062C6D0() {
         Sub_61cd90();
     }
     Sub_453830(g_Dword_1a998c4, g_Dword_1a99764, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0062E410 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_62dcc0(...);
+
+struct Dispatcher_0062E410 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_0062E410 {
+    void Sub_62dcc0();
+    void* Sub_0062E410(unsigned char flags);
+};
+void* Target_0062E410::Sub_0062E410(unsigned char flags) {
+    Sub_62dcc0();
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_0062E410*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
 }
 
 // ----------------------------------------------------------------------------
@@ -2479,6 +2503,30 @@ void __cdecl fn_645a00(void* a, Struct64* s) {
     typedef Obj1C* (__thiscall *Fn1C)(Obj1C*, int*);
     o = ((Fn1C)(*(void***)o)[0x1c / 4])(o, &s->m4);
     ((Fn1C)(*(void***)o)[0x1c / 4])(o, &s->m8);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00646030 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_643d50(...);
+
+struct Dispatcher_00646030 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void Delete(void* p);
+};
+struct Target_00646030 {
+    void Sub_643d50();
+    void* Sub_00646030(unsigned char flags);
+};
+void* Target_00646030::Sub_00646030(unsigned char flags) {
+    Sub_643d50();
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00646030*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
 }
 
 // ----------------------------------------------------------------------------

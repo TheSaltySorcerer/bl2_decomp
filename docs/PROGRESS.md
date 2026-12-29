@@ -1,6 +1,6 @@
 # Borderlands 2 Decompilation — Progress Dashboard
 
-**Overall Progress:** `19,969 / 90,995` functions matched (**21.95%**, `71,026` remaining) | **Recent Pace:** `+9.4/min` (`562/hr`)
+**Overall Progress:** `20,001 / 90,995` functions matched (**21.98%**, `70,994` remaining) | **Recent Pace:** `+9.2/min` (`552/hr`)
 
 ![Progress Overview](stats/progress_overview.svg)
 
@@ -12,8 +12,8 @@
 
 | Rank | GitHub User | Verified 100% Matches | Share |
 |---:|---|---:|---:|
-| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 17,210 | 86.2% |
-| 2 | [@payton-dev](https://github.com/payton-dev) | 2,757 | 13.8% |
+| 1 | [@TheSaltySorcerer](https://github.com/TheSaltySorcerer) | 17,210 | 86.0% |
+| 2 | [@payton-dev](https://github.com/payton-dev) | 2,789 | 13.9% |
 | 3 | [@TheSaltySorcerer-Aiden](https://github.com/TheSaltySorcerer-Aiden) | 2 | 0.0% |
 
 ## Difficulty Tier Breakdown (Remaining Unmatched)
@@ -21,6 +21,6 @@
 | Tier | Description | Remaining Functions |
 |---|---|---:|
 | Tier 1 | Easy | 4,764 |
-| Tier 2 | Medium | 8,213 |
-| Tier 3 | Hard | 26,514 |
-| Tier 4 | Expert | 31,528 |
+| Tier 2 | Medium | 8,178 |
+| Tier 3 | Hard | 26,515 |
+| Tier 4 | Expert | 31,530 |

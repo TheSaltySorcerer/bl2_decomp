@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (133 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (135 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1266,6 +1266,25 @@ void* Target_004365C0::Sub_004365C0(unsigned char flags) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00439870 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00436C20(...);
+
+struct Dispatcher_00439870 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void Delete(void* p); };
+struct Target_00439870 {
+    void Sub_00436C20();
+    void* Sub_00439870(unsigned char flags);
+};
+void* Target_00439870::Sub_00439870(unsigned char flags) {
+    Sub_00436C20();
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00439870*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0043A470 | Size: 29 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00437d00();
@@ -1504,6 +1523,25 @@ void __cdecl Sub_0043D690(void* a1) {
         reinterpret_cast<_H*>(a1)->Sub_004ac0c0();
         *(volatile DWORD*)a1 = 0x1658390;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00442A20 | Size: 53 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00433B10(...);
+
+struct Dispatcher_00442A20 { virtual void v0(); virtual void v1(); virtual void v2(); virtual void Delete(void* p); };
+struct Target_00442A20 {
+    void Sub_00433B10();
+    void* Sub_00442A20(unsigned char flags);
+};
+void* Target_00442A20::Sub_00442A20(unsigned char flags) {
+    Sub_00433B10();
+    if (flags & 1) {
+        if (!g_GlobalObj_19f29a4) Init_004050f0();
+        reinterpret_cast<Dispatcher_00442A20*>(g_GlobalObj_19f29a4)->Delete(this);
+    }
+    return this;
 }
 
 // ----------------------------------------------------------------------------
