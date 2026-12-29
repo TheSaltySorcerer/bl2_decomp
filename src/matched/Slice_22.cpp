@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_22 (690 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_22 (693 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -8398,6 +8398,39 @@ void __stdcall Sub_007A3730(BYTE* Stack, DWORD* Result) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x007A3760 | Size: 78 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+struct _HS { void Sub_00583770(void*, void*); };
+extern int __cdecl Sub_00b22440(...);
+void __fastcall Sub_007A3760(void* self, void* _edx, unsigned char* Stack, unsigned int* Result) {
+    unsigned long v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    *Result = Sub_00b22440(v);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007A37B0 | Size: 78 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+
+extern int __cdecl Sub_b22520(...);
+struct _HS { void Sub_00583770(void*, void*); };
+void __fastcall Sub_007A37B0(void* self, void* _edx, unsigned char* Stack, unsigned int* Result) {
+    unsigned long v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    *Result = Sub_b22520(v);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x007A3800 | Size: 42 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00583770(...);
@@ -12349,6 +12382,23 @@ void __cdecl Sub_007AA8C0(void* a1) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x16f6568;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007AA9A0 | Size: 82 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+
+extern int __cdecl Sub_00cfb850(...);
+struct _HS { void Sub_00583770(void*, void*); };
+void __fastcall Sub_007AA9A0(void* self, void* _edx, unsigned char* Stack, void* Result) {
+    unsigned long args[2] = {0, 0};
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), args);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    Sub_00cfb850(args);
 }
 
 // ----------------------------------------------------------------------------

@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_82 (214 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_82 (216 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -877,6 +877,23 @@ int __cdecl Sub_0127CA90() {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0127CAF0 | Size: 78 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+
+extern int __cdecl Sub_0105cb30(...);
+struct _HS { void Sub_00583770(void*, void*); };
+void __fastcall Sub_0127CAF0(void* self, void* _edx, unsigned char* Stack, unsigned char* Result) {
+    unsigned long v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    *Result = Sub_0105cb30(v);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0127CB40 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_01075ec0(...);
@@ -1464,6 +1481,23 @@ int __cdecl Sub_0127E7E0() {
     *reinterpret_cast<int*>(0x1acd220) = dwResult;
     Sub_0108be90();
     return *reinterpret_cast<int*>(0x1acd220);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0127E810 | Size: 78 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+
+extern int __cdecl Sub_f831a0(...);
+struct _HS { void Sub_00583770(void*, void*); };
+void __fastcall Sub_0127E810(void* self, void* _edx, unsigned char* Stack, unsigned int* Result) {
+    unsigned long v = 0;
+    reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), &v);
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(Stack) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(Stack) + 0x14), 0);
+    }
+    *Result = Sub_f831a0(v);
 }
 
 // ----------------------------------------------------------------------------
