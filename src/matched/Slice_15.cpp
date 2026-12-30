@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_15 (166 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_15 (167 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -246,6 +246,25 @@ int __fastcall Sub_0067C4A0(void* this_ptr, void* _edx) {
 // Address: 0x0067C670 | Size: 6 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __stdcall Sub_0067C670() { return 23769152; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x0067C6C0 | Size: 73 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_0067C6C0(void* this_ptr, void* _edx, int a1, int a2, char a3, unsigned int a4)
+{
+    *reinterpret_cast<int*>(reinterpret_cast<char*>(this_ptr) + 0x60) = a1;
+    *reinterpret_cast<int*>(reinterpret_cast<char*>(this_ptr) + 0x64) = a2;
+    *reinterpret_cast<char*>(reinterpret_cast<char*>(this_ptr) + 0x68) = a3;
+    if (*reinterpret_cast<int*>(0x019F28B0) != 0 &&
+        *reinterpret_cast<int*>(0x019BAE34) == 0 &&
+        a3 == 3)
+    {
+        *reinterpret_cast<char*>(reinterpret_cast<char*>(this_ptr) + 0x68) = 2;
+    }
+    *reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this_ptr) + 0x7c) ^= 
+        (*reinterpret_cast<unsigned int*>(reinterpret_cast<char*>(this_ptr) + 0x7c) ^ a4) & 1;
+    return (*reinterpret_cast<int (__thiscall***)(void*)>(this_ptr))[0x154 / 4](this_ptr);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x0067C770 | Size: 17 bytes | Match: 100.0%
