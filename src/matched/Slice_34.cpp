@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_34 (120 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_34 (121 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1456,6 +1456,35 @@ __declspec(noinline) void __thiscall Obj_ABCF::Sub_00ABCEF0(int* out) {
     for (; i < count; i++) out[i] = arr[i].a;
     out[i++] = 4;
     for (; i < 16; i++) out[i] = 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00ABCF40 | Size: 90 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Item_00ABCF40 {
+    int field;
+    unsigned char pad[8];
+};
+struct S_00ABCF40 {
+    unsigned char pre[0x18];
+    Item_00ABCF40 items[15];
+    unsigned char gap[8];
+    unsigned int count;
+    unsigned char pad2[0xdd];
+    unsigned char b5;
+    unsigned char b6;
+    void fn_00ABCF40(int* out, int flag);
+};
+void S_00ABCF40::fn_00ABCF40(int* out, int flag) {
+    unsigned int i;
+    for (i = 0; i < count; i++) {
+        out[i] = items[i].field;
+    }
+    out[i] = (flag != 0) ? b5 : b6;
+    i++;
+    for (; i < 0x10; i++) {
+        out[i] = 0;
+    }
 }
 
 // ----------------------------------------------------------------------------

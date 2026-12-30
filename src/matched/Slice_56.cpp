@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (134 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (135 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1922,6 +1922,21 @@ void Target_00E72230::Sub_00E72230(FFrame_00E72230& Stack, unsigned int* Result)
     Stack.Code++;
     if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
     *Result = Sub_e6e9e0(v);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E72900 | Size: 56 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct H0139b650 { void __thiscall Fn_0139b650(void* a, unsigned int b); };
+void __fastcall Sub_00E72900(void* this_ptr, void* _edx, double a1) {
+    char* s = reinterpret_cast<char*>(this_ptr);
+    if (((unsigned char)(*reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(s) + 4) >> 6) & 1) != 0) {
+        reinterpret_cast<H0139b650*>(*reinterpret_cast<void**>(s))->Fn_0139b650(s, *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(s) + 8));
+        *reinterpret_cast<unsigned int*>(s) = 0;
+    }
+    __m128d v = _mm_load_sd(&a1);
+    *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(s) + 4) = 3;
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 8), v);
 }
 
 // ----------------------------------------------------------------------------

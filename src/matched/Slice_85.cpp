@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (294 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (296 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2607,6 +2607,26 @@ int __fastcall Sub_01454530(void* this_ptr, void* _edx) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x01458690 | Size: 55 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct H013dbfa0 { void __thiscall Fn_013dbfa0(); };
+struct H013c5540 { void __thiscall Fn_013c5540(); };
+void __fastcall Sub_01458690(void* this_ptr, void* _edx) {
+    char* s = reinterpret_cast<char*>(this_ptr);
+    reinterpret_cast<H013dbfa0*>(reinterpret_cast<BYTE*>(s) + 0x4c)->Fn_013dbfa0();
+    int* p = *reinterpret_cast<int**>(reinterpret_cast<BYTE*>(s) + 0x3c);
+    if (p != 0) {
+        ++p[2];
+        if ((p[2] & 0x70000000) != 0) {
+            p[2] &= 0x8fffffff;
+            void** vtbl = *reinterpret_cast<void***>(p);
+            reinterpret_cast<void (__thiscall *)(int*, int)>(vtbl[0])(p, 2);
+        }
+    }
+    reinterpret_cast<H013c5540*>(this_ptr)->Fn_013c5540();
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0145A170 | Size: 6 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __stdcall Sub_0145A170() { return 30; }
@@ -2939,6 +2959,20 @@ void* __cdecl Target(Obj* a) {
     void* p = fn_14b8d30(2, a->f244, a->f240);
     if (p) fn_14b91c0(&p, 0x120);
     return p;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x014B9990 | Size: 57 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" unsigned int (__cdecl *fread)(void*, unsigned int, unsigned int, void*);
+extern void __cdecl Fn_014bc970(void*, const char*);
+void __cdecl Sub_014B9990(void* a1, void* a2, unsigned int a3) {
+    if (a1 != 0) {
+        unsigned int r = fread(a2, 1, a3, *reinterpret_cast<void**>(reinterpret_cast<char*>(a1) + 0x54));
+        if (r != a3) {
+            Fn_014bc970(a1, reinterpret_cast<const char*>(0x18fcba4));
+        }
+    }
 }
 
 // ----------------------------------------------------------------------------
