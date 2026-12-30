@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_39 (104 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_39 (105 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -103,6 +103,43 @@ int __thiscall S::Target(void* a1) {
     Sub_00B29C10(a1, f74);
     Sub_00661BE0(a1, f128);
     return r;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00B9FF20 | Size: 139 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct H0055bf30 { void __thiscall Fn_0055bf30(); };
+int __fastcall Sub_00B9FF20(void* this_ptr, void* _edx) {
+    char* s = reinterpret_cast<char*>(this_ptr);
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 8) = 0;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0xc) = 0;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x10) &= ~1u;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x14) = 0x1671780;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x18) = 0;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x1c) = 0;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x20) = 0;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x24) = 0;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x28) = 0;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x2c) = 0;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x34) = 0;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x38) = 0;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x3c) = 0;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x64) = 0;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x68) = 0xffffffff;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x70) = 0;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x74) = 0;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x78) = 0;
+    *reinterpret_cast<volatile unsigned short*>(reinterpret_cast<BYTE*>(s) + 0x92) = 0;
+    _ReadWriteBarrier();
+    *reinterpret_cast<volatile unsigned short*>(reinterpret_cast<BYTE*>(s) + 0x96) = 0;
+    H0055bf30* sub = reinterpret_cast<H0055bf30*>(reinterpret_cast<BYTE*>(s) + 0x98);
+    *reinterpret_cast<unsigned int*>(s) = 0x175453c;
+    *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x14) = 0x1754534;
+    sub->Fn_0055bf30();
+    *reinterpret_cast<volatile unsigned short*>(reinterpret_cast<BYTE*>(s) + 0x14e) = 0;
+    *reinterpret_cast<volatile unsigned short*>(reinterpret_cast<BYTE*>(s) + 0x152) = 0;
+    *reinterpret_cast<volatile unsigned short*>(reinterpret_cast<BYTE*>(s) + 0x156) = 0;
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------

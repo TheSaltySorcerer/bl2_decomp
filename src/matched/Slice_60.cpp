@@ -1,5 +1,27 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_60 (77 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_60 (78 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
+
+// ----------------------------------------------------------------------------
+// Address: 0x00EFB750 | Size: 64 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00ef4ac0(...);
+struct _O00EFB750 {
+    virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4();
+    virtual void d5(); virtual void d6(); virtual void d7(); virtual void d8(); virtual void d9();
+    virtual void d10(); virtual void d11(); virtual void d12(); virtual void d13(); virtual void d14();
+    virtual void d15(); virtual void d16(); virtual void d17(); virtual void d18(); virtual void d19();
+    virtual int __stdcall vf(void* a2, void* a3);
+};
+void __stdcall Sub_00EFB750(void* a1, void* a2, void* a3, void* a4) {
+    void* base;
+    if (a1 != 0) {
+        base = reinterpret_cast<char*>(a1) - 0xc;
+    } else {
+        base = 0;
+    }
+    _O00EFB750* obj = *reinterpret_cast<_O00EFB750**>(reinterpret_cast<char*>(base) + 8);
+    Sub_00ef4ac0(obj->vf(a2, a3), reinterpret_cast<const char*>(0x17d0608), reinterpret_cast<const char*>(0x17d0320), 0x254);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00EFCDA0 | Size: 147 bytes | Match: 100.0%

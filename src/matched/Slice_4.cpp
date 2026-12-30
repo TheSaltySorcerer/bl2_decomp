@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_4 (89 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_4 (90 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -389,6 +389,27 @@ _Item* __thiscall _H487::Sub_00487700(int a) {
         if (a == it->v1()) return it;
     }
     return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00487950 | Size: 126 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Elem_00487950 { int offset; int pad; };
+struct S_00487950 {
+    Elem_00487950 inlineData[128];
+    Elem_00487950* Data;
+    int Num;
+    void* fn_00487950(int x);
+};
+void* S_00487950::fn_00487950(int x) {
+    int q = x / 712;
+    int r = x % 712;
+    if (q < 0 || (q >= Num && (q != 0 || Num != 0))) {
+        appFailAssert((const char*)0x16540b8, (const char*)0x16540e4, 0x263, (const wchar_t*)0x1653dd8);
+    }
+    int mask = -(Data == 0);
+    Elem_00487950* base = (Elem_00487950*)(((int)this & mask) | (int)Data);
+    return (void*)(base[q].offset + r * 0x5c);
 }
 
 // ----------------------------------------------------------------------------

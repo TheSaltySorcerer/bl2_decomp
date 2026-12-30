@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_23 (92 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_23 (93 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -127,6 +127,18 @@ Cls7B4BE0* __thiscall Cls7B4BE0::fn_7b4be0(int a, int b, int c, int d, int e, in
     m20 = g;
     m24 = h;
     return this;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x007B5440 | Size: 32 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004af2e0(...);
+
+struct _H7B5440 { int __thiscall Sub_004af2e0(void* a1, int a2); };
+int __fastcall Sub_007B5440(void* this_ptr, void* _edx, void* a1) {
+    volatile int f = 0;
+    reinterpret_cast<_H7B5440*>(this_ptr)->Sub_004af2e0(a1, 0);
+    return reinterpret_cast<int>(a1);
 }
 
 // ----------------------------------------------------------------------------
