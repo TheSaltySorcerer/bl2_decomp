@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_82 (344 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_82 (345 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -5239,6 +5239,44 @@ void Sub_01288B50() {
 extern int __stdcall Sub_01288C20(void*);
 int __stdcall Sub_01288C90(void* a1) {
     return Sub_01288C20(a1) == 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01288FB0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00fef8b0(...);
+extern int __cdecl Sub_00fc9050(...);
+extern int DAT_01acc870;
+
+int __cdecl Sub_01288FB0(int a1) {
+    int result;
+    int node;
+
+    if (a1 != 0) {
+        if (DAT_01acc870 == 0) {
+            DAT_01acc870 = Sub_00fef8b0(L"WillowGame");
+            Sub_00fc9050();
+            if (DAT_01acc870 == 0) {
+                result = a1;
+                goto done;
+            }
+        }
+        node = *(int*)(a1 + 0x34);
+        if (node != 0) {
+            do {
+                if (node == DAT_01acc870) {
+                    result = a1;
+                    goto done;
+                }
+                node = *(int*)(node + 0x48);
+            } while (node != 0);
+        }
+        result = 0;
+    } else {
+        result = 0;
+    }
+done:
+    return result;
 }
 
 // ----------------------------------------------------------------------------
