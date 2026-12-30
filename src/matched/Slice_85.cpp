@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (304 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (306 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -524,6 +524,27 @@ void __fastcall Sub_013183E0(void* this_ptr, void* _edx) {
     *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x70) = 0;
     *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x74) = 0;
     *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x78) = 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01318E50 | Size: 39 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_01318E50(void* this_ptr, void* _edx)
+{
+    void** esi = *reinterpret_cast<void***>(reinterpret_cast<char*>(this_ptr) + 0x4c);
+    void** edi_50 = *reinterpret_cast<void***>(reinterpret_cast<char*>(this_ptr) + 0x50);
+
+    if (esi != edi_50)
+    {
+        do
+        {
+            void* ecx = *esi;
+            void** vtable = *reinterpret_cast<void***>(ecx);
+            reinterpret_cast<void(__thiscall*)(void*)>(vtable[0x98 / 4])(ecx);
+            esi++;
+            edi_50 = *reinterpret_cast<void***>(reinterpret_cast<char*>(this_ptr) + 0x50);
+        } while (esi != edi_50);
+    }
 }
 
 // ----------------------------------------------------------------------------
@@ -2796,6 +2817,35 @@ void __fastcall Sub_01463320(void* this_ptr, void* _edx)
     if (field_44 != 0)
     {
         Sub_0139b430(field_44);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01463350 | Size: 46 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_013c5c50(...);
+extern void __fastcall Sub_0139b0a0(void* this_ptr);
+
+void __fastcall Sub_01463350(void* this_ptr, void* _edx)
+{
+    Sub_013c5c50();
+
+    void* field_3c = *reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(this_ptr) + 0x3c);
+    if (field_3c != 0)
+    {
+        Sub_0139b0a0(field_3c);
+    }
+
+    void* field_40 = *reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(this_ptr) + 0x40);
+    if (field_40 != 0)
+    {
+        Sub_0139b0a0(field_40);
+    }
+
+    void* field_44 = *reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(this_ptr) + 0x44);
+    if (field_44 != 0)
+    {
+        Sub_0139b0a0(field_44);
     }
 }
 
