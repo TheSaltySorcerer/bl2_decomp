@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_6 (228 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_6 (229 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -413,6 +413,36 @@ int __cdecl Sub_004F6200()
 // Address: 0x004F62C0 | Size: 7 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct T_004F62C0 { int val; void Sub_004F62C0(); }; void T_004F62C0::Sub_004F62C0() { val = 23511660; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x004F62D0 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct VTable_0166C26C {
+    void (__thiscall *Delete)(void* this_ptr);
+};
+
+struct Allocator_019F29A4 {
+    void (__thiscall **vtbl)(void* this_ptr, void* ptr);
+};
+
+int __fastcall Sub_004F62D0(void* this_ptr, void* _edx, unsigned char flags) {
+    *reinterpret_cast<void**>(this_ptr) = reinterpret_cast<void*>(0x166C26C);
+
+    if ((flags & 1) != 0) {
+        void* allocator = g_GlobalObj_19f29a4;
+        if (!allocator) {
+            Init_004050f0();
+            allocator = g_GlobalObj_19f29a4;
+        }
+
+        void** vtbl = *reinterpret_cast<void***>(allocator);
+        typedef void (__thiscall *FreeFunc)(void* this_ptr, void* ptr);
+        FreeFunc free_func = reinterpret_cast<FreeFunc>(vtbl[0xc / 4]);
+        free_func(allocator, this_ptr);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x004F6310 | Size: 38 bytes | Match: 100.0%
