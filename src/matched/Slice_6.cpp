@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_6 (222 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_6 (223 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -626,6 +626,21 @@ int __fastcall Sub_004F72D0(void* this_ptr, void* _edx) {
         if (r) return 1;
     }
     return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004F7390 | Size: 44 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct H00d32eb0 { void __thiscall Fn_00d32eb0(void* arg); };
+struct Self_004F7390 { void* f0; void* f4; };
+void __fastcall Sub_004F7390(void* this_ptr, void* _edx) {
+    Self_004F7390* s = reinterpret_cast<Self_004F7390*>(this_ptr);
+    if (s->f0 == 0) return;
+    if (s->f4 == 0) return;
+    void** vtbl = *reinterpret_cast<void***>(s->f0);
+    if (reinterpret_cast<int (__thiscall *)(void*, void*)>(vtbl[0x19c / 4])(s->f0, s->f4) != 0) {
+        reinterpret_cast<H00d32eb0*>(s->f0)->Fn_00d32eb0(s->f4);
+    }
 }
 
 // ----------------------------------------------------------------------------

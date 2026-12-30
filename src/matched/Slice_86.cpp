@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_86 (245 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_86 (247 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -923,6 +923,18 @@ int __fastcall Sub_014CEC00(void* this_ptr, void* _edx) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x014CF1A0 | Size: 41 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct H014cede0 { void __thiscall Fn_014cede0(const char*); };
+bool __fastcall Sub_014CF1A0(void* this_ptr, void* _edx, void* a1) {
+    reinterpret_cast<H014cede0*>(this_ptr)->Fn_014cede0(reinterpret_cast<const char*>(0x1900370));
+    while (*reinterpret_cast<unsigned int*>(this_ptr) != 0) {
+        reinterpret_cast<H014cede0*>(this_ptr)->Fn_014cede0(reinterpret_cast<const char*>(0x1900370));
+    }
+    return false;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x014CF720 | Size: 7 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct T_014CF720 { int val; void Sub_014CF720(); }; void T_014CF720::Sub_014CF720() { val = 26216772; }
@@ -1012,6 +1024,24 @@ float __fastcall Sub_014D0390(void* this_ptr, void* _edx) {
         void** vtbl = *reinterpret_cast<void***>(ecx_val);
         typedef float (__thiscall* tFunc)(void*);
         return reinterpret_cast<tFunc>(reinterpret_cast<void**>(*reinterpret_cast<void***>(ecx_val))[0x30 / 4])(ecx_val);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x014D03B0 | Size: 26 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+float __fastcall Sub_014D03B0(void* this_ptr, void* _edx)
+{
+    if ((*reinterpret_cast<unsigned int*>(reinterpret_cast<unsigned char*>(this_ptr) + 0x18) & 0x100) != 0)
+    {
+        return *reinterpret_cast<float*>(reinterpret_cast<unsigned char*>(this_ptr) + 0x40);
+    }
+    else
+    {
+        void* obj = *reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(this_ptr) + 0x8);
+        void** vtbl = *reinterpret_cast<void***>(obj);
+        typedef float (__thiscall* tFunc)(void*);
+        return reinterpret_cast<tFunc>(reinterpret_cast<void**>(*reinterpret_cast<unsigned int**>(obj))[0x10c / 4])(obj);
     }
 }
 
