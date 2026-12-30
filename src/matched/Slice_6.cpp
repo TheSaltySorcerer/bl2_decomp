@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_6 (229 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_6 (231 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2698,6 +2698,29 @@ struct _S { virtual void v0(); virtual void v1(); virtual void v2(); virtual voi
 struct T_00543E80 { int val; void Sub_00543E80(); }; void T_00543E80::Sub_00543E80() { val = 23533440; }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00543E90 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_00543E90(void* this_ptr, void* _edx, unsigned char flags) {
+    void* esi = this_ptr;
+    *reinterpret_cast<void**>(esi) = reinterpret_cast<void*>(0x1671780);
+
+    if ((flags & 1) != 0) {
+        void* ecx = g_GlobalObj_19f29a4;
+        if (!ecx) {
+            Init_004050f0();
+            ecx = g_GlobalObj_19f29a4;
+        }
+        
+        void** vtbl = *reinterpret_cast<void***>(ecx);
+        typedef void (__thiscall *FreeFunc)(void* this_ptr, void* ptr);
+        FreeFunc free_func = reinterpret_cast<FreeFunc>(vtbl[0xc / 4]);
+        free_func(ecx, esi);
+    }
+
+    return reinterpret_cast<int>(esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00543EE0 | Size: 15 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 void __fastcall Sub_00543EE0(void* this_ptr, void* _edx) {
@@ -2745,6 +2768,28 @@ void __fastcall Sub_00543FA0(void* self, void* _edx, DWORD* a1) {
 void __fastcall Sub_00544320(void* self, void* _edx, DWORD* a1) {
     *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x88) = a1[0];
     *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(self) + 0x8c) = a1[1];
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00544340 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_00544340(void* this_ptr, void* _edx, unsigned char flags) {
+    *reinterpret_cast<void**>(this_ptr) = reinterpret_cast<void*>(0x16718c4);
+
+    if ((flags & 1) != 0) {
+        void* allocator = g_GlobalObj_19f29a4;
+        if (!allocator) {
+            Init_004050f0();
+            allocator = g_GlobalObj_19f29a4;
+        }
+
+        void** vtbl = *reinterpret_cast<void***>(allocator);
+        typedef void (__thiscall *FreeFunc)(void* this_ptr, void* ptr);
+        FreeFunc free_func = reinterpret_cast<FreeFunc>(vtbl[0xc / 4]);
+        free_func(allocator, this_ptr);
+    }
+
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
