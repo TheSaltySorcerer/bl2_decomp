@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_20 (385 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_20 (386 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -6225,6 +6225,27 @@ void Target_00784790::Sub_00784790(FFrame& Stack, void* Result) {
     Stack.Code++;
     if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
     Sub_009a0ca0(v);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00784AF0 | Size: 122 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern unsigned int g_Dword_19dffd4;
+struct FFrame_00784AF0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Pair_00784AF0 { int x; int y; };
+struct Target_00784AF0 {
+    unsigned int Sub_00784AF0(FFrame_00784AF0& Stack, void* Result);
+    unsigned int Sub_9a1360_(int px, int py, unsigned int b);
+};
+unsigned int Target_00784AF0::Sub_00784AF0(FFrame_00784AF0& Stack, void* Result) {
+    Pair_00784AF0 p = {0, 0};
+    Stack.Step(Stack.Object, &p);
+    g_Dword_19dffd4 &= ~2u;
+    unsigned int b = 0;
+    Stack.Step(Stack.Object, &b);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    return Sub_9a1360_(p.x, p.y, b);
 }
 
 // ----------------------------------------------------------------------------
