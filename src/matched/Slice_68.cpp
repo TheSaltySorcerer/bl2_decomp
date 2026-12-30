@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_68 (235 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_68 (236 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -3180,6 +3180,31 @@ void Sub_01055A60() {
         Sub_ea2360();
     }
     Sub_453830(g_Dword_1ac6474, g_Dword_1acd1c8, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01055AC0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern unsigned int g_01ac6470;
+extern unsigned int g_01ac6474;
+extern unsigned int g_01acd1d0;
+extern int __cdecl Sub_00e9e5a0(...);
+extern int __cdecl Sub_00e6b1e0(...);
+extern int __cdecl Sub_00e89250(...);
+extern int __cdecl Sub_00ea2360(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_01055AC0()
+{
+    if (g_01ac6470 == 0) {
+        g_01ac6470 = Sub_00e9e5a0(L"GFxUI");
+        Sub_00e6b1e0();
+    }
+    unsigned int iVar1 = g_01ac6470;
+    if (g_01ac6474 == 0) {
+        g_01ac6474 = Sub_00e89250(L"GFxUI");
+        Sub_00ea2360();
+    }
+    Sub_00453830(reinterpret_cast<void*>(g_01ac6474), reinterpret_cast<void*>(g_01acd1d0), reinterpret_cast<void*>(iVar1));
 }
 
 // ----------------------------------------------------------------------------
