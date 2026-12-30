@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_5 (169 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_5 (170 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1258,6 +1258,132 @@ int __thiscall S4D01F0::fn_004D01F0(int* a, int* b, int c) {
         if (a1 == b1) return 1;
     }
     return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004D0320 | Size: 66 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct S_004D0320 { void* a; void* b; };
+struct Target_004D0320 {
+    virtual int d1();
+    virtual int d2();
+    virtual int d3();
+    virtual int d4();
+    virtual int d5();
+    virtual int d6();
+    virtual int d7();
+    virtual int d8();
+    virtual int d9();
+    virtual int d10();
+    virtual int d11();
+    virtual int d12();
+    virtual int d13();
+    virtual int d14();
+    virtual int d15();
+    virtual int d16();
+    virtual int d17();
+    virtual int d18();
+    virtual int d19();
+    virtual int d20();
+    virtual int d21();
+    virtual int d22();
+    virtual int d23();
+    virtual int d24();
+    virtual int d25();
+    virtual int d26();
+    virtual int d27();
+    virtual int d28();
+    virtual int d29();
+    virtual int d30();
+    virtual int d31();
+    virtual int d32();
+    virtual int d33();
+    virtual int d34();
+    virtual int d35();
+    virtual int d36();
+    virtual int d37();
+    virtual int d38();
+    virtual int d39();
+    virtual int d40();
+    virtual int d41();
+    virtual int d42();
+    virtual int d43();
+    virtual int d44();
+    virtual int d45();
+    virtual int d46();
+    virtual int d47();
+    virtual int d48();
+    virtual int d49();
+    virtual int d50();
+    virtual int d51();
+    virtual int d52();
+    virtual int d53();
+    virtual int d54();
+    virtual int d55();
+    virtual int d56();
+    virtual int d57();
+    virtual int d58();
+    virtual int d59();
+    virtual int d60();
+    virtual int d61();
+    virtual int d62();
+    virtual int d63();
+    virtual int d64();
+    virtual int d65();
+    virtual int d66();
+    virtual int d67();
+    virtual int d68();
+    virtual int d69();
+    virtual int d70();
+    virtual int d71();
+    virtual int d72();
+    virtual int d73();
+    virtual int d74();
+    virtual int d75();
+    virtual int d76();
+    virtual int d77();
+    virtual int d78();
+    virtual int d79();
+    virtual int d80();
+    virtual int d81();
+    virtual int d82();
+    virtual int d83();
+    virtual int d84();
+    virtual int d85();
+    virtual int d86();
+    virtual int d87();
+    virtual int d88();
+    virtual int d89();
+    virtual int d90();
+    virtual int d91();
+    virtual int d92();
+    virtual int d93();
+    virtual int d94();
+    virtual int d95();
+    virtual int d96();
+    virtual int d97();
+    virtual int d98();
+    virtual int d99();
+    virtual int d100();
+    virtual int d101();
+    virtual int d102();
+    virtual int d103();
+    virtual int d104();
+    virtual int d105();
+    virtual int d106();
+    virtual int d107();
+    virtual int d108();
+    virtual int d109();
+    virtual int d110();
+    virtual int d111();
+    virtual int d112();
+    virtual int d113();
+    virtual int vf();
+    int Sub_004D0320(S_004D0320* p, int flags);
+};
+int Target_004D0320::Sub_004D0320(S_004D0320* p, int flags) {
+    if ((flags & 0x80) && !vf()) return 0;
+    return (p->a ? p->b : 0) != 0;
 }
 
 // ----------------------------------------------------------------------------
