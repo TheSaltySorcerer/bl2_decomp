@@ -1,5 +1,29 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_10 (126 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_10 (128 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
+
+// ----------------------------------------------------------------------------
+// Address: 0x005E6C40 | Size: 116 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_6b7fb0(...);
+
+struct FFrame_005E6C40 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Target_005E6C40 {
+    unsigned char pad[0x10c];
+    unsigned int field : 1;
+    void Sub_005E6C40(FFrame_005E6C40& Stack, void* Result);
+    void Sub_6b7fb0();
+};
+void Target_005E6C40::Sub_005E6C40(FFrame_005E6C40& Stack, void* Result) {
+    unsigned int v = 0;
+    Stack.Step(Stack.Object, &v);
+    v = (v != 0);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    if (field != v) {
+        field = v;
+        Sub_6b7fb0();
+    }
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x005E6F90 | Size: 95 bytes | Match: 100.0%
@@ -1213,6 +1237,23 @@ int __fastcall Sub_006045A0(void* this_ptr, void* _edx, int flags) {
         Sub_00a92b00(this_ptr);
     }
     return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00604AB0 | Size: 105 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Arr_00604AB0 { float* Data; int Num; };
+struct S_00604AB0 {
+    unsigned char pre[0x160];
+    Arr_00604AB0 arr;
+    float fn_00604AB0(int i);
+};
+float S_00604AB0::fn_00604AB0(int i) {
+    Arr_00604AB0* a = &arr;
+    if (i < 0 || (i >= a->Num && (i != 0 || a->Num != 0))) {
+        appFailAssert((const char*)0x16540b8, (const char*)0x16540e4, 0x263, (const wchar_t*)0x1653dd8);
+    }
+    return a->Data[i];
 }
 
 // ----------------------------------------------------------------------------

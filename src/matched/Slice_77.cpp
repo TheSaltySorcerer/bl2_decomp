@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_77 (168 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_77 (169 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1580,6 +1580,15 @@ void __cdecl Sub_01212570() {
 // ----------------------------------------------------------------------------
 int __fastcall Sub_01212580(void* this_ptr, void* _edx) {
     return (*reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x964) == 0);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01212670 | Size: 16 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct S_1212670 { unsigned char pad[0xA7C]; int field; };
+int __fastcall Sub_01212670(void* this_ptr, void* _edx, int a1) {
+    reinterpret_cast<S_1212670*>(this_ptr)->field = a1;
+    return a1;
 }
 
 // ----------------------------------------------------------------------------

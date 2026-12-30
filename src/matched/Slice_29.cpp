@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_29 (128 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_29 (129 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2529,6 +2529,13 @@ struct _FVec3 { float x, y, z; };
 struct _H0099BBA0 { _FVec3 __thiscall Sub_0099BBA0(); };
 _FVec3 __thiscall _H0099BBA0::Sub_0099BBA0() {
     return *reinterpret_cast<_FVec3*>(reinterpret_cast<BYTE*>(this) + 0x30);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0099D310 | Size: 16 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __stdcall Sub_0099D310(unsigned long* out, unsigned long unused) {
+    *out = 0xff000000;
 }
 
 // ----------------------------------------------------------------------------

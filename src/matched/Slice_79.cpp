@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_79 (230 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_79 (232 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -956,6 +956,50 @@ struct Target_01254230 {
     void Sub_01254230(FFrame_01254230& Stack, float* Result);
 };
 void Target_01254230::Sub_01254230(FFrame_01254230& Stack, float* Result) {
+    unsigned int v = 0;
+    Stack.Step(Stack.Object, &v);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = holder.vf(v);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01254290 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_01254290 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Holder_01254290 {
+    virtual void d1(); virtual void d2(); virtual void d3();
+
+    virtual float vf(unsigned int p);
+};
+struct Target_01254290 {
+    unsigned char pad[0x3c];
+    Holder_01254290 holder;
+    void Sub_01254290(FFrame_01254290& Stack, float* Result);
+};
+void Target_01254290::Sub_01254290(FFrame_01254290& Stack, float* Result) {
+    unsigned int v = 0;
+    Stack.Step(Stack.Object, &v);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    *Result = holder.vf(v);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012542F0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_012542F0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Holder_012542F0 {
+    virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4();
+
+    virtual float vf(unsigned int p);
+};
+struct Target_012542F0 {
+    unsigned char pad[0x3c];
+    Holder_012542F0 holder;
+    void Sub_012542F0(FFrame_012542F0& Stack, float* Result);
+};
+void Target_012542F0::Sub_012542F0(FFrame_012542F0& Stack, float* Result) {
     unsigned int v = 0;
     Stack.Step(Stack.Object, &v);
     Stack.Code++;

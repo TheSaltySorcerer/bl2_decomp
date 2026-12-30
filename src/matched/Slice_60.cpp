@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_60 (76 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_60 (77 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -732,6 +732,25 @@ struct _H00F2AED0 { void __thiscall Sub_00F2AED0(DWORD a0, DWORD a1); };
 void __thiscall _H00F2AED0::Sub_00F2AED0(DWORD a0, DWORD a1) {
     *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this) + 0xc) = a0;
     *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this) + 0x10) = a1;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2AF10 | Size: 33 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_00F2AF10(void* this_ptr, void* _edx, void* a1)
+{
+    unsigned char* base = reinterpret_cast<unsigned char*>(this_ptr);
+    unsigned char* src = reinterpret_cast<unsigned char*>(a1);
+    unsigned char* eax = base + 4;
+
+    *reinterpret_cast<void**>(eax) = *reinterpret_cast<void**>(src);
+    *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(eax) + 4) = *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(src) + 4);
+
+    void* vtable_ptr = *reinterpret_cast<void**>(this_ptr);
+    void(__thiscall* vfunc)(void*, void*) = reinterpret_cast<void(__thiscall*)(void*, void*)>(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(vtable_ptr) + 0x4c));
+    
+    vfunc(this_ptr, eax);
+
 }
 
 // ----------------------------------------------------------------------------
