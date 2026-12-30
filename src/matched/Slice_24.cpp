@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_24 (169 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_24 (170 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2531,6 +2531,28 @@ int __fastcall Sub_00841520(void* this_ptr, void* _edx, void* a1) {
     volatile int local_8 = 0;
     Sub_00407f10(a1, _edx, reinterpret_cast<void*>(0x1705418));
     return reinterpret_cast<int>(a1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x008415F0 | Size: 91 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Elem_008415F0 {
+    float f;
+    unsigned char tail[24];
+};
+struct Arr_008415F0 { Elem_008415F0* Data; int Num; };
+struct S_008415F0 {
+    unsigned char pre[0x68];
+    Arr_008415F0 arr;
+    float fn_008415F0(int i);
+};
+float S_008415F0::fn_008415F0(int i) {
+    if (i < 0 || i >= arr.Num) return 0.0f;
+    Arr_008415F0* a = &arr;
+    if (i < 0 || (i >= a->Num && (i != 0 || a->Num != 0))) {
+        appFailAssert((const char*)0x16540b8, (const char*)0x16540e4, 0x263, (const wchar_t*)0x1653dd8);
+    }
+    return a->Data[i].f;
 }
 
 // ----------------------------------------------------------------------------
