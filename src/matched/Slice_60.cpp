@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_60 (78 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_60 (80 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -135,6 +135,47 @@ void __cdecl Sub_00F02370()
 // Address: 0x00F02B20 | Size: 22 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 void __cdecl Sub_00f02b20(unsigned char b) { if (*(int*)0x1aca1c4) *(unsigned char*)0x1aca1a6 = b; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F02CA0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00cdd870(...);
+extern int __cdecl Sub_00cc1ae0(...);
+extern int DAT_01abe2f0;
+
+int __cdecl Sub_00F02CA0(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01abe2f0 == 0) {
+            DAT_01abe2f0 = Sub_00cdd870(L"Engine");
+            Sub_00cc1ae0();
+            if (DAT_01abe2f0 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01abe2f0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00F0B1C0 | Size: 62 bytes | Match: 100.0%
@@ -353,6 +394,47 @@ int __fastcall Sub_00F1B100(void* this_ptr, void* _edx)
     }
 
     return esi != *reinterpret_cast<DWORD*>(0x1AAA928);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F1B2F0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00b43eb0(...);
+extern int __cdecl Sub_00b43f70(...);
+extern int DAT_01aae564;
+
+int __cdecl Sub_00F1B2F0(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01aae564 == 0) {
+            DAT_01aae564 = Sub_00b43eb0(L"Engine");
+            Sub_00b43f70();
+            if (DAT_01aae564 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01aae564) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------
