@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_59 (112 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_59 (113 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1907,6 +1907,18 @@ DWORD __stdcall Sub_00eef240(DWORD a0) {
 // ----------------------------------------------------------------------------
 struct _H00eef280 { DWORD __thiscall Sub_00eef280(DWORD a0, DWORD a1, DWORD a2); };
 DWORD __thiscall _H00eef280::Sub_00eef280(DWORD a0, DWORD a1, DWORD a2) {
+    volatile int f = 0;
+    DWORD* v1 = (DWORD*)a0;
+    *v1 = 0;
+    return (DWORD)v1;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00EEF2A0 | Size: 26 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+typedef unsigned long DWORD;
+struct _H00eef2a0 { DWORD __thiscall Sub_00eef2a0(DWORD a0, DWORD a1, DWORD a2, DWORD a3, DWORD a4, DWORD a5, DWORD a6, DWORD a7); };
+DWORD __thiscall _H00eef2a0::Sub_00eef2a0(DWORD a0, DWORD a1, DWORD a2, DWORD a3, DWORD a4, DWORD a5, DWORD a6, DWORD a7) {
     volatile int f = 0;
     DWORD* v1 = (DWORD*)a0;
     *v1 = 0;

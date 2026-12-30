@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_5 (170 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_5 (171 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1229,6 +1229,26 @@ void __thiscall Cls4CFFA0::fn_4cffa0(Obj1C* o) {
     typedef void (__thiscall *Fn1C)(Obj1C*, int*);
     ((Fn1C)(*(void***)o)[0x1c / 4])(o, &m84);
     ((Fn1C)(*(void***)o)[0x1c / 4])(o, &m88);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004CFFE0 | Size: 54 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004CF1F0(...);
+
+struct Obj1C { void* vftable[0x10]; };
+struct Cls4CFFA0 {
+    unsigned char pad[0x80];
+    int m80;
+    int m84;
+    void __thiscall Sub_004CF1F0(Obj1C* o);
+    void __thiscall Sub_004CFFE0(Obj1C* o);
+};
+void __thiscall Cls4CFFA0::Sub_004CFFE0(Obj1C* o) {
+    Sub_004CF1F0(o);
+    typedef void (__thiscall *Fn1C)(Obj1C*, int*);
+    ((Fn1C)(*(void***)o)[0x1c / 4])(o, &m80);
+    ((Fn1C)(*(void***)o)[0x1c / 4])(o, &m84);
 }
 
 // ----------------------------------------------------------------------------
