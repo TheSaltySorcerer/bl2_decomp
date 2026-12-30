@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_68 (232 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_68 (234 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -115,6 +115,29 @@ int __fastcall Sub_0104BFC0(void* this_ptr, void* _edx, BYTE a1)
         Sub_004ac1d0(this_ptr, 0x78);
     }
     return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0104C000 | Size: 129 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_0104AF90(void* this_ptr);
+int __fastcall Sub_0104C000(void* this_ptr, void* _edx) {
+    Sub_0104AF90(this_ptr);
+    volatile DWORD* p = reinterpret_cast<volatile DWORD*>(this_ptr);
+    p[0xf60 / 4] = 0x1872314;
+    p[0 / 4] = 0x1814ca8;
+    p[0x3c / 4] = 0x1814c70;
+    p[0x40 / 4] = 0x1814c68;
+    p[0x44 / 4] = 0x1814c44;
+    p[0x1c8 / 4] = 0x1814c1c;
+    p[0x1cc / 4] = 0x1814c0c;
+    p[0x9ac / 4] = 0x1814bec;
+    p[0x9b0 / 4] = 0x1814be4;
+    p[0x9b4 / 4] = 0x1814bd0;
+    p[0x9b8 / 4] = 0x1814bc4;
+    p[0x9bc / 4] = 0x1814bb4;
+    p[0xf60 / 4] = 0x1814bac;
+    return (int)this_ptr;
 }
 
 // ----------------------------------------------------------------------------
@@ -4620,6 +4643,21 @@ void __cdecl Sub_01069340(void* a1) {
         reinterpret_cast<FBaseHelper_004ac0c0_Internal*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x18175a0;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01069820 | Size: 78 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Fn_01055250(void*, int);
+struct H00431240 { void __thiscall Fn_00431240(void*, int); };
+struct H00431330 { void __thiscall Fn_00431330(int, int); };
+void __fastcall Sub_01069820(void* this_ptr, void* _edx, int a1, int a2) {
+    char* s = reinterpret_cast<char*>(this_ptr);
+    if (*reinterpret_cast<int*>(reinterpret_cast<BYTE*>(s) + 0x9c) != 0) {
+        bool flag = Fn_01055250(&a1, a2 * 8) == 0;
+        reinterpret_cast<H00431240*>(this_ptr)->Fn_00431240(&flag, 1);
+    }
+    reinterpret_cast<H00431330*>(this_ptr)->Fn_00431330(a1, a2);
 }
 
 // ----------------------------------------------------------------------------

@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_63 (162 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_63 (163 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2729,6 +2729,27 @@ int __thiscall SF96D60::fn_00F96D60(int a) {
     int i = fn_f96be0(a);
     if (i < 0 || (i >= Num && (i != 0 || Num != 0))) {
         appFailAssert((const char*)0x16540b8, (const char*)0x16540e4, 0x25d, (const wchar_t*)0x1653dd8);
+    }
+    return Data[i].d;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F96DC0 | Size: 87 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00F96BE0(...);
+
+struct ElemF96D60 { int a, b, c; unsigned int x : 3; unsigned int d : 1; int e; };
+struct SF96D60 {
+    unsigned char pad[0x3c];
+    ElemF96D60* Data;
+    int Num;
+    int __thiscall Sub_00F96BE0(int);
+    int __thiscall Sub_00F96DC0(int a);
+};
+int __thiscall SF96D60::Sub_00F96DC0(int a) {
+    int i = Sub_00F96BE0(a);
+    if (i < 0 || (i >= Num && (i != 0 || Num != 0))) {
+        Sub_004867b0((const char*)0x16540b8, (const char*)0x16540e4, 0x25d, (const wchar_t*)0x1653dd8);
     }
     return Data[i].d;
 }

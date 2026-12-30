@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_57 (79 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_57 (81 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -550,6 +550,25 @@ void __cdecl Sub_00E908E0(void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00E90900 | Size: 83 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct H004ac0c0 { void __thiscall Fn_004ac0c0(); };
+void __cdecl Sub_00E90900(void* a1) {
+    if (a1) {
+        char* s = reinterpret_cast<char*>(a1);
+        reinterpret_cast<H004ac0c0*>(a1)->Fn_004ac0c0();
+        *reinterpret_cast<unsigned int*>(s) = 0x17c0cb8;
+        __m128i z = _mm_setzero_si128();
+        _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<BYTE*>(s) + 0x8c), z);
+        _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<BYTE*>(s) + 0x94), z);
+        _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<BYTE*>(s) + 0x9c), z);
+        _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<BYTE*>(s) + 0xa4), z);
+        *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(s) + 0xac) = 0;
+        *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(s) + 0xb0) = 0;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00E909C0 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004AC1D0(...);
@@ -669,6 +688,25 @@ void __fastcall Sub_00E93920(unsigned char* self, void* _edx, unsigned char* Sta
         reinterpret_cast<_HS*>(Stack)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(Stack) + 0x14), 0);
     }
     reinterpret_cast<_HO00E93920*>(self)->Sub_e91ee0(v);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E93C70 | Size: 83 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct H004ac0c0 { void __thiscall Fn_004ac0c0(); };
+void __cdecl Sub_00E93C70(void* a1) {
+    if (a1) {
+        char* s = reinterpret_cast<char*>(a1);
+        reinterpret_cast<H004ac0c0*>(a1)->Fn_004ac0c0();
+        __m128i z = _mm_setzero_si128();
+        _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<BYTE*>(s) + 0x8c), z);
+        _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<BYTE*>(s) + 0x94), z);
+        _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<BYTE*>(s) + 0x9c), z);
+        _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<BYTE*>(s) + 0xa4), z);
+        *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(s) + 0xac) = 0;
+        *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(s) + 0xb0) = 0;
+        *reinterpret_cast<unsigned int*>(s) = 0x17c0e80;
+    }
 }
 
 // ----------------------------------------------------------------------------

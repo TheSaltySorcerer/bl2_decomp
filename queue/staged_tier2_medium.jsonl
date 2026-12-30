@@ -99,7 +99,6 @@
 {"address": "0x010D2570", "size": 70, "slice_id": 71, "unit_name": "Slice_71", "pdr": 3.13, "difficulty_tier": 4, "opcode_hash": "49f85422a46dcd57", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x00402680", "size": 66, "slice_id": 1, "unit_name": "Slice_1", "pdr": 3.14, "difficulty_tier": 4, "opcode_hash": "a5a98ef4db549455", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x00942120", "size": 68, "slice_id": 28, "unit_name": "Slice_28", "pdr": 3.14, "difficulty_tier": 4, "opcode_hash": "d81ada03df128dea", "tag": "gameplay", "symbol_hint": ""}
-{"address": "0x00403DB0", "size": 52, "slice_id": 1, "unit_name": "Slice_1", "pdr": 3.15, "difficulty_tier": 4, "opcode_hash": "ac43f24f69a1ba0a", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x00403210", "size": 44, "slice_id": 1, "unit_name": "Slice_1", "pdr": 3.16, "difficulty_tier": 4, "opcode_hash": "005451d7c796138c", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x007174DD", "size": 12, "slice_id": 18, "unit_name": "Slice_18", "pdr": 3.17, "difficulty_tier": 4, "opcode_hash": "c6a520e2551489c3", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x011D4760", "size": 17, "slice_id": 76, "unit_name": "Slice_76", "pdr": 3.17, "difficulty_tier": 4, "opcode_hash": "2e61cf397cb0a9a3", "tag": "gameplay", "symbol_hint": ""}
@@ -248,3 +247,4 @@
 {"address": "0x010FBBA0", "size": 49, "slice_id": 71, "unit_name": "Slice_71", "pdr": 3.36, "difficulty_tier": 4, "opcode_hash": "3eb0849354754fe6", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x010FBDD0", "size": 49, "slice_id": 71, "unit_name": "Slice_71", "pdr": 3.36, "difficulty_tier": 4, "opcode_hash": "a00f2bcf6cb78f78", "tag": "gameplay", "symbol_hint": ""}
 {"address": "0x010FC000", "size": 49, "slice_id": 71, "unit_name": "Slice_71", "pdr": 3.36, "difficulty_tier": 4, "opcode_hash": "e76612151df8accf", "tag": "gameplay", "symbol_hint": ""}
+{"address": "0x010FC120", "size": 49, "slice_id": 71, "unit_name": "Slice_71", "pdr": 3.36, "difficulty_tier": 4, "opcode_hash": "b78d862412c743b2", "tag": "gameplay", "symbol_hint": ""}

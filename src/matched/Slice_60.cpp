@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_60 (75 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_60 (76 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1140,6 +1140,24 @@ int __fastcall Sub_00F2E490(void* this_ptr, void* _edx, unsigned char a1) {
     s->f44 = 0;
     *reinterpret_cast<unsigned int*>(this_ptr) = 0x17d7568;
     if ((a1 & 1) != 0) Fn_0067c810(this_ptr);
+    return reinterpret_cast<int>(this_ptr);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F2E680 | Size: 84 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __cdecl Fn_0067c810(void*);
+int __fastcall Sub_00F2E680(void* this_ptr, void* _edx, int flags) {
+    char* s = reinterpret_cast<char*>(this_ptr);
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x5c) = 0x17d7568;
+    *reinterpret_cast<volatile unsigned int*>(s) = 0x17d7970;
+    void* p = *reinterpret_cast<void* volatile*>(reinterpret_cast<BYTE*>(s) + 0x3c);
+    if (p != 0) Fn_0067c810(p);
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x3c) = 0;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x40) = 0;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x44) = 0;
+    *reinterpret_cast<volatile unsigned int*>(s) = 0x17d7568;
+    if ((flags & 1) != 0) Fn_0067c810(this_ptr);
     return reinterpret_cast<int>(this_ptr);
 }
 

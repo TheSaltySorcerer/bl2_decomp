@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_14 (123 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_14 (125 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1377,6 +1377,40 @@ extern "C" {
 void __cdecl Sub_006625C0(void* a1) {
     if (a1 != 0) {
         Sub_00660C60(a1);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00662A90 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_00662A90(void* this_ptr, void* _edx) {
+    void* esi = this_ptr;
+    if (*reinterpret_cast<DWORD*>(reinterpret_cast<char*>(esi) + 0x20) == 0) {
+        void* eax = *reinterpret_cast<void**>(reinterpret_cast<char*>(esi) + 0x14);
+        *reinterpret_cast<DWORD*>(reinterpret_cast<char*>(esi) + 0x14) = 0;
+        if (eax) {
+            void* ecx = *reinterpret_cast<void**>(0x1a942b0);
+            void* edx_ptr = *reinterpret_cast<void**>(ecx);
+            reinterpret_cast<void(__thiscall*)(void*, void*)>(*reinterpret_cast<void**>(reinterpret_cast<char*>(edx_ptr) + 0x32c))(ecx, eax);
+        }
+        *reinterpret_cast<DWORD*>(reinterpret_cast<char*>(esi) + 0x24) = 1;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00662B90 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_00662B90(void* this_ptr, void* _edx) {
+    void* esi = this_ptr;
+    if (*reinterpret_cast<DWORD*>(reinterpret_cast<char*>(esi) + 0x20) != 0) {
+        void* eax = *reinterpret_cast<void**>(reinterpret_cast<char*>(esi) + 0x14);
+        *reinterpret_cast<DWORD*>(reinterpret_cast<char*>(esi) + 0x14) = 0;
+        if (eax) {
+            void* ecx = *reinterpret_cast<void**>(0x1a942b0);
+            void* edx = *reinterpret_cast<void**>(ecx);
+            reinterpret_cast<void(__thiscall*)(void*, void*)>(*reinterpret_cast<void**>(reinterpret_cast<char*>(edx) + 0x32c))(ecx, eax);
+        }
+        *reinterpret_cast<DWORD*>(reinterpret_cast<char*>(esi) + 0x24) = 1;
     }
 }
 

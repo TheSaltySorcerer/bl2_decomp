@@ -1,5 +1,23 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_70 (181 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_70 (182 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
+
+// ----------------------------------------------------------------------------
+// Address: 0x010963C0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern unsigned int g_019f7ed0;
+extern unsigned int g_019dff90;
+extern unsigned int __cdecl Fn_004767f0(const wchar_t*);
+extern void __cdecl Fn_004541e0();
+extern void __cdecl Fn_004bba30(unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int);
+void __cdecl Sub_010963C0(unsigned int a1, unsigned int a2, unsigned int a3, unsigned int a4, unsigned int a5, unsigned int a6) {
+    if (g_019f7ed0 == 0) {
+        g_019f7ed0 = Fn_004767f0(reinterpret_cast<const wchar_t*>(0x1653c4c));
+        Fn_004541e0();
+    }
+    unsigned int v0 = g_019dff90;
+    unsigned int v1 = g_019f7ed0;
+    Fn_004bba30(v1, a2, a3, a4, a5, a6, 0, v0, 0, 0, 0);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x01096420 | Size: 60 bytes | Match: 100.0%
