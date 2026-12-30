@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_45 (167 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_45 (168 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2821,6 +2821,32 @@ void __cdecl Sub_00CFA2C0(void* a1) {
         Sub_00645ed0(a1);
         *reinterpret_cast<unsigned long*>(a1) = 0x177d2d0;
         *reinterpret_cast<unsigned long*>(reinterpret_cast<unsigned char*>(a1) + 0x48) = 0x177d298;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00CFB790 | Size: 60 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Param_00CFB790 { int flag; void* ptr; };
+struct Some_00CFB790 {
+    virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7(); virtual void d8(); virtual void d9(); virtual void d10(); virtual void d11(); virtual void d12(); virtual void d13(); virtual void d14(); virtual void d15(); virtual void d16();
+    virtual void d17(); virtual void d18(); virtual void d19(); virtual void d20(); virtual void d21(); virtual void d22(); virtual void d23(); virtual void d24(); virtual void d25(); virtual void d26(); virtual void d27(); virtual void d28(); virtual void d29(); virtual void d30();
+    virtual int vf();
+};
+struct Inner_00CFB790 {
+    int Sub_f97690_(Param_00CFB790* p);
+};
+struct Target_00CFB790 {
+    unsigned char pad[0x78];
+    Inner_00CFB790 inner;
+    void Sub_00CFB790(Param_00CFB790* p);
+    void Sub_cf96e0_(Param_00CFB790* p);
+};
+void Target_00CFB790::Sub_00CFB790(Param_00CFB790* p) {
+    Some_00CFB790* obj = (p->flag != 0) ? (Some_00CFB790*)p->ptr : 0;
+    if (obj->vf() != 0) return;
+    if (inner.Sub_f97690_(p) != 0) {
+        Sub_cf96e0_(p);
     }
 }
 

@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (298 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_85 (299 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2498,6 +2498,30 @@ int __fastcall Sub_01424830(void* this_ptr, void* _edx)
         return 1;
     }
     return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0142BAF0 | Size: 70 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern "C" long (__stdcall *InterlockedExchange)(long volatile*, long);
+int __fastcall Sub_0142BAF0(void* this_ptr, void* _edx) {
+    char* s = reinterpret_cast<char*>(this_ptr);
+    *reinterpret_cast<unsigned int*>(s) = 0x18f5898;
+    *reinterpret_cast<volatile float*>(reinterpret_cast<BYTE*>(s) + 4) = 0.0f;
+    *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(s) + 8) = 0.0f;
+    *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(s) + 0xc) = 0.0f;
+    *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(s) + 0x10) = 0.0f;
+    InterlockedExchange(reinterpret_cast<long volatile*>(reinterpret_cast<BYTE*>(s) + 0x14), 1);
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x18) = 0;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x1c) = 0;
+    *reinterpret_cast<volatile unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x20) = 0;
+    *reinterpret_cast<volatile float*>(reinterpret_cast<BYTE*>(s) + 4) = 0.0f;
+    *reinterpret_cast<volatile float*>(reinterpret_cast<BYTE*>(s) + 8) = 0.0f;
+    *reinterpret_cast<volatile float*>(reinterpret_cast<BYTE*>(s) + 0xc) = 0.0f;
+    *reinterpret_cast<volatile float*>(reinterpret_cast<BYTE*>(s) + 0x10) = 0.0f;
+    *reinterpret_cast<volatile unsigned char*>(reinterpret_cast<BYTE*>(s) + 0x24) = 0;
+    *reinterpret_cast<volatile unsigned char*>(reinterpret_cast<BYTE*>(s) + 0x25) = 0;
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------

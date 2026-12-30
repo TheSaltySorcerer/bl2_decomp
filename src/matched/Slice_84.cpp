@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_84 (95 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_84 (97 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -232,6 +232,26 @@ int __cdecl Sub_012BBDE0() {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x012BC330 | Size: 124 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_012BC330 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+extern unsigned int __cdecl Sub_12b5b40_(unsigned int a, bool b, unsigned int c);
+struct Target_012BC330 {
+    void Sub_012BC330(FFrame_012BC330& Stack, void* Result);
+};
+void Target_012BC330::Sub_012BC330(FFrame_012BC330& Stack, void* Result) {
+    unsigned int a = 0;
+    Stack.Step(Stack.Object, &a);
+    bool b = false;
+    Stack.Step(Stack.Object, &b);
+    unsigned int c = 0;
+    Stack.Step(Stack.Object, &c);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Sub_12b5b40_(a, b, c);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x012BCAE0 | Size: 96 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct FFrame_012BCAE0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
@@ -245,6 +265,26 @@ void Target_012BCAE0::Sub_012BCAE0(FFrame_012BCAE0* Stack, void* Unused) {
     Stack->Code++;
     if (*Stack->Code == 0x41) Stack->Step(Stack->Object, 0);
     Sub_012B7420(a, *reinterpret_cast<unsigned int*>(&b));
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012BCFD0 | Size: 124 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_012BCFD0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+extern unsigned int __cdecl Sub_12b7f30_(unsigned int a, bool b, unsigned int c);
+struct Target_012BCFD0 {
+    void Sub_012BCFD0(FFrame_012BCFD0& Stack, void* Result);
+};
+void Target_012BCFD0::Sub_012BCFD0(FFrame_012BCFD0& Stack, void* Result) {
+    unsigned int a = 0;
+    Stack.Step(Stack.Object, &a);
+    bool b = false;
+    Stack.Step(Stack.Object, &b);
+    unsigned int c = 0;
+    Stack.Step(Stack.Object, &c);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    Sub_12b7f30_(a, b, c);
 }
 
 // ----------------------------------------------------------------------------
