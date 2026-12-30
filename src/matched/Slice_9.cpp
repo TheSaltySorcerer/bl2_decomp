@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_9 (127 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_9 (128 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -350,6 +350,34 @@ void* __fastcall Sub_005C3180(void* self, void* _edx, void* a1) {
     *reinterpret_cast<volatile DWORD*>(reinterpret_cast<BYTE*>(p) + 0x28) = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(v1) + 0x230);
     *reinterpret_cast<volatile DWORD*>(reinterpret_cast<BYTE*>(p) + 0x2c) = *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(v1) + 0x234);
     return self;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x005C3320 | Size: 86 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct _TArr {
+    void* Data;
+    int Num;
+    int Max;
+};
+typedef void* (__thiscall *ReallocFn)(void*, void* p, unsigned int a, unsigned int b);
+void __fastcall Sub_005C3320(void* this_ptr, void* _edx) {
+    if (*reinterpret_cast<int*>(0x19e7fe8) != 0) return;
+    if (*reinterpret_cast<int*>(0x19e7ff0) != 0) return;
+    _TArr* a = reinterpret_cast<_TArr*>(this_ptr);
+    a->Num = 0;
+    if (a->Max != 0) {
+        void* old = a->Data;
+        a->Max = 0;
+        if (old != 0) {
+            void* m = *reinterpret_cast<void**>(0x19f29a4);
+            if (m == 0) {
+                Init_004050f0();
+                m = *reinterpret_cast<void**>(0x19f29a4);
+            }
+            a->Data = reinterpret_cast<ReallocFn>((*reinterpret_cast<void***>(m))[2])(m, old, 0, 8);
+        }
+    }
 }
 
 // ----------------------------------------------------------------------------
