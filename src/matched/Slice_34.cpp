@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_34 (124 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_34 (125 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1192,6 +1192,32 @@ DWORD __stdcall Sub_00AB9BD0(DWORD a0, DWORD a1, DWORD a2, DWORD a3) {
 // Address: 0x00AB9CC0 | Size: 6 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern unsigned char g_00AB9CC0; unsigned char __stdcall Sub_00AB9CC0() { return g_00AB9CC0; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00AB9D50 | Size: 91 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int g_Dword_01a82ba0;
+extern int g_Dword_01aae048;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_00AB9D50()
+{
+    int iVar1 = g_Dword_01a82ba0;
+    if (iVar1 == 0) {
+        g_Dword_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+        iVar1 = g_Dword_01a82ba0;
+    }
+    int esi = iVar1;
+    if (iVar1 == 0) {
+        g_Dword_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+        iVar1 = g_Dword_01a82ba0;
+    }
+    int iVar2 = g_Dword_01aae048;
+    Sub_00453830(iVar1, iVar2, esi);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00AB9E10 | Size: 12 bytes | Match: 100.0%
