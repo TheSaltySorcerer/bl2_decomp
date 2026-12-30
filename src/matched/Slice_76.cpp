@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_76 (167 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_76 (168 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -3049,6 +3049,28 @@ void __thiscall _H011EEEB0::Sub_011eeeb0(float* MinT, float* MaxT) {
     }
     *MinT = Points(0).InVal;
     *MaxT = Points(Points.Num - 1).InVal;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x011EEF50 | Size: 86 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Elem_011EEF50 {
+    unsigned char pad[8];
+    float f;
+};
+struct Arr_011EEF50 { Elem_011EEF50* Data; int Num; };
+struct S_011EEF50 {
+    unsigned char pre[0x78];
+    Arr_011EEF50 arr;
+    float fn_011EEF50(int i);
+};
+float S_011EEF50::fn_011EEF50(int i) {
+    if (i < 0 || i >= arr.Num) return 0.0f;
+    Arr_011EEF50* a = &arr;
+    if (i < 0 || (i >= a->Num && (i != 0 || a->Num != 0))) {
+        appFailAssert((const char*)0x16540b8, (const char*)0x16540e4, 0x263, (const wchar_t*)0x1653dd8);
+    }
+    return a->Data[i].f;
 }
 
 // ----------------------------------------------------------------------------

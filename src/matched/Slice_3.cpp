@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_3 (90 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_3 (92 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1407,6 +1407,31 @@ void __cdecl Sub_00476E60(Target_012C24D0* p) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x004772C0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern unsigned int g_01a82ba0;
+extern unsigned int g_019f7e90;
+extern unsigned int g_019f2d20;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00476aa0(...);
+extern int __cdecl Sub_004539d0(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_004772C0()
+{
+    if (g_01a82ba0 == 0) {
+        g_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+    }
+    unsigned int iVar1 = g_01a82ba0;
+    if (g_019f7e90 == 0) {
+        g_019f7e90 = Sub_00476aa0(L"Core");
+        Sub_004539d0();
+    }
+    Sub_00453830(reinterpret_cast<void*>(g_019f7e90), reinterpret_cast<void*>(g_019f2d20), reinterpret_cast<void*>(iVar1));
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00477320 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00476aa0(...);
@@ -1424,6 +1449,30 @@ int __fastcall Sub_00477320(void* this_ptr, void* _edx)
     }
     
     return esi != *reinterpret_cast<DWORD*>(0x19f7e90);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00477800 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern unsigned int g_01a82ba0;
+extern unsigned int g_019f7e94;
+extern unsigned int g_019f7e98;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00476b60(...);
+extern int __cdecl Sub_004772c0(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_00477800() {
+    if (g_01a82ba0 == 0) {
+        g_01a82ba0 = Sub_004ad730(reinterpret_cast<const wchar_t*>(0x1653c4c));
+        Sub_004abaf0();
+    }
+    unsigned int core = g_01a82ba0;
+    if (g_019f7e94 == 0) {
+        g_019f7e94 = Sub_00476b60(reinterpret_cast<const wchar_t*>(0x1653c4c));
+        Sub_004772c0();
+    }
+    Sub_00453830(reinterpret_cast<void*>(g_019f7e94), reinterpret_cast<void*>(g_019f7e98), reinterpret_cast<void*>(core));
 }
 
 // ----------------------------------------------------------------------------

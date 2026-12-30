@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (144 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (145 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -738,6 +738,30 @@ void __thiscall Sub_0042D8A0::f(_V* a, float b) {
     y = a->y;
     z = a->z;
     mC.Sub_004F3E80(b);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0042E0A0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern unsigned int g_01a82ba0;
+extern unsigned int g_019f7ebc;
+extern unsigned int g_019f2d20;
+extern unsigned int __cdecl Fn_004ad730(const wchar_t*);
+extern void __cdecl Fn_004abaf0();
+extern unsigned int __cdecl Fn_00476430(const wchar_t*);
+extern void __cdecl Fn_00453ed0();
+extern void __cdecl Fn_00453830(void*, void*, void*);
+void __cdecl Sub_0042E0A0() {
+    if (g_01a82ba0 == 0) {
+        g_01a82ba0 = Fn_004ad730(reinterpret_cast<const wchar_t*>(0x1653c4c));
+        Fn_004abaf0();
+    }
+    unsigned int core = g_01a82ba0;
+    if (g_019f7ebc == 0) {
+        g_019f7ebc = Fn_00476430(reinterpret_cast<const wchar_t*>(0x1653c4c));
+        Fn_00453ed0();
+    }
+    Fn_00453830(reinterpret_cast<void*>(g_019f7ebc), reinterpret_cast<void*>(g_019f2d20), reinterpret_cast<void*>(core));
 }
 
 // ----------------------------------------------------------------------------

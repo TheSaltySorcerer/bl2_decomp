@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_6 (194 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_6 (196 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -531,6 +531,30 @@ extern int __cdecl Sub_004f6b00();
 
 struct _H004F6C00 { float Sub_004f6b00(); };
 int __fastcall Sub_004F6C00(BYTE* self, void* _edx, float f) { return (reinterpret_cast<_H004F6C00*>(self)->Sub_004f6b00() >= f) ? 1 : 0; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x004F7030 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int g_01a82ba0;
+extern int g_01a9fea0;
+extern int g_01a93f48;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_006d98b0(...);
+extern int __cdecl Sub_006dd190(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_004F7030(void) {
+    if (g_01a82ba0 == 0) {
+        g_01a82ba0 = Sub_004ad730((const wchar_t*)0x1653c4c);
+        Sub_004abaf0();
+    }
+    int core = g_01a82ba0;
+    if (g_01a9fea0 == 0) {
+        g_01a9fea0 = Sub_006d98b0((const wchar_t*)0x1653c58);
+        Sub_006dd190();
+    }
+    Sub_00453830(g_01a9fea0, g_01a93f48, core);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x004F71A0 | Size: 91 bytes | Match: 100.0%
@@ -3415,6 +3439,22 @@ void __cdecl Sub_0054C370(int a1, WORD* a2, int a3, int a4) {
     void* obj = reinterpret_cast<void*>(g_Dword_01a942b0);
     void** vtbl = *reinterpret_cast<void***>(obj);
     reinterpret_cast<void(__thiscall*)(void*, int, int, int, int, int, int)>(vtbl[0x1ac / 4])(obj, a1, 0, static_cast<int>(a2[0]) + off, len, a3, -1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0054C3C0 | Size: 77 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Pair_54C3C0 { unsigned short a; unsigned short b; };
+struct Obj_54C3C0 {
+    virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7(); virtual void d8(); virtual void d9(); virtual void d10(); virtual void d11(); virtual void d12(); virtual void d13(); virtual void d14(); virtual void d15(); virtual void d16(); virtual void d17(); virtual void d18(); virtual void d19(); virtual void d20(); virtual void d21(); virtual void d22(); virtual void d23(); virtual void d24(); virtual void d25(); virtual void d26(); virtual void d27(); virtual void d28(); virtual void d29(); virtual void d30(); virtual void d31(); virtual void d32(); virtual void d33(); virtual void d34(); virtual void d35(); virtual void d36(); virtual void d37(); virtual void d38(); virtual void d39(); virtual void d40(); virtual void d41(); virtual void d42(); virtual void d43(); virtual void d44(); virtual void d45(); virtual void d46(); virtual void d47(); virtual void d48(); virtual void d49(); virtual void d50(); virtual void d51(); virtual void d52(); virtual void d53(); virtual void d54(); virtual void d55(); virtual void d56(); virtual void d57(); virtual void d58(); virtual void d59(); virtual void d60(); virtual void d61(); virtual void d62(); virtual void d63(); virtual void d64(); virtual void d65(); virtual void d66(); virtual void d67(); virtual void d68(); virtual void d69(); virtual void d70(); virtual void d71(); virtual void d72(); virtual void d73(); virtual void d74(); virtual void d75(); virtual void d76(); virtual void d77(); virtual void d78(); virtual void d79(); virtual void d80(); virtual void d81(); virtual void d82(); virtual void d83(); virtual void d84(); virtual void d85(); virtual void d86(); virtual void d87(); virtual void d88(); virtual void d89(); virtual void d90(); virtual void d91(); virtual void d92(); virtual void d93(); virtual void d94(); virtual void d95(); virtual void d96(); virtual void d97(); virtual void d98(); virtual void d99(); virtual void d100(); virtual void d101(); virtual void d102(); virtual void d103(); virtual void d104();
+    virtual void vf(void* a1, int a2, int a3, int a4, void* a5, int a6);
+};
+void __cdecl Sub_0054C3C0(void* p1, Pair_54C3C0* p, void* p3, int p4) {
+    int offset = p4 << 4;
+    int n = (int)p->b - offset;
+    if (n >= 0x10) n = 0x10;
+    if (n <= 0) return;
+    reinterpret_cast<Obj_54C3C0*>(*reinterpret_cast<void**>(0x1a942b0))->vf(p1, 0, (int)p->a + offset, n, p3, -1);
 }
 
 // ----------------------------------------------------------------------------
