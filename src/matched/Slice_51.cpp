@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_51 (138 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_51 (139 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1368,6 +1368,28 @@ struct _H { int pad[16]; int m40; void __thiscall Sub_00dbb100(int); void __this
 // Address: 0x00DBBC20 | Size: 6 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __stdcall Sub_00DBBC20() { return 14389120; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00DBC050 | Size: 69 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00DB0C20(...);
+extern int __cdecl Sub_00DB8C80(...);
+
+class Args_00DBC050 { int a; int b; int c; };
+struct H_00DBC050 { int Sub_00DB0C20(Args_00DBC050* p); int Sub_00DB8C80(Args_00DBC050* p); };
+struct S_00DBC050 { char pad[0xc8]; int Sub_00DBC050(int a, int b, int c); };
+int S_00DBC050::Sub_00DBC050(int a, int b, int c) {
+    int result = c;
+    if (c != 0) {
+        Args_00DBC050 args;
+        int* p = reinterpret_cast<int*>(&args);
+        p[0] = a; p[1] = b; p[2] = c;
+        H_00DBC050* h = reinterpret_cast<H_00DBC050*>(reinterpret_cast<char*>(this) + 0xc8);
+        result = h->Sub_00DB0C20(&args);
+        if (result != -1) result = h->Sub_00DB8C80(&args);
+    }
+    return result;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00DBE960 | Size: 38 bytes | Match: 100.0%
