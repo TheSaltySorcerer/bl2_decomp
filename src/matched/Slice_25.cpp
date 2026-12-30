@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_25 (150 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_25 (151 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2620,6 +2620,24 @@ struct _Item { virtual void v0(); virtual void v1(); virtual void v2(); virtual 
 // Address: 0x008750A0 | Size: 30 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct _Item { virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7(); virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14(void*); }; struct _H { int pad[12]; int m30; void __thiscall Sub_008750a0(_Item* it); }; void __thiscall _H::Sub_008750a0(_Item* it) { if (it && m30 > 0) it->v14(this); }
+
+// ----------------------------------------------------------------------------
+// Address: 0x008752B0 | Size: 63 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __cdecl Assert_004867b0(const char*, const char*, int, const char*);
+int __fastcall Sub_008752B0(void* this_ptr, void* _edx) {
+    char* s = reinterpret_cast<char*>(this_ptr);
+    int result = 0;
+    if (*reinterpret_cast<int*>(reinterpret_cast<BYTE*>(s) + 0xa4) != 0) {
+        int i = 0;
+        int n = *reinterpret_cast<volatile int*>(reinterpret_cast<BYTE*>(s) + 0xa4);
+        if (i < 0 || (i >= n && (i != 0 || n != 0))) {
+            Assert_004867b0(reinterpret_cast<const char*>(0x16540b8), reinterpret_cast<const char*>(0x16540e4), 0x263, reinterpret_cast<const char*>(0x1653dd8));
+        }
+        result = **reinterpret_cast<int**>(reinterpret_cast<BYTE*>(s) + 0xa0);
+    }
+    return result;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x008764E0 | Size: 26 bytes | Match: 100.0%
