@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_69 (180 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_69 (183 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1506,6 +1506,16 @@ void __cdecl Sub_010777C0(void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x010777E0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_010777E0(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x181c9b0;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x01077FD0 | Size: 95 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern void* g_Dword_1a82ba0;
@@ -1699,6 +1709,16 @@ void __cdecl Sub_010792B0(void* a1) {
     if (a1 != 0) {
         reinterpret_cast<FBaseHelper_004ac0c0_Internal*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x181ced8;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x010792D0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_010792D0(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x181d028;
     }
 }
 
@@ -2800,6 +2820,17 @@ void __cdecl Sub_01087090(void* a1) {
     if (a1 != 0) {
         Sub_00e9b900(a1);
         *reinterpret_cast<unsigned long*>(a1) = 0x1820d60;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x010870B0 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00E9B900(void* this_ptr);
+void __cdecl Sub_010870B0(void* a1) {
+    if (a1 != 0) {
+        Sub_00E9B900(a1);
+        *reinterpret_cast<unsigned long*>(a1) = 0x1820f18;
     }
 }
 
