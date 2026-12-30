@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_50 (199 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_50 (204 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -546,6 +546,47 @@ struct S_00D90000 {
 };
 void __cdecl Sub_00D90000(S_00D90000* p) {
     g_fn_0000(p->f0, cb_0000, p);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D90850 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00d8c7e0(...);
+extern int __cdecl Sub_00d5fc70(...);
+extern int DAT_01ac4220;
+
+int __cdecl Sub_00D90850(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01ac4220 == 0) {
+            DAT_01ac4220 = Sub_00d8c7e0(L"GearboxFramework");
+            Sub_00d5fc70();
+            if (DAT_01ac4220 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01ac4220) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------
@@ -1194,6 +1235,47 @@ int __fastcall Sub_00D9A6E0(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00D9AE90 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00d95f30(...);
+extern int __cdecl Sub_00d626b0(...);
+extern int DAT_01ac42d4;
+
+int __cdecl Sub_00D9AE90(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+
+    if (param_1 != 0) {
+        if (DAT_01ac42d4 == 0) {
+            DAT_01ac42d4 = Sub_00d95f30(L"GearboxFramework");
+            Sub_00d626b0();
+            if (DAT_01ac42d4 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01ac42d4) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00D9B0F0 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004AC1D0(...);
@@ -1709,6 +1791,88 @@ extern int __cdecl Sub_00d9bb40();
 struct _S { void __thiscall Sub_00d9bb40(int, int, int, int); }; void __cdecl Sub_00d9d8b0(unsigned char flag, int b) { if (flag) (*(_S**)0x1ac4218)->Sub_00d9bb40(b, 0xc827a0, 0, 0); }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00D9F570 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00d962f0(...);
+extern int __cdecl Sub_00d9bee0(...);
+extern int DAT_01ac42f8;
+
+int __cdecl Sub_00D9F570(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+
+    if (param_1 != 0) {
+        if (DAT_01ac42f8 == 0) {
+            DAT_01ac42f8 = Sub_00d962f0(L"GearboxFramework");
+            Sub_00d9bee0();
+            if (DAT_01ac42f8 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01ac42f8) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D9F5D0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00d968f0(...);
+extern int __cdecl Sub_00d9bf40(...);
+extern int DAT_01ac4318;
+
+int __cdecl Sub_00D9F5D0(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01ac4318 == 0) {
+            DAT_01ac4318 = Sub_00d968f0(L"GearboxFramework");
+            Sub_00d9bf40();
+            if (DAT_01ac4318 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01ac4318) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00D9F630 | Size: 27 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 void __cdecl Sub_00D9F630(void* a1) {
@@ -1996,6 +2160,47 @@ int __fastcall Sub_00D9FCF0(void* this_ptr, void* _edx)
     }
 
     return esi != *reinterpret_cast<DWORD*>(0x1AC430C);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00DA0D20 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00d9ea80(...);
+extern int __cdecl Sub_00d63000(...);
+extern int DAT_01ac4358;
+
+int __cdecl Sub_00DA0D20(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01ac4358 == 0) {
+            DAT_01ac4358 = Sub_00d9ea80(L"GearboxFramework");
+            Sub_00d63000();
+            if (DAT_01ac4358 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01ac4358) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------
