@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_63 (165 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_63 (167 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1130,11 +1130,61 @@ void __fastcall ThisClass_0xF88A60::Sub_00F88A60(void* edx_dummy, Obj_0xF88A60* 
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00F88B00 | Size: 91 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int g_Dword_01a82ba0;
+extern int g_Dword_01acc6c0;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_00F8B00()
+{
+    int iVar1 = g_Dword_01a82ba0;
+    if (iVar1 == 0) {
+        g_Dword_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+        iVar1 = g_Dword_01a82ba0;
+    }
+    int esi = iVar1;
+    if (iVar1 == 0) {
+        g_Dword_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+        iVar1 = g_Dword_01a82ba0;
+    }
+    Sub_00453830(iVar1, g_Dword_01acc6c0, esi);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00F88E20 | Size: 24 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct _Bits { DWORD pad : 11; DWORD flag : 1; };
 void __fastcall Sub_00F88E20(BYTE* self, void* _edx, DWORD v) {
     reinterpret_cast<_Bits*>(reinterpret_cast<BYTE*>(self) + 0x78)->flag = v;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F88EB0 | Size: 91 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int g_Dword_01a82ba0;
+extern int g_Dword_01acc6c8;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_00F88EB0()
+{
+    int iVar1 = g_Dword_01a82ba0;
+    if (iVar1 == 0) {
+        g_Dword_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+        iVar1 = g_Dword_01a82ba0;
+    }
+    int esi = iVar1;
+    if (iVar1 == 0) {
+        g_Dword_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+        iVar1 = g_Dword_01a82ba0;
+    }
+    Sub_00453830(iVar1, g_Dword_01acc6c8, esi);
 }
 
 // ----------------------------------------------------------------------------
