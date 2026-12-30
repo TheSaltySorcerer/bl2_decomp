@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (145 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (146 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1852,6 +1852,24 @@ void Target_0044F580::Set_0044F580(int, Out_0044F580* o) { o->x = 1; }
 // Address: 0x0044F590 | Size: 24 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct _S { int pad[6]; unsigned char* m18; }; void __stdcall Sub_0044f590(_S* s, unsigned int* out) { *out = *s->m18++; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x0044F5B0 | Size: 37 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __stdcall Sub_0044F5B0(void* a1, void* a2)
+{
+    unsigned char* code = *reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(a1) + 0x18);
+    unsigned int opcode = static_cast<unsigned char>(*code);
+    *reinterpret_cast<unsigned char**>(reinterpret_cast<unsigned char*>(a1) + 0x18) = code + 1;
+
+    typedef void(__thiscall* NativeFunc)(void*, void*, void*);
+    NativeFunc* native_table = reinterpret_cast<NativeFunc*>(0x019F3A90);
+    NativeFunc func = native_table[opcode];
+
+    void* context = *reinterpret_cast<void**>(reinterpret_cast<unsigned char*>(a1) + 0x14);
+
+    reinterpret_cast<void(__thiscall*)(void*, void*, void*)>(func)(context, a1, a2);
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x0044F600 | Size: 39 bytes | Match: 100.0%
