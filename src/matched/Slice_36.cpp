@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_36 (135 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_36 (136 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -325,6 +325,25 @@ int __fastcall Sub_00B1B320(void* this_ptr, void* _edx)
     }
 
     return esi != *reinterpret_cast<DWORD*>(0x1A999F8);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00B1B360 | Size: 73 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct H006319e0 { void __thiscall Fn_006319e0(); };
+extern unsigned int __cdecl Fn_00abd270(void* out, void* in);
+class BufType { int a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11; };
+void __fastcall Sub_00B1B360(void* this_ptr, void* _edx) {
+    char* s = reinterpret_cast<char*>(this_ptr);
+    reinterpret_cast<H006319e0*>(this_ptr)->Fn_006319e0();
+    if ((*reinterpret_cast<unsigned char*>(reinterpret_cast<BYTE*>(s) + 0x21c) & 1) != 0 && *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(s) + 0x228) != 0) {
+        BufType buf;
+        unsigned int r = Fn_00abd270(&buf, s + 0x90);
+        char* obj = *reinterpret_cast<char* volatile*>(reinterpret_cast<BYTE*>(s) + 0x228);
+        char* q = *reinterpret_cast<char**>(reinterpret_cast<BYTE*>(obj) + 4);
+        void** vtbl = *reinterpret_cast<void***>(q);
+        reinterpret_cast<void (__thiscall *)(void*, unsigned int)>(vtbl[3])(q, r);
+    }
 }
 
 // ----------------------------------------------------------------------------

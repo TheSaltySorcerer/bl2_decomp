@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_86 (247 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_86 (248 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2148,6 +2148,29 @@ int __fastcall Sub_014E2060(void* this_ptr, void* _edx) {
     DWORD eax = *ecx;
     eax += 8;
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x014E2420 | Size: 78 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern unsigned int g_01add3d4;
+extern unsigned int __cdecl Fn_014e3900(unsigned int a);
+extern void __cdecl Fn_014e3680(unsigned int a, unsigned int b);
+int __fastcall Sub_014E2420(void* this_ptr, void* _edx) {
+    unsigned int* self = reinterpret_cast<unsigned int*>(this_ptr);
+    if (self[0] == 0) self[0] = g_01add3d4;
+    unsigned int* q = *reinterpret_cast<unsigned int**>(*reinterpret_cast<unsigned int**>(self));
+    if (q[2] == 0) {
+        unsigned int newptr = Fn_014e3900(0x10);
+        unsigned int oldptr = q[2];
+        q[2] = newptr;
+        unsigned int oldcap = q[3];
+        q[3] = 0x10;
+        *reinterpret_cast<volatile unsigned int*>(&q[4]) = 0;
+        Fn_014e3680(oldptr, oldcap);
+    }
+    *reinterpret_cast<unsigned char*>(q[2] + q[4]) = 0;
+    return q[2];
 }
 
 // ----------------------------------------------------------------------------
