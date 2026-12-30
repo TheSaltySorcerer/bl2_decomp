@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_42 (169 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_42 (173 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1366,6 +1366,106 @@ void __cdecl Sub_00C5C490(void* a1) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x1767138;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C5C760 | Size: 91 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int g_Dword_01a82ba0;
+extern int g_Dword_01abdd20;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_00C5C760()
+{
+    int iVar1 = g_Dword_01a82ba0;
+    if (iVar1 == 0) {
+        g_Dword_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+        iVar1 = g_Dword_01a82ba0;
+    }
+    int esi = iVar1;
+    if (iVar1 == 0) {
+        g_Dword_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+        iVar1 = g_Dword_01a82ba0;
+    }
+    Sub_00453830(iVar1, g_Dword_01abdd20, esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C5C7C0 | Size: 91 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int g_Dword_01a82ba0;
+extern int g_Dword_01abdd24;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_00C5C7C0()
+{
+    int iVar1 = g_Dword_01a82ba0;
+    if (iVar1 == 0) {
+        g_Dword_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+        iVar1 = g_Dword_01a82ba0;
+    }
+    int esi = iVar1;
+    if (iVar1 == 0) {
+        g_Dword_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+        iVar1 = g_Dword_01a82ba0;
+    }
+    Sub_00453830(iVar1, g_Dword_01abdd24, esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C5C820 | Size: 91 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int g_Dword_01a82ba0;
+extern int g_Dword_01abdd30;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_00C5C820()
+{
+    int iVar1 = g_Dword_01a82ba0;
+    if (iVar1 == 0) {
+        g_Dword_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+        iVar1 = g_Dword_01a82ba0;
+    }
+    int esi = iVar1;
+    if (iVar1 == 0) {
+        g_Dword_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+        iVar1 = g_Dword_01a82ba0;
+    }
+    Sub_00453830(iVar1, g_Dword_01abdd30, esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C5C880 | Size: 91 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int g_Dword_01a82ba0;
+extern int g_Dword_01abdd34;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_00C5C880()
+{
+    int iVar1 = g_Dword_01a82ba0;
+    if (iVar1 == 0) {
+        g_Dword_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+        iVar1 = g_Dword_01a82ba0;
+    }
+    int esi = iVar1;
+    if (iVar1 == 0) {
+        g_Dword_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+        iVar1 = g_Dword_01a82ba0;
+    }
+    Sub_00453830(iVar1, g_Dword_01abdd34, esi);
 }
 
 // ----------------------------------------------------------------------------
