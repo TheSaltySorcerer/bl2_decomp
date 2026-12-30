@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_40 (98 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_40 (99 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -569,6 +569,28 @@ void __thiscall S::Target(void* p) {
     if (p) (*(Mgr**)0x1a942b0)->AddRef(p);
     ptr = p;
     if (old) (*(Mgr**)0x1a942b0)->Release(old);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00BD17B0 | Size: 83 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern unsigned int g_01a942b0;
+class Local_00BD17B0 { int a0, a1, a2, a3, a4, a5; };
+void __fastcall Sub_00BD17B0(void* this_ptr, void* _edx, void* a1) {
+    char* self = reinterpret_cast<char*>(this_ptr);
+    Local_00BD17B0 local;
+    char* lp = reinterpret_cast<char*>(&local);
+    __m128i v0 = _mm_loadl_epi64(reinterpret_cast<const __m128i*>(a1));
+    _ReadWriteBarrier();
+    _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<BYTE*>(lp) + 4), v0);
+    __m128i v1 = _mm_loadl_epi64(reinterpret_cast<const __m128i*>(reinterpret_cast<char*>(a1) + 8));
+    *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(lp) + 0x14) = *reinterpret_cast<int*>(reinterpret_cast<BYTE*>(self) + 0x260);
+    *reinterpret_cast<int*>(lp) = 0;
+    _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<BYTE*>(lp) + 0xc), v1);
+    void* g = reinterpret_cast<void*>(g_01a942b0);
+    void** vtbl = *reinterpret_cast<void***>(g);
+    reinterpret_cast<void (__thiscall *)(void*, void*, int, void*)>(vtbl[0xd4 / 4])(
+        g, reinterpret_cast<void*>(*reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(self) + 0x268)), 0, &local);
 }
 
 // ----------------------------------------------------------------------------
