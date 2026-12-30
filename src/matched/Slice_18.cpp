@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_18 (219 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_18 (221 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -3706,6 +3706,16 @@ void Sub_00724D40() {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00725520 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00725520(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x16d5708;
+    }
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00725540 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00721490(...);
@@ -4127,6 +4137,16 @@ void __thiscall Cls728710::Sub_00728710(Ar728* a) {
         fn_894070(a, &m98);
         fn_723dc0(a, &md4);
         a->v1c(&m164);
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00728E00 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_00728E00(void* a1) {
+    if (a1 != 0) {
+        reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x16d5dd0;
     }
 }
 
