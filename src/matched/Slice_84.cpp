@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_84 (100 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_84 (101 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1068,6 +1068,25 @@ void __thiscall S::Target(int a) {
     for (int i = 0; i < f8; ++i) {
         fn_138b340(2, f4[i], a);
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012D4870 | Size: 40 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_012D4870(void* this_ptr, void* _edx) {
+    unsigned char* self = reinterpret_cast<unsigned char*>(this_ptr);
+    unsigned int zero = 0;
+    if (self[0xc] == zero) goto end;
+    _ReadWriteBarrier();
+    if ((self[0xc] & 1) == zero) goto end;
+    unsigned int* p = *reinterpret_cast<unsigned int**>(reinterpret_cast<BYTE*>(self) + 4);
+    if (p != reinterpret_cast<unsigned int*>(0x19dc61c)) {
+        p[4] = zero;
+        if (p[5] >= 0x10) p = *reinterpret_cast<unsigned int**>(p);
+        *reinterpret_cast<unsigned char*>(p) = static_cast<unsigned char>(zero);
+    }
+end:
+    *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(self) + 0xc) = zero;
 }
 
 // ----------------------------------------------------------------------------

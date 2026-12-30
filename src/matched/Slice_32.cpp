@@ -1,10 +1,26 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_32 (131 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_32 (132 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
 // Address: 0x009EF920 | Size: 26 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct _Sub { int pad[20]; int m50; }; struct _S { int pad[15]; _Sub* m3c; }; int __stdcall Sub_009ef920(_S* s) { _Sub* sub = s->m3c; if (sub) return sub->m50; return 0; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x009EF940 | Size: 50 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_009EF940(void* this_ptr, void* _edx, void* a1, void* a2) {
+    unsigned char* self = reinterpret_cast<unsigned char*>(this_ptr);
+    if (self[0x48] & 1) {
+        char* p1 = reinterpret_cast<char*>(a1);
+        char* p2 = reinterpret_cast<char*>(a2);
+        __m128 v = _mm_load_ss(reinterpret_cast<const float*>(reinterpret_cast<BYTE*>(p2) + 0x54));
+        v = _mm_add_ss(v, *reinterpret_cast<const __m128*>(reinterpret_cast<BYTE*>(p1) + 0x7c));
+        __m128 lim = _mm_load_ss(reinterpret_cast<const float*>(0x01654394));
+        if (_mm_comilt_ss(lim, v)) v = lim;
+        _mm_store_ss(reinterpret_cast<float*>(reinterpret_cast<BYTE*>(p1) + 0x7c), v);
+    }
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x009EFD90 | Size: 27 bytes | Match: 100.0%
