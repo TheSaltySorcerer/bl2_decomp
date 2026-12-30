@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_6 (215 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_6 (216 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -261,6 +261,38 @@ int __stdcall Sub_004F50F0(int a0, int a1, int a2) { return 2147500033; }
 // Address: 0x004F5100 | Size: 8 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __stdcall Sub_004F5100(int a0, int a1, int a2, int a3, int a4, int a5, int a6, int a7) { return 2147500037; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x004F5610 | Size: 138 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern double dbl_01653fe8;
+void* __fastcall Sub_004F5610(void* this_ptr, void* _edx) {
+    char* s = reinterpret_cast<char*>(this_ptr);
+    __m128d v = _mm_load_sd(&dbl_01653fe8);
+    _mm_store_sd(reinterpret_cast<double*>(s), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x8), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x10), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x18), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x20), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x28), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x30), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x38), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x40), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x48), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x50), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x58), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x60), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x68), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x70), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x78), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x80), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x88), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x90), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0x98), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0xa0), v);
+    _mm_store_sd(reinterpret_cast<double*>(reinterpret_cast<BYTE*>(s) + 0xa8), v);
+    return this_ptr;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x004F5890 | Size: 52 bytes | Match: 100.0%

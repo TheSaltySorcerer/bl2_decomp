@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_51 (137 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_51 (138 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -194,6 +194,23 @@ int __fastcall Sub_00DAB7B0(void* this_ptr, void* _edx)
     }
 
     return esi != *reinterpret_cast<DWORD*>(0x1aacce0);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00DABFF0 | Size: 56 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __fastcall Sub_00d3eea0();
+extern void __fastcall Sub_006a7100(void* _ecx);
+void __fastcall Sub_00DABFF0(void* this_ptr, void* _edx) {
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this_ptr) + 0x4C) = 0;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this_ptr) + 0x50) = 0xFFFFFFFF;
+    Sub_00d3eea0();
+    Sub_006a7100(reinterpret_cast<BYTE*>(this_ptr) + 0x10);
+    __m128 v1 = _mm_load_ss(reinterpret_cast<const float*>(0x165707C));
+    DWORD v2 = 0xFFFFFFFE;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this_ptr) + 0x44) &= v2;
+    *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(this_ptr) + 0x54) &= v2;
+    _mm_store_ss(reinterpret_cast<float*>(reinterpret_cast<BYTE*>(this_ptr) + 0x48), v1);
 }
 
 // ----------------------------------------------------------------------------
