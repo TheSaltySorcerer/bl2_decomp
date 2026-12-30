@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_34 (125 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_34 (127 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -978,6 +978,45 @@ int __fastcall Sub_00AB1FB0(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00AB4830 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00ab09b0(...);
+extern int __cdecl Sub_00a8e730(...);
+extern int g_GlobalObj_01aadf0c;
+
+int __cdecl Sub_00AB4830(int param_1) {
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (g_GlobalObj_01aadf0c == 0) {
+            g_GlobalObj_01aadf0c = Sub_00ab09b0(L"Engine");
+            Sub_00a8e730();
+            if (g_GlobalObj_01aadf0c == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        int local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        int local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == g_GlobalObj_01aadf0c) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00AB6A60 | Size: 89 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 struct HashAlloc {
@@ -1567,6 +1606,44 @@ Vec3_ABD __cdecl Sub_00ABD360(const Vec3_ABD* v) {
     r.y = v->y * s;
     r.z = v->z * s;
     return r;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00ABF160 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_006f4320(...);
+extern int __cdecl Sub_006eb220(...);
+extern int g_GlobalObj_01a9fe20;
+
+int __cdecl Sub_00ABF160(int param_1) {
+    int local_10;
+    if (param_1 != 0) {
+        if (g_GlobalObj_01a9fe20 == 0) {
+            g_GlobalObj_01a9fe20 = Sub_006f4320(L"Engine");
+            Sub_006eb220();
+            if (g_GlobalObj_01a9fe20 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        int local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        int local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == g_GlobalObj_01a9fe20) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------

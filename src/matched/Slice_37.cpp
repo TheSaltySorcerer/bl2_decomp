@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_37 (108 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_37 (109 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1854,6 +1854,44 @@ void Sub_00B6C7F0() {
         Sub_b636f0();
     }
     Sub_453830(g_Dword_1aae91c, g_Dword_1aae9a8, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00B6D060 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00b5e570(...);
+extern int __cdecl Sub_00b636f0(...);
+extern int g_GlobalObj_01aae91c;
+
+int __cdecl Sub_00B6D060(int param_1) {
+    int local_10;
+    if (param_1 != 0) {
+        if (g_GlobalObj_01aae91c == 0) {
+            g_GlobalObj_01aae91c = Sub_00b5e570(L"Engine");
+            Sub_00b636f0();
+            if (g_GlobalObj_01aae91c == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        int local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        int local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == g_GlobalObj_01aae91c) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------
