@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_36 (136 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_36 (137 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -702,6 +702,38 @@ int __thiscall SB257C0::fn_00B257C0(ArgB257C0* arg) {
         if (Data[i].a >= arg->m30) return 0;
     }
     return fn_b256b0(arg->fn_62fa50(3));
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00B25840 | Size: 76 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0054E980(...);
+extern int __cdecl Sub_00661CD0(...);
+extern int __cdecl Sub_00B23020(...);
+
+struct T_00B25840 {
+    char pad[0x10];
+    unsigned char flags;
+    char pad2[0x23];
+    int field34;
+    void Sub_00661CD0();
+};
+struct H2_00B25840 {
+    void Sub_0054E980(T_00B25840* p, int x);
+};
+struct S_00B25840 {
+    void Sub_00B23020(int* tmp, int a2, int a3, int a4);
+    char pad[0x18];
+    H2_00B25840 h2;
+    void Sub_00B25840(T_00B25840* p, int a2, int a3, int a4);
+};
+void S_00B25840::Sub_00B25840(T_00B25840* p, int a2, int a3, int a4) {
+    if ((p->flags & 1) == 0) {
+        p->Sub_00661CD0();
+    }
+    int tmp = p->field34;
+    Sub_00B23020(&tmp, a2, a3, a4);
+    h2.Sub_0054E980(p, a4 + 0x138);
 }
 
 // ----------------------------------------------------------------------------

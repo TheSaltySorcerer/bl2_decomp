@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_63 (164 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_63 (165 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2621,6 +2621,29 @@ void __cdecl Sub_00F8F2A0(void* a1) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x17eb550;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F902F0 | Size: 81 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00583770(...);
+extern int __cdecl Sub_00F881E0(...);
+extern int __cdecl Sub_00F8C270(...);
+
+struct _HS { void Sub_00583770(void* obj, void* val); };
+int __cdecl Sub_00F881E0(int a, int b, void* stack);
+void __cdecl Sub_00F8C270(void* a, void* b, void* c, int d);
+void __stdcall Sub_00F902F0(unsigned char* __restrict Stack, int* Result) {
+    unsigned char* __restrict s = Stack;
+    (*reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(s) + 0x18))++;
+    if (**reinterpret_cast<unsigned char**>(reinterpret_cast<BYTE*>(s) + 0x18) == 0x41) {
+        reinterpret_cast<_HS*>(s)->Sub_00583770(*reinterpret_cast<void**>(reinterpret_cast<BYTE*>(s) + 0x14), 0);
+    }
+    int local8;
+    int local4;
+    Sub_00F8C270(&local8, &local4, &Stack, 0);
+    int r = Sub_00F881E0(local8, local4, Stack);
+    *Result = r;
 }
 
 // ----------------------------------------------------------------------------
