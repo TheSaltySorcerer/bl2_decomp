@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_82 (335 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_82 (336 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -5414,6 +5414,30 @@ void Target_0128B0D0::Sub_0128B0D0(FFrame_0128B0D0& Stack, void* Result) {
     Stack.Code++;
     if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
     Sub_fbb770(args);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0128B2D0 | Size: 98 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_0128B2D0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Pair_0128B2D0 { int x; int y; };
+struct Holder_0128B2D0 {
+    virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7(); virtual void d8(); virtual void d9(); virtual void d10(); virtual void d11(); virtual void d12(); virtual void d13(); virtual void d14(); virtual void d15(); virtual void d16();
+    virtual void d17(); virtual void d18(); virtual void d19(); virtual void d20(); virtual void d21(); virtual void d22(); virtual void d23(); virtual void d24(); virtual void d25(); virtual void d26(); virtual void d27(); virtual void d28(); virtual void d29(); virtual void d30(); virtual void d31(); virtual void d32();
+    virtual void d33(); virtual void d34(); virtual void d35();
+    virtual void vf(Pair_0128B2D0* p);
+};
+struct Target_0128B2D0 {
+    unsigned char pad[0x19c];
+    Holder_0128B2D0 holder;
+    void Sub_0128B2D0(FFrame_0128B2D0& Stack, void* Result);
+};
+void Target_0128B2D0::Sub_0128B2D0(FFrame_0128B2D0& Stack, void* Result) {
+    Pair_0128B2D0 p = {0, 0};
+    Stack.Step(Stack.Object, &p);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    holder.vf(&p);
 }
 
 // ----------------------------------------------------------------------------
