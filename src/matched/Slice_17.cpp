@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_17 (297 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_17 (299 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -3816,6 +3816,27 @@ int __fastcall Sub_006DC4D0(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x006DC750 | Size: 70 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_006CE4F0(void* this_ptr);
+void* __cdecl Sub_006DC750() {
+    void* obj = *(void**)0x19f29a4;
+    if (!obj) {
+        Init_004050f0();
+        obj = *(void**)0x19f29a4;
+    }
+    typedef void* (__thiscall* AllocFn)(void*, unsigned int, unsigned int);
+    void* allocated = reinterpret_cast<AllocFn>((*reinterpret_cast<void***>(obj))[1])(obj, 0x11c, 4);
+    if (allocated) {
+        Sub_006CE4F0(allocated);
+        *(int*)allocated = 0x16b4340;
+        *(int*)((char*)allocated + 0x14) = 0x1685a74;
+        return allocated;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x006DCB10 | Size: 48 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_ac9010(...);
@@ -3858,6 +3879,16 @@ void __cdecl Sub_006DCB40(Target_006DCB40* a1) {
         a1->f_3c = 0x16cbb4c;
         a1->f_40 = 0x16cbb44;
         a1->f_44 = 0x16cbb20;
+    }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006DCB70 | Size: 27 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_006DCB70(void* a1) {
+    if (a1 != 0) {
+    reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
+        *reinterpret_cast<unsigned long*>(a1) = 0x16cbfc0;
     }
 }
 
