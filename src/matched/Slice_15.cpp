@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_15 (159 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_15 (160 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2713,6 +2713,28 @@ void __fastcall Sub_006A7670(BYTE* self, void* _edx, BYTE v) {
     *reinterpret_cast<BYTE*>(reinterpret_cast<BYTE*>(self) + 0x9f) = v;
     *reinterpret_cast<BYTE*>(reinterpret_cast<BYTE*>(self) + 0xa0) = v;
     reinterpret_cast<void(__thiscall*)(void*)>((*reinterpret_cast<void***>(self))[128])(self);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006A7710 | Size: 71 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+class Local_006A7710 { float f0; float f1; float f2; float f3; float f4; float f5; unsigned char b18; };
+struct Vec_006A7710 { float f0; float f1; float f2; float f3; float f4; float f5; unsigned char b18; };
+typedef void* (__thiscall *VFn_006A7710)(void*, void*, int);
+Vec_006A7710* __fastcall Sub_006A7710(void* this_ptr, void* _edx, void* a1) {
+    Local_006A7710 local;
+    VFn_006A7710* vtbl = *reinterpret_cast<VFn_006A7710**>(this_ptr);
+    VFn_006A7710 fn = vtbl[0x16c / 4];
+    Vec_006A7710* src = reinterpret_cast<Vec_006A7710*>(fn(this_ptr, &local, 0));
+    Vec_006A7710* dst = reinterpret_cast<Vec_006A7710*>(a1);
+    dst->f0 = src->f0;
+    dst->f1 = src->f1;
+    dst->f2 = src->f2;
+    dst->f3 = src->f3;
+    dst->f4 = src->f4;
+    dst->f5 = src->f5;
+    dst->b18 = src->b18;
+    return src;
 }
 
 // ----------------------------------------------------------------------------
