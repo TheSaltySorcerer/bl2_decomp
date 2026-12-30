@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_15 (157 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_15 (158 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1174,6 +1174,31 @@ int __fastcall Sub_0068EC60(void* this_ptr, void* _edx) {
     }
 
     return esi != *reinterpret_cast<DWORD*>(0x1A9B3BC);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0068ECA0 | Size: 70 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_0068ECA0(void* this_ptr, void* _edx)
+{
+    unsigned char* esi = reinterpret_cast<unsigned char*>(this_ptr);
+    *reinterpret_cast<unsigned long*>(reinterpret_cast<BYTE*>(esi) + 0x5C) = 0;
+    if (*reinterpret_cast<unsigned long*>(reinterpret_cast<BYTE*>(esi) + 0x60) != 0)
+    {
+        void* edi = *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(esi) + 0x58);
+        *reinterpret_cast<unsigned long*>(reinterpret_cast<BYTE*>(esi) + 0x60) = 0;
+        if (edi != 0)
+        {
+            void** g_malloc = *reinterpret_cast<void***>(0x019F29A4);
+            if (!g_malloc)
+            {
+                Init_004050f0();
+                g_malloc = *reinterpret_cast<void***>(0x019F29A4);
+            }
+            typedef void* (__thiscall *ReallocType)(void*, void*, unsigned int, unsigned int);
+            *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(esi) + 0x58) = reinterpret_cast<ReallocType>((*reinterpret_cast<void***>(g_malloc))[2])(g_malloc, edi, 0, 8);
+        }
+    }
 }
 
 // ----------------------------------------------------------------------------

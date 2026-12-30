@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_16 (212 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_16 (213 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -428,6 +428,24 @@ float __fastcall Sub_006A9190(BYTE* self, void* _edx, DWORD u1, DWORD u2) {
             return *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(self) + 0xc4) / d;
     }
     return 0.0f;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x006A9360 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __fastcall Sub_006f8270(void);
+
+void __fastcall Sub_006A9360(void* this_ptr, void* _edx) {
+    Sub_006f8270();
+    void* v = *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(this_ptr) + 0xEC);
+    if (v) {
+        void* v2 = *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(this_ptr) + 0xEC);
+        float f1 = *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(this_ptr) + 0xC4);
+        *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(v2) + 0x44) = f1;
+        void* v3 = *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(this_ptr) + 0xEC);
+        float f2 = *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(this_ptr) + 0xBC);
+        *reinterpret_cast<float*>(reinterpret_cast<BYTE*>(v3) + 0x5C) = f2;
+    }
 }
 
 // ----------------------------------------------------------------------------
