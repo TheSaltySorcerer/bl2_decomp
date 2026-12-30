@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_74 (213 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_74 (227 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -224,6 +224,44 @@ int __cdecl Sub_01182FB0()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x011847F0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_011823c0(...);
+extern int __cdecl Sub_01160af0(...);
+extern int DAT_01ace488;
+
+int __cdecl Sub_011847F0(int a1) {
+    int result;
+    int node;
+
+    if (a1 != 0) {
+        if (DAT_01ace488 == 0) {
+            DAT_01ace488 = Sub_011823c0(L"WillowGame");
+            Sub_01160af0();
+            if (DAT_01ace488 == 0) {
+                result = a1;
+                goto done;
+            }
+        }
+        node = *(int*)(a1 + 0x34);
+        if (node != 0) {
+            do {
+                if (node == DAT_01ace488) {
+                    result = a1;
+                    goto done;
+                }
+                node = *(int*)(node + 0x48);
+            } while (node != 0);
+        }
+        result = 0;
+    } else {
+        result = 0;
+    }
+done:
+    return result;
 }
 
 // ----------------------------------------------------------------------------
@@ -3566,6 +3604,44 @@ int __cdecl Sub_01199F00(int a1, int a2, int a3) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x01199F40 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00fd0ed0(...);
+extern int __cdecl Sub_00fc9350(...);
+extern int DAT_01acc894;
+
+int __cdecl Sub_01199F40(int a1) {
+    int result;
+    int node;
+
+    if (a1 != 0) {
+        if (DAT_01acc894 == 0) {
+            DAT_01acc894 = Sub_00fd0ed0(L"WillowGame");
+            Sub_00fc9350();
+            if (DAT_01acc894 == 0) {
+                result = a1;
+                goto done;
+            }
+        }
+        node = *(int*)(a1 + 0x34);
+        if (node != 0) {
+            do {
+                if (node == DAT_01acc894) {
+                    result = a1;
+                    goto done;
+                }
+                node = *(int*)(node + 0x48);
+            } while (node != 0);
+        }
+        result = 0;
+    } else {
+        result = 0;
+    }
+done:
+    return result;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x01199FA0 | Size: 63 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00fd0ed0(int);
@@ -3578,6 +3654,44 @@ int __cdecl Sub_01199FA0(int a1, int a2, int a3) {
         Sub_00fc9350();
     }
     return Sub_004b7500(reinterpret_cast<int>(g_GlobalObj_19f29a4), a1, a2, a3);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01199FE0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00fd3870(...);
+extern int __cdecl Sub_00fcad60(...);
+extern int DAT_01acc938;
+
+int __cdecl Sub_01199FE0(int a1) {
+    int result;
+    int node;
+
+    if (a1 != 0) {
+        if (DAT_01acc938 == 0) {
+            DAT_01acc938 = Sub_00fd3870(L"WillowGame");
+            Sub_00fcad60();
+            if (DAT_01acc938 == 0) {
+                result = a1;
+                goto done;
+            }
+        }
+        node = *(int*)(a1 + 0x34);
+        if (node != 0) {
+            do {
+                if (node == DAT_01acc938) {
+                    result = a1;
+                    goto done;
+                }
+                node = *(int*)(node + 0x48);
+            } while (node != 0);
+        }
+        result = 0;
+    } else {
+        result = 0;
+    }
+done:
+    return result;
 }
 
 // ----------------------------------------------------------------------------
@@ -3596,6 +3710,120 @@ int __cdecl Sub_0119A040(int a0, int a1, int a2) {
         Sub_00fcad60();
     }
     return Sub_004b7500(*reinterpret_cast<int*>(0x1acc938), a0, a1, a2);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0119A080 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00fef1d0(...);
+extern int __cdecl Sub_00fc8790(...);
+extern int DAT_01acc838;
+
+int __cdecl Sub_0119A080(int a1) {
+    int result;
+    int node;
+
+    if (a1 != 0) {
+        if (DAT_01acc838 == 0) {
+            DAT_01acc838 = Sub_00fef1d0(L"WillowGame");
+            Sub_00fc8790();
+            if (DAT_01acc838 == 0) {
+                result = a1;
+                goto done;
+            }
+        }
+        node = *(int*)(a1 + 0x34);
+        if (node != 0) {
+            do {
+                if (node == DAT_01acc838) {
+                    result = a1;
+                    goto done;
+                }
+                node = *(int*)(node + 0x48);
+            } while (node != 0);
+        }
+        result = 0;
+    } else {
+        result = 0;
+    }
+done:
+    return result;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0119A0E0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00f73b00(...);
+extern int __cdecl Sub_00f440e0(...);
+extern int DAT_01acc3d0;
+
+int __cdecl Sub_0119A0E0(int a1) {
+    int result;
+    int node;
+
+    if (a1 != 0) {
+        if (DAT_01acc3d0 == 0) {
+            DAT_01acc3d0 = Sub_00f73b00(L"WillowGame");
+            Sub_00f440e0();
+            if (DAT_01acc3d0 == 0) {
+                result = a1;
+                goto done;
+            }
+        }
+        node = *(int*)(a1 + 0x34);
+        if (node != 0) {
+            do {
+                if (node == DAT_01acc3d0) {
+                    result = a1;
+                    goto done;
+                }
+                node = *(int*)(node + 0x48);
+            } while (node != 0);
+        }
+        result = 0;
+    } else {
+        result = 0;
+    }
+done:
+    return result;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0119A140 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00f4c390(...);
+extern int __cdecl Sub_00f44080(...);
+extern int DAT_01acc3c0;
+
+int __cdecl Sub_0119A140(int a1) {
+    int result;
+    int node;
+
+    if (a1 != 0) {
+        if (DAT_01acc3c0 == 0) {
+            DAT_01acc3c0 = Sub_00f4c390(L"WillowGame");
+            Sub_00f44080();
+            if (DAT_01acc3c0 == 0) {
+                result = a1;
+                goto done;
+            }
+        }
+        node = *(int*)(a1 + 0x34);
+        if (node != 0) {
+            do {
+                if (node == DAT_01acc3c0) {
+                    result = a1;
+                    goto done;
+                }
+                node = *(int*)(node + 0x48);
+            } while (node != 0);
+        }
+        result = 0;
+    } else {
+        result = 0;
+    }
+done:
+    return result;
 }
 
 // ----------------------------------------------------------------------------
@@ -3640,6 +3868,158 @@ int __cdecl Sub_0119A1A0(int param_1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0119A200 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00fe7090(...);
+extern int __cdecl Sub_00fc8730(...);
+extern int DAT_01acc834;
+
+int __cdecl Sub_0119A200(int a1) {
+    int result;
+    int node;
+
+    if (a1 != 0) {
+        if (DAT_01acc834 == 0) {
+            DAT_01acc834 = Sub_00fe7090(L"WillowGame");
+            Sub_00fc8730();
+            if (DAT_01acc834 == 0) {
+                result = a1;
+                goto done;
+            }
+        }
+        node = *(int*)(a1 + 0x34);
+        if (node != 0) {
+            do {
+                if (node == DAT_01acc834) {
+                    result = a1;
+                    goto done;
+                }
+                node = *(int*)(node + 0x48);
+            } while (node != 0);
+        }
+        result = 0;
+    } else {
+        result = 0;
+    }
+done:
+    return result;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0119A260 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_010ffbb0(...);
+extern int __cdecl Sub_010d3720(...);
+extern int DAT_01acdc7c;
+
+int __cdecl Sub_0119A260(int a1) {
+    int result;
+    int node;
+
+    if (a1 != 0) {
+        if (DAT_01acdc7c == 0) {
+            DAT_01acdc7c = Sub_010ffbb0(L"WillowGame");
+            Sub_010d3720();
+            if (DAT_01acdc7c == 0) {
+                result = a1;
+                goto done;
+            }
+        }
+        node = *(int*)(a1 + 0x34);
+        if (node != 0) {
+            do {
+                if (node == DAT_01acdc7c) {
+                    result = a1;
+                    goto done;
+                }
+                node = *(int*)(node + 0x48);
+            } while (node != 0);
+        }
+        result = 0;
+    } else {
+        result = 0;
+    }
+done:
+    return result;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0119A2C0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_01002290(...);
+extern int __cdecl Sub_01005d00(...);
+extern int DAT_01acc97c;
+
+int __cdecl Sub_0119A2C0(int a1) {
+    int result;
+    int node;
+
+    if (a1 != 0) {
+        if (DAT_01acc97c == 0) {
+            DAT_01acc97c = Sub_01002290(L"WillowGame");
+            Sub_01005d00();
+            if (DAT_01acc97c == 0) {
+                result = a1;
+                goto done;
+            }
+        }
+        node = *(int*)(a1 + 0x34);
+        if (node != 0) {
+            do {
+                if (node == DAT_01acc97c) {
+                    result = a1;
+                    goto done;
+                }
+                node = *(int*)(node + 0x48);
+            } while (node != 0);
+        }
+        result = 0;
+    } else {
+        result = 0;
+    }
+done:
+    return result;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0119A320 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00f47950(...);
+extern int __cdecl Sub_00f4e860(...);
+extern int DAT_01acc248;
+
+int __cdecl Sub_0119A320(int a1) {
+    int result;
+    int node;
+
+    if (a1 != 0) {
+        if (DAT_01acc248 == 0) {
+            DAT_01acc248 = Sub_00f47950(L"WillowGame");
+            Sub_00f4e860();
+            if (DAT_01acc248 == 0) {
+                result = a1;
+                goto done;
+            }
+        }
+        node = *(int*)(a1 + 0x34);
+        if (node != 0) {
+            do {
+                if (node == DAT_01acc248) {
+                    result = a1;
+                    goto done;
+                }
+                node = *(int*)(node + 0x48);
+            } while (node != 0);
+        }
+        result = 0;
+    } else {
+        result = 0;
+    }
+done:
+    return result;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0119AE70 | Size: 85 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00cee7b0(...);
@@ -3678,6 +4058,158 @@ int __cdecl Sub_0119AE70(int param_1) {
         return local_10;
     }
     return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0119AED0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_01203c60(...);
+extern int __cdecl Sub_01204e90(...);
+extern int DAT_01acfb80;
+
+int __cdecl Sub_0119AED0(int a1) {
+    int result;
+    int node;
+
+    if (a1 != 0) {
+        if (DAT_01acfb80 == 0) {
+            DAT_01acfb80 = Sub_01203c60(L"WillowGame");
+            Sub_01204e90();
+            if (DAT_01acfb80 == 0) {
+                result = a1;
+                goto done;
+            }
+        }
+        node = *(int*)(a1 + 0x34);
+        if (node != 0) {
+            do {
+                if (node == DAT_01acfb80) {
+                    result = a1;
+                    goto done;
+                }
+                node = *(int*)(node + 0x48);
+            } while (node != 0);
+        }
+        result = 0;
+    } else {
+        result = 0;
+    }
+done:
+    return result;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0119AF30 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00dda1d0(...);
+extern int __cdecl Sub_00dd72b0(...);
+extern int DAT_01ac52a0;
+
+int __cdecl Sub_0119AF30(int a1) {
+    int result;
+    int node;
+
+    if (a1 != 0) {
+        if (DAT_01ac52a0 == 0) {
+            DAT_01ac52a0 = Sub_00dda1d0(L"GearboxFramework");
+            Sub_00dd72b0();
+            if (DAT_01ac52a0 == 0) {
+                result = a1;
+                goto done;
+            }
+        }
+        node = *(int*)(a1 + 0x34);
+        if (node != 0) {
+            do {
+                if (node == DAT_01ac52a0) {
+                    result = a1;
+                    goto done;
+                }
+                node = *(int*)(node + 0x48);
+            } while (node != 0);
+        }
+        result = 0;
+    } else {
+        result = 0;
+    }
+done:
+    return result;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0119AF90 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00f90230(...);
+extern int __cdecl Sub_00f8c210(...);
+extern int DAT_01acc650;
+
+int __cdecl Sub_0119AF90(int a1) {
+    int result;
+    int node;
+
+    if (a1 != 0) {
+        if (DAT_01acc650 == 0) {
+            DAT_01acc650 = Sub_00f90230(L"WillowGame");
+            Sub_00f8c210();
+            if (DAT_01acc650 == 0) {
+                result = a1;
+                goto done;
+            }
+        }
+        node = *(int*)(a1 + 0x34);
+        if (node != 0) {
+            do {
+                if (node == DAT_01acc650) {
+                    result = a1;
+                    goto done;
+                }
+                node = *(int*)(node + 0x48);
+            } while (node != 0);
+        }
+        result = 0;
+    } else {
+        result = 0;
+    }
+done:
+    return result;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0119B000 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00ff0a80(...);
+extern int __cdecl Sub_00fcadc0(...);
+extern int DAT_01acc93c;
+
+int __cdecl Sub_0119B000(int a1) {
+    int result;
+    int node;
+
+    if (a1 != 0) {
+        if (DAT_01acc93c == 0) {
+            DAT_01acc93c = Sub_00ff0a80(L"WillowGame");
+            Sub_00fcadc0();
+            if (DAT_01acc93c == 0) {
+                result = a1;
+                goto done;
+            }
+        }
+        node = *(int*)(a1 + 0x34);
+        if (node != 0) {
+            do {
+                if (node == DAT_01acc93c) {
+                    result = a1;
+                    goto done;
+                }
+                node = *(int*)(node + 0x48);
+            } while (node != 0);
+        }
+        result = 0;
+    } else {
+        result = 0;
+    }
+done:
+    return result;
 }
 
 // ----------------------------------------------------------------------------
