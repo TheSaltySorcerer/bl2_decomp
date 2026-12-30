@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_29 (131 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_29 (134 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -11,6 +11,82 @@ int __cdecl Sub_0096FA90(int a1, int a2, int a3, int a4, int a5, int a6, int a7,
     int v1 = a2;
     if (v1 == -1) v1 = Sub_004abad0();
     return Sub_004ca5f0(a1, v1, a3, a4, a5, a6, a7, g_Dword_019dff90, a8, a9);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0096FAE0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0064acb0(...);
+extern int __cdecl Sub_0064ad70(...);
+extern int g_GlobalObj_01a99a2c;
+
+int __cdecl Sub_0096FAE0(int param_1) {
+    int local_10;
+    if (param_1 != 0) {
+        if (g_GlobalObj_01a99a2c == 0) {
+            g_GlobalObj_01a99a2c = Sub_0064acb0(L"Engine");
+            Sub_0064ad70();
+            if (g_GlobalObj_01a99a2c == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        int local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        int local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == g_GlobalObj_01a99a2c) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0096FB40 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_006d9670(...);
+extern int __cdecl Sub_006eb4c0(...);
+extern int g_GlobalObj_01a9fe8c;
+
+int __cdecl Sub_0096FB40(int param_1) {
+    int local_10;
+    if (param_1 != 0) {
+        if (g_GlobalObj_01a9fe8c == 0) {
+            g_GlobalObj_01a9fe8c = Sub_006d9670(L"Engine");
+            Sub_006eb4c0();
+            if (g_GlobalObj_01a9fe8c == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        int local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        int local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == g_GlobalObj_01a9fe8c) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------
@@ -367,6 +443,44 @@ void __cdecl Sub_009761D0(void* a1) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x1671b30;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x009761F0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_005686d0(...);
+extern int __cdecl Sub_00545ad0(...);
+extern int g_GlobalObj_01a94220;
+
+int __cdecl Sub_009761F0(int param_1) {
+    int local_10;
+    if (param_1 != 0) {
+        if (g_GlobalObj_01a94220 == 0) {
+            g_GlobalObj_01a94220 = Sub_005686d0(L"Engine");
+            Sub_00545ad0();
+            if (g_GlobalObj_01a94220 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        int local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        int local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == g_GlobalObj_01a94220) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------
