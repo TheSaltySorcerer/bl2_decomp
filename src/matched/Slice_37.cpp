@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_37 (105 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_37 (106 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -76,6 +76,28 @@ void __cdecl Sub_00B4A110() {
     int ecx = *reinterpret_cast<int*>(0x1a82ba0);
 
     Sub_00453830(ecx, eax, esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00B4A320 | Size: 93 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_00B4A320 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct ObjB_00B4A320 { unsigned char pad[132]; unsigned int field; };
+struct ObjA_00B4A320 { unsigned char pad[92]; ObjB_00B4A320* b; };
+struct Glob_00B4A320 { unsigned char pad[1176]; ObjA_00B4A320* a; };
+extern Glob_00B4A320* g_Dword_1aaa844;
+struct Target_00B4A320 {
+    void Sub_00B4A320(FFrame_00B4A320& Stack, unsigned int* Result);
+};
+void Target_00B4A320::Sub_00B4A320(FFrame_00B4A320& Stack, unsigned int* Result) {
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    unsigned int value = 0;
+    if (g_Dword_1aaa844 != 0 && g_Dword_1aaa844->a != 0) {
+        ObjB_00B4A320* b = g_Dword_1aaa844->a->b;
+        if (b != 0) value = b->field;
+    }
+    *Result = value;
 }
 
 // ----------------------------------------------------------------------------
