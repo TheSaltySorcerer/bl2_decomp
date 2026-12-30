@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_49 (112 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_49 (113 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1150,6 +1150,29 @@ struct _Hd739 {
 int __thiscall _Hd739::Sub_00d73990(int idx) {
     if (idx >= 0 && idx < Arr.Num) return Arr(idx).m4;
     return -1;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D73AD0 | Size: 87 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct Elem_00D73AD0 {
+    unsigned char pad[4];
+    int field;
+    unsigned char tail[4];
+};
+struct Arr_00D73AD0 { Elem_00D73AD0* Data; int Num; };
+struct S_00D73AD0 {
+    unsigned char pre[0x58];
+    Arr_00D73AD0 arr;
+    int fn_00D73AD0(int i);
+};
+int S_00D73AD0::fn_00D73AD0(int i) {
+    if (i < 0 || i >= arr.Num) return -1;
+    Arr_00D73AD0* a = &arr;
+    if (i < 0 || (i >= a->Num && (i != 0 || a->Num != 0))) {
+        appFailAssert((const char*)0x16540b8, (const char*)0x16540e4, 0x25d, (const wchar_t*)0x1653dd8);
+    }
+    return a->Data[i].field;
 }
 
 // ----------------------------------------------------------------------------
