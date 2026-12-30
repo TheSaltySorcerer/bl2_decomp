@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_53 (105 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_53 (106 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1644,6 +1644,31 @@ int __fastcall Sub_00E04440(void* this_ptr, void* _edx) {
     *(DWORD*)(p + 0x1C) = 0;
     *(DWORD*)(p + 0x20) = 0;
     return (int)(DWORD)this_ptr;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E04520 | Size: 88 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __cdecl Fn_00e02ec0(void*, void*);
+void __cdecl Sub_00E04520(void*, void*);
+class LocalE04520 {
+    int f00, f04;
+    float f08, f0c, f10;
+    int f14, f18;
+    friend void __cdecl Sub_00E04520(void*, void*);
+};
+void __cdecl Sub_00E04520(void* a1, void* a2) {
+    LocalE04520 local;
+    __m128i z = _mm_setzero_si128();
+    _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<char*>(&local) + 8), z);
+    _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<char*>(&local) + 16), z);
+    _mm_storel_epi64(reinterpret_cast<__m128i*>(reinterpret_cast<char*>(&local) + 0), z);
+    _mm_store_ss(&local.f08, _mm_load_ss(reinterpret_cast<float*>(a2) + 0));
+    _mm_store_ss(&local.f0c, _mm_load_ss(reinterpret_cast<float*>(a2) + 1));
+    _mm_store_ss(&local.f10, _mm_load_ss(reinterpret_cast<float*>(a2) + 2));
+    local.f18 = 0;
+    *reinterpret_cast<unsigned char*>(&local.f18) = 4;
+    Fn_00e02ec0(a1, &local);
 }
 
 // ----------------------------------------------------------------------------
