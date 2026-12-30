@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_42 (174 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_42 (183 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -99,6 +99,235 @@ void Sub_00C38830() {
         Sub_c6b5f0();
     }
     Sub_453830(g_Dword_1abdd64, g_Dword_1abdbd0, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C38D80 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00c6b6b0(...);
+extern int __cdecl Sub_00c5df40(...);
+extern int g_GlobalObj_01abdd6c;
+
+int __cdecl Sub_00C38D80(int param_1) {
+    int local_10;
+    if (param_1 != 0) {
+        if (g_GlobalObj_01abdd6c == 0) {
+            g_GlobalObj_01abdd6c = Sub_00c6b6b0(L"Engine");
+            Sub_00c5df40();
+            if (g_GlobalObj_01abdd6c == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        int local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        int local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == g_GlobalObj_01abdd6c) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C38DE0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00caf520(...);
+extern int __cdecl Sub_00ca12f0(...);
+extern int g_GlobalObj_01abde40;
+
+int __cdecl Sub_00C38DE0(int param_1) {
+    int local_10;
+    if (param_1 != 0) {
+        if (g_GlobalObj_01abde40 == 0) {
+            g_GlobalObj_01abde40 = Sub_00caf520(L"Engine");
+            Sub_00ca12f0();
+            if (g_GlobalObj_01abde40 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        int local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        int local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == g_GlobalObj_01abde40) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C38E40 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00c90310(...);
+extern int __cdecl Sub_00ca16f0(...);
+extern int g_GlobalObj_01abde44;
+
+int __cdecl Sub_00C38E40(int param_1) {
+    int local_10;
+    if (param_1 != 0) {
+        if (g_GlobalObj_01abde44 == 0) {
+            g_GlobalObj_01abde44 = Sub_00c90310(L"Engine");
+            Sub_00ca16f0();
+            if (g_GlobalObj_01abde44 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        int local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        int local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == g_GlobalObj_01abde44) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C38EA0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00caf5e0(...);
+extern int __cdecl Sub_00ca18c0(...);
+extern int DAT_01abde48;
+
+int __cdecl Sub_00C38EA0(int param_1) {
+    int local_10;
+    if (param_1 != 0) {
+        if (DAT_01abde48 == 0) {
+            DAT_01abde48 = Sub_00caf5e0(L"Engine");
+            Sub_00ca18c0();
+            if (DAT_01abde48 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        int local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        int local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01abde48) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C38F00 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00c904e0(...);
+extern int __cdecl Sub_00c84720(...);
+extern int g_GlobalObj_01abde50;
+
+int __cdecl Sub_00C38F00(int param_1) {
+    int local_10;
+    if (param_1 != 0) {
+        if (g_GlobalObj_01abde50 == 0) {
+            g_GlobalObj_01abde50 = Sub_00c904e0(L"Engine");
+            Sub_00c84720();
+            if (g_GlobalObj_01abde50 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        int local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        int local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == g_GlobalObj_01abde50) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C38F60 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00c76aa0(...);
+extern int __cdecl Sub_00c6e4b0(...);
+extern int g_GlobalObj_01abde00;
+
+int __cdecl Sub_00C38F60(int param_1) {
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (g_GlobalObj_01abde00 == 0) {
+            g_GlobalObj_01abde00 = Sub_00c76aa0(L"Engine");
+            Sub_00c6e4b0();
+            if (g_GlobalObj_01abde00 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        int local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        int local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == g_GlobalObj_01abde00) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------
@@ -1249,6 +1478,44 @@ int __fastcall Sub_00C5ACA0(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00C5ACE0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00c52760(...);
+extern int __cdecl Sub_00c40d90(...);
+extern int g_GlobalObj_01abdba4;
+
+int __cdecl Sub_00C5ACE0(int param_1) {
+    int local_10;
+    if (param_1 != 0) {
+        if (g_GlobalObj_01abdba4 == 0) {
+            g_GlobalObj_01abdba4 = Sub_00c52760(L"Engine");
+            Sub_00c40d90();
+            if (g_GlobalObj_01abdba4 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        int local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        int local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == g_GlobalObj_01abdba4) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00C5AD40 | Size: 85 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00C5AD40(...);
@@ -1366,6 +1633,44 @@ void __cdecl Sub_00C5C490(void* a1) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x1767138;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C5C570 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00c5c4b0(...);
+extern int __cdecl Sub_00c40bb0(...);
+extern int DAT_01abdba0;
+
+int __cdecl Sub_00C5C570(int param_1) {
+    int local_10;
+    if (param_1 != 0) {
+        if (DAT_01abdba0 == 0) {
+            DAT_01abdba0 = Sub_00c5c4b0(L"Engine");
+            Sub_00c40bb0();
+            if (DAT_01abdba0 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        int local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        int local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01abdba0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------
@@ -1860,6 +2165,44 @@ void Sub_00C60C50() {
         Sub_c00c10();
     }
     Sub_453830(g_Dword_1abd644, g_Dword_1abddf4, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00C61A20 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_007ab350(...);
+extern int __cdecl Sub_007a8230(...);
+extern int DAT_01aaa834;
+
+int __cdecl Sub_00C61A20(int param_1) {
+    int local_10;
+    if (param_1 != 0) {
+        if (DAT_01aaa834 == 0) {
+            DAT_01aaa834 = Sub_007ab350(L"Engine");
+            Sub_007a8230();
+            if (DAT_01aaa834 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        int local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        int local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01aaa834) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------
