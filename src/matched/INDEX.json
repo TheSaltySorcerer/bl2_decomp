@@ -1,5 +1,5 @@
 {
-  "exported_functions": 21116,
+  "exported_functions": 21117,
   "unit_count": 93,
   "units": {
     "BLMain": 2,
@@ -58,7 +58,7 @@
     "Slice_57": 85,
     "Slice_58": 92,
     "Slice_59": 115,
-    "Slice_6": 231,
+    "Slice_6": 232,
     "Slice_60": 78,
     "Slice_61": 273,
     "Slice_62": 141,

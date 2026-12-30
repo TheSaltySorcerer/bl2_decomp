@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_6 (231 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_6 (232 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -4504,6 +4504,37 @@ void __cdecl Sub_0054C3C0(void* p1, Pair_54C3C0* p, void* p3, int p4) {
     if (n >= 0x10) n = 0x10;
     if (n <= 0) return;
     reinterpret_cast<Obj_54C3C0*>(*reinterpret_cast<void**>(0x1a942b0))->vf(p1, 0, (int)p->a + offset, n, p3, -1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0054C410 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_006289e0(...);
+extern int __cdecl Sub_00611400(...);
+extern int g_Data_01a999c8;
+
+int __cdecl Sub_0054C410(int param_1) {
+    if (param_1 == 0) {
+        return 0;
+    }
+    if (g_Data_01a999c8 == 0) {
+        g_Data_01a999c8 = Sub_006289e0(L"Engine");
+        Sub_00611400();
+        if (g_Data_01a999c8 == 0) {
+            return param_1;
+        }
+    }
+    int eax = *(int *)(param_1 + 0x34);
+    while (1) {
+        if (eax == 0) {
+            break;
+        }
+        if (eax == g_Data_01a999c8) {
+            return param_1;
+        }
+        eax = *(int *)(eax + 0x48);
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------
