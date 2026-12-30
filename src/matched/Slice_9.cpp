@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_9 (128 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_9 (130 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1494,6 +1494,55 @@ void Target_005E2C80::Sub_005E2C80(FFrame& Stack, void* Result) {
 int __fastcall Sub_005E2D70(void* this_ptr, void* _edx) {
     (void)_edx;
     return (*reinterpret_cast<int*>(static_cast<unsigned char*>(this_ptr) + 0x108) != 0) ? 1 : 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x005E2E50 | Size: 91 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00453830(...);
+extern int __cdecl Sub_004ABAF0(...);
+extern int __cdecl Sub_004AD730(...);
+
+void* __cdecl Sub_004AD730(void* p);
+int __cdecl Sub_004ABAF0(...);
+void __cdecl Sub_00453830(void* a, void* b, void* c);
+void __cdecl Sub_005E2E50() {
+    void* p = *reinterpret_cast<void**>(0x01a82ba0);
+    if (p == 0) {
+        *reinterpret_cast<void**>(0x01a82ba0) = Sub_004AD730(reinterpret_cast<void*>(0x01653c4c));
+        Sub_004ABAF0();
+        p = *reinterpret_cast<void**>(0x01a82ba0);
+    }
+    void* old = p;
+    if (p == 0) {
+        *reinterpret_cast<void**>(0x01a82ba0) = Sub_004AD730(reinterpret_cast<void*>(0x01653c4c));
+        Sub_004ABAF0();
+        p = *reinterpret_cast<void**>(0x01a82ba0);
+    }
+    Sub_00453830(p, *reinterpret_cast<void**>(0x01a98a00), old);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x005E2EB0 | Size: 91 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void* g_Dword_01a82ba0;
+extern void* g_Dword_01a98a04;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_005E2EB0()
+{
+    if (!g_Dword_01a82ba0) {
+        g_Dword_01a82ba0 = reinterpret_cast<void*>(Sub_004ad730(L"Core"));
+        Sub_004abaf0();
+    }
+    void* a = g_Dword_01a82ba0;
+    if (!g_Dword_01a82ba0) {
+        g_Dword_01a82ba0 = reinterpret_cast<void*>(Sub_004ad730(L"Core"));
+        Sub_004abaf0();
+    }
+    void* b = g_Dword_01a82ba0;
+    Sub_00453830(b, g_Dword_01a98a04, a);
 }
 
 // ----------------------------------------------------------------------------
