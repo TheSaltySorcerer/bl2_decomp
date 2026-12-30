@@ -1,5 +1,5 @@
 {
-  "exported_functions": 20913,
+  "exported_functions": 20921,
   "unit_count": 93,
   "units": {
     "BLMain": 2,
@@ -30,7 +30,7 @@
     "Slice_31": 319,
     "Slice_32": 132,
     "Slice_33": 127,
-    "Slice_34": 122,
+    "Slice_34": 123,
     "Slice_35": 104,
     "Slice_36": 136,
     "Slice_37": 108,
@@ -56,7 +56,7 @@
     "Slice_55": 71,
     "Slice_56": 135,
     "Slice_57": 85,
-    "Slice_58": 91,
+    "Slice_58": 92,
     "Slice_59": 115,
     "Slice_6": 223,
     "Slice_60": 78,
@@ -76,7 +76,7 @@
     "Slice_73": 99,
     "Slice_74": 206,
     "Slice_75": 172,
-    "Slice_76": 168,
+    "Slice_76": 169,
     "Slice_77": 171,
     "Slice_78": 234,
     "Slice_79": 246,
@@ -87,12 +87,12 @@
     "Slice_83": 55,
     "Slice_84": 101,
     "Slice_85": 300,
-    "Slice_86": 249,
+    "Slice_86": 250,
     "Slice_87": 284,
     "Slice_9": 128,
     "Slice_90": 1,
     "Slice_91": 1,
-    "Slice_92": 5222,
+    "Slice_92": 5226,
     "Slice_93": 16,
     "WillowEngineCombatLogic": 80
   }

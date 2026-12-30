@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_92 (5222 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_92 (5226 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2399,6 +2399,78 @@ void __cdecl Sub_015D65D0() {
         *(DWORD*)0x1ac3c68 = 1;
     }
     *(DWORD*)0x1abeb94 = 0x16f385c;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x015D6690 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_015D6690() {
+    if (*reinterpret_cast<unsigned long*>(0x1AC3C68) == 0) {
+        unsigned long* edi = reinterpret_cast<unsigned long*>(0x1ABEB80);
+        unsigned long eax = 0x1653DD8;
+        int ecx = 0xFF;
+        while (ecx > 0) {
+            *edi = eax;
+            edi++;
+            ecx--;
+        }
+        *reinterpret_cast<unsigned long*>(0x1AC3C68) = 1;
+    }
+    *reinterpret_cast<unsigned long*>(0x1ABEBA0) = 0x177FCC8;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x015D66D0 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_015D66D0() {
+    if (*reinterpret_cast<unsigned long*>(0x1AC3C68) == 0) {
+        unsigned long* edi = reinterpret_cast<unsigned long*>(0x1ABEB80);
+        unsigned long eax = 0x1653DD8;
+        int ecx = 0xFF;
+        while (ecx > 0) {
+            *edi = eax;
+            edi++;
+            ecx--;
+        }
+        *reinterpret_cast<unsigned long*>(0x1AC3C68) = 1;
+    }
+    *reinterpret_cast<unsigned long*>(0x1ABEBA4) = 0x177FCD4;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x015D6750 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_015D6750() {
+    if (*reinterpret_cast<unsigned long*>(0x1AC3C68) == 0) {
+        unsigned long* edi = reinterpret_cast<unsigned long*>(0x1ABEB80);
+        unsigned long eax = 0x1653DD8;
+        int ecx = 0xFF;
+        while (ecx > 0) {
+            *edi = eax;
+            edi++;
+            ecx--;
+        }
+        *reinterpret_cast<unsigned long*>(0x1AC3C68) = 1;
+    }
+    *reinterpret_cast<unsigned long*>(0x1ABEBAC) = 0x177FCF4;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x015D67D0 | Size: 49 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __cdecl Sub_015D67D0() {
+    if (*reinterpret_cast<unsigned long*>(0x1AC3C68) == 0) {
+        unsigned long* edi = reinterpret_cast<unsigned long*>(0x1ABEB80);
+        unsigned long eax = 0x1653DD8;
+        int ecx = 0xFF;
+        while (ecx > 0) {
+            *edi = eax;
+            edi++;
+            ecx--;
+        }
+        *reinterpret_cast<unsigned long*>(0x1AC3C68) = 1;
+    }
+    *reinterpret_cast<unsigned long*>(0x1ABEBB4) = 0x177FD0C;
 }
 
 // ----------------------------------------------------------------------------
