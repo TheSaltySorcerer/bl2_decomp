@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_6 (201 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_6 (215 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1760,6 +1760,54 @@ void __cdecl Sub_00538680()
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x005386E0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int g_01a82ba0;
+extern int g_01a93f80;
+extern int g_01a93f8c;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00531970(...);
+extern int __cdecl Sub_004f4880(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_005386E0(void) {
+    if (g_01a82ba0 == 0) {
+        g_01a82ba0 = Sub_004ad730((const wchar_t*)0x1653c4c);
+        Sub_004abaf0();
+    }
+    int core = g_01a82ba0;
+    if (g_01a93f80 == 0) {
+        g_01a93f80 = Sub_00531970((const wchar_t*)0x1653c58);
+        Sub_004f4880();
+    }
+    Sub_00453830(g_01a93f80, g_01a93f8c, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00538740 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int g_01a82ba0;
+extern int g_01a93f80;
+extern int g_01a93f90;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00531970(...);
+extern int __cdecl Sub_004f4880(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_00538740(void) {
+    if (g_01a82ba0 == 0) {
+        g_01a82ba0 = Sub_004ad730((const wchar_t*)0x1653c4c);
+        Sub_004abaf0();
+    }
+    int core = g_01a82ba0;
+    if (g_01a93f80 == 0) {
+        g_01a93f80 = Sub_00531970((const wchar_t*)0x1653c58);
+        Sub_004f4880();
+    }
+    Sub_00453830(g_01a93f80, g_01a93f90, core);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00539130 | Size: 65 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -1996,6 +2044,33 @@ int __cdecl Sub_0053B170()
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x0053B200 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern unsigned int g_01a82ba0;
+extern unsigned int g_01a93f9c;
+extern unsigned int g_01a93f94;
+
+extern unsigned int __cdecl Fn_004ad730(const wchar_t*);
+extern void __cdecl Fn_004abaf0();
+extern unsigned int __cdecl Fn_00532370(const wchar_t*);
+extern void __cdecl Fn_005391e0();
+extern void __cdecl Fn_00453830(void*, void*, void*);
+
+void __cdecl Sub_0053B200()
+{
+    if (g_01a82ba0 == 0) {
+        g_01a82ba0 = Fn_004ad730(L"Core");
+        Fn_004abaf0();
+    }
+    unsigned int iVar1 = g_01a82ba0;
+    if (g_01a93f9c == 0) {
+        g_01a93f9c = Fn_00532370(L"Engine");
+        Fn_005391e0();
+    }
+    Fn_00453830(reinterpret_cast<void*>(g_01a93f9c), reinterpret_cast<void*>(g_01a93f94), reinterpret_cast<void*>(iVar1));
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x0053B260 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 typedef unsigned long DWORD;
@@ -2087,6 +2162,30 @@ int __cdecl Sub_0053CE60()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0053CE90 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern unsigned int g_01a82ba0;
+extern unsigned int g_01a93f48;
+extern unsigned int g_01a93f4c;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_0053af00(...);
+extern int __cdecl Sub_004f7030(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_0053CE90() {
+    if (g_01a82ba0 == 0) {
+        g_01a82ba0 = Sub_004ad730(reinterpret_cast<const wchar_t*>(0x1653c4c));
+        Sub_004abaf0();
+    }
+    unsigned int core = g_01a82ba0;
+    if (g_01a93f48 == 0) {
+        g_01a93f48 = Sub_0053af00(reinterpret_cast<const wchar_t*>(0x1653c58));
+        Sub_004f7030();
+    }
+    Sub_00453830(reinterpret_cast<void*>(g_01a93f4c), reinterpret_cast<void*>(g_01a93f48), reinterpret_cast<void*>(core));
 }
 
 // ----------------------------------------------------------------------------
@@ -3376,6 +3475,153 @@ UObject_00942060* __cdecl Sub_00545A50(UObject_00942060* Src) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00545AD0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern unsigned int g_01a82ba0;
+extern unsigned int g_01a99a00;
+extern unsigned int g_01a94220;
+extern unsigned int __cdecl Fn_004ad730(const wchar_t*);
+extern void __cdecl Fn_004abaf0();
+extern unsigned int __cdecl Fn_00637810(const wchar_t*);
+extern void __cdecl Fn_0064cde0();
+extern void __cdecl Fn_00453830(void*, void*, void*);
+void __cdecl Sub_00545AD0() {
+    if (g_01a82ba0 == 0) {
+        g_01a82ba0 = Fn_004ad730(reinterpret_cast<const wchar_t*>(0x1653c4c));
+        Fn_004abaf0();
+    }
+    unsigned int core = g_01a82ba0;
+    if (g_01a99a00 == 0) {
+        g_01a99a00 = Fn_00637810(reinterpret_cast<const wchar_t*>(0x1653c58));
+        Fn_0064cde0();
+    }
+    Fn_00453830(reinterpret_cast<void*>(g_01a99a00), reinterpret_cast<void*>(g_01a94220), reinterpret_cast<void*>(core));
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00545B30 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern unsigned int g_01a82ba0;
+extern unsigned int g_01a9febc;
+extern unsigned int g_01a94224;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_006f05b0(...);
+extern int __cdecl Sub_006eb640(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_00545B30()
+{
+    if (g_01a82ba0 == 0) {
+        g_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+    }
+    unsigned int iVar1 = g_01a82ba0;
+    if (g_01a9febc == 0) {
+        g_01a9febc = Sub_006f05b0(L"Engine");
+        Sub_006eb640();
+    }
+    Sub_00453830(reinterpret_cast<void*>(g_01a94224), reinterpret_cast<void*>(g_01a9febc), reinterpret_cast<void*>(iVar1));
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00545BF0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern unsigned int g_01a82ba0;
+extern unsigned int g_01a9fdd4;
+extern unsigned int g_01a94234;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_006d7f30(...);
+extern int __cdecl Sub_006a6a90(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_00545BF0()
+{
+    if (g_01a82ba0 == 0) {
+        g_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+    }
+    unsigned int iVar1 = g_01a82ba0;
+    if (g_01a9fdd4 == 0) {
+        g_01a9fdd4 = Sub_006d7f30(L"Engine");
+        Sub_006a6a90();
+    }
+    Sub_00453830(reinterpret_cast<void*>(g_01a94234), reinterpret_cast<void*>(g_01a9fdd4), reinterpret_cast<void*>(iVar1));
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00545C50 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int g_01a82ba0;
+extern int g_01a999f8;
+extern int g_01a94240;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00647ea0(...);
+extern int __cdecl Sub_006377b0(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_00545C50()
+{
+    if (g_01a82ba0 == 0) {
+        g_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+    }
+    int iVar1 = g_01a82ba0;
+    if (g_01a999f8 == 0) {
+        g_01a999f8 = Sub_00647ea0(L"Engine");
+        Sub_006377b0();
+    }
+    Sub_00453830(g_01a999f8, g_01a94240, iVar1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x005464A0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int g_01a82ba0;
+extern int g_01a9fdd4;
+extern int g_01a94248;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_006d7f30(...);
+extern int __cdecl Sub_006a6a90(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_005464A0(void) {
+    if (g_01a82ba0 == 0) {
+        g_01a82ba0 = Sub_004ad730((const wchar_t*)0x1653c4c);
+        Sub_004abaf0();
+    }
+    int core = g_01a82ba0;
+    if (g_01a9fdd4 == 0) {
+        g_01a9fdd4 = Sub_006d7f30((const wchar_t*)0x1653c58);
+        Sub_006a6a90();
+    }
+    Sub_00453830(g_01a9fdd4, g_01a94248, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00546500 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern unsigned int g_01a82ba0;
+extern unsigned int g_01a98a10;
+extern unsigned int g_01a9424c;
+extern unsigned int __cdecl Fn_004ad730(const wchar_t*);
+extern void __cdecl Fn_004abaf0();
+extern unsigned int __cdecl Fn_00604340(const wchar_t*);
+extern void __cdecl Fn_005e7660();
+extern void __cdecl Fn_00453830(void*, void*, void*);
+void __cdecl Sub_00546500() {
+    if (g_01a82ba0 == 0) {
+        g_01a82ba0 = Fn_004ad730(reinterpret_cast<const wchar_t*>(0x1653c4c));
+        Fn_004abaf0();
+    }
+    unsigned int core = g_01a82ba0;
+    if (g_01a98a10 == 0) {
+        g_01a98a10 = Fn_00604340(reinterpret_cast<const wchar_t*>(0x1653c58));
+        Fn_005e7660();
+    }
+    Fn_00453830(reinterpret_cast<void*>(g_01a98a10), reinterpret_cast<void*>(g_01a9424c), reinterpret_cast<void*>(core));
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00547E20 | Size: 95 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004ad730(...);
@@ -3408,6 +3654,56 @@ void __cdecl Sub_00547E20()
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x005486B0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int g_01a82ba0;
+extern int g_01abefd4;
+extern int g_01a9425c;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_00d24220(...);
+extern int __cdecl Sub_00d0ce20(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_005486B0()
+{
+    if (g_01a82ba0 == 0) {
+        g_01a82ba0 = Sub_004ad730(L"Core");
+        Sub_004abaf0();
+    }
+    int iVar1 = g_01a82ba0;
+    if (g_01abefd4 == 0) {
+        g_01abefd4 = Sub_00d24220(L"Engine");
+        Sub_00d0ce20();
+    }
+    Sub_00453830(g_01abefd4, g_01a9425c, iVar1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00548B40 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int g_01a82ba0;
+extern int g_01a9426c;
+extern int g_01aaa840;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_007ad4b0(...);
+extern int __cdecl Sub_007a9210(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_00548B40()
+{
+    if (g_01a82ba0 == 0) {
+        g_01a82ba0 = Sub_004ad730("Core");
+        Sub_004abaf0();
+    }
+    int iVar1 = g_01a82ba0;
+    if (g_01aaa840 == 0) {
+        g_01aaa840 = Sub_007ad4b0("Engine");
+        Sub_007a9210();
+    }
+    Sub_00453830(g_01aaa840, g_01a9426c, iVar1);
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00548BA0 | Size: 52 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_007ad4b0(...);
@@ -3425,6 +3721,31 @@ int __fastcall Sub_00548BA0(void* this_ptr, void* _edx)
     }
     
     return esi != *reinterpret_cast<DWORD*>(0x1aaa840);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00548BE0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int g_01a82ba0;
+extern int g_01a94270;
+extern int g_01aad4a8;
+extern int __cdecl Sub_004ad730(...);
+extern int __cdecl Sub_004abaf0(...);
+extern int __cdecl Sub_009774a0(...);
+extern int __cdecl Sub_0096ba40(...);
+extern int __cdecl Sub_00453830(...);
+void __cdecl Sub_00548BE0()
+{
+    if (g_01a82ba0 == 0) {
+        g_01a82ba0 = Sub_004ad730("Core");
+        Sub_004abaf0();
+    }
+    int iVar1 = g_01a82ba0;
+    if (g_01aad4a8 == 0) {
+        g_01aad4a8 = Sub_009774a0("Engine");
+        Sub_0096ba40();
+    }
+    Sub_00453830(g_01aad4a8, g_01a94270, iVar1);
 }
 
 // ----------------------------------------------------------------------------
@@ -3457,6 +3778,30 @@ void __cdecl Sub_00549E80()
     int ecx = *reinterpret_cast<int*>(0x01a999f8);
 
     Sub_00453830(ecx, eax, esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0054A0D0 | Size: 95 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern unsigned int g_01a82ba0;
+extern unsigned int g_01a989f8;
+extern unsigned int g_01a94290;
+extern unsigned int __cdecl Fn_004ad730(const wchar_t*);
+extern void __cdecl Fn_004abaf0();
+extern unsigned int __cdecl Fn_005fd540(const wchar_t*);
+extern void __cdecl Fn_005e6f90();
+extern void __cdecl Fn_00453830(void*, void*, void*);
+void __cdecl Sub_0054A0D0() {
+    if (g_01a82ba0 == 0) {
+        g_01a82ba0 = Fn_004ad730(reinterpret_cast<const wchar_t*>(0x1653c4c));
+        Fn_004abaf0();
+    }
+    unsigned int core = g_01a82ba0;
+    if (g_01a989f8 == 0) {
+        g_01a989f8 = Fn_005fd540(reinterpret_cast<const wchar_t*>(0x1653c58));
+        Fn_005e6f90();
+    }
+    Fn_00453830(reinterpret_cast<void*>(g_01a989f8), reinterpret_cast<void*>(g_01a94290), reinterpret_cast<void*>(core));
 }
 
 // ----------------------------------------------------------------------------
