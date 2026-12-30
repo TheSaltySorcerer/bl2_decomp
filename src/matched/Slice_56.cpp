@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (141 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_56 (145 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -427,6 +427,88 @@ int __fastcall Sub_00E5E660(void* this_ptr, void* _edx, uint8_t a1)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00E608D0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00e59af0(...);
+extern int __cdecl Sub_00e5c730(...);
+extern int DAT_01ac5f10;
+
+int __cdecl Sub_00E608D0(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01ac5f10 == 0) {
+            DAT_01ac5f10 = Sub_00e59af0(L"IpDrv");
+            Sub_00e5c730();
+            if (DAT_01ac5f10 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01ac5f10) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E60930 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00e5cbf0(...);
+extern int __cdecl Sub_00e3f7e0(...);
+extern int DAT_01ac5f40;
+
+int __cdecl Sub_00E60930(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01ac5f40 == 0) {
+            DAT_01ac5f40 = Sub_00e5cbf0(L"IpDrv");
+            Sub_00e3f7e0();
+            if (DAT_01ac5f40 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01ac5f40) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00E64340 | Size: 46 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00E5DED0(...);
@@ -531,6 +613,47 @@ void __cdecl Sub_00E66170() {
     int ecx = *reinterpret_cast<int*>(0x001A82BA0);
 
     Sub_00453830(ecx, eax, esi);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E67900 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00e644c0(...);
+extern int __cdecl Sub_00e3e270(...);
+extern int DAT_01ac5f0c;
+
+int __cdecl Sub_00E67900(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01ac5f0c == 0) {
+            DAT_01ac5f0c = Sub_00e644c0(L"IpDrv");
+            Sub_00e3e270();
+            if (DAT_01ac5f0c == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01ac5f0c) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------
@@ -868,6 +991,47 @@ void __cdecl Sub_00e68080(int a) {
     if (p && *reinterpret_cast<_M00E68080**>(reinterpret_cast<BYTE*>(p) + 0xf4)) {
         (*reinterpret_cast<_M00E68080**>(reinterpret_cast<BYTE*>(p) + 0xf4))->v97(a);
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00E68B90 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00e680c0(...);
+extern int __cdecl Sub_00e3e560(...);
+extern int DAT_01ac5f14;
+
+int __cdecl Sub_00E68B90(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01ac5f14 == 0) {
+            DAT_01ac5f14 = Sub_00e680c0(L"IpDrv");
+            Sub_00e3e560();
+            if (DAT_01ac5f14 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01ac5f14) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------

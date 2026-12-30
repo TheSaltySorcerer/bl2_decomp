@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_58 (93 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_58 (94 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1658,6 +1658,47 @@ struct _H { int pad[4]; int m10, m14, m18; int (__thiscall *m1c)(int, int, int);
 // Address: 0x00EADAA0 | Size: 6 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __stdcall Sub_00EADAA0() { return 8; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00EADAB0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_01188c20(...);
+extern int __cdecl Sub_011609f0(...);
+extern int DAT_01ace480;
+
+int __cdecl Sub_00EADAB0(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01ace480 == 0) {
+            DAT_01ace480 = Sub_01188c20(L"WillowGame");
+            Sub_011609f0();
+            if (DAT_01ace480 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01ace480) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00EADB10 | Size: 85 bytes | Match: 100.0%
