@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_61 (272 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_61 (273 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -23,6 +23,38 @@ int __fastcall Sub_00F30CB0(void* this_ptr, void* _edx) {
     DWORD result = *field_0x320;
     *field_0x320 = 0xffffffff;
     return result;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F33690 | Size: 65 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0067c810(...);
+int __fastcall Sub_00F33690(void* this_ptr, void* _edx, unsigned int a1)
+{
+    unsigned char** pThis = reinterpret_cast<unsigned char**>(this_ptr);
+    
+    *pThis = reinterpret_cast<unsigned char*>(0x17d7cb0);
+    
+    unsigned char* inner = pThis[1];
+    
+    pThis[3] = 0;
+    pThis[4] = 0;
+    
+    if (inner != 0) {
+        void** vtbl = *reinterpret_cast<void***>(inner);
+        typedef void(__thiscall* DtorFunc)(void*, int);
+        DtorFunc dtor = reinterpret_cast<DtorFunc>(vtbl[0]);
+        dtor(inner, 1);
+        pThis[1] = 0;
+    }
+    
+    pThis[2] = 0;
+    
+    if ((a1 & 1) != 0) {
+        Sub_0067c810(this_ptr);
+    }
+    
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
