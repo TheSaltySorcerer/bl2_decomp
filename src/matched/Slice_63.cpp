@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_63 (171 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_63 (182 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -658,6 +658,88 @@ int __fastcall Sub_00F80C90(void* this_ptr, void* _edx)
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00F80FA0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00f7e4e0(...);
+extern int __cdecl Sub_00f42eb0(...);
+extern int DAT_01acc2f8;
+
+int __cdecl Sub_00F80FA0(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01acc2f8 == 0) {
+            DAT_01acc2f8 = Sub_00f7e4e0(L"WillowGame");
+            Sub_00f42eb0();
+            if (DAT_01acc2f8 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01acc2f8) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F81000 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00f7c9f0(...);
+extern int __cdecl Sub_00f7edd0(...);
+extern int DAT_01acc3fc;
+
+int __cdecl Sub_00F81000(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01acc3fc == 0) {
+            DAT_01acc3fc = Sub_00f7c9f0(L"WillowGame");
+            Sub_00f7edd0();
+            if (DAT_01acc3fc == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01acc3fc) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00F81060 | Size: 85 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00F81060(...);
@@ -794,6 +876,88 @@ void __cdecl Sub_00F81320(void* a1) {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00F82F30 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00f802d0(...);
+extern int __cdecl Sub_00f43c40(...);
+extern int DAT_01acc380;
+
+int __cdecl Sub_00F82F30(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01acc380 == 0) {
+            DAT_01acc380 = Sub_00f802d0(L"WillowGame");
+            Sub_00f43c40();
+            if (DAT_01acc380 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01acc380) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F82F90 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00f80e20(...);
+extern int __cdecl Sub_00f44dc0(...);
+extern int DAT_01acc410;
+
+int __cdecl Sub_00F82F90(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01acc410 == 0) {
+            DAT_01acc410 = Sub_00f80e20(L"WillowGame");
+            Sub_00f44dc0();
+            if (DAT_01acc410 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01acc410) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00F83080 | Size: 38 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_004ac1d0(...);
@@ -887,6 +1051,47 @@ int __fastcall Sub_00F85280(void* this_ptr, void* _edx) {
         return (*reinterpret_cast<int(__thiscall***)(void*)>(s->f5c))[0x14c / 4](s->f5c);
     }
     return r;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F85790 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00f81b30(...);
+extern int __cdecl Sub_00f44ae0(...);
+extern int DAT_01acc3ec;
+
+int __cdecl Sub_00F85790(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01acc3ec == 0) {
+            DAT_01acc3ec = Sub_00f81b30(L"WillowGame");
+            Sub_00f44ae0();
+            if (DAT_01acc3ec == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01acc3ec) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------
@@ -2586,6 +2791,47 @@ void Sub_00F8D8F0() {
 }
 
 // ----------------------------------------------------------------------------
+// Address: 0x00F8EB80 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0128ed40(...);
+extern int __cdecl Sub_01287640(...);
+extern int DAT_01ad0b98;
+
+int __cdecl Sub_00F8EB80(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01ad0b98 == 0) {
+            DAT_01ad0b98 = Sub_0128ed40(L"WillowGame");
+            Sub_01287640();
+            if (DAT_01ad0b98 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01ad0b98) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
 // Address: 0x00F8EC40 | Size: 85 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 extern int __cdecl Sub_00ce5370(...);
@@ -2614,6 +2860,210 @@ int __cdecl Sub_00F8EC40(int param_1) {
         local_8 = local_4;
         while (local_8 != 0) {
             if (local_8 == DAT_01abe878) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F8ECA0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_010c1ca0(...);
+extern int __cdecl Sub_0109be40(...);
+extern int DAT_01acd928;
+
+int __cdecl Sub_00F8ECA0(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01acd928 == 0) {
+            DAT_01acd928 = Sub_010c1ca0(L"WillowGame");
+            Sub_0109be40();
+            if (DAT_01acd928 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01acd928) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F8ED00 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_01087180(...);
+extern int __cdecl Sub_01053fd0(...);
+extern int DAT_01acd0e0;
+
+int __cdecl Sub_00F8ED00(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01acd0e0 == 0) {
+            DAT_01acd0e0 = Sub_01087180(L"WillowGame");
+            Sub_01053fd0();
+            if (DAT_01acd0e0 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01acd0e0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F8ED60 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_010011a0(...);
+extern int __cdecl Sub_00fca9f0(...);
+extern int DAT_01acc90c;
+
+int __cdecl Sub_00F8ED60(int param_1) {
+    int local_4;
+    int local_8;
+    
+    if (param_1 != 0) {
+        if (DAT_01acc90c == 0) {
+            DAT_01acc90c = Sub_010011a0(L"WillowGame");
+            Sub_00fca9f0();
+            if (DAT_01acc90c == 0) {
+                local_8 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_8 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01acc90c) {
+                local_8 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_8 = 0;
+    LABEL_1:
+        return local_8;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F8EDC0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_01001260(...);
+extern int __cdecl Sub_01003fd0(...);
+extern int DAT_01acc910;
+
+int __cdecl Sub_00F8EDC0(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01acc910 == 0) {
+            DAT_01acc910 = Sub_01001260(L"WillowGame");
+            Sub_01003fd0();
+            if (DAT_01acc910 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01acc910) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F8EEA0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_010436a0(...);
+extern int __cdecl Sub_0100fe90(...);
+extern int DAT_01acce50;
+
+int __cdecl Sub_00F8EEA0(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01acce50 == 0) {
+            DAT_01acce50 = Sub_010436a0(L"WillowGame");
+            Sub_0100fe90();
+            if (DAT_01acce50 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01acce50) {
                 local_10 = param_1;
                 goto LABEL_1;
             }

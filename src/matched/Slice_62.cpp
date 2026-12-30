@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_62 (141 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_62 (142 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -2355,6 +2355,47 @@ UBOOL Target_415540::Sub_00F740C0(INT NumHashedElements, UBOOL bAllowShrink) {
         return TRUE;
     }
     return FALSE;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00F74220 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00f67ac0(...);
+extern int __cdecl Sub_00f6f610(...);
+extern int DAT_01acc39c;
+
+int __cdecl Sub_00F74220(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01acc39c == 0) {
+            DAT_01acc39c = Sub_00f67ac0(L"WillowGame");
+            Sub_00f6f610();
+            if (DAT_01acc39c == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01acc39c) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------
