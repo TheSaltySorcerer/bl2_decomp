@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (148 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (150 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -840,6 +840,88 @@ void __thiscall _H0042ED50::Sub_0042ed50(int PrevNum, int NewNum, int ElemBytes)
             Secondary.ResizeAllocation(PrevNum, NewNum, ElemBytes);
         }
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0042EE60 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004bcf40(...);
+extern int __cdecl Sub_004adfe0(...);
+extern int DAT_01a82ba4;
+
+int __cdecl Sub_0042EE60(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01a82ba4 == 0) {
+            DAT_01a82ba4 = Sub_004bcf40(L"Core");
+            Sub_004adfe0();
+            if (DAT_01a82ba4 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01a82ba4) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0042EEC0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_004764f0(...);
+extern int __cdecl Sub_00453ff0(...);
+extern int DAT_019f7ec0;
+
+int __cdecl Sub_0042EEC0(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_019f7ec0 == 0) {
+            DAT_019f7ec0 = Sub_004764f0(L"Core");
+            Sub_00453ff0();
+            if (DAT_019f7ec0 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_019f7ec0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------

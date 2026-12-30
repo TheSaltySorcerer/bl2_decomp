@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_48 (372 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_48 (373 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -7030,6 +7030,47 @@ int __fastcall Sub_00D6B9F0(void* this_ptr, void* _edx) {
     *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(obj) + 0x10) = 0;
     *reinterpret_cast<DWORD*>(reinterpret_cast<BYTE*>(obj) + 0x1c) = 0;
     return (int)this_ptr;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D6BCF0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00dd0c80(...);
+extern int __cdecl Sub_00dac840(...);
+extern int DAT_01ac50d0;
+
+int __cdecl Sub_00D6BCF0(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01ac50d0 == 0) {
+            DAT_01ac50d0 = Sub_00dd0c80(L"GearboxFramework");
+            Sub_00dac840();
+            if (DAT_01ac50d0 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01ac50d0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------

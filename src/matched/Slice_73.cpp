@@ -1,5 +1,46 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_73 (99 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_73 (101 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
+
+// ----------------------------------------------------------------------------
+// Address: 0x0114E730 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00aef510(...);
+extern int __cdecl Sub_00ae9050(...);
+extern int DAT_01aae43c;
+
+int __cdecl Sub_0114E730(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01aae43c == 0) {
+            DAT_01aae43c = Sub_00aef510(L"Engine");
+            Sub_00ae9050();
+            if (DAT_01aae43c == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01aae43c) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x0114E910 | Size: 27 bytes | Match: 100.0%
@@ -1330,6 +1371,47 @@ void Sub_01163900() {
         Sub_1149e00();
     }
     Sub_453830(g_Dword_1ace304, g_Dword_1ace4c4, core);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x011640E0 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00cf4b50(...);
+extern int __cdecl Sub_00ce3b50(...);
+extern int DAT_01abe8ec;
+
+int __cdecl Sub_011640E0(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+    
+    if (param_1 != 0) {
+        if (DAT_01abe8ec == 0) {
+            DAT_01abe8ec = Sub_00cf4b50(L"Engine");
+            Sub_00ce3b50();
+            if (DAT_01abe8ec == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01abe8ec) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------
