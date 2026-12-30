@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_10 (130 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_10 (132 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -204,6 +204,68 @@ int __cdecl Sub_005E8700(int param_1) {
             break;
         }
         if (esi == g_Data_01a99904) {
+            return param_1;
+        }
+        esi = *(int *)(esi + 0x48);
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x005E8760 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00614530(...);
+extern int __cdecl Sub_0061c030(...);
+extern int g_Data_01a997f8;
+
+int __cdecl Sub_005E8760(int param_1) {
+    if (param_1 == 0) {
+        return 0;
+    }
+    if (g_Data_01a997f8 == 0) {
+        g_Data_01a997f8 = Sub_00614530(L"Engine");
+        Sub_0061c030();
+        if (g_Data_01a997f8 == 0) {
+            return param_1;
+        }
+    }
+    int esi = *(int *)(param_1 + 0x34);
+    while (1) {
+        if (esi == 0) {
+            break;
+        }
+        if (esi == g_Data_01a997f8) {
+            return param_1;
+        }
+        esi = *(int *)(esi + 0x48);
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x005E8940 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_00612970(...);
+extern int __cdecl Sub_0061b300(...);
+extern int g_Data_01a99760;
+
+int __cdecl Sub_005E8940(int param_1) {
+    if (param_1 == 0) {
+        return 0;
+    }
+    if (g_Data_01a99760 == 0) {
+        g_Data_01a99760 = Sub_00612970(L"Engine");
+        Sub_0061b300();
+        if (g_Data_01a99760 == 0) {
+            return param_1;
+        }
+    }
+    int esi = *(int *)(param_1 + 0x34);
+    while (1) {
+        if (esi == 0) {
+            break;
+        }
+        if (esi == g_Data_01a99760) {
             return param_1;
         }
         esi = *(int *)(esi + 0x48);

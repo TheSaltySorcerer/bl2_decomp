@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_4 (94 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_4 (95 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1268,6 +1268,31 @@ void __thiscall Cls4AD3B0::Sub_004AD3B0(int a1, int a2, int a3, int a4, int a5, 
     }
     m8 |= 0x100000ULL;
     fn_4ac600(a1, a2, a3, a4, a5, a6, a7, a8);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x004AD7F0 | Size: 64 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_0042e100(...);
+extern int __cdecl Sub_004864b0(...);
+
+void __fastcall Sub_004AD7F0(void* this_ptr, void* _edx) {
+    void** vtbl;
+    void** inner;
+    void** self = reinterpret_cast<void**>(this_ptr);
+    
+    if (*reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x10) != 0) {
+        if (*reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x8) == 0) {
+            DWORD param1 = Sub_0042e100();
+            Sub_004864b0(this_ptr, 0x2f8, L"Log file closed, %s", param1);
+        }
+        inner = *reinterpret_cast<void***>((BYTE*)this_ptr + 0x10);
+        if (inner != nullptr) {
+            vtbl = *reinterpret_cast<void***>(inner);
+            reinterpret_cast<void(__thiscall*)(void*, int)>(vtbl[0])(inner, 1);
+        }
+        *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x10) = 0;
+    }
 }
 
 // ----------------------------------------------------------------------------
