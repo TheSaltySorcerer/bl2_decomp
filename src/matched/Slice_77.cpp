@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_77 (166 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_77 (167 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -362,6 +362,31 @@ int __cdecl Sub_012042F0()
         eax = *g_ptr;
     }
     return eax;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01204320 | Size: 137 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_01204320(void* this_ptr, void* _edx) {
+    volatile DWORD* p = reinterpret_cast<volatile DWORD*>(this_ptr);
+    reinterpret_cast<FBaseHelper_004ac0c0*>(this_ptr)->Sub_004ac0c0();
+    p[0x3c / 4] = 0x166bf28;
+    p[0x40 / 4] = 0x1872314;
+    p[0x44 / 4] = 0x166c26c;
+    p[0 / 4] = 0x166f9b0;
+    p[0x3c / 4] = 0x166f978;
+    p[0x40 / 4] = 0x166f970;
+    p[0x44 / 4] = 0x166f94c;
+    p[0x94 / 4] = 0;
+    p[0x188 / 4] = 0x179e440;
+    p[0x18c / 4] = 0x17ab284;
+    p[0 / 4] = 0x188b068;
+    p[0x3c / 4] = 0x188b034;
+    p[0x40 / 4] = 0x188b02c;
+    p[0x44 / 4] = 0x188b008;
+    p[0x188 / 4] = 0x188afe4;
+    p[0x18c / 4] = 0x188afc4;
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
