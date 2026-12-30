@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_81 (393 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_81 (394 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1609,6 +1609,29 @@ struct Target_01270320 {
 void Target_01270320::Sub_01270320(FFrame_01270320& Stack, unsigned int* Result) {
     if (*(++Stack.Code) == 0x41) Stack.Step(Stack.Object, 0);
     *Result = (*reinterpret_cast<unsigned int(__thiscall***)(void*)>(reinterpret_cast<unsigned char*>(this) + 0x204))[0x1c / 4](reinterpret_cast<unsigned char*>(this) + 0x204);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x012703D0 | Size: 97 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+struct FFrame_012703D0 { void* vtbl; unsigned char pad1[0x10]; void* Object; unsigned char* Code; void Step(void* Obj, void* Result); };
+struct Holder_012703D0 {
+    virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7(); virtual void d8(); virtual void d9();
+
+    virtual void vf(unsigned int v);
+};
+struct Target_012703D0 {
+    unsigned char pad[0x204];
+    Holder_012703D0 holder;
+    void Sub_012703D0(FFrame_012703D0& Stack, void* Result);
+};
+void Target_012703D0::Sub_012703D0(FFrame_012703D0& Stack, void* Result) {
+    unsigned int v = 0;
+    Stack.Step(Stack.Object, &v);
+    v = (v != 0);
+    Stack.Code++;
+    if (*Stack.Code == 0x41) Stack.Step(Stack.Object, 0);
+    holder.vf(v);
 }
 
 // ----------------------------------------------------------------------------
