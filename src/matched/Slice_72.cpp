@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_72 (150 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_72 (152 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -261,6 +261,47 @@ int __cdecl Sub_011022A0(int param_1) {
         local_8 = local_4;
         while (local_8 != 0) {
             if (local_8 == DAT_01acdc94) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01102300 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_010ffdf0(...);
+extern int __cdecl Sub_010d4e30(...);
+extern int DAT_01acdcc4;
+
+int __cdecl Sub_01102300(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+
+    if (param_1 != 0) {
+        if (DAT_01acdcc4 == 0) {
+            DAT_01acdcc4 = Sub_010ffdf0(L"WillowGame");
+            Sub_010d4e30();
+            if (DAT_01acdcc4 == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01acdcc4) {
                 local_10 = param_1;
                 goto LABEL_1;
             }
@@ -1414,6 +1455,47 @@ void __fastcall Sub_01116BE0(void* this_ptr, void* _edx)
         FReallocFn reallocFn = reinterpret_cast<FReallocFn>(vtbl[2]);
         self->Data = reallocFn(alloc, oldData, num * 20, 8);
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x01116C90 | Size: 85 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern int __cdecl Sub_01203ba0(...);
+extern int __cdecl Sub_011dc570(...);
+extern int DAT_01acfb7c;
+
+int __cdecl Sub_01116C90(int param_1) {
+    int local_4;
+    int local_8;
+    int local_10;
+
+    if (param_1 != 0) {
+        if (DAT_01acfb7c == 0) {
+            DAT_01acfb7c = Sub_01203ba0(L"WillowGame");
+            Sub_011dc570();
+            if (DAT_01acfb7c == 0) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+        }
+        local_4 = *(int *)(param_1 + 0x34);
+        if (local_4 == 0) {
+            local_10 = 0;
+            goto LABEL_1;
+        }
+        local_8 = local_4;
+        while (local_8 != 0) {
+            if (local_8 == DAT_01acfb7c) {
+                local_10 = param_1;
+                goto LABEL_1;
+            }
+            local_8 = *(int *)(local_8 + 0x48);
+        }
+        local_10 = 0;
+    LABEL_1:
+        return local_10;
+    }
+    return 0;
 }
 
 // ----------------------------------------------------------------------------
