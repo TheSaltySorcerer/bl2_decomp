@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T16:00:01.329208+00:00",
+  "updated_at": "2026-12-31T16:15:01.384986+00:00",
   "total_functions": 90995,
   "matched_functions": 21601,
   "unmatched_functions": 69394,
   "tier_counts": {
     "1": 4764,
-    "2": 4064,
-    "3": 26112,
-    "4": 34447
+    "2": 4046,
+    "3": 26115,
+    "4": 34462
   },
   "scope_breakdown": {
     "game_total": 90786,
