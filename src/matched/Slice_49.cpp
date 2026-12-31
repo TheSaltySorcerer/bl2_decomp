@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_49 (114 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_49 (115 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -1593,6 +1593,33 @@ void __cdecl Sub_00D7BB30()
         Sub_00D62770();
     }
     Sub_004b7500(g_Dword_01AC42E0, -1, L"VOBD_PL_Psycho_Jack_I_Love_You", 0);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x00D7C470 | Size: 77 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_00d6bb60(void* _ecx);
+
+int __fastcall Sub_00D7C470(void* this_ptr, void* _edx) {
+    int* self = reinterpret_cast<int*>(this_ptr);
+    if (*self != 0xd) {
+        return 0;
+    }
+    void* esi = *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(this_ptr) + 0x10);
+    if (esi) {
+        Sub_00d6bb60(esi);
+        void** ecx = *reinterpret_cast<void***>(0x19f29a4);
+        if (!ecx) {
+            Init_004050f0();
+            ecx = *reinterpret_cast<void***>(0x19f29a4);
+        }
+        void* eax = *reinterpret_cast<void**>(ecx);
+        void* edx = *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(eax) + 0xc);
+        reinterpret_cast<void(__thiscall*)(void*, void*)>(edx)(ecx, esi);
+    }
+    *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(this_ptr) + 0x10) = 0;
+    *self = 7;
+    return 1;
 }
 
 // ----------------------------------------------------------------------------
