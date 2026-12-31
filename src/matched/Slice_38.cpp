@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_38 (119 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_38 (120 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -994,6 +994,32 @@ int __stdcall Sub_00B804B0() { return 24456668; }
 // Address: 0x00B804C0 | Size: 6 bytes | Match: 100.0%
 // ----------------------------------------------------------------------------
 int __stdcall Sub_00B804C0() { return 24456704; }
+
+// ----------------------------------------------------------------------------
+// Address: 0x00B804D0 | Size: 129 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+int __fastcall Sub_00B804D0(void* this_ptr, void* _edx)
+{
+    if (*(int*)((BYTE*)this_ptr + 4) != 0)
+    {
+        int* v1 = *(int**)((BYTE*)this_ptr + 4);
+        *(float*)((BYTE*)v1 + 0xe0) = *(float*)((BYTE*)this_ptr + 0xc);
+        *(float*)((BYTE*)v1 + 0xe4) = *(float*)((BYTE*)this_ptr + 0x10);
+        *(float*)((BYTE*)v1 + 0xe8) = *(float*)((BYTE*)this_ptr + 0x14);
+        *(float*)((BYTE*)v1 + 0xec) = *(float*)((BYTE*)this_ptr + 0x18);
+        int* v2 = *(int**)((BYTE*)this_ptr + 4);
+        *(float*)((BYTE*)v2 + 0xf0) = *(float*)((BYTE*)this_ptr + 0x1c);
+        *(float*)((BYTE*)v2 + 0xf4) = *(float*)((BYTE*)this_ptr + 0x20);
+        *(float*)((BYTE*)v2 + 0xf8) = *(float*)((BYTE*)this_ptr + 0x24);
+        *(float*)((BYTE*)v2 + 0xfc) = *(float*)((BYTE*)this_ptr + 0x28);
+        int* v3 = *(int**)((BYTE*)this_ptr + 4);
+        *(float*)((BYTE*)v3 + 0x100) = *(float*)((BYTE*)this_ptr + 0x2c);
+        *(float*)((BYTE*)v3 + 0x104) = *(float*)((BYTE*)this_ptr + 0x30);
+        *(float*)((BYTE*)v3 + 0x108) = *(float*)((BYTE*)this_ptr + 0x34);
+        *(float*)((BYTE*)v3 + 0x10c) = *(float*)((BYTE*)this_ptr + 0x38);
+    }
+    return 0x3c;
+}
 
 // ----------------------------------------------------------------------------
 // Address: 0x00B80560 | Size: 6 bytes | Match: 100.0%
