@@ -1,0 +1,38 @@
+name: PR Security & Clean-Room Gate
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  security-gate:
+    name: PR Security & Clean-Room Gate
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run PR security & clean-room checks
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          ALLOW_PROTECTED_PATHS: ${{ contains(github.event.pull_request.labels.*.name, 'maintainer-approved-protected') && '1' || '0' }}
+        run: |
+          if [ "$EVENT_NAME" = "pull_request" ]; then
+            python .github/scripts/verify_pr_safety.py --base "$BASE_SHA" --head "$HEAD_SHA"
+          else
+            python .github/scripts/verify_pr_safety.py --repo-audit
+          fi

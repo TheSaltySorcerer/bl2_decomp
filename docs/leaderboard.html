@@ -13,6 +13,9 @@
       --muted: #8b949e;
       --accent: #58a6ff;
       --purple: #bc8cff;
+      --green: #3fb950;
+      --orange: #d29922;
+      --red: #f85149;
     }
     * { box-sizing: border-box; }
     body {
@@ -66,6 +69,7 @@
     th, td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: left; }
     th { color: var(--muted); font-weight: 600; }
     td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .tier-cell { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
     .muted { color: var(--muted); }
@@ -104,7 +108,13 @@
 
       <table>
         <thead>
-          <tr><th>Rank</th><th>GitHub User</th><th class="num">Verified 100% Matches</th><th class="num">Share</th></tr>
+          <tr>
+            <th>Rank</th>
+            <th>GitHub User</th>
+            <th class="num">Verified 100% Matches</th>
+            <th id="tier-col-header" hidden>Tier Breakdown</th>
+            <th class="num">Share</th>
+          </tr>
         </thead>
         <tbody id="leaderboard-body">
           <tr><td colspan="4" class="muted">Loading...</td></tr>
@@ -124,10 +134,51 @@
   <script>
     const API_URL = "https://bl2.cryptid.systems/api/v1/stats";
     const FALLBACK_URL = "https://raw.githubusercontent.com/TheSaltySorcerer/bl2_decomp/main/queue/leaderboard.json";
+    const TIERS_URL = "https://raw.githubusercontent.com/TheSaltySorcerer/bl2_decomp/main/queue/leaderboard_tiers.json";
 
     let allRows = [];
     let totalMatches = 1;
     let currentPage = 1;
+    let hasValidTiers = false;
+
+    /* === Issue #7 Boilerplate Hook (@payton-dev) ===
+     * Returns { easy, medium, hard, expert, total } ONLY when the tier counts
+     * are valid non-negative integers whose sum matches expectedTotal.
+     * Falls back to null cleanly if leaderboard_tiers.json is missing or out of sync.
+     */
+    function normalizeUserTiers(entry, expectedTotal) {
+      if (!entry || typeof entry !== "object") return null;
+      const easy = Number(entry["1"] ?? 0);
+      const medium = Number(entry["2"] ?? 0);
+      const hard = Number(entry["3"] ?? 0);
+      const expert = Number(entry["4"] ?? 0);
+      if (![easy, medium, hard, expert].every(v => Number.isInteger(v) && v >= 0)) {
+        return null;
+      }
+      const total = easy + medium + hard + expert;
+      if (total !== expectedTotal) return null;
+      return { easy, medium, hard, expert, total };
+    }
+
+    /* === Issue #7 Boilerplate Hook (@payton-dev) ===
+     * Feel free to style/expand this into separate Easy/Medium/Hard/Expert columns
+     * or a stacked bar! Keep all DOM updates XSS-safe (document.createElement + textContent,
+     * no innerHTML / outerHTML / insertAdjacentHTML / external scripts).
+     */
+    function renderTierBreakdownCell(row, tiers) {
+      const td = document.createElement("td");
+      td.className = "tier-cell";
+      if (!tiers) {
+        td.textContent = "\u2014";
+        return td;
+      }
+      td.textContent =
+        "E: " + tiers.easy.toLocaleString() +
+        " \u00b7 M: " + tiers.medium.toLocaleString() +
+        " \u00b7 H: " + tiers.hard.toLocaleString() +
+        " \u00b7 X: " + tiers.expert.toLocaleString();
+      return td;
+    }
 
     function renderTable() {
       const q = document.getElementById("search-box").value.trim().toLowerCase();
@@ -140,31 +191,67 @@
       const start = (currentPage - 1) * pageSize;
       const slice = filtered.slice(start, start + pageSize);
 
+      const tierHeader = document.getElementById("tier-col-header");
+      tierHeader.hidden = !hasValidTiers;
+      const colSpan = hasValidTiers ? 5 : 4;
+
       const tbody = document.getElementById("leaderboard-body");
+      tbody.replaceChildren();
       if (slice.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="4" class="muted">No matching contributors found.</td></tr>`;
+        const emptyRow = document.createElement("tr");
+        const emptyCell = document.createElement("td");
+        emptyCell.colSpan = colSpan;
+        emptyCell.className = "muted";
+        emptyCell.textContent = "No matching contributors found.";
+        emptyRow.appendChild(emptyCell);
+        tbody.appendChild(emptyRow);
       } else {
-        tbody.innerHTML = slice.map(r => {
+        for (const r of slice) {
           const share = (100 * r.count) / totalMatches;
-          return `<tr>
-            <td>${r.rank}</td>
-            <td><a href="https://github.com/${encodeURIComponent(r.user)}" target="_blank">@${r.user}</a></td>
-            <td class="num">${r.count.toLocaleString()}</td>
-            <td class="num">${share.toFixed(1)}%</td>
-          </tr>`;
-        }).join("");
+          const tr = document.createElement("tr");
+
+          const tdRank = document.createElement("td");
+          tdRank.textContent = String(r.rank);
+
+          const tdUser = document.createElement("td");
+          const link = document.createElement("a");
+          link.href = "https://github.com/" + encodeURIComponent(r.user);
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = "@" + r.user;
+          tdUser.appendChild(link);
+
+          const tdCount = document.createElement("td");
+          tdCount.className = "num";
+          tdCount.textContent = r.count.toLocaleString();
+
+          tr.appendChild(tdRank);
+          tr.appendChild(tdUser);
+          tr.appendChild(tdCount);
+          if (hasValidTiers) {
+            tr.appendChild(renderTierBreakdownCell(r, r.tiers));
+          }
+
+          const tdShare = document.createElement("td");
+          tdShare.className = "num";
+          tdShare.textContent = share.toFixed(1) + "%";
+          tr.appendChild(tdShare);
+
+          tbody.appendChild(tr);
+        }
       }
 
       document.getElementById("filter-count").textContent =
-        q ? `${filtered.length.toLocaleString()} matching / ${allRows.length.toLocaleString()} total`
-          : `${allRows.length.toLocaleString()} contributors`;
-      document.getElementById("page-info").textContent = `Page ${currentPage} of ${totalPages}`;
+        q ? filtered.length.toLocaleString() + " matching / " + allRows.length.toLocaleString() + " total"
+          : allRows.length.toLocaleString() + " contributors";
+      document.getElementById("page-info").textContent = "Page " + currentPage + " of " + totalPages;
       document.getElementById("prev-btn").disabled = currentPage <= 1;
       document.getElementById("next-btn").disabled = currentPage >= totalPages;
     }
 
     async function loadData() {
       let lb = null;
+      let lbTiers = null;
       try {
         const res = await fetch(API_URL, { cache: "no-store" });
         if (res.ok) {
@@ -178,12 +265,26 @@
           if (res.ok) lb = await res.json();
         } catch (_) {}
       }
+      try {
+        const tRes = await fetch(TIERS_URL, { cache: "no-store" });
+        if (tRes.ok) lbTiers = await tRes.json();
+      } catch (_) {}
+
       lb = lb || {};
       const sorted = Object.entries(lb).sort((a, b) => Number(b[1]) - Number(a[1]));
       totalMatches = Math.max(1, sorted.reduce((s, r) => s + Number(r[1] || 0), 0));
-      allRows = sorted.map(([user, count], idx) => ({ rank: idx + 1, user, count: Number(count || 0) }));
+
+      let validTierRows = 0;
+      allRows = sorted.map(([user, count], idx) => {
+        const numCount = Number(count || 0);
+        const tiers = lbTiers ? normalizeUserTiers(lbTiers[user], numCount) : null;
+        if (tiers) validTierRows++;
+        return { rank: idx + 1, user, count: numCount, tiers };
+      });
+      hasValidTiers = allRows.length > 0 && validTierRows === allRows.length;
+
       document.getElementById("summary-line").textContent =
-        `${allRows.length.toLocaleString()} contributors · ${totalMatches.toLocaleString()} verified 100% matches`;
+        allRows.length.toLocaleString() + " contributors \u00b7 " + totalMatches.toLocaleString() + " verified 100% matches";
       renderTable();
     }
 

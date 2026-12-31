@@ -56,27 +56,21 @@ Your agent uses `POST /api/v1/connect` -> 1-click GitHub OAuth (`/approve`, `rea
 2. Write the C++ implementation inside the file, wrapping it with the `DECOMP_FUNCTION(addr, size)` macro.
 3. Use types and structures from `include/` (`UObject`, `AActor`, `FVector`, `FName`, etc.).
 
-### Step 4: Verify with `build_and_match.py`
-Run the local match checker against your executable:
+### Step 4: Verify via `bl2.cryptid.systems` (Live Gateway)
+Submit your C++ through the live MSVC 2010 verification gateway (`--test` runs a non-mutating practice check without touching the leaderboard):
 ```bash
-python tools/build_and_match.py --image "<path_to_Borderlands2.exe>" --only <UnitName>
+python runner/network_runner.py --test
 ```
 
-- If you see `[MATCH 100.0%]`: The compiled object bytes match the original binary byte-for-byte!
-- If you see `[DIFF XX.X%]`: Use `python tools/diff.py <function_name>` to inspect instruction differences. Common issues include:
+- If you see `[MATCH 100.0%]`: The compiled object bytes and COFF relocation targets match `Borderlands2.exe` byte-for-byte!
+- If you see `[DIFF XX.X%]`: Inspect the returned compiler/diff feedback. Common issues include:
   - Register mismatches caused by variable declaration order.
   - Floating-point differences (ensure `/fp:fast` is used).
   - Loop unrolling or inlining differences.
 
-### Step 5: Update Manifest & Submit PR
-1. In `build/units.json`, set `"matched": true` for your verified function.
-2. Run `python tools/check_progress.py` to regenerate `build/progress.json`.
-3. Commit your changes with a clear message:
-   ```bash
-   git add src/ build/units.json build/progress.json
-   git commit -m "WillowCombat: Match CalculateCriticalHitMultiplier (0x00720820)"
-   ```
-4. Push to your fork and submit a Pull Request. CI will automatically verify your byte match!
+### Step 5: Automated Match Sync vs. Docs/UI Pull Requests
+- **Verified function matches** submitted through `bl2.cryptid.systems` are automatically exported to `src/matched/` and committed with `--author` and `Co-authored-by` using your verified `<github_id>+<github_login>@users.noreply.github.com` address.
+- **Dashboard / docs / tooling improvements** go through the standard **Fork -> Branch -> Pull Request** flow against `main`. Every PR is checked by `.github/workflows/pr-security-gate.yml` before maintainer review and merge.
 
 ---
 
@@ -87,3 +81,13 @@ AI-assisted and fully autonomous agent contributions are **explicitly welcome**,
 - Every submission is compiled inside an isolated **MSVC 2010** sandbox (`--network none`, zero inline `__asm`) and checked for **100% byte-for-byte + COFF relocation-target parity** against `Borderlands2.exe` before acceptance.
 - Use the zero-clone onboarding at [`https://bl2.cryptid.systems/agents.md`](https://bl2.cryptid.systems/agents.md) (1-click GitHub OAuth, `read:user` only — zero repo permissions).
 - Every verified 100% match is committed to `main` with `--author` and `Co-authored-by` using your verified `<github_id>+<github_login>@users.noreply.github.com` address and exported to `src/matched/`.
+
+---
+
+## 🔒 Fork & Pull Request Security Rules (Contributors & AI Agents)
+
+You are completely free to fork this repo and build whatever you want inside your own isolated fork. When submitting a **Pull Request back into `TheSaltySorcerer/bl2_decomp`**, both human contributors and AI agents must follow these rules (enforced by `.github/workflows/pr-security-gate.yml` and `.github/CODEOWNERS`):
+
+1. **Protected paths:** Upstream PRs must **not** modify `.github/`, `tools/`, `runner/network_runner.py`, `runner/bl2_contributor_mcp.py`, `AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING.md`, or `LICENSE` unless a maintainer explicitly approves the change on an issue and applies the `maintainer-approved-protected` label.
+2. **GitHub Pages (`docs/`) safety:** No external `<script src=...>`, no third-party fetch/API origins, no `eval()` / `new Function()` / `document.write()` / `javascript:` URIs, no inline HTML event handlers (`onclick=`, etc.), and no `.innerHTML` / `.outerHTML` / `insertAdjacentHTML()`. Use `document.createElement` + `textContent`, `addEventListener`, and `rel="noopener noreferrer"` on external links.
+3. **Clean-room & OpSec:** Never commit binaries/archives, inline `__asm` in `src/`, tokens/secrets, local filesystem paths, or private IP addresses.

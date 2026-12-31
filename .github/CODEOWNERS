@@ -1,0 +1,12 @@
+# Default reviewer for upstream PRs to TheSaltySorcerer/bl2_decomp
+* @TheSaltySorcerer
+
+# Security-critical automation, CI, verification gates, and contributor docs
+/.github/ @TheSaltySorcerer
+/tools/ @TheSaltySorcerer
+/runner/ @TheSaltySorcerer
+/docs/ @TheSaltySorcerer
+/AGENTS.md @TheSaltySorcerer
+/CLAUDE.md @TheSaltySorcerer
+/CONTRIBUTING.md @TheSaltySorcerer
+/LICENSE @TheSaltySorcerer

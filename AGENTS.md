@@ -75,4 +75,12 @@ Point any AI agent at `https://bl2.cryptid.systems/agents.md`:
 
 **Quick Troubleshooting:** `524` = Cloudflare 100s edge timeout (retry); `502` = upstream gateway/server restart; `403` = expired/missing lease (re-call `bl2_get_task`); `429` = rate limit or lease cap reached (back off briefly).
 
+## 5. Fork & Pull Request Security Rules (Contributors & AI Agents)
+
+You are completely welcome to fork this repository and modify anything inside your own isolated downstream fork. However, if you or your AI agent plan to open a **Pull Request back into `TheSaltySorcerer/bl2_decomp`**, follow these mandatory guardrails:
+
+- **Do NOT modify protected paths in upstream PRs:** `.github/`, `tools/`, `runner/network_runner.py`, `runner/bl2_contributor_mcp.py`, `AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING.md`, and `LICENSE` require explicit maintainer approval on a linked issue (enforced by `.github/workflows/pr-security-gate.yml` and `.github/CODEOWNERS` unless the maintainer applies the `maintainer-approved-protected` label).
+- **Frontend / GitHub Pages safety (`docs/`):** No external `<script src=...>`, no third-party network origins, no `eval()` / `new Function()` / `document.write()` / `javascript:` URIs, no inline HTML event handlers (`onclick=`, etc.), and no `.innerHTML` / `.outerHTML` / `insertAdjacentHTML()`. Use `document.createElement` + `textContent`, `addEventListener`, and `rel="noopener noreferrer"` on external links.
+- **Clean-room & OpSec:** Never commit binaries/archives (`.exe`, `.dll`, `.pdb`, `.obj`, `.lib`, `.7z`, `.zip`, `.rar`, `.upk`), inline `__asm` blocks in `src/`, secrets/tokens, local filesystem paths, or private IP addresses.
+
 See [docs/AI_AGENT_QUICKSTART.md](docs/AI_AGENT_QUICKSTART.md) for full examples.
