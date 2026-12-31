@@ -3,9 +3,12 @@ name: CI Match Check
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   match-check:
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
@@ -15,10 +18,31 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Validate Manifest & Units Syntax (Dry Run)
-        run: |
-          python tools/build_and_match.py --dry-run
+      - name: Run Repo Security & Clean-Room Audit
+        run: python .github/scripts/verify_pr_safety.py --repo-audit
 
-      - name: Check Progress Metrics
+      - name: Verify Queue Manifest & Leaderboard Consistency
         run: |
-          python tools/check_progress.py
+          python - <<'EOF'
+          import json
+          from pathlib import Path
+
+          q = Path("queue")
+          manifest = json.loads((q / "manifest.json").read_text(encoding="utf-8"))
+          lb = json.loads((q / "leaderboard.json").read_text(encoding="utf-8"))
+          assert isinstance(manifest, dict), "manifest.json must be an object"
+          assert isinstance(lb, dict), "leaderboard.json must be an object"
+
+          tiers_path = q / "leaderboard_tiers.json"
+          if tiers_path.exists():
+              tiers = json.loads(tiers_path.read_text(encoding="utf-8"))
+              assert isinstance(tiers, dict), "leaderboard_tiers.json must be an object"
+              for user, count in lb.items():
+                  ent = tiers.get(user)
+                  assert isinstance(ent, dict), f"Missing tier row for {user}"
+                  tier_sum = sum(int(ent.get(str(t), 0)) for t in (1, 2, 3, 4))
+                  assert tier_sum == int(ent.get("total", -1)) == int(count), (
+                      f"Tier mismatch for {user}: sum={tier_sum} total={ent.get('total')} lb={count}"
+                  )
+          print(f"Queue & leaderboard OK ({len(lb)} contributors, {sum(int(v) for v in lb.values())} matches)")
+          EOF

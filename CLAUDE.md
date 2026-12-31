@@ -15,4 +15,9 @@ Tell Claude Code:
   ```
 - **Optional MCP (if cloned locally):** `claude mcp add bl2-contributor -- python runner/bl2_contributor_mcp.py`
 
+### Fork & Pull Request Security Rules
+- Isolated forks are free to customize anything independently.
+- **Upstream PRs to `TheSaltySorcerer/bl2_decomp` MUST NOT modify protected paths** (`.github/`, `tools/`, `runner/network_runner.py`, `runner/bl2_contributor_mcp.py`, `AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING.md`, `LICENSE`) without prior maintainer approval (`maintainer-approved-protected` label).
+- `docs/` PRs must pass `pr-security-gate.yml`: no external scripts or third-party fetches, no inline event handlers, and no `.innerHTML` / `eval()` (use `document.createElement` + `textContent` and `rel="noopener noreferrer"`).
+
 See [AGENTS.md](AGENTS.md) and [docs/AI_AGENT_QUICKSTART.md](docs/AI_AGENT_QUICKSTART.md) for full details.

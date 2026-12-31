@@ -146,8 +146,8 @@
       <div class="chart-header">
         <strong id="chart-title">Overall Project Progress (0% to 100% Scale)</strong>
         <div>
-          <button class="toggle-btn active" id="btn-full" onclick="setScaleMode('full')">Honest 0%–100% Full Scale</button>
-          <button class="toggle-btn" id="btn-zoom" onclick="setScaleMode('zoom')">Recent Session Zoom</button>
+          <button class="toggle-btn active" id="btn-full" type="button">Honest 0%–100% Full Scale</button>
+          <button class="toggle-btn" id="btn-zoom" type="button">Recent Session Zoom</button>
         </div>
       </div>
       <svg id="history-svg" viewBox="0 0 800 260" width="100%" style="background:#0d1117;border-radius:8px;border:1px solid #30363d;"></svg>
@@ -235,38 +235,102 @@
         ["Tier 3 — Complex / FPU / VTable (≤120 insns, FPU/SSE or vcalls)", tiers["3"] || 0, "#d29922"],
         ["Tier 4 — Heavy / Switch / SEH (>120 insns, jump tables, SEH, or ratcheted)", tiers["4"] || 0, "#f85149"]
       ];
-      document.getElementById("tiers-container").innerHTML = defs.map(([lbl, cnt, col]) => {
+      const tiersContainer = document.getElementById("tiers-container");
+      tiersContainer.replaceChildren();
+      for (const [lbl, cnt, col] of defs) {
         const tp = (100 * cnt) / total;
-        return `<div class="tier-row">
-          <span class="muted">${lbl}</span>
-          <div class="tier-bar-bg"><div class="tier-bar-fill" style="width:${tp.toFixed(2)}%;background:${col};"></div></div>
-          <span style="text-align:right;">${cnt.toLocaleString()} left (${tp.toFixed(1)}%)</span>
-        </div>`;
-      }).join("") + `<div class="muted" style="font-size:12px;margin-top:6px;">Objective x86 structural tiers (CPU-verified; ≥75% cross-match seeds drop 1 tier, stalled tasks ratchet +1).</div>`;
+        const row = document.createElement("div");
+        row.className = "tier-row";
+
+        const labelEl = document.createElement("span");
+        labelEl.className = "muted";
+        labelEl.textContent = lbl;
+
+        const barBg = document.createElement("div");
+        barBg.className = "tier-bar-bg";
+        const barFill = document.createElement("div");
+        barFill.className = "tier-bar-fill";
+        barFill.style.width = tp.toFixed(2) + "%";
+        barFill.style.background = col;
+        barBg.appendChild(barFill);
+
+        const countEl = document.createElement("span");
+        countEl.style.textAlign = "right";
+        countEl.textContent = cnt.toLocaleString() + " left (" + tp.toFixed(1) + "%)";
+
+        row.appendChild(labelEl);
+        row.appendChild(barBg);
+        row.appendChild(countEl);
+        tiersContainer.appendChild(row);
+      }
+      const tierNote = document.createElement("div");
+      tierNote.className = "muted";
+      tierNote.style.fontSize = "12px";
+      tierNote.style.marginTop = "6px";
+      tierNote.textContent = "Objective x86 structural tiers (CPU-verified; ≥75% cross-match seeds drop 1 tier, stalled tasks ratchet +1).";
+      tiersContainer.appendChild(tierNote);
 
       const lb = latestStats.leaderboard || {};
       const rows = Object.entries(lb).sort((a, b) => b[1] - a[1]);
       const sumLb = Math.max(1, rows.reduce((s, r) => s + r[1], 0));
       const topRows = rows.slice(0, 20);
-      document.getElementById("leaderboard-body").innerHTML = topRows.map(([user, cnt], i) => {
+      const lbBody = document.getElementById("leaderboard-body");
+      lbBody.replaceChildren();
+      topRows.forEach(([user, cnt], i) => {
         const share = (100 * cnt) / sumLb;
-        return `<tr>
-          <td>${i + 1}</td>
-          <td><a href="https://github.com/${encodeURIComponent(user)}" target="_blank">@${user}</a></td>
-          <td class="num">${cnt.toLocaleString()}</td>
-          <td class="num">${share.toFixed(1)}%</td>
-        </tr>`;
-      }).join("");
+        const tr = document.createElement("tr");
+
+        const tdRank = document.createElement("td");
+        tdRank.textContent = String(i + 1);
+
+        const tdUser = document.createElement("td");
+        const link = document.createElement("a");
+        link.href = "https://github.com/" + encodeURIComponent(user);
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "@" + user;
+        tdUser.appendChild(link);
+
+        const tdCount = document.createElement("td");
+        tdCount.className = "num";
+        tdCount.textContent = Number(cnt || 0).toLocaleString();
+
+        const tdShare = document.createElement("td");
+        tdShare.className = "num";
+        tdShare.textContent = share.toFixed(1) + "%";
+
+        tr.appendChild(tdRank);
+        tr.appendChild(tdUser);
+        tr.appendChild(tdCount);
+        tr.appendChild(tdShare);
+        lbBody.appendChild(tr);
+      });
       const lbFoot = document.getElementById("leaderboard-footer");
       if (lbFoot) {
-        lbFoot.innerHTML = `Showing top ${topRows.length} of ${rows.length.toLocaleString()} contributors &nbsp;·&nbsp; <a href="./leaderboard.html">View Full Searchable Leaderboard →</a>`;
+        lbFoot.replaceChildren();
+        lbFoot.appendChild(document.createTextNode(
+          "Showing top " + topRows.length + " of " + rows.length.toLocaleString() + " contributors \u00a0\u00b7\u00a0 "
+        ));
+        const fullLink = document.createElement("a");
+        fullLink.href = "./leaderboard.html";
+        fullLink.textContent = "View Full Searchable Leaderboard \u2192";
+        lbFoot.appendChild(fullLink);
       }
     }
 
     function renderChart() {
+      const SVG_NS = "http://www.w3.org/2000/svg";
       const svg = document.getElementById("history-svg");
+      svg.replaceChildren();
       if (!latestHistory || latestHistory.length === 0) {
-        svg.innerHTML = `<text x="400" y="130" text-anchor="middle" fill="#8b949e" font-size="13">Waiting for history points...</text>`;
+        const waitText = document.createElementNS(SVG_NS, "text");
+        waitText.setAttribute("x", "400");
+        waitText.setAttribute("y", "130");
+        waitText.setAttribute("text-anchor", "middle");
+        waitText.setAttribute("fill", "#8b949e");
+        waitText.setAttribute("font-size", "13");
+        waitText.textContent = "Waiting for history points...";
+        svg.appendChild(waitText);
         return;
       }
       const W = 800, H = 260, padL = 70, padR = 30, padT = 25, padB = 35;
@@ -288,18 +352,42 @@
         return [x, y];
       });
       const poly = pts.map(p => p[0].toFixed(1) + "," + p[1].toFixed(1)).join(" ");
-      let grid = "";
       for (let i = 0; i <= 4; i++) {
         const f = i / 4;
         const gy = padT + plotH - f * plotH;
         const lbl = scaleMode === "full" ? (i * 25) + "%" : Math.round(minV + f * spanV).toLocaleString();
-        grid += `<line x1="${padL}" y1="${gy}" x2="${W - padR}" y2="${gy}" stroke="#30363d" stroke-dasharray="3,3"/>`;
-        grid += `<text x="${padL - 8}" y="${gy + 4}" text-anchor="end" fill="#8b949e" font-size="11">${lbl}</text>`;
+        const line = document.createElementNS(SVG_NS, "line");
+        line.setAttribute("x1", String(padL));
+        line.setAttribute("y1", String(gy));
+        line.setAttribute("x2", String(W - padR));
+        line.setAttribute("y2", String(gy));
+        line.setAttribute("stroke", "#30363d");
+        line.setAttribute("stroke-dasharray", "3,3");
+        svg.appendChild(line);
+
+        const text = document.createElementNS(SVG_NS, "text");
+        text.setAttribute("x", String(padL - 8));
+        text.setAttribute("y", String(gy + 4));
+        text.setAttribute("text-anchor", "end");
+        text.setAttribute("fill", "#8b949e");
+        text.setAttribute("font-size", "11");
+        text.textContent = lbl;
+        svg.appendChild(text);
       }
       const lastPt = pts[pts.length - 1];
-      svg.innerHTML = grid +
-        `<polyline fill="none" stroke="#58a6ff" stroke-width="2.5" points="${poly}"/>` +
-        `<circle cx="${lastPt[0].toFixed(1)}" cy="${lastPt[1].toFixed(1)}" r="4.5" fill="#3fb950"/>`;
+      const polyline = document.createElementNS(SVG_NS, "polyline");
+      polyline.setAttribute("fill", "none");
+      polyline.setAttribute("stroke", "#58a6ff");
+      polyline.setAttribute("stroke-width", "2.5");
+      polyline.setAttribute("points", poly);
+      svg.appendChild(polyline);
+
+      const circle = document.createElementNS(SVG_NS, "circle");
+      circle.setAttribute("cx", lastPt[0].toFixed(1));
+      circle.setAttribute("cy", lastPt[1].toFixed(1));
+      circle.setAttribute("r", "4.5");
+      circle.setAttribute("fill", "#3fb950");
+      svg.appendChild(circle);
     }
 
     async function poll() {
@@ -328,6 +416,9 @@
         img.setAttribute('src', base + '?t=' + ts);
       });
     }
+
+    document.getElementById("btn-full").addEventListener("click", () => setScaleMode("full"));
+    document.getElementById("btn-zoom").addEventListener("click", () => setScaleMode("zoom"));
 
     poll();
     refreshStaticSvgs();
