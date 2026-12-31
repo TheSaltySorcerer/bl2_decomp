@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (150 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_2 (151 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -93,6 +93,34 @@ int __fastcall Sub_0042B610(void* this_ptr, void* _edx)
 {
     DWORD flags = *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 4);
     return (int)((~(flags >> 5)) & 1);
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x0042B670 | Size: 71 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+void __fastcall Sub_0042B670(void* this_ptr, void* _edx)
+{
+    unsigned char* esi = reinterpret_cast<unsigned char*>(this_ptr);
+    *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(esi) + 0x28) = 0;
+
+    if (*reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(esi) + 0x2c) != 0 || (*(esi + 4) & 8) != 0)
+    {
+        if (*reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(esi) + 0x30) != 0)
+        {
+            void* edi = *reinterpret_cast<void**>(reinterpret_cast<BYTE*>(esi) + 0x24);
+            void** g_GlobalObj = *reinterpret_cast<void***>(0x019f29a4);
+
+            if (!g_GlobalObj)
+            {
+                Init_004050f0();
+                g_GlobalObj = *reinterpret_cast<void***>(0x019f29a4);
+            }
+
+            void** vtbl = *reinterpret_cast<void***>(g_GlobalObj);
+            reinterpret_cast<void(__thiscall*)(void*, void*)>(vtbl[0xc / 4])(g_GlobalObj, edi);
+        }
+        *reinterpret_cast<unsigned int*>(reinterpret_cast<BYTE*>(esi) + 0x24) = 0;
+    }
 }
 
 // ----------------------------------------------------------------------------
