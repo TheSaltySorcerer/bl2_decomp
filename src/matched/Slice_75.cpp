@@ -1,4 +1,4 @@
-// Auto-exported verified 100% MSVC 2010 matches for Slice_75 (172 functions)
+// Auto-exported verified 100% MSVC 2010 matches for Slice_75 (173 functions)
 // Verified against Borderlands2.exe (PC Steam v1.8.5) via https://bl2.cryptid.systems
 
 // ----------------------------------------------------------------------------
@@ -613,6 +613,37 @@ void __cdecl Sub_011C20F0(void* a1) {
         reinterpret_cast<FBaseHelper_004ac0c0*>(a1)->Sub_004ac0c0();
         *reinterpret_cast<unsigned long*>(a1) = 0x1879190;
     }
+}
+
+// ----------------------------------------------------------------------------
+// Address: 0x011C2260 | Size: 169 bytes | Match: 100.0%
+// ----------------------------------------------------------------------------
+extern void __fastcall Sub_011C2110(void* _this);
+
+struct _H {
+    void Sub_011C2110(void* _this);
+};
+
+int __fastcall Sub_011C2260(void* this_ptr, void* _edx) {
+    Sub_011C2110(this_ptr);
+    *reinterpret_cast<DWORD*>(this_ptr) = 0x187a618;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x3c) = 0x187a5e4;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x40) = 0x187a5dc;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x44) = 0x187a5b8;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x1f4) = 0x187a5b0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x1f8) = 0x187a5a8;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x1fc) = 0x187a5a0;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x200) = 0x187a580;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x204) = 0x187a4d8;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x208) = 0x187a4b8;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x20c) = 0x187a490;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x210) = 0x187a488;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x214) = 0x187a464;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x218) = 0x187a450;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x21c) = 0x187a444;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x220) = 0x187a434;
+    *reinterpret_cast<DWORD*>((BYTE*)this_ptr + 0x224) = 0x187a40c;
+    return reinterpret_cast<int>(this_ptr);
 }
 
 // ----------------------------------------------------------------------------
