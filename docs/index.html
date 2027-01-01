@@ -312,6 +312,42 @@
       box-shadow: 0 0 14px rgba(219, 138, 74, 0.25);
     }
 
+    /* ===== Floating tooltip ===== */
+    .floating-tip {
+      position: fixed;
+      z-index: 2000;
+      min-width: 200px;
+      max-width: 330px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(88, 166, 255, 0.38);
+      background: linear-gradient(180deg, rgba(18, 27, 40, 0.98), rgba(9, 14, 22, 0.98));
+      box-shadow: 0 16px 42px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+      color: var(--text);
+      font-size: 12px;
+      line-height: 1.4;
+      pointer-events: none;
+    }
+    .floating-tip-title { font-weight: 700; font-size: 12px; margin-bottom: 2px; }
+    .floating-tip-sub { color: var(--muted); font-size: 11px; margin-bottom: 7px; }
+    .tip-row {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin: 4px 0;
+      font-variant-numeric: tabular-nums;
+    }
+    .tip-label {
+      flex: 1 1 auto;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      color: var(--muted);
+    }
+    .tip-value { font-weight: 700; color: var(--text); }
+    .tip-note { color: #6f8096; font-size: 11px; }
+
     a { color: var(--accent); text-decoration: none; transition: color 0.16s ease; }
     a:hover { text-decoration: underline; }
     .static-grid { display: grid; gap: 12px; }
@@ -397,6 +433,8 @@
     </div>
   </div>
 
+  <div id="floating-tip" class="floating-tip" hidden></div>
+
   <script>
     const API_BASE = "https://bl2.cryptid.systems/api/v1";
     const RAW_BASE = "https://raw.githubusercontent.com/TheSaltySorcerer/bl2_decomp/main/queue";
@@ -429,6 +467,92 @@
       return { easy, medium, hard, expert, total };
     }
 
+    const tipEl = document.getElementById("floating-tip");
+
+    function positionTip(clientX, clientY) {
+      const pad = 14;
+      const rect = tipEl.getBoundingClientRect();
+      let left = clientX + pad;
+      let top = clientY + pad;
+      if (left + rect.width > window.innerWidth - 8) left = clientX - rect.width - pad;
+      if (top + rect.height > window.innerHeight - 8) top = clientY - rect.height - pad;
+      tipEl.style.left = Math.max(8, left) + "px";
+      tipEl.style.top = Math.max(8, top) + "px";
+    }
+
+    function showTip(clientX, clientY, content) {
+      tipEl.replaceChildren();
+      const titleEl = document.createElement("div");
+      titleEl.className = "floating-tip-title";
+      titleEl.textContent = content.title;
+      tipEl.appendChild(titleEl);
+
+      if (content.subtitle) {
+        const subEl = document.createElement("div");
+        subEl.className = "floating-tip-sub";
+        subEl.textContent = content.subtitle;
+        tipEl.appendChild(subEl);
+      }
+
+      for (const row of (content.rows || [])) {
+        const rowEl = document.createElement("div");
+        rowEl.className = "tip-row";
+
+        const dot = document.createElement("span");
+        dot.className = "tier-dot " + (row.tone || "medium");
+        rowEl.appendChild(dot);
+
+        const labelEl = document.createElement("span");
+        labelEl.className = "tip-label";
+        labelEl.textContent = row.label;
+        rowEl.appendChild(labelEl);
+
+        const valueEl = document.createElement("span");
+        valueEl.className = "tip-value";
+        valueEl.textContent = row.value;
+        rowEl.appendChild(valueEl);
+
+        if (row.note) {
+          const noteEl = document.createElement("span");
+          noteEl.className = "tip-note";
+          noteEl.textContent = row.note;
+          rowEl.appendChild(noteEl);
+        }
+        tipEl.appendChild(rowEl);
+      }
+
+      tipEl.hidden = false;
+      positionTip(clientX, clientY);
+    }
+
+    function hideTip() {
+      tipEl.hidden = true;
+    }
+
+    function bindTooltip(el, contentFactory) {
+      el.addEventListener("pointerenter", (ev) => {
+        showTip(ev.clientX, ev.clientY, contentFactory());
+      });
+      el.addEventListener("pointermove", (ev) => {
+        if (!tipEl.hidden) positionTip(ev.clientX, ev.clientY);
+      });
+      el.addEventListener("pointerleave", hideTip);
+      el.addEventListener("pointercancel", hideTip);
+    }
+
+    function tierTipContent(user, count, tiers) {
+      const rows = TIER_DEFS.map(def => {
+        const value = tiers[def.key];
+        const pct = tiers.total > 0 ? ((100 * value) / tiers.total).toFixed(1) + "%" : "0.0%";
+        return { tone: def.key, label: def.label, value: value.toLocaleString(), note: pct };
+      });
+      return {
+        title: "@" + user + " — Tier Breakdown",
+        subtitle: count.toLocaleString() + " verified matches",
+        rows
+      };
+    }
+
     function buildStackBar(counts, total, extraClass) {
       const bar = document.createElement("div");
       bar.className = "tier-stack" + (extraClass ? " " + extraClass : "");
@@ -438,7 +562,7 @@
         const seg = document.createElement("div");
         seg.className = "tier-seg " + def.key;
         seg.style.width = ((100 * value) / safeTotal).toFixed(3) + "%";
-        seg.title = def.label + ": " + value.toLocaleString();
+        seg.setAttribute("aria-label", def.label + ": " + value.toLocaleString());
         bar.appendChild(seg);
       }
       return bar;
@@ -469,7 +593,7 @@
         const value = tiers[def.key];
         const pill = document.createElement("span");
         pill.className = "tier-pill " + def.key + (value === 0 ? " zero" : "");
-        pill.title = def.label + ": " + value.toLocaleString();
+        pill.setAttribute("aria-label", def.label + ": " + value.toLocaleString());
 
         const keyEl = document.createElement("span");
         keyEl.className = "tier-pill-key";
@@ -480,6 +604,7 @@
       }
       inner.appendChild(pills);
       td.appendChild(inner);
+      bindTooltip(td, () => tierTipContent(row.user, row.count, tiers));
       return td;
     }
 

@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "generated_at": "2027-01-01T23:10:41Z",
+  "source": "queue/leaderboard.json commit history snapshot",
+  "note": "Daily per-contributor totals derived from match commits. Per-tier daily splits require a server-side history export.",
+  "days": [
+    {
+      "date": "2026-12-25",
+      "total": 26,
+      "users": {
+        "TheSaltySorcerer": 26
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "total": 50,
+      "users": {
+        "TheSaltySorcerer": 48,
+        "TheSaltySorcerer-Test": 2
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "total": 2229,
+      "users": {
+        "TheSaltySorcerer": 2229
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "total": 1036,
+      "users": {
+        "TheSaltySorcerer": 1036
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "total": 4210,
+      "users": {
+        "payton-dev": 3247,
+        "TheSaltySorcerer": 963
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "total": 1092,
+      "users": {
+        "TheSaltySorcerer": 686,
+        "payton-dev": 406
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "total": 16,
+      "users": {
+        "TheSaltySorcerer": 16
+      }
+    }
+  ]
+}
