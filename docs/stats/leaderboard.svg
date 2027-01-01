@@ -1,5 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="165" viewBox="0 0 800 165">
-  <rect width="800" height="165" rx="10" fill="#0d1117" stroke="#30363d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="260" viewBox="0 0 800 260">
+  <defs>
+    <linearGradient id="medal-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#e0a51e"/></linearGradient>
+    <linearGradient id="medal-silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0f6fc"/><stop offset="1" stop-color="#9aa7b5"/></linearGradient>
+    <linearGradient id="medal-bronze" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0a56b"/><stop offset="1" stop-color="#c96a2b"/></linearGradient>
+    <clipPath id="barclip0"><rect x="30" y="82" width="740" height="16" rx="5"/></clipPath>
+    <clipPath id="barclip1"><rect x="30" y="146" width="740" height="16" rx="5"/></clipPath>
+    <clipPath id="barclip2"><rect x="30" y="210" width="740" height="16" rx="5"/></clipPath>
+  </defs>
+  <rect width="800" height="260" rx="10" fill="#0d1117" stroke="#30363d"/>
   <text x="30" y="34" fill="#e6edf3" font-size="16" font-weight="600" font-family="Segoe UI, Arial, sans-serif">GitHub Contributor Leaderboard (Verified 100% Matches)</text>
-  <text x="30" y="72" fill="#e6edf3" font-size="13" font-family="Segoe UI, Arial, sans-serif">#1 TheSaltySorcerer</text><rect x="220" y="60" width="430" height="14" rx="4" fill="#161b22" stroke="#30363d"/><rect x="220" y="60" width="430" height="14" rx="4" fill="#bc8cff"/><text x="665" y="72" fill="#e6edf3" font-size="12" font-family="Segoe UI, Arial, sans-serif">17,946 (83.1%)</text><text x="30" y="102" fill="#e6edf3" font-size="13" font-family="Segoe UI, Arial, sans-serif">#2 payton-dev</text><rect x="220" y="90" width="430" height="14" rx="4" fill="#161b22" stroke="#30363d"/><rect x="220" y="90" width="87" height="14" rx="4" fill="#bc8cff"/><text x="665" y="102" fill="#e6edf3" font-size="12" font-family="Segoe UI, Arial, sans-serif">3,653 (16.9%)</text><text x="30" y="132" fill="#e6edf3" font-size="13" font-family="Segoe UI, Arial, sans-serif">#3 TheSaltySorcerer-Aiden</text><rect x="220" y="120" width="430" height="14" rx="4" fill="#161b22" stroke="#30363d"/><rect x="220" y="120" width="4" height="14" rx="4" fill="#bc8cff"/><text x="665" y="132" fill="#e6edf3" font-size="12" font-family="Segoe UI, Arial, sans-serif">2 (0.0%)</text>
+  <rect x="545" y="24" width="9" height="9" rx="2" fill="#3fb950"/>
+  <text x="558" y="33" fill="#8b949e" font-size="11" font-family="Segoe UI, Arial, sans-serif">Easy</text>
+  <rect x="594" y="24" width="9" height="9" rx="2" fill="#58a6ff"/>
+  <text x="607" y="33" fill="#8b949e" font-size="11" font-family="Segoe UI, Arial, sans-serif">Medium</text>
+  <rect x="655" y="24" width="9" height="9" rx="2" fill="#d29922"/>
+  <text x="668" y="33" fill="#8b949e" font-size="11" font-family="Segoe UI, Arial, sans-serif">Hard</text>
+  <rect x="704" y="24" width="9" height="9" rx="2" fill="#f85149"/>
+  <text x="717" y="33" fill="#8b949e" font-size="11" font-family="Segoe UI, Arial, sans-serif">Expert</text>
+  <circle cx="42" cy="68" r="12" fill="url(#medal-gold)" stroke="#ffe9a8" stroke-width="1"/>
+  <text x="42" y="72" text-anchor="middle" fill="#1d1500" font-size="12" font-weight="800" font-family="Segoe UI, Arial, sans-serif">1</text>
+  <text x="62" y="72" fill="#e6edf3" font-size="13" font-weight="600" font-family="Segoe UI, Arial, sans-serif">TheSaltySorcerer</text>
+  <text x="770" y="72" text-anchor="end" fill="#e6edf3" font-size="12" font-family="Segoe UI, Arial, sans-serif">17,946 matches (83.1%)</text>
+  <rect x="30" y="82" width="740" height="16" rx="5" fill="#161b22" stroke="#30363d"/>
+  <g clip-path="url(#barclip0)">
+    <rect x="30.00" y="82" width="327.61" height="16" fill="#3fb950"/>
+    <rect x="357.61" y="82" width="205.24" height="16" fill="#58a6ff"/>
+    <rect x="562.84" y="82" width="63.86" height="16" fill="#d29922"/>
+    <rect x="626.70" y="82" width="18.09" height="16" fill="#f85149"/>
+  </g>
+  <text x="62" y="111" font-size="11" font-family="Segoe UI, Arial, sans-serif"><tspan fill="#3fb950">Easy 9,563</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#58a6ff">Medium 5,991</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#d29922">Hard 1,864</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#f85149">Expert 528</tspan></text>
+  <circle cx="42" cy="132" r="12" fill="url(#medal-silver)" stroke="#ffffff" stroke-width="1"/>
+  <text x="42" y="136" text-anchor="middle" fill="#141b23" font-size="12" font-weight="800" font-family="Segoe UI, Arial, sans-serif">2</text>
+  <text x="62" y="136" fill="#e6edf3" font-size="13" font-weight="600" font-family="Segoe UI, Arial, sans-serif">payton-dev</text>
+  <text x="770" y="136" text-anchor="end" fill="#e6edf3" font-size="12" font-family="Segoe UI, Arial, sans-serif">3,653 matches (16.9%)</text>
+  <rect x="30" y="146" width="740" height="16" rx="5" fill="#161b22" stroke="#30363d"/>
+  <g clip-path="url(#barclip1)">
+    <rect x="30.00" y="146" width="118.53" height="16" fill="#58a6ff"/>
+    <rect x="148.53" y="146" width="1.58" height="16" fill="#d29922"/>
+    <rect x="150.11" y="146" width="5.04" height="16" fill="#f85149"/>
+  </g>
+  <text x="62" y="175" font-size="11" font-family="Segoe UI, Arial, sans-serif"><tspan fill="#3fb950">Easy 0</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#58a6ff">Medium 3,460</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#d29922">Hard 46</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#f85149">Expert 147</tspan></text>
+  <circle cx="42" cy="196" r="12" fill="url(#medal-bronze)" stroke="#ffd0a8" stroke-width="1"/>
+  <text x="42" y="200" text-anchor="middle" fill="#1f1005" font-size="12" font-weight="800" font-family="Segoe UI, Arial, sans-serif">3</text>
+  <text x="62" y="200" fill="#e6edf3" font-size="13" font-weight="600" font-family="Segoe UI, Arial, sans-serif">TheSaltySorcerer-Aiden</text>
+  <text x="770" y="200" text-anchor="end" fill="#e6edf3" font-size="12" font-family="Segoe UI, Arial, sans-serif">2 matches (0.0%)</text>
+  <rect x="30" y="210" width="740" height="16" rx="5" fill="#161b22" stroke="#30363d"/>
+  <g clip-path="url(#barclip2)">
+    <rect x="30.00" y="210" width="2.00" height="16" fill="#d29922"/>
+    <rect x="32.00" y="210" width="2.00" height="16" fill="#f85149"/>
+  </g>
+  <text x="62" y="239" font-size="11" font-family="Segoe UI, Arial, sans-serif"><tspan fill="#3fb950">Easy 0</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#58a6ff">Medium 0</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#d29922">Hard 1</tspan><tspan fill="#8b949e">  ·  </tspan><tspan fill="#f85149">Expert 1</tspan></text>
 </svg>
